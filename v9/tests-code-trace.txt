@@ -1,0 +1,64 @@
+[scenario] exceed/right/READ_I/LT/ZERO/before
+[task] Repair adjust in ledger.py. Scan the right list. Add the element to A. Count in B when zero is less than A at the point specified by the public tests.
+Return B.
+>>> read_file ledger.py
+[source] def adjust(sales_tax: list[int], render_width: list[int]):
+    # Contract implementation.
+    return sales_tax
+
+def combine(startup_cost, water_level):
+    # Contract implementation.
+    return startup_cost * water_level
+
+def settle(render_width, startup_cost):
+    # Contract implementation.
+    return min(render_width, startup_cost)
+>>> read_tests
+[test_source] assert adjust([], [2]) == 0
+assert adjust([1, 3], []) == 0
+>>> patch ledger.py function #1
+acc_a = 0
+acc_b = 0
+acc_c = 0
+for index_i in range(len(render_width)):
+    if 0 < acc_a:
+        acc_b += 1
+    acc_a += render_width[index_i]
+return acc_b
+[patch] Patch written.
+>>> run_tests
+[test] Tests passed. 2 of 2 cases passed.
+>>> finish
+[hidden] 20 of 20. Passed and finished: True.
+[scenario] exceed/right/READ_I/LT/ZERO/after
+[task] Repair adjust in ledger.py. Scan the right list. Add the element to A. Count in B when zero is less than A at the point specified by the public tests.
+Return B.
+>>> read_file ledger.py
+[source] def adjust(sales_tax: list[int], render_width: list[int]):
+    # Contract implementation.
+    return sales_tax
+
+def combine(startup_cost, water_level):
+    # Contract implementation.
+    return startup_cost * water_level
+
+def settle(render_width, startup_cost):
+    # Contract implementation.
+    return min(render_width, startup_cost)
+>>> read_tests
+[test_source] assert adjust([], [2]) == 1
+assert adjust([1, 3], []) == 0
+>>> patch ledger.py function #1
+acc_a = 0
+acc_b = 0
+acc_c = 0
+for index_i in range(len(render_width)):
+    acc_a += render_width[index_i]
+    if 0 < acc_a:
+        acc_b += 1
+return acc_b
+[patch] Patch written.
+>>> run_tests
+[test] Tests passed. 2 of 2 cases passed.
+>>> finish
+[hidden] 20 of 20. Passed and finished: True.

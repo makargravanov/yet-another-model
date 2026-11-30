@@ -1,0 +1,67 @@
+[seed] 410001
+[task] Repair settle in ledger.py. Scan the left list. Add each signed element to A. Track the maximum in B using the value of A before adding.
+Return B.
+>>> read_file ledger.py
+[source] def settle(sea_temp: list[int], water_level: list[int]):
+    # Contract implementation.
+    return sea_temp
+
+def adjust(launch_delay, sales_tax):
+    # Contract implementation.
+    return launch_delay + sales_tax
+
+def combine(sea_temp, render_width):
+    # Contract implementation.
+    return sea_temp - render_width
+>>> read_tests
+[test_source] assert settle([2, 3], []) == 2
+assert settle([3, -2, 4], []) == 3
+>>> patch ledger.py function #1
+acc_a = 0
+acc_b = 0
+acc_c = 0
+for index_i in range(len(sea_temp)):
+    acc_b += abs(sea_temp[index_i])
+    if sea_temp[index_i] < acc_a:
+        acc_a += abs(sea_temp[index_i])
+for index_i in range(len(water_level)):
+    acc_b = max(acc_b, acc_a)
+return acc_b
+[patch] Patch written.
+>>> run_tests
+[test] Tests failed. 0 of 2 cases passed.
+>>> patch ledger.py function #1
+acc_a = 0
+acc_b = 0
+acc_c = 0
+for index_i in range(len(sea_temp)):
+    acc_b = max(acc_b, acc_a)
+    acc_a += abs(sea_temp[index_i])
+return acc_b
+[patch] Patch written.
+>>> run_tests
+[test] Tests failed. 1 of 2 cases passed.
+>>> patch ledger.py function #1
+acc_a = 0
+acc_b = 0
+acc_c = 0
+for index_i in range(len(sea_temp)):
+    acc_b = max(acc_b, acc_a)
+    acc_a += abs(sea_temp[index_i])
+return acc_b
+[patch] Patch written.
+>>> run_tests
+[test] Tests failed. 1 of 2 cases passed.
+>>> patch ledger.py function #1
+acc_a = 0
+acc_b = 0
+acc_c = 0
+for index_i in range(len(sea_temp)):
+    acc_b = max(acc_b, acc_a)
+    acc_a += sea_temp[index_i]
+return acc_b
+[patch] Patch written.
+>>> run_tests
+[test] Tests passed. 2 of 2 cases passed.
+>>> finish
+[hidden] 180 of 180. Passed and finished: True.

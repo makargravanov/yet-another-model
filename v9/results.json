@@ -1,0 +1,796 @@
+{
+  "parameters": 814052,
+  "training": {
+    "seed": 42,
+    "epochs_trained": 9,
+    "examples": 6144,
+    "validation": {
+      "success": 32,
+      "first_patch_correct": 32,
+      "read_before_patch": 32,
+      "episodes": 32
+    }
+  },
+  "extra_hidden_cases_per_novel_episode": 160,
+  "split_audit": {
+    "v6_training_trees": 506,
+    "training_trees": 664,
+    "scan_training_trees": 162,
+    "oracle_cases": 160,
+    "withheld": {
+      "peak_before": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "new_primitives": []
+      },
+      "reset_peak_before": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "new_primitives": []
+      },
+      "upward_distance": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "new_primitives": []
+      },
+      "current_above_updated": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "new_primitives": []
+      },
+      "drawdown": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "new_primitives": []
+      },
+      "nested_prefix_peak": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "new_primitives": []
+      }
+    }
+  },
+  "runs": {
+    "masked": {
+      "diagnostic": {
+        "episodes": 64,
+        "success": 46,
+        "first_patch_correct": 33,
+        "read_before_patch": 64,
+        "read_after_failure": 0,
+        "finished": 46,
+        "tested_final": 46,
+        "rejected": 0,
+        "calls": {
+          "read_file": 64,
+          "run_tests": 160,
+          "patch": 178,
+          "finish": 46,
+          "read_tests": 64
+        },
+        "pairs": 32,
+        "both_first": 1,
+        "both_final": 14
+      },
+      "novel": {
+        "peak_before": {
+          "episodes": 8,
+          "success": 5,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 7,
+          "tested_final": 7,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 26,
+            "patch": 27,
+            "finish": 7,
+            "read_tests": 8
+          }
+        },
+        "reset_peak_before": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 1,
+          "tested_final": 1,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 36,
+            "patch": 43,
+            "finish": 1,
+            "read_tests": 8
+          }
+        },
+        "upward_distance": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 7,
+          "read_after_failure": 1,
+          "finished": 3,
+          "tested_final": 3,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 32,
+            "patch": 37,
+            "finish": 3,
+            "read_tests": 8
+          }
+        },
+        "current_above_updated": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 7,
+          "read_after_failure": 1,
+          "finished": 5,
+          "tested_final": 5,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 20,
+            "patch": 23,
+            "finish": 5,
+            "read_tests": 8
+          }
+        },
+        "drawdown": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 2,
+          "tested_final": 2,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 37,
+            "patch": 43,
+            "finish": 2,
+            "read_tests": 8
+          }
+        },
+        "nested_prefix_peak": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 4,
+          "read_after_failure": 2,
+          "finished": 5,
+          "tested_final": 5,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 20,
+            "patch": 23,
+            "finish": 5,
+            "read_tests": 6
+          }
+        }
+      },
+      "novel_focused": {
+        "peak_before": {
+          "episodes": 8,
+          "success": 6,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 6,
+          "tested_final": 6,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 34,
+            "patch": 36,
+            "finish": 6,
+            "read_tests": 8
+          }
+        },
+        "reset_peak_before": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 48,
+            "finish": 0,
+            "read_tests": 8
+          }
+        },
+        "upward_distance": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 7,
+          "read_after_failure": 1,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 48,
+            "finish": 0,
+            "read_tests": 8
+          }
+        },
+        "current_above_updated": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 7,
+          "read_after_failure": 1,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 48,
+            "finish": 0,
+            "read_tests": 8
+          }
+        },
+        "drawdown": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 48,
+            "finish": 0,
+            "read_tests": 8
+          }
+        },
+        "nested_prefix_peak": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 4,
+          "read_after_failure": 4,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 44,
+            "finish": 0,
+            "read_tests": 12
+          }
+        }
+      },
+      "recovery": {
+        "episodes": 16,
+        "success": 15,
+        "first_patch_correct": 0,
+        "read_before_patch": 0,
+        "read_after_failure": 16,
+        "finished": 16,
+        "tested_final": 16,
+        "rejected": 0,
+        "calls": {
+          "read_file": 16,
+          "run_tests": 32,
+          "patch": 32,
+          "finish": 16,
+          "read_tests": 16
+        }
+      }
+    },
+    "code": {
+      "diagnostic": {
+        "episodes": 64,
+        "success": 53,
+        "first_patch_correct": 51,
+        "read_before_patch": 64,
+        "read_after_failure": 0,
+        "finished": 53,
+        "tested_final": 53,
+        "rejected": 0,
+        "calls": {
+          "read_file": 64,
+          "run_tests": 114,
+          "patch": 125,
+          "finish": 53,
+          "read_tests": 64
+        },
+        "pairs": 32,
+        "both_first": 19,
+        "both_final": 21
+      },
+      "novel": {
+        "peak_before": {
+          "episodes": 8,
+          "success": 1,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 3,
+          "tested_final": 3,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 31,
+            "patch": 36,
+            "finish": 3,
+            "read_tests": 8
+          }
+        },
+        "reset_peak_before": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 3,
+          "tested_final": 3,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 36,
+            "patch": 41,
+            "finish": 3,
+            "read_tests": 8
+          }
+        },
+        "upward_distance": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 7,
+          "read_after_failure": 1,
+          "finished": 4,
+          "tested_final": 4,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 25,
+            "patch": 29,
+            "finish": 4,
+            "read_tests": 8
+          }
+        },
+        "current_above_updated": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 7,
+          "read_after_failure": 1,
+          "finished": 5,
+          "tested_final": 5,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 20,
+            "patch": 23,
+            "finish": 5,
+            "read_tests": 8
+          }
+        },
+        "drawdown": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 2,
+          "tested_final": 2,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 46,
+            "finish": 2,
+            "read_tests": 8
+          }
+        },
+        "nested_prefix_peak": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 4,
+          "read_after_failure": 2,
+          "finished": 5,
+          "tested_final": 5,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 20,
+            "patch": 23,
+            "finish": 5,
+            "read_tests": 6
+          }
+        }
+      },
+      "novel_focused": {
+        "peak_before": {
+          "episodes": 8,
+          "success": 7,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 7,
+          "tested_final": 7,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 30,
+            "patch": 31,
+            "finish": 7,
+            "read_tests": 8
+          }
+        },
+        "reset_peak_before": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 48,
+            "finish": 0,
+            "read_tests": 8
+          }
+        },
+        "upward_distance": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 7,
+          "read_after_failure": 1,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 48,
+            "finish": 0,
+            "read_tests": 8
+          }
+        },
+        "current_above_updated": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 7,
+          "read_after_failure": 2,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 46,
+            "finish": 0,
+            "read_tests": 10
+          }
+        },
+        "drawdown": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 48,
+            "finish": 0,
+            "read_tests": 8
+          }
+        },
+        "nested_prefix_peak": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 4,
+          "read_after_failure": 4,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 46,
+            "finish": 0,
+            "read_tests": 10
+          }
+        }
+      },
+      "recovery": {
+        "episodes": 16,
+        "success": 15,
+        "first_patch_correct": 0,
+        "read_before_patch": 0,
+        "read_after_failure": 16,
+        "finished": 16,
+        "tested_final": 16,
+        "rejected": 0,
+        "calls": {
+          "read_file": 16,
+          "run_tests": 32,
+          "patch": 32,
+          "finish": 16,
+          "read_tests": 16
+        }
+      }
+    },
+    "explained": {
+      "diagnostic": {
+        "episodes": 64,
+        "success": 63,
+        "first_patch_correct": 63,
+        "read_before_patch": 64,
+        "read_after_failure": 0,
+        "finished": 63,
+        "tested_final": 63,
+        "rejected": 0,
+        "calls": {
+          "read_file": 64,
+          "run_tests": 68,
+          "patch": 69,
+          "finish": 63,
+          "read_tests": 64
+        },
+        "pairs": 32,
+        "both_first": 31,
+        "both_final": 31
+      },
+      "novel": {
+        "peak_before": {
+          "episodes": 8,
+          "success": 1,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 3,
+          "tested_final": 3,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 32,
+            "patch": 37,
+            "finish": 3,
+            "read_tests": 8
+          }
+        },
+        "reset_peak_before": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 3,
+          "tested_final": 3,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 36,
+            "patch": 41,
+            "finish": 3,
+            "read_tests": 8
+          }
+        },
+        "upward_distance": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 7,
+          "read_after_failure": 1,
+          "finished": 5,
+          "tested_final": 5,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 22,
+            "patch": 25,
+            "finish": 5,
+            "read_tests": 8
+          }
+        },
+        "current_above_updated": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 7,
+          "read_after_failure": 1,
+          "finished": 5,
+          "tested_final": 5,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 20,
+            "patch": 23,
+            "finish": 5,
+            "read_tests": 8
+          }
+        },
+        "drawdown": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 3,
+          "tested_final": 3,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 35,
+            "patch": 40,
+            "finish": 3,
+            "read_tests": 8
+          }
+        },
+        "nested_prefix_peak": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 4,
+          "read_after_failure": 2,
+          "finished": 5,
+          "tested_final": 5,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 20,
+            "patch": 23,
+            "finish": 5,
+            "read_tests": 6
+          }
+        }
+      },
+      "novel_focused": {
+        "peak_before": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 48,
+            "finish": 0,
+            "read_tests": 8
+          }
+        },
+        "reset_peak_before": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 48,
+            "finish": 0,
+            "read_tests": 8
+          }
+        },
+        "upward_distance": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 7,
+          "read_after_failure": 1,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 48,
+            "finish": 0,
+            "read_tests": 8
+          }
+        },
+        "current_above_updated": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 7,
+          "read_after_failure": 2,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 46,
+            "finish": 0,
+            "read_tests": 10
+          }
+        },
+        "drawdown": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 8,
+          "read_after_failure": 0,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 40,
+            "patch": 48,
+            "finish": 0,
+            "read_tests": 8
+          }
+        },
+        "nested_prefix_peak": {
+          "episodes": 8,
+          "success": 0,
+          "first_patch_correct": 0,
+          "read_before_patch": 4,
+          "read_after_failure": 6,
+          "finished": 0,
+          "tested_final": 0,
+          "rejected": 0,
+          "calls": {
+            "read_file": 8,
+            "run_tests": 36,
+            "patch": 40,
+            "finish": 0,
+            "read_tests": 20
+          }
+        }
+      },
+      "recovery": {
+        "episodes": 16,
+        "success": 15,
+        "first_patch_correct": 0,
+        "read_before_patch": 0,
+        "read_after_failure": 16,
+        "finished": 16,
+        "tested_final": 16,
+        "rejected": 0,
+        "calls": {
+          "read_file": 16,
+          "run_tests": 32,
+          "patch": 32,
+          "finish": 16,
+          "read_tests": 16
+        }
+      }
+    }
+  }
+}
