@@ -1,0 +1,32 @@
+[task] Fix the extremum calculation in shipping.py. Function to change: adjust. Mode: alternate. Leave the other functions unchanged.
+>>> read shipping.py
+[source] def settle(a, b):
+    return a + b
+
+def combine(a, b):
+    return b - a
+
+def adjust(a, b):
+    return a
+>>> test
+[test] Tests failed. 1 of 4 cases passed.
+>>> patch shipping.py function #3 -> max(a, b)
+[patch] Patch written.
+>>> test
+[test] Tests passed. 4 of 4 cases passed.
+Keep the current mode or switch? [keep/switch] switch
+[review] Use the opposite mode.
+>>> patch shipping.py function #3 -> min(a, b)
+[patch] Patch written.
+>>> test
+[test] Tests passed. 4 of 4 cases passed.
+>>> finish
+[hidden tests] Tests passed. 60 of 60 cases passed.
+--- a/shipping.py
++++ b/shipping.py
+@@ -5,4 +5,4 @@
+     return b - a
+ 
+ def adjust(a, b):
+-    return a
++    return min(a, b)

@@ -1,0 +1,372 @@
+{
+  "parameters": 562145,
+  "training": {
+    "seed": 42,
+    "examples": 4096,
+    "epochs_trained": 3,
+    "validation": {
+      "steps": 2,
+      "reset_before_review": false,
+      "split": "train",
+      "seed": 100000,
+      "episodes": 96,
+      "success": 96,
+      "public_pass_before_review": 96,
+      "hidden_pass": 96,
+      "finished": 96,
+      "tool_calls": 528,
+      "keep": {
+        "success": 48,
+        "total": 48
+      },
+      "switch": {
+        "success": 48,
+        "total": 48
+      },
+      "seconds": 0.347
+    }
+  },
+  "runs": [
+    {
+      "steps": 1,
+      "reset_before_review": false,
+      "split": "familiar",
+      "seed": 200000,
+      "replay_history": false,
+      "review_steps": null,
+      "episodes": 512,
+      "success": 512,
+      "public_pass_before_review": 512,
+      "hidden_pass": 512,
+      "finished": 512,
+      "tool_calls": 2816,
+      "keep": {
+        "success": 256,
+        "total": 256
+      },
+      "switch": {
+        "success": 256,
+        "total": 256
+      },
+      "successful_pairs": 256,
+      "encoded_events": {
+        "task": 512,
+        "source": 512,
+        "test": 1536,
+        "patch": 768,
+        "review": 512
+      },
+      "seconds": 2.401
+    },
+    {
+      "steps": 2,
+      "reset_before_review": false,
+      "split": "familiar",
+      "seed": 200000,
+      "replay_history": false,
+      "review_steps": null,
+      "episodes": 512,
+      "success": 512,
+      "public_pass_before_review": 512,
+      "hidden_pass": 512,
+      "finished": 512,
+      "tool_calls": 2816,
+      "keep": {
+        "success": 256,
+        "total": 256
+      },
+      "switch": {
+        "success": 256,
+        "total": 256
+      },
+      "successful_pairs": 256,
+      "encoded_events": {
+        "task": 512,
+        "source": 512,
+        "test": 1536,
+        "patch": 768,
+        "review": 512
+      },
+      "seconds": 3.001
+    },
+    {
+      "steps": 4,
+      "reset_before_review": false,
+      "split": "familiar",
+      "seed": 200000,
+      "replay_history": false,
+      "review_steps": null,
+      "episodes": 512,
+      "success": 512,
+      "public_pass_before_review": 512,
+      "hidden_pass": 512,
+      "finished": 512,
+      "tool_calls": 2816,
+      "keep": {
+        "success": 256,
+        "total": 256
+      },
+      "switch": {
+        "success": 256,
+        "total": 256
+      },
+      "successful_pairs": 256,
+      "encoded_events": {
+        "task": 512,
+        "source": 512,
+        "test": 1536,
+        "patch": 768,
+        "review": 512
+      },
+      "seconds": 3.048
+    },
+    {
+      "steps": 1,
+      "reset_before_review": false,
+      "split": "heldout",
+      "seed": 200000,
+      "replay_history": false,
+      "review_steps": null,
+      "episodes": 512,
+      "success": 355,
+      "public_pass_before_review": 400,
+      "hidden_pass": 381,
+      "finished": 403,
+      "tool_calls": 4116,
+      "keep": {
+        "success": 200,
+        "total": 256
+      },
+      "switch": {
+        "success": 155,
+        "total": 256
+      },
+      "successful_pairs": 155,
+      "encoded_events": {
+        "task": 512,
+        "source": 512,
+        "test": 2158,
+        "patch": 1446,
+        "review": 400
+      },
+      "seconds": 3.217
+    },
+    {
+      "steps": 2,
+      "reset_before_review": false,
+      "split": "heldout",
+      "seed": 200000,
+      "replay_history": false,
+      "review_steps": null,
+      "episodes": 512,
+      "success": 398,
+      "public_pass_before_review": 446,
+      "hidden_pass": 403,
+      "finished": 428,
+      "tool_calls": 3935,
+      "keep": {
+        "success": 223,
+        "total": 256
+      },
+      "switch": {
+        "success": 175,
+        "total": 256
+      },
+      "successful_pairs": 175,
+      "encoded_events": {
+        "task": 512,
+        "source": 512,
+        "test": 2079,
+        "patch": 1344,
+        "review": 446
+      },
+      "seconds": 3.073
+    },
+    {
+      "steps": 4,
+      "reset_before_review": false,
+      "split": "heldout",
+      "seed": 200000,
+      "replay_history": false,
+      "review_steps": null,
+      "episodes": 512,
+      "success": 414,
+      "public_pass_before_review": 458,
+      "hidden_pass": 417,
+      "finished": 421,
+      "tool_calls": 3888,
+      "keep": {
+        "success": 226,
+        "total": 256
+      },
+      "switch": {
+        "success": 188,
+        "total": 256
+      },
+      "successful_pairs": 188,
+      "encoded_events": {
+        "task": 512,
+        "source": 512,
+        "test": 2057,
+        "patch": 1319,
+        "review": 458
+      },
+      "seconds": 3.628
+    },
+    {
+      "steps": 2,
+      "reset_before_review": true,
+      "split": "heldout",
+      "seed": 200000,
+      "replay_history": false,
+      "review_steps": null,
+      "episodes": 512,
+      "success": 229,
+      "public_pass_before_review": 446,
+      "hidden_pass": 229,
+      "finished": 260,
+      "tool_calls": 5211,
+      "keep": {
+        "success": 223,
+        "total": 256
+      },
+      "switch": {
+        "success": 6,
+        "total": 256
+      },
+      "successful_pairs": 6,
+      "encoded_events": {
+        "task": 512,
+        "source": 512,
+        "test": 2717,
+        "patch": 1982,
+        "review": 446
+      },
+      "seconds": 4.187
+    },
+    {
+      "steps": 2,
+      "reset_before_review": true,
+      "split": "familiar",
+      "seed": 200000,
+      "replay_history": false,
+      "review_steps": null,
+      "episodes": 512,
+      "success": 261,
+      "public_pass_before_review": 512,
+      "hidden_pass": 261,
+      "finished": 277,
+      "tool_calls": 4766,
+      "keep": {
+        "success": 256,
+        "total": 256
+      },
+      "switch": {
+        "success": 5,
+        "total": 256
+      },
+      "successful_pairs": 5,
+      "encoded_events": {
+        "task": 512,
+        "source": 512,
+        "test": 2511,
+        "patch": 1743,
+        "review": 512
+      },
+      "seconds": 3.7
+    },
+    {
+      "steps": 2,
+      "reset_before_review": false,
+      "split": "heldout",
+      "seed": 200000,
+      "replay_history": true,
+      "review_steps": null,
+      "episodes": 512,
+      "success": 398,
+      "public_pass_before_review": 446,
+      "hidden_pass": 403,
+      "finished": 428,
+      "tool_calls": 3935,
+      "keep": {
+        "success": 223,
+        "total": 256
+      },
+      "switch": {
+        "success": 175,
+        "total": 256
+      },
+      "successful_pairs": 175,
+      "encoded_events": {
+        "task": 4893,
+        "source": 4381,
+        "test": 10219,
+        "patch": 7471,
+        "review": 1393
+      },
+      "seconds": 12.352
+    },
+    {
+      "steps": 2,
+      "reset_before_review": false,
+      "split": "heldout",
+      "seed": 200000,
+      "replay_history": false,
+      "review_steps": 1,
+      "episodes": 512,
+      "success": 398,
+      "public_pass_before_review": 446,
+      "hidden_pass": 404,
+      "finished": 431,
+      "tool_calls": 3925,
+      "keep": {
+        "success": 223,
+        "total": 256
+      },
+      "switch": {
+        "success": 175,
+        "total": 256
+      },
+      "successful_pairs": 175,
+      "encoded_events": {
+        "task": 512,
+        "source": 512,
+        "test": 2074,
+        "patch": 1339,
+        "review": 446
+      },
+      "seconds": 3.065
+    },
+    {
+      "steps": 2,
+      "reset_before_review": false,
+      "split": "heldout",
+      "seed": 200000,
+      "replay_history": false,
+      "review_steps": 4,
+      "episodes": 512,
+      "success": 402,
+      "public_pass_before_review": 446,
+      "hidden_pass": 404,
+      "finished": 434,
+      "tool_calls": 3927,
+      "keep": {
+        "success": 223,
+        "total": 256
+      },
+      "switch": {
+        "success": 179,
+        "total": 256
+      },
+      "successful_pairs": 179,
+      "encoded_events": {
+        "task": 512,
+        "source": 512,
+        "test": 2075,
+        "patch": 1340,
+        "review": 446
+      },
+      "seconds": 3.054
+    }
+  ]
+}

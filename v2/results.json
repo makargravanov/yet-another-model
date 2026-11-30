@@ -1,0 +1,196 @@
+{
+  "parameters": 764466,
+  "training": {
+    "seed": 42,
+    "training_examples": 4096,
+    "epochs_trained": 14,
+    "validation": {
+      "split": "validation_names",
+      "seed": 100000,
+      "episodes": 64,
+      "reset_before_review": false,
+      "success": 64,
+      "code_pass": 64,
+      "reached_review": 64,
+      "finished": 64,
+      "report_pass": 64,
+      "errors": 0,
+      "copy_count": 364,
+      "named_locals": 39,
+      "switch": {
+        "total": 35,
+        "success": 35
+      },
+      "keep": {
+        "total": 29,
+        "success": 29
+      },
+      "named_local": {
+        "total": 39,
+        "success": 39
+      },
+      "report_requested": {
+        "total": 27,
+        "success": 27
+      },
+      "seconds": 1.229
+    }
+  },
+  "runs": [
+    {
+      "split": "familiar",
+      "seed": 200000,
+      "episodes": 256,
+      "reset_before_review": false,
+      "success": 256,
+      "code_pass": 256,
+      "reached_review": 256,
+      "finished": 256,
+      "report_pass": 256,
+      "errors": 0,
+      "copy_count": 1422,
+      "named_locals": 117,
+      "switch": {
+        "total": 145,
+        "success": 145
+      },
+      "keep": {
+        "total": 111,
+        "success": 111
+      },
+      "named_local": {
+        "total": 117,
+        "success": 117
+      },
+      "report_requested": {
+        "total": 132,
+        "success": 132
+      },
+      "seconds": 4.428
+    },
+    {
+      "split": "names",
+      "seed": 200000,
+      "episodes": 256,
+      "reset_before_review": false,
+      "success": 256,
+      "code_pass": 256,
+      "reached_review": 256,
+      "finished": 256,
+      "report_pass": 256,
+      "errors": 0,
+      "copy_count": 1422,
+      "named_locals": 117,
+      "switch": {
+        "total": 145,
+        "success": 145
+      },
+      "keep": {
+        "total": 111,
+        "success": 111
+      },
+      "named_local": {
+        "total": 117,
+        "success": 117
+      },
+      "report_requested": {
+        "total": 132,
+        "success": 132
+      },
+      "seconds": 6.554
+    },
+    {
+      "split": "heldout",
+      "seed": 200000,
+      "episodes": 256,
+      "reset_before_review": false,
+      "success": 256,
+      "code_pass": 256,
+      "reached_review": 256,
+      "finished": 256,
+      "report_pass": 256,
+      "errors": 0,
+      "copy_count": 1422,
+      "named_locals": 117,
+      "switch": {
+        "total": 145,
+        "success": 145
+      },
+      "keep": {
+        "total": 111,
+        "success": 111
+      },
+      "named_local": {
+        "total": 117,
+        "success": 117
+      },
+      "report_requested": {
+        "total": 132,
+        "success": 132
+      },
+      "seconds": 4.826
+    },
+    {
+      "split": "paraphrase",
+      "seed": 200000,
+      "episodes": 256,
+      "reset_before_review": false,
+      "success": 230,
+      "code_pass": 230,
+      "reached_review": 239,
+      "finished": 231,
+      "report_pass": 240,
+      "errors": 0,
+      "copy_count": 1704,
+      "named_locals": 117,
+      "switch": {
+        "total": 145,
+        "success": 127
+      },
+      "keep": {
+        "total": 111,
+        "success": 103
+      },
+      "named_local": {
+        "total": 117,
+        "success": 106
+      },
+      "report_requested": {
+        "total": 132,
+        "success": 116
+      },
+      "seconds": 6.107
+    },
+    {
+      "split": "names",
+      "seed": 200000,
+      "episodes": 256,
+      "reset_before_review": true,
+      "success": 38,
+      "code_pass": 111,
+      "reached_review": 256,
+      "finished": 112,
+      "report_pass": 109,
+      "errors": 617,
+      "copy_count": 1264,
+      "named_locals": 106,
+      "switch": {
+        "total": 145,
+        "success": 0
+      },
+      "keep": {
+        "total": 111,
+        "success": 38
+      },
+      "named_local": {
+        "total": 117,
+        "success": 16
+      },
+      "report_requested": {
+        "total": 132,
+        "success": 1
+      },
+      "seconds": 4.892
+    }
+  ]
+}

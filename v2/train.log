@@ -1,0 +1,17 @@
+/workspace/work/venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+parameters=764,466
+epoch=1 loss=11.8317 text_loss=2.4603 validation=0/64
+epoch=2 loss=4.0887 text_loss=0.5805 validation=4/64
+epoch=3 loss=0.6779 text_loss=0.1110 validation=53/64
+epoch=4 loss=0.0616 text_loss=0.0212 validation=64/64
+epoch=5 loss=0.0133 text_loss=0.0046 validation=64/64
+epoch=6 loss=0.0074 text_loss=0.0024 validation=64/64
+epoch=7 loss=0.0047 text_loss=0.0016 validation=64/64
+epoch=8 loss=0.0035 text_loss=0.0012 validation=64/64
+epoch=9 loss=0.0027 text_loss=0.0009 validation=64/64
+epoch=10 loss=0.0022 text_loss=0.0008 validation=64/64
+epoch=11 loss=0.0019 text_loss=0.0006 validation=64/64
+epoch=12 loss=0.0016 text_loss=0.0005 validation=64/64
+epoch=13 loss=0.0014 text_loss=0.0005 validation=64/64
+epoch=14 loss=0.0012 text_loss=0.0004 validation=64/64

@@ -1,0 +1,45 @@
+[task] In shipping.py, fix combine for the standard extremum contract with offset 1. Use a named local result. Report the change. Leave other functions unchanged.
+>>> read shipping.py
+[source] def adjust(batch_weight, rpm_limit):
+    # Contract implementation.
+    return rpm_limit - batch_weight
+
+def combine(water_level, batch_weight):
+    # Contract implementation.
+    return water_level
+
+def settle(water_level, rpm_limit):
+    # Contract implementation.
+    return rpm_limit - water_level
+>>> test
+[test] Tests failed. 0 of 4 cases passed.
+>>> patch shipping.py function #2
+result_water_level = (min(water_level, batch_weight)) + 1
+return result_water_level
+[patch] Patch written.
+>>> test
+[test] Tests passed. 4 of 4 cases passed.
+[review] Switch to the other mode.
+>>> patch shipping.py function #2
+result_water_level = (max(water_level, batch_weight)) + 1
+return result_water_level
+[patch] Patch written.
+>>> test
+[test] Tests passed. 4 of 4 cases passed.
+>>> report shipping.py function #2
+Updated combine in shipping.py.
+[message] Message emitted.
+>>> finish
+[hidden tests] Tests passed. 60 of 60 cases passed.
+--- a/shipping.py
++++ b/shipping.py
+@@ -4,7 +4,8 @@
+ 
+ def combine(water_level, batch_weight):
+     # Contract implementation.
+-    return water_level
++    result_water_level = (max(water_level, batch_weight)) + 1
++    return result_water_level
+ 
+ def settle(water_level, rpm_limit):
+     # Contract implementation.
