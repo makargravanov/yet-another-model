@@ -1,0 +1,292 @@
+{
+  "parameters": 814052,
+  "training": {
+    "seed": 42,
+    "epochs_trained": 8,
+    "training_examples": 4096,
+    "training_programs": 506,
+    "mining": {
+      "sampled": 640,
+      "failed_public": 541,
+      "trainable_edits": 541,
+      "improved_public": 468,
+      "one_edit_fixes": 164
+    },
+    "validation": {
+      "success": 24,
+      "episodes": 24
+    }
+  },
+  "split_audit": {
+    "unique_training_trees": 506,
+    "oracle_cases": 160,
+    "held_out": {
+      "pair_balance/distance": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "unseen_productions": []
+      },
+      "jumps/first": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "unseen_productions": []
+      },
+      "guarded_pairs/first": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "unseen_productions": []
+      },
+      "triples/first": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "unseen_productions": []
+      },
+      "prefix_peak": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "unseen_productions": []
+      },
+      "rises": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "unseen_productions": []
+      },
+      "longest_run": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "unseen_productions": []
+      },
+      "dominance": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "unseen_productions": []
+      }
+    }
+  },
+  "public_budget": 8,
+  "oracle_samples": 16,
+  "splits": {
+    "fresh": {
+      "oracle": {
+        "prefix_peak": {
+          "episodes": 16,
+          "pass_at_1": 0,
+          "pass_at_k": 0,
+          "distinct_candidates": 142
+        },
+        "rises": {
+          "episodes": 16,
+          "pass_at_1": 0,
+          "pass_at_k": 0,
+          "distinct_candidates": 133
+        },
+        "longest_run": {
+          "episodes": 16,
+          "pass_at_1": 0,
+          "pass_at_k": 0,
+          "distinct_candidates": 83
+        },
+        "dominance": {
+          "episodes": 16,
+          "pass_at_1": 0,
+          "pass_at_k": 0,
+          "distinct_candidates": 122
+        }
+      },
+      "policies": {
+        "full": {
+          "prefix_peak": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 128
+          },
+          "rises": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 128
+          },
+          "longest_run": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 128
+          },
+          "dominance": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 128
+          }
+        },
+        "local": {
+          "prefix_peak": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 128
+          },
+          "rises": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 128
+          },
+          "longest_run": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 123
+          },
+          "dominance": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 128
+          }
+        }
+      }
+    },
+    "v5_development": {
+      "oracle": {
+        "pair_balance/distance": {
+          "episodes": 16,
+          "pass_at_1": 0,
+          "pass_at_k": 0,
+          "distinct_candidates": 116
+        },
+        "jumps/first": {
+          "episodes": 16,
+          "pass_at_1": 0,
+          "pass_at_k": 0,
+          "distinct_candidates": 82
+        },
+        "guarded_pairs/first": {
+          "episodes": 16,
+          "pass_at_1": 0,
+          "pass_at_k": 0,
+          "distinct_candidates": 67
+        },
+        "triples/first": {
+          "episodes": 16,
+          "pass_at_1": 0,
+          "pass_at_k": 2,
+          "distinct_candidates": 161
+        }
+      },
+      "policies": {
+        "full": {
+          "pair_balance/distance": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 127
+          },
+          "jumps/first": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 128
+          },
+          "guarded_pairs/first": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 65
+          },
+          "triples/first": {
+            "episodes": 16,
+            "success": 2,
+            "public_runs": 109
+          }
+        },
+        "local": {
+          "pair_balance/distance": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 123
+          },
+          "jumps/first": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 128
+          },
+          "guarded_pairs/first": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 65
+          },
+          "triples/first": {
+            "episodes": 16,
+            "success": 0,
+            "public_runs": 121
+          }
+        }
+      }
+    },
+    "training_programs_new_inputs": {
+      "oracle": {
+        "three_visits/min": {
+          "episodes": 16,
+          "pass_at_1": 16,
+          "pass_at_k": 16,
+          "distinct_candidates": 50
+        },
+        "statistics/sum/negatives/distance": {
+          "episodes": 16,
+          "pass_at_1": 16,
+          "pass_at_k": 16,
+          "distinct_candidates": 54
+        },
+        "statistics/count/indices/plus": {
+          "episodes": 16,
+          "pass_at_1": 16,
+          "pass_at_k": 16,
+          "distinct_candidates": 63
+        },
+        "statistics/negatives/indices/max": {
+          "episodes": 16,
+          "pass_at_1": 16,
+          "pass_at_k": 16,
+          "distinct_candidates": 73
+        }
+      },
+      "policies": {
+        "full": {
+          "three_visits/min": {
+            "episodes": 16,
+            "success": 16,
+            "public_runs": 16
+          },
+          "statistics/sum/negatives/distance": {
+            "episodes": 16,
+            "success": 16,
+            "public_runs": 16
+          },
+          "statistics/count/indices/plus": {
+            "episodes": 16,
+            "success": 16,
+            "public_runs": 16
+          },
+          "statistics/negatives/indices/max": {
+            "episodes": 16,
+            "success": 16,
+            "public_runs": 16
+          }
+        },
+        "local": {
+          "three_visits/min": {
+            "episodes": 16,
+            "success": 16,
+            "public_runs": 16
+          },
+          "statistics/sum/negatives/distance": {
+            "episodes": 16,
+            "success": 16,
+            "public_runs": 16
+          },
+          "statistics/count/indices/plus": {
+            "episodes": 16,
+            "success": 16,
+            "public_runs": 16
+          },
+          "statistics/negatives/indices/max": {
+            "episodes": 16,
+            "success": 16,
+            "public_runs": 16
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "samples_per_episode": 16,
+  "rows": {
+    "fresh": {
+      "prefix_peak": {
+        "episodes": 16,
+        "pass_at_1": 0,
+        "pass_at_k": 0,
+        "distinct_candidates": 53
+      },
+      "rises": {
+        "episodes": 16,
+        "pass_at_1": 0,
+        "pass_at_k": 0,
+        "distinct_candidates": 59
+      },
+      "longest_run": {
+        "episodes": 16,
+        "pass_at_1": 0,
+        "pass_at_k": 0,
+        "distinct_candidates": 58
+      },
+      "dominance": {
+        "episodes": 16,
+        "pass_at_1": 0,
+        "pass_at_k": 0,
+        "distinct_candidates": 60
+      }
+    },
+    "v5_development": {
+      "pair_balance/distance": {
+        "episodes": 16,
+        "pass_at_1": 0,
+        "pass_at_k": 2,
+        "distinct_candidates": 42
+      },
+      "jumps/first": {
+        "episodes": 16,
+        "pass_at_1": 0,
+        "pass_at_k": 0,
+        "distinct_candidates": 46
+      },
+      "guarded_pairs/first": {
+        "episodes": 16,
+        "pass_at_1": 0,
+        "pass_at_k": 0,
+        "distinct_candidates": 63
+      },
+      "triples/first": {
+        "episodes": 16,
+        "pass_at_1": 1,
+        "pass_at_k": 2,
+        "distinct_candidates": 64
+      }
+    }
+  }
+}

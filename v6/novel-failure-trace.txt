@@ -1,0 +1,24 @@
+[task] Repair adjust in ledger.py. Track the running left sum in A and the largest prefix sum including zero in B.
+Return B.
+[candidate 1, full program] SEQ EACH_RIGHT SEQ INC A READ_I SEQ SET B READ_I END END
+[public] Tests failed. 2 of 6 cases passed. Input left=[2, 2, 1], right=[]. Expected 5. Actual 0.
+[candidate 2, subtree at 1] SEQ EACH_RIGHT SEQ INC A READ_I END END
+[public] Tests failed. 3 of 6 cases passed. Input left=[2, 2, 1], right=[]. Expected 5. Actual 0.
+[candidate 3, subtree at 1] SEQ SET A ONE END
+[public] Tests failed. 3 of 6 cases passed. Input left=[2, 2, 1], right=[]. Expected 5. Actual 0.
+[candidate 4, subtree at 4] SEQ SET A ONE SEQ INC B ABS MINUS A B END
+[public] Tests failed. 1 of 6 cases passed. Input left=[2, 2, 1], right=[]. Expected 5. Actual 1.
+[candidate 5, subtree at 1] SEQ INC A ONE END
+[public] Tests failed. 3 of 6 cases passed. Input left=[2, 2, 1], right=[]. Expected 5. Actual 0.
+[candidate 6, subtree at 1] SEQ INC A B END
+[public] Tests failed. 3 of 6 cases passed. Input left=[2, 2, 1], right=[]. Expected 5. Actual 0.
+[candidate 7, subtree at 4] SEQ INC A B SEQ EACH_RIGHT SEQ INC B ONE SEQ IF LT READ_I ZERO END END END
+[public] Tests failed. 2 of 6 cases passed. Input left=[2, 2, 1], right=[]. Expected 5. Actual 0.
+[candidate 8, subtree at 1] SEQ SET A B END
+[public] Tests failed. 3 of 6 cases passed. Input left=[2, 2, 1], right=[]. Expected 5. Actual 0.
+acc_a = 0
+acc_b = 0
+acc_c = 0
+acc_a = acc_b
+return acc_b
+[hidden] Tests failed. 60 of 75 cases passed. Other functions preserved: True.

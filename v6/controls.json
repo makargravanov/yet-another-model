@@ -1,0 +1,140 @@
+{
+  "public_budget": 8,
+  "failed_known_programs": {
+    "sampled_starting_programs": 78,
+    "failed_starting_programs": 64,
+    "policies": {
+      "full": {
+        "success": 57,
+        "public_runs": 216
+      },
+      "local": {
+        "success": 26,
+        "public_runs": 389
+      }
+    },
+    "local_example": {
+      "task_seed": 300004,
+      "program": "statistics/sum/sum/distance",
+      "search_seed": 200004,
+      "starting": [
+        [
+          3,
+          6,
+          3,
+          5,
+          10,
+          23,
+          2,
+          3,
+          7,
+          3,
+          5,
+          11,
+          14,
+          3,
+          8,
+          30,
+          23,
+          13,
+          3,
+          5,
+          12,
+          14,
+          2,
+          2,
+          2
+        ],
+        [
+          18,
+          17,
+          10,
+          11
+        ]
+      ],
+      "selected": [
+        [
+          3,
+          6,
+          3,
+          5,
+          10,
+          23,
+          2,
+          3,
+          7,
+          3,
+          5,
+          11,
+          23,
+          3,
+          8,
+          30,
+          23,
+          13,
+          3,
+          5,
+          12,
+          14,
+          2,
+          2,
+          2
+        ],
+        [
+          18,
+          17,
+          10,
+          11
+        ]
+      ],
+      "public_checks": [
+        [
+          "Tests failed. 4 of 6 cases passed. Input left=[2, -1, 1], right=[1, 2]. Expected 1. Actual 0.",
+          null
+        ],
+        [
+          "Tests failed. 2 of 6 cases passed. Input left=[2, -1, 1], right=[1, 2]. Expected 1. Actual 0.",
+          10
+        ],
+        [
+          "Tests failed. 3 of 6 cases passed. Input left=[2, -1, 1], right=[1, 2]. Expected 1. Actual 4.",
+          6
+        ],
+        [
+          "Tests failed. 3 of 6 cases passed. Input left=[0], right=[]. Expected 0. Actual 1.",
+          5
+        ],
+        [
+          "Tests failed. 3 of 6 cases passed. Input left=[2, -1, 1], right=[1, 2]. Expected 1. Actual 4.",
+          3
+        ],
+        [
+          "Tests passed. 6 of 6 cases passed.",
+          12
+        ]
+      ]
+    }
+  },
+  "fresh_one_token_oracle": {
+    "prefix_peak": {
+      "episodes": 16,
+      "pass": 0,
+      "one_token_neighbors": 404
+    },
+    "rises": {
+      "episodes": 16,
+      "pass": 0,
+      "one_token_neighbors": 240
+    },
+    "longest_run": {
+      "episodes": 16,
+      "pass": 0,
+      "one_token_neighbors": 416
+    },
+    "dominance": {
+      "episodes": 16,
+      "pass": 0,
+      "one_token_neighbors": 838
+    }
+  }
+}

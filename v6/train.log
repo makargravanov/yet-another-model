@@ -1,0 +1,14 @@
+/workspace/work/venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+{"unique_training_trees": 506, "oracle_cases": 160, "held_out": {"pair_balance/distance": {"ast_in_training": false, "matching_training_behavior": false, "unseen_productions": []}, "jumps/first": {"ast_in_training": false, "matching_training_behavior": false, "unseen_productions": []}, "guarded_pairs/first": {"ast_in_training": false, "matching_training_behavior": false, "unseen_productions": []}, "triples/first": {"ast_in_training": false, "matching_training_behavior": false, "unseen_productions": []}, "prefix_peak": {"ast_in_training": false, "matching_training_behavior": false, "unseen_productions": []}, "rises": {"ast_in_training": false, "matching_training_behavior": false, "unseen_productions": []}, "longest_run": {"ast_in_training": false, "matching_training_behavior": false, "unseen_productions": []}, "dominance": {"ast_in_training": false, "matching_training_behavior": false, "unseen_productions": []}}}
+parameters=814,052
+mining={"sampled": 640, "failed_public": 541, "trainable_edits": 541, "improved_public": 468, "one_edit_fixes": 164}
+epoch=1 loss=0.55114 repair_loss=0.00000 validation=10/24
+epoch=2 loss=0.19797 repair_loss=0.00000 validation=17/24
+epoch=3 loss=0.93570 repair_loss=2.30887 validation=15/24
+epoch=4 loss=0.57290 repair_loss=1.34893 validation=16/24
+epoch=5 loss=0.43082 repair_loss=1.02872 validation=19/24
+epoch=6 loss=0.37508 repair_loss=0.93515 validation=20/24
+epoch=7 loss=0.32145 repair_loss=0.81371 validation=23/24
+epoch=8 loss=0.28046 repair_loss=0.71706 validation=24/24
+epoch=9 loss=0.25469 repair_loss=0.66796 validation=22/24

@@ -1,0 +1,25 @@
+[task] Repair settle in shipping.py. For the left list, sum the values into A. For the right list, sum the values into B.
+Return the absolute difference between A and B.
+[candidate 1, full program] SEQ EACH_LEFT SEQ INC A READ_I END SEQ EACH_RIGHT SEQ INC B ONE SEQ IF GT READ_I ZERO SEQ INC C ONE END END END
+[public] Tests failed. 4 of 6 cases passed. Input left=[2, -1, 1], right=[1, 2]. Expected 1. Actual 0.
+[candidate 2, subtree at 10] SEQ EACH_LEFT SEQ INC A READ_I END SEQ EACH_RIGHT SEQ SET B READ_I SEQ IF GT READ_I ZERO SEQ INC C ONE END END END
+[public] Tests failed. 2 of 6 cases passed. Input left=[2, -1, 1], right=[1, 2]. Expected 1. Actual 0.
+[candidate 3, subtree at 6] SEQ EACH_LEFT SEQ INC A READ_I SEQ EACH_RIGHT SEQ INC B READ_I END END SEQ EACH_RIGHT SEQ INC B ONE SEQ IF GT READ_I ZERO SEQ INC C ONE END END END
+[public] Tests failed. 3 of 6 cases passed. Input left=[2, -1, 1], right=[1, 2]. Expected 1. Actual 4.
+[candidate 4, subtree at 5] SEQ EACH_LEFT SEQ INC A ONE END SEQ EACH_RIGHT SEQ INC B ONE SEQ IF GT READ_I ZERO SEQ INC C ONE END END END
+[public] Tests failed. 3 of 6 cases passed. Input left=[0], right=[]. Expected 0. Actual 1.
+[candidate 5, subtree at 3] SEQ EACH_LEFT SEQ INC B READ_I END SEQ EACH_RIGHT SEQ INC B ONE SEQ IF GT READ_I ZERO SEQ INC C ONE END END END
+[public] Tests failed. 3 of 6 cases passed. Input left=[2, -1, 1], right=[1, 2]. Expected 1. Actual 4.
+[candidate 6, subtree at 12] SEQ EACH_LEFT SEQ INC A READ_I END SEQ EACH_RIGHT SEQ INC B READ_I SEQ IF GT READ_I ZERO SEQ INC C ONE END END END
+[public] Tests passed. 6 of 6 cases passed.
+acc_a = 0
+acc_b = 0
+acc_c = 0
+for index_i in range(len(sales_tax)):
+    acc_a += sales_tax[index_i]
+for index_i in range(len(water_level)):
+    acc_b += water_level[index_i]
+    if water_level[index_i] > 0:
+        acc_c += 1
+return abs(acc_a - acc_b)
+[hidden] Tests passed. 75 of 75 cases passed. Other functions preserved: True.

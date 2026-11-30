@@ -95,9 +95,9 @@ def minimum(kind, scope, depth):
 
 
 class Prefix:
-    def __init__(self, kind, budget):
+    def __init__(self, kind, budget, *, scope=0, depth=MAX_DEPTH):
         self.budget = budget
-        self.pending = [(kind, 0, MAX_DEPTH)]
+        self.pending = [(kind, scope, depth)]
         self.nodes = []
 
     def allowed(self):
