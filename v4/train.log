@@ -1,0 +1,18 @@
+/workspace/work/venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+parameters=820,395
+epoch=1 stage=easy loss=10.74557 tree_loss=4.06142 validation=0/48
+epoch=2 stage=easy loss=1.73058 tree_loss=0.54260 validation=15/48
+epoch=3 stage=mixed loss=2.28834 tree_loss=0.50320 validation=30/48
+epoch=4 stage=mixed loss=0.68513 tree_loss=0.09866 validation=48/48
+epoch=5 stage=mixed loss=0.30293 tree_loss=0.01801 validation=48/48
+epoch=6 stage=mixed loss=0.19048 tree_loss=0.00726 validation=48/48
+epoch=7 stage=mixed loss=0.13607 tree_loss=0.00451 validation=48/48
+epoch=8 stage=mixed loss=0.10345 tree_loss=0.00321 validation=48/48
+epoch=9 stage=mixed loss=0.08194 tree_loss=0.00244 validation=48/48
+/workspace/work/venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+parameters=820,395
+epoch=10 stage=varied loss=0.18758 tree_loss=0.01893 validation=48/48
+epoch=11 stage=varied loss=0.03491 tree_loss=0.00018 validation=48/48
+epoch=12 stage=varied loss=0.01672 tree_loss=0.00009 validation=48/48

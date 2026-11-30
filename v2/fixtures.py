@@ -95,6 +95,18 @@ class Task:
     def expected_value(self, a, b, reviewed):
         return NUMERIC[self.operator(reviewed)](a, b) + self.offset
 
+    def test_cases(self, hidden=False):
+        return HIDDEN if hidden else PUBLIC
+
+    def parameter_text(self, file, slot, a, b):
+        return f"{a}, {b}"
+
+    def is_named_body(self, body):
+        if len(body) != 2 or not isinstance(body[0], ast.Assign) or not isinstance(body[1], ast.Return):
+            return False
+        name = body[0].targets[0]
+        return isinstance(body[1].value, ast.Name) and body[1].value.id == name.id
+
     def patch_target(self, reviewed):
         expression = OPERATIONS[self.operator(reviewed)]
         if self.offset:
@@ -136,7 +148,8 @@ def original_source(task, file):
         a, b = task.parameters[file][slot]
         expression = "<left>" if (file, slot) == (task.file, task.slot) else OPERATIONS[task.original_ops[file][slot]]
         expression = expression.replace("<left>", a).replace("<right>", b)
-        blocks.append(f"def {function}({a}, {b}):\n    # Contract implementation.\n    return {expression}")
+        parameters = task.parameter_text(file, slot, a, b)
+        blocks.append(f"def {function}({parameters}):\n    # Contract implementation.\n    return {expression}")
     return "\n\n".join(blocks) + "\n"
 
 
@@ -223,18 +236,18 @@ class Repository:
         self.sources[file] = patched
 
     def check(self, reviewed, hidden=False):
-        cases = HIDDEN if hidden else PUBLIC
         passed = total = 0
         for file, filename in enumerate(FILES):
             if not hidden and file != self.task.file:
                 continue
             code = self.path(file).read_text(encoding="utf-8")
-            environment = {"__builtins__": {"min": min, "max": max}}
+            environment = {"__builtins__": {"min": min, "max": max, "list": list, "int": int}}
             exec(compile(code, filename, "exec"), environment)
             for slot, name in enumerate(self.task.layout[file]):
                 is_target = (file, slot) == (self.task.file, self.task.slot)
                 if not hidden and not is_target:
                     continue
+                cases = self.task.test_cases(hidden) if is_target else (HIDDEN if hidden else PUBLIC)
                 original_op = self.task.original_ops[file][slot]
                 for a, b in cases:
                     expected = (
@@ -257,7 +270,4 @@ class Repository:
     def uses_named_result(self):
         code = self.path(self.task.file).read_text(encoding="utf-8")
         func = ast.parse(code).body[self.task.slot]
-        if len(func.body) != 2 or not isinstance(func.body[0], ast.Assign) or not isinstance(func.body[1], ast.Return):
-            return False
-        name = func.body[0].targets[0]
-        return isinstance(func.body[1].value, ast.Name) and func.body[1].value.id == name.id
+        return self.task.is_named_body(func.body)

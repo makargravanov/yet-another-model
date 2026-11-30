@@ -13,7 +13,7 @@ import torch
 from torch.nn import functional as F
 
 from controller import Controller, PAD, target, tokenize
-from fixtures import Action, Event, FILES, PUBLIC, Repository, generate, original_source
+from fixtures import Action, Event, FILES, Repository, generate, original_source
 
 
 HORIZON = 10
@@ -39,9 +39,10 @@ def episode(task, *, encode_patch=None, encode_event=None):
                      output + [PAD] * (DECODE_LENGTH - len(output)),
                      intent if action == Action.PATCH else (-1,) * 4))
 
-    first_matches = sum(a == task.expected_value(a, b, False) for a, b in PUBLIC)
-    failure = f"Tests failed. {first_matches} of {len(PUBLIC)} cases passed."
-    passed = f"Tests passed. {len(PUBLIC)} of {len(PUBLIC)} cases passed."
+    public = task.test_cases()
+    first_matches = sum(a == task.expected_value(a, b, False) for a, b in public)
+    failure = f"Tests failed. {first_matches} of {len(public)} cases passed."
+    passed = f"Tests passed. {len(public)} of {len(public)} cases passed."
     step(Event.TASK, task.instruction, Action.READ, task.file)
     step(Event.SOURCE, original_source(task, task.file), Action.TEST)
     step(Event.TEST, failure, Action.PATCH, task.file, task.slot)

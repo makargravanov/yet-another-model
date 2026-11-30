@@ -1,0 +1,261 @@
+{
+  "parameters": 820395,
+  "training": {
+    "seed": 42,
+    "training_examples": 6144,
+    "easy_examples": 4096,
+    "easy_epochs": 2,
+    "wording_examples": 6144,
+    "epochs_trained": 12,
+    "validation": {
+      "split": "validation_names",
+      "seed": 100000,
+      "episodes": 48,
+      "reset_before_review": false,
+      "success": 48,
+      "code_pass": 48,
+      "reached_review": 48,
+      "finished": 48,
+      "report_pass": 48,
+      "errors": 0,
+      "copy_count": 188,
+      "named_locals": 48,
+      "switch": {
+        "total": 26,
+        "success": 26
+      },
+      "keep": {
+        "total": 22,
+        "success": 22
+      },
+      "named_local": {
+        "total": 48,
+        "success": 48
+      },
+      "report_requested": {
+        "total": 20,
+        "success": 20
+      },
+      "seconds": 0.904
+    }
+  },
+  "runs": [
+    {
+      "split": "names",
+      "seed": 200000,
+      "episodes": 256,
+      "reset_before_review": false,
+      "success": 256,
+      "code_pass": 256,
+      "reached_review": 256,
+      "finished": 256,
+      "report_pass": 256,
+      "errors": 0,
+      "copy_count": 984,
+      "named_locals": 256,
+      "switch": {
+        "total": 145,
+        "success": 145
+      },
+      "keep": {
+        "total": 111,
+        "success": 111
+      },
+      "named_local": {
+        "total": 256,
+        "success": 256
+      },
+      "report_requested": {
+        "total": 132,
+        "success": 132
+      },
+      "seconds": 5.203
+    },
+    {
+      "split": "paraphrase",
+      "seed": 200000,
+      "episodes": 256,
+      "reset_before_review": false,
+      "success": 173,
+      "code_pass": 173,
+      "reached_review": 173,
+      "finished": 211,
+      "report_pass": 228,
+      "errors": 0,
+      "copy_count": 1310,
+      "named_locals": 256,
+      "switch": {
+        "total": 145,
+        "success": 102
+      },
+      "keep": {
+        "total": 111,
+        "success": 71
+      },
+      "named_local": {
+        "total": 256,
+        "success": 173
+      },
+      "report_requested": {
+        "total": 132,
+        "success": 82
+      },
+      "seconds": 7.528
+    },
+    {
+      "split": "fresh_wording",
+      "seed": 200000,
+      "episodes": 256,
+      "reset_before_review": false,
+      "success": 201,
+      "code_pass": 201,
+      "reached_review": 204,
+      "finished": 202,
+      "report_pass": 246,
+      "errors": 50,
+      "copy_count": 1325,
+      "named_locals": 250,
+      "switch": {
+        "total": 145,
+        "success": 111
+      },
+      "keep": {
+        "total": 111,
+        "success": 90
+      },
+      "named_local": {
+        "total": 256,
+        "success": 201
+      },
+      "report_requested": {
+        "total": 132,
+        "success": 122
+      },
+      "seconds": 8.559
+    },
+    {
+      "split": "composition",
+      "seed": 200000,
+      "episodes": 256,
+      "reset_before_review": false,
+      "success": 256,
+      "code_pass": 256,
+      "reached_review": 256,
+      "finished": 256,
+      "report_pass": 256,
+      "errors": 0,
+      "copy_count": 1066,
+      "named_locals": 256,
+      "switch": {
+        "total": 145,
+        "success": 145
+      },
+      "keep": {
+        "total": 111,
+        "success": 111
+      },
+      "named_local": {
+        "total": 256,
+        "success": 256
+      },
+      "report_requested": {
+        "total": 132,
+        "success": 132
+      },
+      "seconds": 5.555
+    },
+    {
+      "split": "recovery",
+      "seed": 200000,
+      "episodes": 256,
+      "reset_before_review": false,
+      "success": 256,
+      "code_pass": 256,
+      "reached_review": 256,
+      "finished": 256,
+      "report_pass": 256,
+      "errors": 0,
+      "copy_count": 1445,
+      "named_locals": 256,
+      "switch": {
+        "total": 145,
+        "success": 145
+      },
+      "keep": {
+        "total": 111,
+        "success": 111
+      },
+      "named_local": {
+        "total": 256,
+        "success": 256
+      },
+      "report_requested": {
+        "total": 132,
+        "success": 132
+      },
+      "seconds": 7.292
+    },
+    {
+      "split": "long",
+      "seed": 200000,
+      "episodes": 256,
+      "reset_before_review": false,
+      "success": 256,
+      "code_pass": 256,
+      "reached_review": 256,
+      "finished": 256,
+      "report_pass": 256,
+      "errors": 0,
+      "copy_count": 984,
+      "named_locals": 256,
+      "switch": {
+        "total": 145,
+        "success": 145
+      },
+      "keep": {
+        "total": 111,
+        "success": 111
+      },
+      "named_local": {
+        "total": 256,
+        "success": 256
+      },
+      "report_requested": {
+        "total": 132,
+        "success": 132
+      },
+      "seconds": 6.084
+    },
+    {
+      "split": "names",
+      "seed": 200000,
+      "episodes": 256,
+      "reset_before_review": true,
+      "success": 49,
+      "code_pass": 111,
+      "reached_review": 256,
+      "finished": 234,
+      "report_pass": 106,
+      "errors": 384,
+      "copy_count": 639,
+      "named_locals": 256,
+      "switch": {
+        "total": 145,
+        "success": 0
+      },
+      "keep": {
+        "total": 111,
+        "success": 49
+      },
+      "named_local": {
+        "total": 256,
+        "success": 49
+      },
+      "report_requested": {
+        "total": 132,
+        "success": 6
+      },
+      "seconds": 5.465
+    }
+  ]
+}
