@@ -13,7 +13,7 @@ import torch
 from torch.nn import functional as F
 
 from controller import Controller, PAD, target, tokenize
-from fixtures import Action, Event, FILES, NUMERIC, PUBLIC, Repository, generate, original_source
+from fixtures import Action, Event, FILES, PUBLIC, Repository, generate, original_source
 
 
 HORIZON = 10
@@ -23,28 +23,32 @@ OBSERVED_SPLITS = ("familiar", "names", "heldout", "paraphrase")
 REPORT_TARGET = "Updated <function> in <file>."
 
 
-def episode(task):
+def episode(task, *, encode_patch=None, encode_event=None):
     rows = []
 
     def step(event, message, action=-1, file=-1, slot=-1, text=None, reviewed=False):
-        output = target(text) if text is not None else []
+        if action == Action.PATCH:
+            output = encode_patch(task, reviewed) if encode_patch else target(task.patch_target(reviewed))
+        else:
+            output = target(text) if text is not None else []
         if len(output) > DECODE_LENGTH:
             raise ValueError("Teacher output exceeds sequence budget")
         intent = (task.family, task.operator(reviewed) % 2, task.offset, int(task.named_result))
-        rows.append((int(event), tokenize(message), (int(action), file, slot),
+        tokens = tokenize(message) if encode_event is None else encode_event(event, message)
+        rows.append((int(event), tokens, (int(action), file, slot),
                      output + [PAD] * (DECODE_LENGTH - len(output)),
                      intent if action == Action.PATCH else (-1,) * 4))
 
-    first_matches = sum(a == NUMERIC[task.operator(False)](a, b) + task.offset for a, b in PUBLIC)
+    first_matches = sum(a == task.expected_value(a, b, False) for a, b in PUBLIC)
     failure = f"Tests failed. {first_matches} of {len(PUBLIC)} cases passed."
     passed = f"Tests passed. {len(PUBLIC)} of {len(PUBLIC)} cases passed."
     step(Event.TASK, task.instruction, Action.READ, task.file)
     step(Event.SOURCE, original_source(task, task.file), Action.TEST)
-    step(Event.TEST, failure, Action.PATCH, task.file, task.slot, task.patch_target(False))
+    step(Event.TEST, failure, Action.PATCH, task.file, task.slot)
     step(Event.PATCH, "Patch written.", Action.TEST)
     step(Event.TEST, passed)
     if task.switch:
-        step(Event.REVIEW, task.review, Action.PATCH, task.file, task.slot, task.patch_target(True), reviewed=True)
+        step(Event.REVIEW, task.review, Action.PATCH, task.file, task.slot, reviewed=True)
         step(Event.PATCH, "Patch written.", Action.TEST)
     else:
         step(Event.REVIEW, task.review, Action.TEST)
@@ -87,7 +91,7 @@ def loss_for_batch(model, events, tokens, actions, text, intents):
 
 
 @torch.inference_mode()
-def rollout(model, task, directory, *, reset=False, review=None):
+def rollout(model, task, directory, *, reset=False, review=None, apply_tree=None, encode_event=None):
     repo = Repository(task, directory)
     state = model.initial_state(1)
     history = []
@@ -99,7 +103,8 @@ def rollout(model, task, directory, *, reset=False, review=None):
     def observe(event, message):
         nonlocal state
         history.append(f"[{event.name.lower()}] {message.rstrip()}")
-        state = model.observe(state, torch.tensor([event]), torch.tensor([tokenize(message)]))
+        tokens = tokenize(message) if encode_event is None else encode_event(event, message)
+        state = model.observe(state, torch.tensor([event]), torch.tensor([tokens]))
 
     observe(Event.TASK, task.instruction)
     for _ in range(13):
@@ -128,11 +133,15 @@ def rollout(model, task, directory, *, reset=False, review=None):
         else:
             try:
                 references = repo.references(file, slot)
-                text, copies = model.generate(state, int(action == Action.REPORT), references)
+                if action == Action.PATCH and apply_tree is not None:
+                    text, copies = apply_tree(model, state, references, repo, file, slot)
+                else:
+                    text, copies = model.generate(state, int(action == Action.REPORT), references)
                 copy_count += len(copies)
                 history.append(text)
                 if action == Action.PATCH:
-                    repo.patch(file, slot, text)
+                    if apply_tree is None:
+                        repo.patch(file, slot, text)
                     generated.append(text)
                     observe(Event.PATCH, "Patch written.")
                 else:
@@ -163,15 +172,15 @@ def rollout(model, task, directory, *, reset=False, review=None):
     }
 
 
-def benchmark(model, count, split, start, reset=False):
+def benchmark(model, count, split, start, reset=False, *, task_factory=generate, apply_tree=None, encode_event=None):
     tallies = {key: 0 for key in ("success", "code_pass", "reached_review", "finished",
                                  "report_pass", "errors", "copy_count", "named_locals")}
     groups = {key: {"total": 0, "success": 0} for key in ("switch", "keep", "named_local", "report_requested")}
     tick = time.perf_counter()
     for i in range(count):
-        task = generate(start + i, split)
+        task = task_factory(start + i, split)
         with tempfile.TemporaryDirectory(prefix="recurrent-v2-") as directory:
-            result = rollout(model, task, directory, reset=reset)
+            result = rollout(model, task, directory, reset=reset, apply_tree=apply_tree, encode_event=encode_event)
         for key in tallies:
             tallies[key] += result[key]
         active = ["switch" if task.switch else "keep"]
@@ -237,9 +246,9 @@ def evaluate(args):
     Path(args.output).write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
 
 
-def demo(args):
-    model, _ = load(args.checkpoint)
-    task = generate(args.task_seed, args.split)
+def demo(args, *, load_model=load, task_factory=generate, apply_tree=None, encode_event=None):
+    model, _ = load_model(args.checkpoint)
+    task = task_factory(args.task_seed, args.split)
     shown = 0
 
     def show(history):
@@ -255,7 +264,10 @@ def demo(args):
                 return choice == "switch"
 
     with tempfile.TemporaryDirectory(prefix="recurrent-v2-demo-") as directory:
-        result = rollout(model, task, directory, review=ask_review if args.interactive else None)
+        result = rollout(
+            model, task, directory, review=ask_review if args.interactive else None,
+            apply_tree=apply_tree, encode_event=encode_event,
+        )
     show(result["history"])
     print(f"[hidden tests] {result['hidden_report']}")
     print(result["diff"], end="")

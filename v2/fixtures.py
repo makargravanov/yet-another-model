@@ -92,6 +92,9 @@ class Task:
     def operator(self, reviewed):
         return self.family * 2 + (self.mode ^ (reviewed and self.switch))
 
+    def expected_value(self, a, b, reviewed):
+        return NUMERIC[self.operator(reviewed)](a, b) + self.offset
+
     def patch_target(self, reviewed):
         expression = OPERATIONS[self.operator(reviewed)]
         if self.offset:
@@ -203,10 +206,12 @@ class Repository:
     def patch(self, file, slot, text):
         refs = self.references(file, slot)
         validate_body(text, (refs[LEFT], refs[RIGHT]))
+        self.replace_body(file, slot, cst.parse_module(text + "\n").body)
+
+    def replace_body(self, file, slot, replacement):
         source = self.sources[file]
         module = cst.parse_module(source)
         function = functions(module)[slot]
-        replacement = cst.parse_module(text + "\n").body
         old_body = function.body.body
         # The leading comment on the old return belongs to the function body.
         first = replacement[0].with_changes(leading_lines=old_body[0].leading_lines)
@@ -230,10 +235,13 @@ class Repository:
                 is_target = (file, slot) == (self.task.file, self.task.slot)
                 if not hidden and not is_target:
                     continue
-                op = self.task.operator(reviewed) if is_target else self.task.original_ops[file][slot]
-                offset = self.task.offset if is_target else 0
+                original_op = self.task.original_ops[file][slot]
                 for a, b in cases:
-                    passed += environment[name](a, b) == NUMERIC[op](a, b) + offset
+                    expected = (
+                        self.task.expected_value(a, b, reviewed)
+                        if is_target else NUMERIC[original_op](a, b)
+                    )
+                    passed += environment[name](a, b) == expected
                     total += 1
         return passed == total, f"Tests {'passed' if passed == total else 'failed'}. {passed} of {total} cases passed."
 
