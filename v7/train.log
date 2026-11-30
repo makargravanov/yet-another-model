@@ -1,0 +1,21 @@
+/workspace/work/venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+{"v6_training_trees": 506, "training_trees": 664, "scan_training_trees": 162, "oracle_cases": 160, "withheld": {"peak_before": {"ast_in_training": false, "matching_training_behavior": false, "new_primitives": []}, "reset_peak_before": {"ast_in_training": false, "matching_training_behavior": false, "new_primitives": []}, "upward_distance": {"ast_in_training": false, "matching_training_behavior": false, "new_primitives": []}, "current_above_updated": {"ast_in_training": false, "matching_training_behavior": false, "new_primitives": []}}}
+mode=ast parameters=814,052
+mode=ast epoch=1 loss=0.55345 validation=3/24
+mode=ast epoch=2 loss=0.16962 validation=12/24
+mode=ast epoch=3 loss=0.09828 validation=19/24
+mode=ast epoch=4 loss=0.06486 validation=21/24
+mode=ast epoch=5 loss=0.04750 validation=21/24
+mode=ast epoch=6 loss=0.04055 validation=21/24
+mode=ast epoch=7 loss=0.02839 validation=23/24
+mode=ast epoch=8 loss=0.02317 validation=24/24
+mode=plan parameters=814,052
+mode=plan epoch=1 loss=1.53404 validation=2/24
+mode=plan epoch=2 loss=0.44444 validation=6/24
+mode=plan epoch=3 loss=0.21254 validation=8/24
+mode=plan epoch=4 loss=0.12566 validation=12/24
+mode=plan epoch=5 loss=0.08405 validation=19/24
+mode=plan epoch=6 loss=0.06556 validation=19/24
+mode=plan epoch=7 loss=0.04756 validation=22/24
+mode=plan epoch=8 loss=0.03325 validation=24/24

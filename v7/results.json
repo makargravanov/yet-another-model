@@ -1,0 +1,282 @@
+{
+  "split_audit": {
+    "v6_training_trees": 506,
+    "training_trees": 664,
+    "scan_training_trees": 162,
+    "oracle_cases": 160,
+    "withheld": {
+      "peak_before": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "new_primitives": []
+      },
+      "reset_peak_before": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "new_primitives": []
+      },
+      "upward_distance": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "new_primitives": []
+      },
+      "current_above_updated": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "new_primitives": []
+      },
+      "drawdown": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "new_primitives": []
+      },
+      "nested_prefix_peak": {
+        "ast_in_training": false,
+        "matching_training_behavior": false,
+        "new_primitives": []
+      }
+    }
+  },
+  "samples": 16,
+  "public_budget": 8,
+  "distinct_contrast_pairs": 49,
+  "runs": {
+    "v6": {
+      "parameters": 814052,
+      "training": {
+        "seed": 42,
+        "epochs_trained": 8,
+        "training_examples": 4096,
+        "training_programs": 506,
+        "mining": {
+          "sampled": 640,
+          "failed_public": 541,
+          "trainable_edits": 541,
+          "improved_public": 468,
+          "one_edit_fixes": 164
+        },
+        "validation": {
+          "success": 24,
+          "episodes": 24
+        }
+      },
+      "fresh": {
+        "peak_before": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 70,
+          "public_runs": 70
+        },
+        "reset_peak_before": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 151,
+          "public_runs": 127
+        },
+        "upward_distance": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 51,
+          "public_runs": 51
+        },
+        "current_above_updated": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 49,
+          "public_runs": 49
+        }
+      },
+      "new_structure": {
+        "drawdown": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 174,
+          "public_runs": 128
+        },
+        "nested_prefix_peak": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 189,
+          "public_runs": 128
+        }
+      },
+      "order_control": {
+        "pairs": 64,
+        "correct_programs": 0,
+        "both_correct": 0,
+        "same_prediction": 41,
+        "identical_source_and_initial_test": true
+      }
+    },
+    "ast": {
+      "parameters": 814052,
+      "training": {
+        "mode": "ast",
+        "seed": 42,
+        "epochs": 8,
+        "examples": 4096,
+        "batch_size": 96,
+        "validation": 24
+      },
+      "fresh": {
+        "peak_before": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 233,
+          "public_runs": 128
+        },
+        "reset_peak_before": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 179,
+          "public_runs": 128
+        },
+        "upward_distance": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 63,
+          "public_runs": 62
+        },
+        "current_above_updated": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 101,
+          "public_runs": 100
+        }
+      },
+      "new_structure": {
+        "drawdown": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 110,
+          "public_runs": 107
+        },
+        "nested_prefix_peak": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 165,
+          "public_runs": 125
+        }
+      },
+      "order_control": {
+        "pairs": 64,
+        "correct_programs": 128,
+        "both_correct": 64,
+        "same_prediction": 0,
+        "identical_source_and_initial_test": true
+      }
+    },
+    "plan": {
+      "parameters": 814052,
+      "training": {
+        "mode": "plan",
+        "seed": 42,
+        "epochs": 8,
+        "examples": 4096,
+        "batch_size": 96,
+        "validation": 24
+      },
+      "fresh": {
+        "peak_before": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 128,
+          "public_runs": 117
+        },
+        "reset_peak_before": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 214,
+          "public_runs": 128
+        },
+        "upward_distance": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 238,
+          "public_runs": 128
+        },
+        "current_above_updated": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 36,
+          "public_runs": 36
+        }
+      },
+      "new_structure": {
+        "drawdown": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 60,
+          "public_runs": 60
+        },
+        "nested_prefix_peak": {
+          "episodes": 16,
+          "first": 0,
+          "oracle": 0,
+          "selected": 0,
+          "invalid_decodings": 0,
+          "distinct_candidates": 150,
+          "public_runs": 121
+        }
+      },
+      "order_control": {
+        "pairs": 64,
+        "correct_programs": 128,
+        "both_correct": 64,
+        "same_prediction": 0,
+        "identical_source_and_initial_test": true
+      }
+    }
+  }
+}

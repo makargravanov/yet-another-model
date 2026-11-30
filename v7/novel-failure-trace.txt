@@ -1,0 +1,13 @@
+[task] Repair settle in scores.py. Scan the left list. Add each signed element to A. Track the maximum in B using the value of A before adding.
+Return B.
+[initial public] Tests failed. 0 of 6 cases passed. Input left=[2, 0], right=[]. Expected 2. Actual [2, 0].
+[plan] EACH_LEFT INC A ABS READ_I SET B READ_I END END
+[public] Tests failed. 2 of 6 cases passed. Input left=[2, 0], right=[]. Expected 2. Actual 0.
+acc_a = 0
+acc_b = 0
+acc_c = 0
+for index_i in range(len(sea_temp)):
+    acc_a += abs(sea_temp[index_i])
+    acc_b = sea_temp[index_i]
+return acc_b
+[hidden] Tests failed. 60 of 75 cases passed. Other functions preserved: True.

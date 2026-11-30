@@ -1,0 +1,30 @@
+[seed] 260000
+[program] extreme/left/READ_I/minimum/none/before
+[task] Repair settle in billing.py. Scan the left list. Add the element to A. Update B with the minimum of B and A before adding to A.
+Return B.
+[initial public] Tests failed. 0 of 6 cases passed. Input left=[1], right=[]. Expected 0. Actual [1].
+[plan] EACH_LEFT SET B MIN READ_ENTRY B READ_ENTRY A INC A READ_I END END
+[public] Tests passed. 6 of 6 cases passed.
+acc_a = 0
+acc_b = 0
+acc_c = 0
+for index_i in range(len(power_draw)):
+    acc_b = min(acc_b, acc_a)
+    acc_a += power_draw[index_i]
+return acc_b
+[hidden] Tests passed. 75 of 75 cases passed.
+
+[program] extreme/left/READ_I/minimum/none/after
+[task] Repair settle in billing.py. Scan the left list. Add the element to A. Update B with the minimum of B and A after adding to A.
+Return B.
+[initial public] Tests failed. 0 of 6 cases passed. Input left=[1], right=[]. Expected 0. Actual [1].
+[plan] EACH_LEFT INC A READ_I SET B MIN READ_ENTRY B READ_UPDATED A END END
+[public] Tests passed. 6 of 6 cases passed.
+acc_a = 0
+acc_b = 0
+acc_c = 0
+for index_i in range(len(power_draw)):
+    acc_a += power_draw[index_i]
+    acc_b = min(acc_b, acc_a)
+return acc_b
+[hidden] Tests passed. 75 of 75 cases passed.
