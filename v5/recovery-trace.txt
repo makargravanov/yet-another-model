@@ -1,0 +1,66 @@
+[scenario] pair_equal/plus
+[task] Repair adjust in ledger.py. Preserve the other functions. Put the number of matching left-right pairs in A. Count every pair in B.
+Return the sum of A and B.
+>>> read ledger.py
+[source] def adjust(sales_tax: list[int], batch_weight: list[int]):
+    # Contract implementation.
+    return sales_tax
+
+def settle(rpm_limit, render_width):
+    # Contract implementation.
+    return max(rpm_limit, render_width)
+
+def combine(render_width, batch_weight):
+    # Contract implementation.
+    return render_width + batch_weight
+>>> test
+[test] Tests failed. 0 of 6 cases passed. Input left=[2, 2, 1], right=[]. Expected 0. Actual [2, 2, 1].
+>>> patch ledger.py function #1
+[ast] SEQ EACH_LEFT SEQ EACH_RIGHT SEQ IF EQ READ_I READ_J SEQ INC A ONE END SEQ INC B ONE END END END | PLUS A B
+[injected] Added one to the first generated return value.
+acc_a = 0
+acc_b = 0
+acc_c = 0
+for index_i in range(len(sales_tax)):
+    for index_j in range(len(batch_weight)):
+        if sales_tax[index_i] == batch_weight[index_j]:
+            acc_a += 1
+        acc_b += 1
+return acc_a + acc_b + 1
+[patch] Patch written.
+>>> test
+[test] Tests failed. 0 of 6 cases passed. Input left=[2, 2, 1], right=[]. Expected 0. Actual 1.
+>>> patch ledger.py function #1
+[ast] SEQ EACH_LEFT SEQ EACH_RIGHT SEQ IF EQ READ_I READ_J SEQ INC A ONE END SEQ INC B ONE END END END | PLUS A B
+acc_a = 0
+acc_b = 0
+acc_c = 0
+for index_i in range(len(sales_tax)):
+    for index_j in range(len(batch_weight)):
+        if sales_tax[index_i] == batch_weight[index_j]:
+            acc_a += 1
+        acc_b += 1
+return acc_a + acc_b
+[patch] Patch written.
+>>> test
+[test] Tests passed. 6 of 6 cases passed.
+>>> finish
+[hidden tests] Tests passed. 75 of 75 cases passed.
+--- a/ledger.py
++++ b/ledger.py
+@@ -1,6 +1,14 @@
+ def adjust(sales_tax: list[int], batch_weight: list[int]):
+     # Contract implementation.
+-    return sales_tax
++    acc_a = 0
++    acc_b = 0
++    acc_c = 0
++    for index_i in range(len(sales_tax)):
++        for index_j in range(len(batch_weight)):
++            if sales_tax[index_i] == batch_weight[index_j]:
++                acc_a += 1
++            acc_b += 1
++    return acc_a + acc_b
+ 
+ def settle(rpm_limit, render_width):
+     # Contract implementation.

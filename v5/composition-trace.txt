@@ -1,0 +1,51 @@
+[scenario] signs/max
+[task] Repair adjust in ledger.py. Preserve the other functions. Split the left list by sign. Record positives in A and everything else in B.
+Return the larger of A and B.
+>>> read ledger.py
+[source] def adjust(sales_tax: list[int], batch_weight: list[int]):
+    # Contract implementation.
+    return sales_tax
+
+def settle(rpm_limit, render_width):
+    # Contract implementation.
+    return max(rpm_limit, render_width)
+
+def combine(render_width, batch_weight):
+    # Contract implementation.
+    return render_width + batch_weight
+>>> test
+[test] Tests failed. 0 of 6 cases passed. Input left=[2, 2, 1], right=[]. Expected 3. Actual [2, 2, 1].
+>>> patch ledger.py function #1
+[ast] SEQ EACH_LEFT SEQ IF_ELSE GT READ_I ZERO SEQ INC A ONE END SEQ INC B ONE END END END | MAX A B
+acc_a = 0
+acc_b = 0
+acc_c = 0
+for index_i in range(len(sales_tax)):
+    if sales_tax[index_i] > 0:
+        acc_a += 1
+    else:
+        acc_b += 1
+return max(acc_a, acc_b)
+[patch] Patch written.
+>>> test
+[test] Tests passed. 6 of 6 cases passed.
+>>> finish
+[hidden tests] Tests passed. 75 of 75 cases passed.
+--- a/ledger.py
++++ b/ledger.py
+@@ -1,6 +1,14 @@
+ def adjust(sales_tax: list[int], batch_weight: list[int]):
+     # Contract implementation.
+-    return sales_tax
++    acc_a = 0
++    acc_b = 0
++    acc_c = 0
++    for index_i in range(len(sales_tax)):
++        if sales_tax[index_i] > 0:
++            acc_a += 1
++        else:
++            acc_b += 1
++    return max(acc_a, acc_b)
+ 
+ def settle(rpm_limit, render_width):
+     # Contract implementation.

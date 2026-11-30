@@ -1,0 +1,1596 @@
+{
+  "parameters": 814052,
+  "training": {
+    "seed": 42,
+    "epochs_trained": 10,
+    "training_examples": 6144,
+    "easy_examples": 3072,
+    "easy_epochs": 2,
+    "validation": {
+      "split": "validation",
+      "seed": 100000,
+      "episodes": 48,
+      "feedback": true,
+      "success": 48,
+      "code_pass": 48,
+      "first_patch_pass": 48,
+      "patch_count": 48,
+      "rejected": 0,
+      "failed_tests": 48,
+      "actions": 192,
+      "injected": 0,
+      "by_algorithm": {
+        "sums/first": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "three_visits/min": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "difference_from_two/distance": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "signs/three": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "three_visits/distance": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "difference_from_two/three": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "absolute_sums/minus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "signs/minus": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "three_visits/max": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "ranges/min": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "indices/first": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "last_and_total/max": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "difference_from_two/minus": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "absolute_sums/min": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "pair_less/three": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "absolute_sums/max": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "difference_from_two/plus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "pair_less/plus": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "last_and_total/min": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "ranges/minus": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "pair_less/first": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "signs/distance": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "three_slots/min": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "three_slots/distance": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "last_and_total/minus": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "pair_equal/first": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "ranges/plus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "signs/first": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "indices/minus": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "pair_equal/max": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "last_and_total/first": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "signs/min": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "three_slots/max": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "pair_equal/three": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "three_slots/plus": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "pair_equal/plus": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "difference_from_two/first": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "absolute_sums/three": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "ranges/distance": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        }
+      },
+      "seconds": 0.759
+    },
+    "diagnostic_validation": {
+      "split": "diagnostic",
+      "seed": 100000,
+      "episodes": 24,
+      "feedback": true,
+      "success": 24,
+      "code_pass": 24,
+      "first_patch_pass": 24,
+      "patch_count": 24,
+      "rejected": 0,
+      "failed_tests": 24,
+      "actions": 96,
+      "injected": 0,
+      "by_algorithm": {
+        "compat_once/first": {
+          "episodes": 12,
+          "success": 12,
+          "first_patch_pass": 12
+        },
+        "compat_twice/first": {
+          "episodes": 12,
+          "success": 12,
+          "first_patch_pass": 12
+        }
+      },
+      "seconds": 0.316
+    }
+  },
+  "split_audit": {
+    "training_programs": 75,
+    "oracle_cases": 160,
+    "withheld": {
+      "sums/distance": {
+        "exact_ast_in_training": false,
+        "matching_training_output_vector": false,
+        "unseen_productions": []
+      },
+      "signs/max": {
+        "exact_ast_in_training": false,
+        "matching_training_output_vector": false,
+        "unseen_productions": []
+      },
+      "pair_equal/distance": {
+        "exact_ast_in_training": false,
+        "matching_training_output_vector": false,
+        "unseen_productions": []
+      },
+      "three_slots/three": {
+        "exact_ast_in_training": false,
+        "matching_training_output_vector": false,
+        "unseen_productions": []
+      },
+      "pair_balance/distance": {
+        "exact_ast_in_training": false,
+        "matching_training_output_vector": false,
+        "unseen_productions": []
+      },
+      "jumps/first": {
+        "exact_ast_in_training": false,
+        "matching_training_output_vector": false,
+        "unseen_productions": []
+      },
+      "guarded_pairs/first": {
+        "exact_ast_in_training": false,
+        "matching_training_output_vector": false,
+        "unseen_productions": []
+      },
+      "triples/first": {
+        "exact_ast_in_training": false,
+        "matching_training_output_vector": false,
+        "unseen_productions": []
+      }
+    },
+    "sampled_training_programs": 75
+  },
+  "runs": [
+    {
+      "split": "seen",
+      "seed": 200000,
+      "episodes": 256,
+      "feedback": true,
+      "success": 256,
+      "code_pass": 256,
+      "first_patch_pass": 256,
+      "patch_count": 256,
+      "rejected": 0,
+      "failed_tests": 256,
+      "actions": 1024,
+      "injected": 0,
+      "by_algorithm": {
+        "pair_equal/plus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "three_slots/min": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "signs/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "three_slots/max": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "sums/first": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 6
+        },
+        "last_and_total/minus": {
+          "episodes": 7,
+          "success": 7,
+          "first_patch_pass": 7
+        },
+        "three_visits/first": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "signs/minus": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 6
+        },
+        "indices/first": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 4
+        },
+        "ranges/three": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "pair_less/max": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "indices/min": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "last_and_total/distance": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "pair_less/min": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "three_slots/distance": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 6
+        },
+        "ranges/first": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "ranges/plus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "last_and_total/max": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "absolute_sums/first": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "pair_equal/max": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "pair_equal/first": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 6
+        },
+        "absolute_sums/max": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "indices/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "pair_less/first": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 4
+        },
+        "ranges/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "difference_from_two/min": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 4
+        },
+        "sums/minus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "last_and_total/plus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "three_slots/first": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "sums/max": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "absolute_sums/distance": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 6
+        },
+        "signs/three": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "pair_less/three": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "pair_less/minus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "ranges/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "sums/three": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 6
+        },
+        "three_visits/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "ranges/max": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 6
+        },
+        "pair_equal/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "absolute_sums/three": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "last_and_total/first": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 4
+        },
+        "signs/min": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "sums/min": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "signs/first": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "indices/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "signs/plus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "absolute_sums/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "three_visits/min": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "difference_from_two/minus": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 4
+        },
+        "sums/plus": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 6
+        },
+        "pair_less/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "ranges/min": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "three_visits/plus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 5
+        },
+        "three_slots/plus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "indices/plus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "pair_equal/min": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "difference_from_two/three": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "indices/max": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 6
+        },
+        "difference_from_two/plus": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 4
+        },
+        "three_slots/minus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "three_visits/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "three_visits/three": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 3
+        },
+        "indices/three": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "absolute_sums/min": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "three_visits/max": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "absolute_sums/plus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 2
+        },
+        "pair_equal/three": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "difference_from_two/first": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "difference_from_two/max": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "last_and_total/three": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        },
+        "difference_from_two/distance": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 1
+        }
+      },
+      "seconds": 4.086
+    },
+    {
+      "split": "composition",
+      "seed": 200000,
+      "episodes": 256,
+      "feedback": true,
+      "success": 256,
+      "code_pass": 256,
+      "first_patch_pass": 256,
+      "patch_count": 256,
+      "rejected": 0,
+      "failed_tests": 256,
+      "actions": 1024,
+      "injected": 0,
+      "by_algorithm": {
+        "sums/distance": {
+          "episodes": 64,
+          "success": 64,
+          "first_patch_pass": 64
+        },
+        "signs/max": {
+          "episodes": 64,
+          "success": 64,
+          "first_patch_pass": 64
+        },
+        "pair_equal/distance": {
+          "episodes": 64,
+          "success": 64,
+          "first_patch_pass": 64
+        },
+        "three_slots/three": {
+          "episodes": 64,
+          "success": 64,
+          "first_patch_pass": 64
+        }
+      },
+      "seconds": 4.032
+    },
+    {
+      "split": "algorithm",
+      "seed": 200000,
+      "episodes": 256,
+      "feedback": true,
+      "success": 0,
+      "code_pass": 0,
+      "first_patch_pass": 0,
+      "patch_count": 1409,
+      "rejected": 0,
+      "failed_tests": 1409,
+      "actions": 3101,
+      "injected": 0,
+      "by_algorithm": {
+        "pair_balance/distance": {
+          "episodes": 64,
+          "success": 0,
+          "first_patch_pass": 0
+        },
+        "jumps/first": {
+          "episodes": 64,
+          "success": 0,
+          "first_patch_pass": 0
+        },
+        "guarded_pairs/first": {
+          "episodes": 64,
+          "success": 0,
+          "first_patch_pass": 0
+        },
+        "triples/first": {
+          "episodes": 64,
+          "success": 0,
+          "first_patch_pass": 0
+        }
+      },
+      "seconds": 12.917
+    },
+    {
+      "split": "diagnostic",
+      "seed": 200000,
+      "episodes": 256,
+      "feedback": true,
+      "success": 256,
+      "code_pass": 256,
+      "first_patch_pass": 256,
+      "patch_count": 256,
+      "rejected": 0,
+      "failed_tests": 256,
+      "actions": 1024,
+      "injected": 0,
+      "by_algorithm": {
+        "compat_once/first": {
+          "episodes": 128,
+          "success": 128,
+          "first_patch_pass": 128
+        },
+        "compat_twice/first": {
+          "episodes": 128,
+          "success": 128,
+          "first_patch_pass": 128
+        }
+      },
+      "seconds": 3.403
+    },
+    {
+      "split": "recovery",
+      "seed": 200000,
+      "episodes": 256,
+      "feedback": true,
+      "success": 256,
+      "code_pass": 256,
+      "first_patch_pass": 0,
+      "patch_count": 512,
+      "rejected": 0,
+      "failed_tests": 512,
+      "actions": 1536,
+      "injected": 256,
+      "by_algorithm": {
+        "pair_equal/plus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "three_slots/min": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "signs/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "three_slots/max": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "sums/first": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "last_and_total/minus": {
+          "episodes": 7,
+          "success": 7,
+          "first_patch_pass": 0
+        },
+        "three_visits/first": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "signs/minus": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "indices/first": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 0
+        },
+        "ranges/three": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "pair_less/max": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "indices/min": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "last_and_total/distance": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "pair_less/min": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "three_slots/distance": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "ranges/first": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "ranges/plus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "last_and_total/max": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "absolute_sums/first": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 0
+        },
+        "pair_equal/max": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "pair_equal/first": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "absolute_sums/max": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "indices/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "pair_less/first": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 0
+        },
+        "ranges/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "difference_from_two/min": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 0
+        },
+        "sums/minus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "last_and_total/plus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "three_slots/first": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "sums/max": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "absolute_sums/distance": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "signs/three": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "pair_less/three": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "pair_less/minus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "ranges/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "sums/three": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "three_visits/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "ranges/max": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "pair_equal/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "absolute_sums/three": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "last_and_total/first": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 0
+        },
+        "signs/min": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "sums/min": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "signs/first": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "indices/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "signs/plus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "absolute_sums/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "three_visits/min": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "difference_from_two/minus": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 0
+        },
+        "sums/plus": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "pair_less/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "ranges/min": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "three_visits/plus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "three_slots/plus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "indices/plus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "pair_equal/min": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "difference_from_two/three": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "indices/max": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "difference_from_two/plus": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 0
+        },
+        "three_slots/minus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "three_visits/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "three_visits/three": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "indices/three": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "absolute_sums/min": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "three_visits/max": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "absolute_sums/plus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "pair_equal/three": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 0
+        },
+        "difference_from_two/first": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 0
+        },
+        "difference_from_two/max": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 0
+        },
+        "last_and_total/three": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 0
+        },
+        "difference_from_two/distance": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 0
+        }
+      },
+      "seconds": 6.596
+    },
+    {
+      "split": "diagnostic",
+      "seed": 200000,
+      "episodes": 256,
+      "feedback": false,
+      "success": 128,
+      "code_pass": 128,
+      "first_patch_pass": 128,
+      "patch_count": 896,
+      "rejected": 0,
+      "failed_tests": 896,
+      "actions": 2176,
+      "injected": 0,
+      "by_algorithm": {
+        "compat_once/first": {
+          "episodes": 128,
+          "success": 0,
+          "first_patch_pass": 0
+        },
+        "compat_twice/first": {
+          "episodes": 128,
+          "success": 128,
+          "first_patch_pass": 128
+        }
+      },
+      "seconds": 7.177
+    },
+    {
+      "split": "diagnostic_same_expected",
+      "seed": 200000,
+      "episodes": 256,
+      "feedback": true,
+      "success": 256,
+      "code_pass": 256,
+      "first_patch_pass": 256,
+      "patch_count": 256,
+      "rejected": 0,
+      "failed_tests": 256,
+      "actions": 1024,
+      "injected": 0,
+      "by_algorithm": {
+        "compat_once/first": {
+          "episodes": 128,
+          "success": 128,
+          "first_patch_pass": 128
+        },
+        "compat_twice/first": {
+          "episodes": 128,
+          "success": 128,
+          "first_patch_pass": 128
+        }
+      },
+      "seconds": 3.272
+    },
+    {
+      "split": "diagnostic_same_expected",
+      "seed": 200000,
+      "episodes": 256,
+      "feedback": false,
+      "success": 128,
+      "code_pass": 128,
+      "first_patch_pass": 128,
+      "patch_count": 896,
+      "rejected": 0,
+      "failed_tests": 896,
+      "actions": 2176,
+      "injected": 0,
+      "by_algorithm": {
+        "compat_once/first": {
+          "episodes": 128,
+          "success": 0,
+          "first_patch_pass": 0
+        },
+        "compat_twice/first": {
+          "episodes": 128,
+          "success": 128,
+          "first_patch_pass": 128
+        }
+      },
+      "seconds": 6.87
+    },
+    {
+      "split": "recovery",
+      "seed": 200000,
+      "episodes": 256,
+      "feedback": false,
+      "success": 256,
+      "code_pass": 256,
+      "first_patch_pass": 0,
+      "patch_count": 512,
+      "rejected": 0,
+      "failed_tests": 512,
+      "actions": 1536,
+      "injected": 256,
+      "by_algorithm": {
+        "pair_equal/plus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "three_slots/min": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "signs/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "three_slots/max": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "sums/first": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "last_and_total/minus": {
+          "episodes": 7,
+          "success": 7,
+          "first_patch_pass": 0
+        },
+        "three_visits/first": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "signs/minus": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "indices/first": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 0
+        },
+        "ranges/three": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "pair_less/max": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "indices/min": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "last_and_total/distance": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "pair_less/min": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "three_slots/distance": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "ranges/first": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "ranges/plus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "last_and_total/max": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "absolute_sums/first": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 0
+        },
+        "pair_equal/max": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "pair_equal/first": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "absolute_sums/max": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "indices/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "pair_less/first": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 0
+        },
+        "ranges/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "difference_from_two/min": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 0
+        },
+        "sums/minus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "last_and_total/plus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "three_slots/first": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "sums/max": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "absolute_sums/distance": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "signs/three": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "pair_less/three": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "pair_less/minus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "ranges/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "sums/three": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "three_visits/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "ranges/max": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "pair_equal/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "absolute_sums/three": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "last_and_total/first": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 0
+        },
+        "signs/min": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "sums/min": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "signs/first": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "indices/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "signs/plus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "absolute_sums/minus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "three_visits/min": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "difference_from_two/minus": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 0
+        },
+        "sums/plus": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "pair_less/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "ranges/min": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "three_visits/plus": {
+          "episodes": 5,
+          "success": 5,
+          "first_patch_pass": 0
+        },
+        "three_slots/plus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "indices/plus": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "pair_equal/min": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "difference_from_two/three": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "indices/max": {
+          "episodes": 6,
+          "success": 6,
+          "first_patch_pass": 0
+        },
+        "difference_from_two/plus": {
+          "episodes": 4,
+          "success": 4,
+          "first_patch_pass": 0
+        },
+        "three_slots/minus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "three_visits/distance": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "three_visits/three": {
+          "episodes": 3,
+          "success": 3,
+          "first_patch_pass": 0
+        },
+        "indices/three": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "absolute_sums/min": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "three_visits/max": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "absolute_sums/plus": {
+          "episodes": 2,
+          "success": 2,
+          "first_patch_pass": 0
+        },
+        "pair_equal/three": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 0
+        },
+        "difference_from_two/first": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 0
+        },
+        "difference_from_two/max": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 0
+        },
+        "last_and_total/three": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 0
+        },
+        "difference_from_two/distance": {
+          "episodes": 1,
+          "success": 1,
+          "first_patch_pass": 0
+        }
+      },
+      "seconds": 6.483
+    }
+  ]
+}

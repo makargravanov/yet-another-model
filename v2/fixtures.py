@@ -235,13 +235,17 @@ class Repository:
         self.path(file).write_text(patched, encoding="utf-8")
         self.sources[file] = patched
 
-    def check(self, reviewed, hidden=False):
+    def check(self, reviewed, hidden=False, *, diagnostics=False):
         passed = total = 0
+        failure = None
         for file, filename in enumerate(FILES):
             if not hidden and file != self.task.file:
                 continue
             code = self.path(file).read_text(encoding="utf-8")
-            environment = {"__builtins__": {"min": min, "max": max, "list": list, "int": int}}
+            environment = {"__builtins__": {
+                "min": min, "max": max, "list": list, "int": int,
+                "abs": abs, "len": len, "range": range,
+            }}
             exec(compile(code, filename, "exec"), environment)
             for slot, name in enumerate(self.task.layout[file]):
                 is_target = (file, slot) == (self.task.file, self.task.slot)
@@ -254,9 +258,13 @@ class Repository:
                         self.task.expected_value(a, b, reviewed)
                         if is_target else NUMERIC[original_op](a, b)
                     )
-                    passed += environment[name](a, b) == expected
+                    actual = environment[name](a, b)
+                    passed += actual == expected
+                    if diagnostics and is_target and failure is None and actual != expected:
+                        failure = f" Input left={a!r}, right={b!r}. Expected {expected!r}. Actual {actual!r}."
                     total += 1
-        return passed == total, f"Tests {'passed' if passed == total else 'failed'}. {passed} of {total} cases passed."
+        report = f"Tests {'passed' if passed == total else 'failed'}. {passed} of {total} cases passed."
+        return passed == total, report + (failure or "")
 
     def preserves_other_functions(self):
         for file, original in enumerate(self.originals):
