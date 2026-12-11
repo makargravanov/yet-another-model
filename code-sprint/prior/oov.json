@@ -1,0 +1,313 @@
+{
+  "n": 96,
+  "hashes": {
+    "original": "56301e8d2ccd7b17cab93b59052d8d7e3eec6f5dc7883c5ac65e6d9bf078825a",
+    "familiar": "8415ccc5ef1a96b4cb7be67381be246f72de64429e0ae8c53a7fa7bbd8c5c6fe"
+  },
+  "runs": {
+    "strong-clock-17": {
+      "original": {
+        "raw": {
+          "passed": 0,
+          "gains": 0,
+          "losses": 0,
+          "changed": 0,
+          "input_tokens": 107.77,
+          "gen_cpu_s": 0.44533
+        },
+        "repeat_first_byte": {
+          "passed": 0,
+          "gains": 0,
+          "losses": 0,
+          "changed": 96,
+          "input_tokens": 107.77,
+          "gen_cpu_s": 0.41323
+        },
+        "one_byte": {
+          "passed": 0,
+          "gains": 0,
+          "losses": 0,
+          "changed": 96,
+          "input_tokens": 67.21,
+          "gen_cpu_s": 0.23797
+        }
+      },
+      "familiar": {
+        "raw": {
+          "passed": 96,
+          "gains": 0,
+          "losses": 0,
+          "changed": 0,
+          "input_tokens": 52.77,
+          "gen_cpu_s": 0.18635
+        },
+        "repeat_known": {
+          "passed": 0,
+          "gains": 0,
+          "losses": 96,
+          "changed": 96,
+          "input_tokens": 60.77,
+          "gen_cpu_s": 0.21585
+        },
+        "force_bytes": {
+          "passed": 38,
+          "gains": 0,
+          "losses": 58,
+          "changed": 59,
+          "input_tokens": 60.77,
+          "gen_cpu_s": 0.19173,
+          "shortest_loss": {
+            "id": "b1fce70fa00f78d1",
+            "prompt": "Implement solve(x) on an integer. Cap it at 8. Then take its magnitude. Return it.",
+            "raw": "def solve(x):\n    x = min(x, 8)\n    x = abs(x)\n    return x",
+            "forced": "def solve(x):\n    x = x - 8\n    x = abs(x)\n    x = abs(x)\n    return x"
+          }
+        },
+        "repeat_first_byte": {
+          "passed": 0,
+          "gains": 0,
+          "losses": 96,
+          "changed": 96,
+          "input_tokens": 60.77,
+          "gen_cpu_s": 0.19056
+        },
+        "one_byte": {
+          "passed": 96,
+          "gains": 0,
+          "losses": 0,
+          "changed": 0,
+          "input_tokens": 52.77,
+          "gen_cpu_s": 0.18618
+        }
+      }
+    },
+    "strong-clock-83": {
+      "original": {
+        "raw": {
+          "passed": 0,
+          "gains": 0,
+          "losses": 0,
+          "changed": 0,
+          "input_tokens": 107.77,
+          "gen_cpu_s": 0.40899
+        },
+        "repeat_first_byte": {
+          "passed": 0,
+          "gains": 0,
+          "losses": 0,
+          "changed": 96,
+          "input_tokens": 107.77,
+          "gen_cpu_s": 0.36714
+        },
+        "one_byte": {
+          "passed": 1,
+          "gains": 1,
+          "losses": 0,
+          "changed": 96,
+          "input_tokens": 67.21,
+          "gen_cpu_s": 0.21682
+        }
+      },
+      "familiar": {
+        "raw": {
+          "passed": 96,
+          "gains": 0,
+          "losses": 0,
+          "changed": 0,
+          "input_tokens": 52.77,
+          "gen_cpu_s": 0.18669
+        },
+        "repeat_known": {
+          "passed": 6,
+          "gains": 0,
+          "losses": 90,
+          "changed": 96,
+          "input_tokens": 60.77,
+          "gen_cpu_s": 0.21727
+        },
+        "force_bytes": {
+          "passed": 3,
+          "gains": 0,
+          "losses": 93,
+          "changed": 96,
+          "input_tokens": 60.77,
+          "gen_cpu_s": 0.21482,
+          "shortest_loss": {
+            "id": "b1fce70fa00f78d1",
+            "prompt": "Implement solve(x) on an integer. Cap it at 8. Then take its magnitude. Return it.",
+            "raw": "def solve(x):\n    x = min(x, 8)\n    x = abs(x)\n    return x",
+            "forced": "def solve(x):\n    x = x[::-1]\n    x = abs(x)\n    x = abs(x)\n    return x"
+          }
+        },
+        "repeat_first_byte": {
+          "passed": 11,
+          "gains": 0,
+          "losses": 85,
+          "changed": 89,
+          "input_tokens": 60.77,
+          "gen_cpu_s": 0.22759
+        },
+        "one_byte": {
+          "passed": 96,
+          "gains": 0,
+          "losses": 0,
+          "changed": 0,
+          "input_tokens": 52.77,
+          "gen_cpu_s": 0.20086
+        }
+      }
+    },
+    "strong-rotary-17": {
+      "original": {
+        "raw": {
+          "passed": 0,
+          "gains": 0,
+          "losses": 0,
+          "changed": 0,
+          "input_tokens": 107.77,
+          "gen_cpu_s": 1.06242
+        },
+        "repeat_first_byte": {
+          "passed": 0,
+          "gains": 0,
+          "losses": 0,
+          "changed": 96,
+          "input_tokens": 107.77,
+          "gen_cpu_s": 0.86956
+        },
+        "one_byte": {
+          "passed": 0,
+          "gains": 0,
+          "losses": 0,
+          "changed": 96,
+          "input_tokens": 67.21,
+          "gen_cpu_s": 0.516
+        }
+      },
+      "familiar": {
+        "raw": {
+          "passed": 96,
+          "gains": 0,
+          "losses": 0,
+          "changed": 0,
+          "input_tokens": 52.77,
+          "gen_cpu_s": 0.34179
+        },
+        "repeat_known": {
+          "passed": 3,
+          "gains": 0,
+          "losses": 93,
+          "changed": 96,
+          "input_tokens": 60.77,
+          "gen_cpu_s": 0.38683
+        },
+        "force_bytes": {
+          "passed": 6,
+          "gains": 0,
+          "losses": 90,
+          "changed": 96,
+          "input_tokens": 60.77,
+          "gen_cpu_s": 0.37406,
+          "shortest_loss": {
+            "id": "b1fce70fa00f78d1",
+            "prompt": "Implement solve(x) on an integer. Cap it at 8. Then take its magnitude. Return it.",
+            "raw": "def solve(x):\n    x = min(x, 8)\n    x = abs(x)\n    return x",
+            "forced": "def solve(x):\n    x = x * 7\n    x = min(x, 8)\n    x = abs(x)\n    return x"
+          }
+        },
+        "repeat_first_byte": {
+          "passed": 5,
+          "gains": 0,
+          "losses": 91,
+          "changed": 96,
+          "input_tokens": 60.77,
+          "gen_cpu_s": 0.3714
+        },
+        "one_byte": {
+          "passed": 96,
+          "gains": 0,
+          "losses": 0,
+          "changed": 0,
+          "input_tokens": 52.77,
+          "gen_cpu_s": 0.33267
+        }
+      }
+    },
+    "strong-rotary-83": {
+      "original": {
+        "raw": {
+          "passed": 0,
+          "gains": 0,
+          "losses": 0,
+          "changed": 0,
+          "input_tokens": 107.77,
+          "gen_cpu_s": 0.99889
+        },
+        "repeat_first_byte": {
+          "passed": 0,
+          "gains": 0,
+          "losses": 0,
+          "changed": 96,
+          "input_tokens": 107.77,
+          "gen_cpu_s": 0.97847
+        },
+        "one_byte": {
+          "passed": 1,
+          "gains": 1,
+          "losses": 0,
+          "changed": 96,
+          "input_tokens": 67.21,
+          "gen_cpu_s": 0.4545
+        }
+      },
+      "familiar": {
+        "raw": {
+          "passed": 96,
+          "gains": 0,
+          "losses": 0,
+          "changed": 0,
+          "input_tokens": 52.77,
+          "gen_cpu_s": 0.34388
+        },
+        "repeat_known": {
+          "passed": 6,
+          "gains": 0,
+          "losses": 90,
+          "changed": 96,
+          "input_tokens": 60.77,
+          "gen_cpu_s": 0.359
+        },
+        "force_bytes": {
+          "passed": 11,
+          "gains": 0,
+          "losses": 85,
+          "changed": 95,
+          "input_tokens": 60.77,
+          "gen_cpu_s": 0.35862,
+          "shortest_loss": {
+            "id": "b1fce70fa00f78d1",
+            "prompt": "Implement solve(x) on an integer. Cap it at 8. Then take its magnitude. Return it.",
+            "raw": "def solve(x):\n    x = min(x, 8)\n    x = abs(x)\n    return x",
+            "forced": "def solve(x):\n    x = abs(x)\n    x = min(x, 8)\n    x = abs(x)\n    return x"
+          }
+        },
+        "repeat_first_byte": {
+          "passed": 17,
+          "gains": 0,
+          "losses": 79,
+          "changed": 94,
+          "input_tokens": 60.77,
+          "gen_cpu_s": 0.36208
+        },
+        "one_byte": {
+          "passed": 96,
+          "gains": 0,
+          "losses": 0,
+          "changed": 0,
+          "input_tokens": 52.77,
+          "gen_cpu_s": 0.30344
+        }
+      }
+    }
+  }
+}

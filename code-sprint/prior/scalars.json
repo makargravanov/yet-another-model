@@ -1,0 +1,486 @@
+{
+  "n": 384,
+  "by_challenge": {
+    "wording": 96,
+    "depth": 96,
+    "composition": 96,
+    "literal": 96
+  },
+  "decode": {
+    "batch": 48,
+    "max_new_tokens": 192,
+    "greedy": true,
+    "threads": 1
+  },
+  "runs": [
+    {
+      "model": "memory",
+      "params": 305478,
+      "seed": 17,
+      "mode": "random",
+      "init": null,
+      "scores": [
+        {
+          "step": 200,
+          "examples": 4792,
+          "train_tokens": 250914,
+          "train_cpu_s": 17.6409,
+          "gen_cpu_s": 0.92389,
+          "check_cpu_s": 0.0863,
+          "val_nll": 0.296119,
+          "passed": 0,
+          "exact": 0,
+          "valid": 383,
+          "passes_by_challenge": {
+            "composition": 0,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          },
+          "capped": 0,
+          "generated_tokens": 14854,
+          "exact_by_challenge": {
+            "composition": 0,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          }
+        },
+        {
+          "step": 400,
+          "examples": 9584,
+          "train_tokens": 505682,
+          "train_cpu_s": 35.1542,
+          "gen_cpu_s": 1.19917,
+          "check_cpu_s": 0.1254,
+          "val_nll": 0.16592,
+          "passed": 48,
+          "exact": 41,
+          "valid": 374,
+          "passes_by_challenge": {
+            "composition": 48,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          },
+          "capped": 0,
+          "generated_tokens": 19203,
+          "exact_by_challenge": {
+            "composition": 41,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          }
+        },
+        {
+          "step": 800,
+          "examples": 19168,
+          "train_tokens": 1008067,
+          "train_cpu_s": 73.6774,
+          "gen_cpu_s": 1.39806,
+          "check_cpu_s": 0.13293,
+          "val_nll": 0.112626,
+          "passed": 146,
+          "exact": 146,
+          "valid": 358,
+          "passes_by_challenge": {
+            "composition": 95,
+            "depth": 24,
+            "literal": 26,
+            "wording": 1
+          },
+          "capped": 0,
+          "generated_tokens": 22526,
+          "exact_by_challenge": {
+            "composition": 95,
+            "depth": 24,
+            "literal": 26,
+            "wording": 1
+          }
+        },
+        {
+          "step": 1200,
+          "examples": 28744,
+          "train_tokens": 1512823,
+          "train_cpu_s": 109.2833,
+          "gen_cpu_s": 1.4748,
+          "check_cpu_s": 0.12709,
+          "val_nll": 0.117762,
+          "passed": 162,
+          "exact": 162,
+          "valid": 365,
+          "passes_by_challenge": {
+            "composition": 96,
+            "depth": 29,
+            "literal": 36,
+            "wording": 1
+          },
+          "capped": 0,
+          "generated_tokens": 22021,
+          "exact_by_challenge": {
+            "composition": 96,
+            "depth": 29,
+            "literal": 36,
+            "wording": 1
+          }
+        }
+      ]
+    },
+    {
+      "model": "memory",
+      "params": 305478,
+      "seed": 83,
+      "mode": "random",
+      "init": null,
+      "scores": [
+        {
+          "step": 200,
+          "examples": 4792,
+          "train_tokens": 252381,
+          "train_cpu_s": 18.1866,
+          "gen_cpu_s": 2.47277,
+          "check_cpu_s": 0.04474,
+          "val_nll": 0.242781,
+          "passed": 0,
+          "exact": 0,
+          "valid": 65,
+          "passes_by_challenge": {
+            "composition": 0,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          },
+          "capped": 384,
+          "generated_tokens": 73728,
+          "exact_by_challenge": {
+            "composition": 0,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          }
+        },
+        {
+          "step": 400,
+          "examples": 9584,
+          "train_tokens": 504930,
+          "train_cpu_s": 37.5868,
+          "gen_cpu_s": 2.49069,
+          "check_cpu_s": 0.11764,
+          "val_nll": 0.115651,
+          "passed": 87,
+          "exact": 83,
+          "valid": 361,
+          "passes_by_challenge": {
+            "composition": 60,
+            "depth": 2,
+            "literal": 25,
+            "wording": 0
+          },
+          "capped": 24,
+          "generated_tokens": 25702,
+          "exact_by_challenge": {
+            "composition": 57,
+            "depth": 1,
+            "literal": 25,
+            "wording": 0
+          }
+        },
+        {
+          "step": 800,
+          "examples": 19168,
+          "train_tokens": 1009527,
+          "train_cpu_s": 74.849,
+          "gen_cpu_s": 1.45279,
+          "check_cpu_s": 0.12544,
+          "val_nll": 0.099751,
+          "passed": 210,
+          "exact": 210,
+          "valid": 379,
+          "passes_by_challenge": {
+            "composition": 96,
+            "depth": 30,
+            "literal": 84,
+            "wording": 0
+          },
+          "capped": 0,
+          "generated_tokens": 22419,
+          "exact_by_challenge": {
+            "composition": 96,
+            "depth": 30,
+            "literal": 84,
+            "wording": 0
+          }
+        },
+        {
+          "step": 1200,
+          "examples": 28744,
+          "train_tokens": 1512674,
+          "train_cpu_s": 113.2594,
+          "gen_cpu_s": 1.55622,
+          "check_cpu_s": 0.12471,
+          "val_nll": 0.096981,
+          "passed": 228,
+          "exact": 228,
+          "valid": 374,
+          "passes_by_challenge": {
+            "composition": 96,
+            "depth": 47,
+            "literal": 84,
+            "wording": 1
+          },
+          "capped": 0,
+          "generated_tokens": 22850,
+          "exact_by_challenge": {
+            "composition": 96,
+            "depth": 47,
+            "literal": 84,
+            "wording": 1
+          }
+        }
+      ]
+    },
+    {
+      "model": "transformer",
+      "params": 305572,
+      "seed": 17,
+      "mode": "random",
+      "init": null,
+      "scores": [
+        {
+          "step": 200,
+          "examples": 4792,
+          "train_tokens": 250914,
+          "train_cpu_s": 14.311,
+          "gen_cpu_s": 1.09362,
+          "check_cpu_s": 0.11818,
+          "val_nll": 0.53681,
+          "passed": 0,
+          "exact": 0,
+          "valid": 384,
+          "passes_by_challenge": {
+            "composition": 0,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          },
+          "capped": 0,
+          "generated_tokens": 15090,
+          "exact_by_challenge": {
+            "composition": 0,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          }
+        },
+        {
+          "step": 400,
+          "examples": 9584,
+          "train_tokens": 505682,
+          "train_cpu_s": 27.9123,
+          "gen_cpu_s": 1.13451,
+          "check_cpu_s": 0.14422,
+          "val_nll": 0.395429,
+          "passed": 0,
+          "exact": 0,
+          "valid": 384,
+          "passes_by_challenge": {
+            "composition": 0,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          },
+          "capped": 0,
+          "generated_tokens": 18252,
+          "exact_by_challenge": {
+            "composition": 0,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          }
+        },
+        {
+          "step": 800,
+          "examples": 19168,
+          "train_tokens": 1008067,
+          "train_cpu_s": 54.6318,
+          "gen_cpu_s": 2.4159,
+          "check_cpu_s": 0.14772,
+          "val_nll": 0.286777,
+          "passed": 25,
+          "exact": 25,
+          "valid": 369,
+          "passes_by_challenge": {
+            "composition": 25,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          },
+          "capped": 1,
+          "generated_tokens": 24190,
+          "exact_by_challenge": {
+            "composition": 25,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          }
+        },
+        {
+          "step": 1200,
+          "examples": 28744,
+          "train_tokens": 1512823,
+          "train_cpu_s": 81.6324,
+          "gen_cpu_s": 2.0176,
+          "check_cpu_s": 0.15238,
+          "val_nll": 0.290129,
+          "passed": 50,
+          "exact": 46,
+          "valid": 368,
+          "passes_by_challenge": {
+            "composition": 46,
+            "depth": 2,
+            "literal": 2,
+            "wording": 0
+          },
+          "capped": 0,
+          "generated_tokens": 24489,
+          "exact_by_challenge": {
+            "composition": 45,
+            "depth": 1,
+            "literal": 0,
+            "wording": 0
+          }
+        }
+      ]
+    },
+    {
+      "model": "transformer",
+      "params": 305572,
+      "seed": 83,
+      "mode": "random",
+      "init": null,
+      "scores": [
+        {
+          "step": 200,
+          "examples": 4792,
+          "train_tokens": 252381,
+          "train_cpu_s": 13.9895,
+          "gen_cpu_s": 1.66634,
+          "check_cpu_s": 0.08321,
+          "val_nll": 0.527214,
+          "passed": 0,
+          "exact": 0,
+          "valid": 367,
+          "passes_by_challenge": {
+            "composition": 0,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          },
+          "capped": 0,
+          "generated_tokens": 17751,
+          "exact_by_challenge": {
+            "composition": 0,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          }
+        },
+        {
+          "step": 400,
+          "examples": 9584,
+          "train_tokens": 504930,
+          "train_cpu_s": 27.4939,
+          "gen_cpu_s": 2.04358,
+          "check_cpu_s": 0.073,
+          "val_nll": 0.363979,
+          "passed": 0,
+          "exact": 0,
+          "valid": 290,
+          "passes_by_challenge": {
+            "composition": 0,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          },
+          "capped": 0,
+          "generated_tokens": 20531,
+          "exact_by_challenge": {
+            "composition": 0,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          }
+        },
+        {
+          "step": 800,
+          "examples": 19168,
+          "train_tokens": 1009527,
+          "train_cpu_s": 55.8006,
+          "gen_cpu_s": 3.75469,
+          "check_cpu_s": 0.14819,
+          "val_nll": 0.301715,
+          "passed": 1,
+          "exact": 1,
+          "valid": 329,
+          "passes_by_challenge": {
+            "composition": 1,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          },
+          "capped": 10,
+          "generated_tokens": 24695,
+          "exact_by_challenge": {
+            "composition": 1,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          }
+        },
+        {
+          "step": 1200,
+          "examples": 28744,
+          "train_tokens": 1512674,
+          "train_cpu_s": 83.6739,
+          "gen_cpu_s": 1.77057,
+          "check_cpu_s": 0.13788,
+          "val_nll": 0.26634,
+          "passed": 47,
+          "exact": 43,
+          "valid": 337,
+          "passes_by_challenge": {
+            "composition": 46,
+            "depth": 1,
+            "literal": 0,
+            "wording": 0
+          },
+          "capped": 0,
+          "generated_tokens": 22716,
+          "exact_by_challenge": {
+            "composition": 43,
+            "depth": 0,
+            "literal": 0,
+            "wording": 0
+          }
+        }
+      ]
+    }
+  ],
+  "config": {
+    "batch": 24,
+    "steps": 1200,
+    "threads": 1,
+    "width": 96,
+    "lr": 0.002,
+    "dropout": 0.0,
+    "max_tokens": 1024,
+    "presteps": 0,
+    "torch": "2.8.0+cpu",
+    "fingerprints": {
+      "train": "87a18629b0738efdb12457e4a84cb4c361c3584ba8ad39ac9a0ef6944f895e52",
+      "val": "a074414334dde5e61457fe810fe11f4bc18e5debe6894174a6956193b3c9b4ed",
+      "vocab_train": "cd4ab10ae75060a9d2822f84612c05612baedd97bf899f864bdc945b52c6ad68"
+    },
+    "symbols": 0
+  }
+}

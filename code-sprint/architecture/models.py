@@ -25,8 +25,11 @@ class Generator(nn.Module):
     def project(self, hidden):
         return F.linear(self.final_norm(hidden), self.embedding.weight)
 
-    def forward(self, prompts, prefixes):
-        return self.decode(self.encode(prompts), prefixes)[0]
+    def forward(self, prompts, prefixes, *, addresses=False):
+        memory = self.encode(prompts)
+        if addresses:
+            return self.decode(memory, prefixes, expose_positions=True)
+        return self.decode(memory, prefixes)[0]
 
 
 def mlp(width, inner, dropout):
@@ -91,6 +94,9 @@ class CursorMemory(Generator):
             # any alignment labels. Small learned increments can effectively
             # skip punctuation or linger across a long generated expression.
             install_rates(self, width, clock)
+        self.dual = bool(clock and cursor)
+        if self.dual:
+            self.policy = nn.Linear(width, 2)
 
     def encode(self, prompts):
         valid = prompts != 0
@@ -110,6 +116,9 @@ class CursorMemory(Generator):
         memory = (keys.transpose(1, 2), values, valid[:, None, :], summary.transpose(0, 1).contiguous())
         if self.clock:
             positions = clock_ticks(self.source_rate, tape, self.clock).transpose(1, 2)
+            if self.dual:
+                pooled = (tape * valid[..., None]).sum(1, keepdim=True) / lengths[..., None]
+                return (*memory, positions, pooled)
             return (*memory, positions)
         return memory
 
@@ -122,32 +131,46 @@ class CursorMemory(Generator):
         shifted = (padded.unfold(2, 5, 1) * shifts.softmax(-1).unsqueeze(2)).sum(-1)
         return trust.sigmoid() * shifted.clamp_min(1e-5).log()
 
-    def decode(self, memory, prefixes, state=None):
+    def decode(self, memory, prefixes, state=None, *, expose_positions=False):
         keys, values, valid, summary = memory[:4]
         if state is None:
-            size = 1 if self.clock else keys.size(2)
+            size = keys.size(2) if self.cursor else 1
             state = summary, summary, values.new_zeros((keys.size(0), 1, size))
+            if self.dual:
+                state = (*state, values.new_zeros((keys.size(0), 1, 1)))
         trace, h1 = self.controller(self.drop(self.embedding(prefixes)), state[0])
         scale = keys.size(1) ** -0.5
         scores = (self.first_query(trace) @ keys) * scale
+        gate1, gate2 = 1.0, 1.0
+        if self.dual:
+            # Prompt summary and decoder history, never a task/family label.
+            normalized = F.layer_norm(trace, (trace.size(-1),))
+            gate1, gate2 = self.policy(normalized + memory[5]).sigmoid().chunk(2, dim=-1)
         if self.clock:
             # No normalization by target length: the end of the continuation
             # cannot be known at inference. Only prior accumulated ticks carry.
-            target = clock_ticks(self.target_rate, trace, self.clock) + state[2]
+            target = clock_ticks(self.target_rate, trace, self.clock) + state[-1]
             penalty = (memory[4] - target).abs() * 0.25
-            scores = scores - penalty
+            scores = scores - gate1 * penalty
         first = scores.masked_fill(~valid, -torch.inf).softmax(-1)
         combined = self.mix(torch.cat([trace, first @ values], -1))
         context, h2 = self.update(self.drop(combined), state[1])
         logits = (self.second_query(context) @ keys) * scale
         if self.cursor:
-            logits = logits + self.move_prior(context, first, state[2])
+            prior = self.move_prior(context, first, state[2])
+            logits = logits + ((1 - gate2) * prior if self.dual else prior)
         if self.clock:
-            logits = logits - penalty
+            logits = logits - gate2 * penalty
         second = logits.masked_fill(~valid, -torch.inf).softmax(-1)
         hidden = context + self.merge(torch.cat([trace, second @ values], -1))
         carry = target[:, -1:] if self.clock else first[:, -1:]
-        return self.project(hidden + self.mlp(hidden)), (h1, h2, carry)
+        next_state = (h1, h2, first[:, -1:], carry) if self.dual else (h1, h2, carry)
+        logits = self.project(hidden + self.mlp(hidden))
+        if expose_positions:
+            if not self.clock:
+                raise ValueError("This model has no address clock")
+            return logits, memory[4].squeeze(1), target.squeeze(-1)
+        return logits, next_state
 
 
 class Attention(nn.Module):
@@ -256,7 +279,7 @@ class Transformer(Generator):
             return (*memory, positions)
         return memory
 
-    def decode(self, memory, prefixes, state=None):
+    def decode(self, memory, prefixes, state=None, *, expose_positions=False):
         tapes, mask = memory[:2]
         start = state[0][0].size(2) if state else 0
         x = self.embed(prefixes, start)
@@ -274,14 +297,27 @@ class Transformer(Generator):
             cache.append(kv)
         if self.clock:
             cache.append(target[:, -1:])
+        if expose_positions:
+            if not self.clock:
+                raise ValueError("This model has no address clock")
+            return self.project(x), memory[2].squeeze(1), target.squeeze(-1)
         return self.project(x), cache
 
 
 def build(kind, vocab, width=96, dropout=0.0):
     """Choose Transformer FFN size to match the *actual* recurrent parameter budget."""
+    if kind == "dual":
+        return CursorMemory(vocab, width, dropout, cursor=True, clock="paced")
     if kind in ("memory", "nocursor", "clock", "diagonal", "paced"):
         clock = kind if kind in ("clock", "diagonal", "paced") else None
         return CursorMemory(vocab, width, dropout, cursor=kind == "memory", clock=clock)
+    if kind == "stencil":
+        from .stencil import StencilMemory
+        with torch.random.fork_rng(devices=[]):
+            budget = parameter_count(CursorMemory(vocab, width))
+            base = parameter_count(StencilMemory(vocab, width, 1))
+        inner = 1 + round((budget - base) / (2 * width + 1))
+        return StencilMemory(vocab, width, inner, dropout)
     if kind not in ("transformer", "rotary", "rclock"):
         raise ValueError(f"Unknown kind: {kind}")
     tw = 8 * round(width * (2 / 3) / 8)

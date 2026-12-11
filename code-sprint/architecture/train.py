@@ -27,7 +27,7 @@ def arguments():
     p.add_argument("--vocab-train", help="Alternate train split for the shared tokenizer only")
     p.add_argument("--val", required=True)
     p.add_argument("--out", required=True)
-    p.add_argument("--model", choices=["memory", "nocursor", "clock", "diagonal", "paced", "transformer", "rotary", "rclock"], required=True)
+    p.add_argument("--model", choices=["memory", "nocursor", "clock", "diagonal", "paced", "dual", "stencil", "transformer", "rotary", "rclock"], required=True)
     p.add_argument("--init", choices=["random", "lexical", "shuffled"], default="random")
     p.add_argument("--width", type=int, default=96, help="Recurrent width defining paired budget")
     p.add_argument("--steps", type=int, default=1000)
@@ -38,6 +38,8 @@ def arguments():
     p.add_argument("--batch", type=int, default=24)
     p.add_argument("--lr", type=float, default=0.002)
     p.add_argument("--dropout", type=float, default=0.0)
+    p.add_argument("--address-loss", type=float, default=0.0,
+                   help="Train-only mean squared difference of log terminal addresses")
     p.add_argument("--move-header", type=float, default=0.0,
                    help="Train-only probability of moving an initial signature clause to the end")
     p.add_argument("--byte-rate", type=float, default=0.0,
@@ -48,6 +50,9 @@ def arguments():
     p.add_argument("--log-every", type=int, default=50)
     p.add_argument("--snapshots", type=int, nargs="*", default=[])
     args = p.parse_args()
+    if args.address_loss < 0 or (args.address_loss and args.model not in (
+            "clock", "paced", "dual", "stencil", "rclock")):
+        p.error("--address-loss must be nonnegative and requires learned clock rates")
     if args.presteps and not args.pretrain:
         p.error("--presteps requires --pretrain")
     if min(args.threads, args.steps, args.batch, args.val_every, args.log_every) < 1:
@@ -81,17 +86,32 @@ def lr_multiplier(step, steps):
     return 0.25 + 0.75 * 0.5 * (1 + math.cos(math.pi * ratio))
 
 
-def learn(model, optimizer, prompts, codes, lr):
+def terminal(addresses, tokens):
+    """Last unpadded position. Only used for a loss or teacher-forced diagnostics."""
+    indices = tokens.ne(PAD).sum(dim=1, keepdim=True) - 1
+    return addresses.gather(1, indices).squeeze(1)
+
+
+def learn(model, optimizer, prompts, codes, lr, address_weight=0.0):
     for group in optimizer.param_groups:
         group["lr"] = lr
     optimizer.zero_grad(set_to_none=True)
-    logits = model(prompts, codes[:, :-1])
     y = codes[:, 1:]
+    if address_weight:
+        logits, source, target = model(prompts, codes[:, :-1], addresses=True)
+        # Gold lengths never enter the attention bias or decoder. Use them
+        # only to identify the final supervised prefix for this auxiliary loss.
+        gap = terminal(source, prompts).log() - terminal(target, y).log()
+        mismatch = gap.square().mean()
+    else:
+        logits = model(prompts, codes[:, :-1])
+        mismatch = None
     loss = F.cross_entropy(logits.flatten(0, 1), y.flatten(), ignore_index=PAD)
-    loss.backward()
+    total = loss if mismatch is None else loss + address_weight * mismatch
+    total.backward()
     torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0, error_if_nonfinite=True)
     optimizer.step()
-    return loss.item(), y.ne(PAD).sum().item()
+    return loss.item(), y.ne(PAD).sum().item(), 0.0 if mismatch is None else mismatch.item()
 
 
 def main(args):
@@ -162,13 +182,15 @@ def main(args):
         # Restart Adam moments, LR schedule and dropout seed at the paired fine-tune boundary.
         torch.manual_seed(args.seed + (phase == "pretrain"))
         opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=0.01)
-        running = seen = tokens = block = source_tokens = 0
+        running = seen = tokens = block = source_tokens = mismatch = 0
         best = math.inf
         for step in range(1, steps + 1):
             t0, c0 = time.monotonic(), time.process_time()
             x, y = next(stream)
             lr = args.lr * lr_multiplier(step, steps)
-            loss, count = learn(model, opt, x, y, lr)
+            address_weight = args.address_loss if phase == "train" else 0.0
+            loss, count, gap = learn(model, opt, x, y, lr, address_weight)
+            mismatch += gap
             total_wall += time.monotonic() - t0
             total_cpu += time.process_time() - c0
             tokens += count
@@ -185,7 +207,9 @@ def main(args):
             meta["source_tokens"] = source_tokens
             if phase == "train" and perturb is not None:
                 meta.update(moved_headers=perturb.moved, byte_words=perturb.decomposed)
-            running = block = 0
+            if address_weight:
+                meta["train_address_mse"] = mismatch / block
+            running = block = mismatch = 0
             if should_validate:
                 meta.update(validate(model, val_batches))
                 if meta["val_nll"] < best:

@@ -9,8 +9,9 @@ from .generate import generate
 from .lex import BOS, EOS, Vocabulary
 from .models import build, parameter_count
 from .perturb import SourceVariations
+from .train import learn, terminal
 
-KINDS = ("memory", "nocursor", "clock", "diagonal", "paced", "transformer", "rotary", "rclock")
+KINDS = ("memory", "nocursor", "clock", "diagonal", "paced", "dual", "stencil", "transformer", "rotary", "rclock")
 
 
 class LexerTests(unittest.TestCase):
@@ -89,6 +90,23 @@ class ModelTests(unittest.TestCase):
                     result, state = m.decode(mem, token, state)
                     chunks.append(result)
                 torch.testing.assert_close(full, torch.cat(chunks, 1), atol=1e-5, rtol=1e-5)
+
+    def test_address_loss_preserves_predictions_and_is_trainable(self):
+        src = torch.tensor([[1, 21, 22, 2, 0, 0], [1, 39, 38, 31, 90, 2]])
+        code = torch.tensor([[1, 7, 9, 8, 2], [1, 10, 9, 2, 0]])
+        for kind in ("clock", "paced", "dual", "stencil", "rclock"):
+            with self.subTest(kind=kind):
+                m = build(kind, 340, width=48)
+                logits, source, target = m(src, code[:, :-1], addresses=True)
+                torch.testing.assert_close(logits, m(src, code[:, :-1]))
+                self.assertEqual(source.shape, src.shape)
+                self.assertEqual(terminal(target, code[:, 1:])[1], target[1, 2])
+                optimizer = torch.optim.AdamW(m.parameters(), lr=1e-3)
+                nll, count, mse = learn(m, optimizer, src, code, 1e-3, 0.1)
+                self.assertEqual(count, 7)
+                self.assertGreater(nll, 0)
+                self.assertGreater(mse, 0)
+                self.assertGreater(m.source_rate.weight.grad.abs().max().item(), 0.0)
 
     def test_free_generation_uses_prompt_only(self):
         v = Vocabulary.fit(["hi 20"] * 2, symbols=2)
