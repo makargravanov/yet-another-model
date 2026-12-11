@@ -1,0 +1,302 @@
+{
+  "transformer-17": {
+    "original": {
+      "qa/key_before_value": {
+        "questions_correct": 65,
+        "both_correct": 0,
+        "sign_flips_on_question": 0,
+        "mean_query_delta": 0.006751325955757728,
+        "stories": 65
+      },
+      "python/overwrite": {
+        "questions_correct": 64,
+        "both_correct": 0,
+        "sign_flips_on_question": 0,
+        "mean_query_delta": -0.0012486584018915892,
+        "stories": 64
+      },
+      "qa/value_before_key": {
+        "questions_correct": 60,
+        "both_correct": 0,
+        "sign_flips_on_question": 3,
+        "mean_query_delta": 0.0017878682840438117,
+        "stories": 63
+      },
+      "python/direct": {
+        "questions_correct": 66,
+        "both_correct": 2,
+        "sign_flips_on_question": 2,
+        "mean_query_delta": 0.0007659101393073797,
+        "stories": 64
+      }
+    },
+    "matched": {
+      "key_before_value": {
+        "questions_correct": 259,
+        "both_before_swap": 1,
+        "all_four_correct": 0,
+        "sign_flips_on_question_original": 1,
+        "mean_original_query_delta": -0.013863606553059071,
+        "stories": 128
+      },
+      "value_before_key": {
+        "questions_correct": 250,
+        "both_before_swap": 1,
+        "all_four_correct": 0,
+        "sign_flips_on_question_original": 6,
+        "mean_original_query_delta": -0.015176248038187623,
+        "stories": 128
+      }
+    }
+  },
+  "graph-17": {
+    "original": {
+      "qa/key_before_value": {
+        "questions_correct": 65,
+        "both_correct": 0,
+        "sign_flips_on_question": 0,
+        "mean_query_delta": -0.0002969012810633733,
+        "stories": 65
+      },
+      "python/overwrite": {
+        "questions_correct": 65,
+        "both_correct": 1,
+        "sign_flips_on_question": 1,
+        "mean_query_delta": 0.0014863554388284683,
+        "stories": 64
+      },
+      "qa/value_before_key": {
+        "questions_correct": 62,
+        "both_correct": 0,
+        "sign_flips_on_question": 1,
+        "mean_query_delta": 0.05781436770681351,
+        "stories": 63
+      },
+      "python/direct": {
+        "questions_correct": 64,
+        "both_correct": 0,
+        "sign_flips_on_question": 0,
+        "mean_query_delta": 0.00011107511818408966,
+        "stories": 64
+      }
+    },
+    "matched": {
+      "key_before_value": {
+        "questions_correct": 256,
+        "both_before_swap": 3,
+        "all_four_correct": 0,
+        "sign_flips_on_question_original": 5,
+        "mean_original_query_delta": -0.0017548059113323689,
+        "stories": 128
+      },
+      "value_before_key": {
+        "questions_correct": 257,
+        "both_before_swap": 3,
+        "all_four_correct": 0,
+        "sign_flips_on_question_original": 5,
+        "mean_original_query_delta": -0.0015755088534206152,
+        "stories": 128
+      }
+    }
+  },
+  "graph_edges_off-17": {
+    "original": {
+      "qa/key_before_value": {
+        "questions_correct": 65,
+        "both_correct": 0,
+        "sign_flips_on_question": 0,
+        "mean_query_delta": -0.0013049639188326323,
+        "stories": 65
+      },
+      "python/overwrite": {
+        "questions_correct": 62,
+        "both_correct": 1,
+        "sign_flips_on_question": 4,
+        "mean_query_delta": -0.0004755686968564987,
+        "stories": 64
+      },
+      "qa/value_before_key": {
+        "questions_correct": 65,
+        "both_correct": 2,
+        "sign_flips_on_question": 2,
+        "mean_query_delta": 0.018201260339646114,
+        "stories": 63
+      },
+      "python/direct": {
+        "questions_correct": 65,
+        "both_correct": 1,
+        "sign_flips_on_question": 1,
+        "mean_query_delta": -0.0005613621324300766,
+        "stories": 64
+      }
+    },
+    "matched": {
+      "key_before_value": {
+        "questions_correct": 256,
+        "both_before_swap": 0,
+        "all_four_correct": 0,
+        "sign_flips_on_question_original": 3,
+        "mean_original_query_delta": -0.0039543211460113525,
+        "stories": 128
+      },
+      "value_before_key": {
+        "questions_correct": 256,
+        "both_before_swap": 0,
+        "all_four_correct": 0,
+        "sign_flips_on_question_original": 3,
+        "mean_original_query_delta": -0.0039691012352705,
+        "stories": 128
+      }
+    }
+  },
+  "transformer-83": {
+    "original": {
+      "qa/key_before_value": {
+        "questions_correct": 65,
+        "both_correct": 0,
+        "sign_flips_on_question": 0,
+        "mean_query_delta": 0.008528222716771639,
+        "stories": 65
+      },
+      "python/overwrite": {
+        "questions_correct": 64,
+        "both_correct": 0,
+        "sign_flips_on_question": 0,
+        "mean_query_delta": -0.0068121065851300955,
+        "stories": 64
+      },
+      "qa/value_before_key": {
+        "questions_correct": 63,
+        "both_correct": 0,
+        "sign_flips_on_question": 0,
+        "mean_query_delta": 0.003378904291561672,
+        "stories": 63
+      },
+      "python/direct": {
+        "questions_correct": 64,
+        "both_correct": 0,
+        "sign_flips_on_question": 0,
+        "mean_query_delta": 0.0005175271071493626,
+        "stories": 64
+      }
+    },
+    "matched": {
+      "key_before_value": {
+        "questions_correct": 255,
+        "both_before_swap": 2,
+        "all_four_correct": 0,
+        "sign_flips_on_question_original": 4,
+        "mean_original_query_delta": 0.012574648135341704,
+        "stories": 128
+      },
+      "value_before_key": {
+        "questions_correct": 258,
+        "both_before_swap": 1,
+        "all_four_correct": 0,
+        "sign_flips_on_question_original": 2,
+        "mean_original_query_delta": -0.002835745457559824,
+        "stories": 128
+      }
+    }
+  },
+  "graph-83": {
+    "original": {
+      "qa/key_before_value": {
+        "questions_correct": 65,
+        "both_correct": 0,
+        "sign_flips_on_question": 0,
+        "mean_query_delta": 0.00999835912997906,
+        "stories": 65
+      },
+      "python/overwrite": {
+        "questions_correct": 65,
+        "both_correct": 1,
+        "sign_flips_on_question": 1,
+        "mean_query_delta": 0.004728617146611214,
+        "stories": 64
+      },
+      "qa/value_before_key": {
+        "questions_correct": 63,
+        "both_correct": 0,
+        "sign_flips_on_question": 0,
+        "mean_query_delta": 0.02727619901536003,
+        "stories": 63
+      },
+      "python/direct": {
+        "questions_correct": 66,
+        "both_correct": 2,
+        "sign_flips_on_question": 2,
+        "mean_query_delta": -0.0016278736293315887,
+        "stories": 64
+      }
+    },
+    "matched": {
+      "key_before_value": {
+        "questions_correct": 257,
+        "both_before_swap": 1,
+        "all_four_correct": 0,
+        "sign_flips_on_question_original": 2,
+        "mean_original_query_delta": 0.006999398116022348,
+        "stories": 128
+      },
+      "value_before_key": {
+        "questions_correct": 255,
+        "both_before_swap": 0,
+        "all_four_correct": 0,
+        "sign_flips_on_question_original": 2,
+        "mean_original_query_delta": 0.006796987261623144,
+        "stories": 128
+      }
+    }
+  },
+  "graph_edges_off-83": {
+    "original": {
+      "qa/key_before_value": {
+        "questions_correct": 67,
+        "both_correct": 2,
+        "sign_flips_on_question": 2,
+        "mean_query_delta": 0.0077784061431884766,
+        "stories": 65
+      },
+      "python/overwrite": {
+        "questions_correct": 64,
+        "both_correct": 1,
+        "sign_flips_on_question": 2,
+        "mean_query_delta": 0.002261694520711899,
+        "stories": 64
+      },
+      "qa/value_before_key": {
+        "questions_correct": 62,
+        "both_correct": 0,
+        "sign_flips_on_question": 1,
+        "mean_query_delta": -0.0026421546936035156,
+        "stories": 63
+      },
+      "python/direct": {
+        "questions_correct": 64,
+        "both_correct": 0,
+        "sign_flips_on_question": 0,
+        "mean_query_delta": 0.0016731340438127518,
+        "stories": 64
+      }
+    },
+    "matched": {
+      "key_before_value": {
+        "questions_correct": 257,
+        "both_before_swap": 1,
+        "all_four_correct": 0,
+        "sign_flips_on_question_original": 1,
+        "mean_original_query_delta": 0.001652059145271778,
+        "stories": 128
+      },
+      "value_before_key": {
+        "questions_correct": 256,
+        "both_before_swap": 1,
+        "all_four_correct": 0,
+        "sign_flips_on_question_original": 1,
+        "mean_original_query_delta": 0.0016474397853016853,
+        "stories": 128
+      }
+    }
+  }
+}
