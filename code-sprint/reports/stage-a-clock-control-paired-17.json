@@ -1,0 +1,144 @@
+{
+  "paired": {
+    "all": {
+      "neither": 97,
+      "total": 384,
+      "both": 260,
+      "a_only": 3,
+      "b_only": 24,
+      "a_pass": 263,
+      "b_pass": 284
+    },
+    "family/integer": {
+      "neither": 48,
+      "total": 192,
+      "both": 136,
+      "b_only": 7,
+      "a_only": 1,
+      "a_pass": 137,
+      "b_pass": 143
+    },
+    "challenge/wording": {
+      "neither": 96,
+      "total": 96,
+      "a_pass": 0,
+      "b_pass": 0
+    },
+    "family/list": {
+      "both": 124,
+      "total": 192,
+      "a_only": 2,
+      "neither": 49,
+      "b_only": 17,
+      "a_pass": 126,
+      "b_pass": 141
+    },
+    "challenge/composition": {
+      "both": 95,
+      "total": 96,
+      "b_only": 1,
+      "a_pass": 95,
+      "b_pass": 96
+    },
+    "challenge/depth": {
+      "a_only": 3,
+      "total": 96,
+      "both": 70,
+      "b_only": 22,
+      "neither": 1,
+      "a_pass": 73,
+      "b_pass": 92
+    },
+    "challenge/literal": {
+      "both": 95,
+      "total": 96,
+      "b_only": 1,
+      "a_pass": 95,
+      "b_pass": 96
+    }
+  },
+  "discordant_examples": [
+    {
+      "id": "376a6a5235c66e7e",
+      "direction": "a_only",
+      "prompt": "Write solve(x) for a list of integers: drop the last 5 items, then drop the first 1 items, then multiply each item by 6, then sort ascending, then replace each item with its magnitude. Return the result.",
+      "a_status": "pass",
+      "b_status": "syntax",
+      "a_output": "def solve(x):\n    x = x[:-5]\n    x = x[1:]\n    x = [v * 6 for v in x]\n    x = sorted(x)\n    x = [abs(v) for v in x]\n    return x",
+      "b_output": "def solve(x):\n    x = x[:-5]\n    x = x[1:]\n    x = [v * 6 for v in x]\n    x = sorted(x)\n    x = [abs(x)\n    return x"
+    },
+    {
+      "id": "d97876d9bd8fe97d",
+      "direction": "b_only",
+      "prompt": "Implement solve(x) on an integer. Take the absolute value. Then decrease it by 2. Then replace it with 5 minus it. Then raise it to at least 6. Then increase it by 3. Then subtract 8. Return it.",
+      "a_status": "rejected",
+      "b_status": "pass",
+      "a_output": "def solve(x):\n    x = abs(x)\n    x = x - 2\n    x = 5 - x\n    x = max(x, 6)\n    x = x + 3\n    x = x[-8:]\n    return x",
+      "b_output": "def solve(x):\n    x = abs(x)\n    x = x - 2\n    x = 5 - x\n    x = max(x, 6)\n    x = x + 3\n    x = x - 8\n    return x"
+    },
+    {
+      "id": "a8cbadab54ef0d3a",
+      "direction": "b_only",
+      "prompt": "Write solve(x) for an integer: divide by 6 rounding down, then increase it by 9, then flip the sign, then divide by 8 rounding down, then take its magnitude, then subtract 4. Return it.",
+      "a_status": "rejected",
+      "b_status": "pass",
+      "a_output": "def solve(x):\n    x = x // 6\n    x = x + 9\n    x = -x\n    x = x // 8\n    x = abs(x)\n    x = x[:4]\n    return x",
+      "b_output": "def solve(x):\n    x = x // 6\n    x = x + 9\n    x = -x\n    x = x // 8\n    x = abs(x)\n    x = x - 4\n    return x"
+    },
+    {
+      "id": "ce0a3bb3bda93dbf",
+      "direction": "b_only",
+      "prompt": "Implement solve(x) on a list of integers. Discard the last 3 elements. Then multiply each item by 9. Then reverse the order. Then scale all numbers by 2. Then drop the first 1 items. Then drop the last 5 items. Return the result.",
+      "a_status": "wrong",
+      "b_status": "pass",
+      "a_output": "def solve(x):\n    x = x[:-3]\n    x = [v * 9 for v in x]\n    x = x[::-1]\n    x = [v * 2 for v in x]\n    x = x[1:]\n    return x",
+      "b_output": "def solve(x):\n    x = x[:-3]\n    x = [v * 9 for v in x]\n    x = x[::-1]\n    x = [v * 2 for v in x]\n    x = x[1:]\n    x = x[:-5]\n    return x"
+    },
+    {
+      "id": "4d8dae2b13f8bd19",
+      "direction": "b_only",
+      "prompt": "Write solve(x) for a list of integers: drop the first 2 items, then reverse the order, then add 6 to each item, then discard the last 5 elements, then drop the first 6 items. Return the result.",
+      "a_status": "runtime",
+      "b_status": "pass",
+      "a_output": "def solve(x):\n    x = x[2:]\n    x = x[::-1]\n    x = [v + 6 for v in x]\n    x = x[:-5]\n    x = x - 6\n    return x",
+      "b_output": "def solve(x):\n    x = x[2:]\n    x = x[::-1]\n    x = [v + 6 for v in x]\n    x = x[:-5]\n    x = x[6:]\n    return x"
+    },
+    {
+      "id": "08f4174f01bedc1e",
+      "direction": "a_only",
+      "prompt": "Write solve(x) for an integer: subtract 1, then add 4, then subtract 3, then take the larger of it and 4, then scale it by 3. Return it.",
+      "a_status": "pass",
+      "b_status": "wrong",
+      "a_output": "def solve(x):\n    x = x - 1\n    x = x + 4\n    x = x - 3\n    x = max(x, 4)\n    x = x * 3\n    return x",
+      "b_output": "def solve(x):\n    x = x - 1\n    x = x + 4\n    x = max(x, 4)\n    x = x * 4\n    x = x * 3\n    return x"
+    },
+    {
+      "id": "1072d1febf56d363",
+      "direction": "a_only",
+      "prompt": "Implement solve(x) on a list of integers. Keep items greater than 1. Then discard the last 2 elements. Then increase each number by 9. Then multiply each item by 5. Then skip the first 3 elements. Then take the first 3 elements. Return the total.",
+      "a_status": "pass",
+      "b_status": "wrong",
+      "a_output": "def solve(x):\n    x = [v for v in x if v > 1]\n    x = x[:-2]\n    x = [v + 9 for v in x]\n    x = [v * 5 for v in x]\n    x = x[3:]\n    x = x[:3]\n    return sum(x)",
+      "b_output": "def solve(x):\n    x = [v for v in x if v > 1]\n    x = x[:-2]\n    x = [v + 9 for v in x]\n    x = [v * 5 for v in x]\n    x = x[:3]\n    x = x[:3]\n    return sum(x)"
+    }
+  ],
+  "a_status": {
+    "syntax": 96,
+    "pass": 263,
+    "rejected": 6,
+    "wrong": 14,
+    "runtime": 5
+  },
+  "b_status": {
+    "syntax": 81,
+    "pass": 284,
+    "rejected": 5,
+    "wrong": 13,
+    "runtime": 1
+  },
+  "checksums": {
+    "tasks": "a5375f6569e5e3365ecc58674c1bd6381590b2d7086367dcd01f15bafeae2c3a",
+    "a": "efaee7a2742b590b451af22a6bc18a6f8866d2a495196ddfaf693bb35f1fa32b",
+    "b": "c1f4705f54d2e03ba7bcec329c91f3c8c70fc8e840cf88d7b9398c5b097e6d4d"
+  }
+}

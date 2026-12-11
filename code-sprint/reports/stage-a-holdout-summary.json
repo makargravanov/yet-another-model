@@ -1,0 +1,594 @@
+{
+  "ordered-raw-clock-17": {
+    "passed": 190,
+    "n": 384,
+    "exact_match": 0.4921875,
+    "syntax_rate": 0.75,
+    "by_challenge": {
+      "composition": {
+        "passed": 96,
+        "n": 96
+      },
+      "depth": {
+        "passed": 93,
+        "n": 96
+      },
+      "literal": {
+        "passed": 1,
+        "n": 96
+      },
+      "wording": {
+        "passed": 0,
+        "n": 96
+      }
+    },
+    "by_family": {
+      "integer": {
+        "passed": 95,
+        "n": 192
+      },
+      "list": {
+        "passed": 95,
+        "n": 192
+      }
+    },
+    "stress": {
+      "standard": 190,
+      "augmented": 190,
+      "extra": 32
+    }
+  },
+  "ordered-raw-rotary-17": {
+    "passed": 145,
+    "n": 384,
+    "exact_match": 0.3776041666666667,
+    "syntax_rate": 0.9661458333333334,
+    "by_challenge": {
+      "composition": {
+        "passed": 93,
+        "n": 96
+      },
+      "depth": {
+        "passed": 52,
+        "n": 96
+      },
+      "literal": {
+        "passed": 0,
+        "n": 96
+      },
+      "wording": {
+        "passed": 0,
+        "n": 96
+      }
+    },
+    "by_family": {
+      "integer": {
+        "passed": 83,
+        "n": 192
+      },
+      "list": {
+        "passed": 62,
+        "n": 192
+      }
+    },
+    "stress": {
+      "standard": 145,
+      "augmented": 145,
+      "extra": 32
+    }
+  },
+  "ordered-symbols-clock-17": {
+    "passed": 263,
+    "n": 384,
+    "exact_match": 0.6848958333333334,
+    "syntax_rate": 0.75,
+    "by_challenge": {
+      "composition": {
+        "passed": 95,
+        "n": 96
+      },
+      "depth": {
+        "passed": 73,
+        "n": 96
+      },
+      "literal": {
+        "passed": 95,
+        "n": 96
+      },
+      "wording": {
+        "passed": 0,
+        "n": 96
+      }
+    },
+    "by_family": {
+      "integer": {
+        "passed": 137,
+        "n": 192
+      },
+      "list": {
+        "passed": 126,
+        "n": 192
+      }
+    },
+    "stress": {
+      "standard": 263,
+      "augmented": 263,
+      "extra": 32
+    }
+  },
+  "ordered-symbols-rotary-17": {
+    "passed": 242,
+    "n": 384,
+    "exact_match": 0.6302083333333334,
+    "syntax_rate": 0.890625,
+    "by_challenge": {
+      "composition": {
+        "passed": 92,
+        "n": 96
+      },
+      "depth": {
+        "passed": 54,
+        "n": 96
+      },
+      "literal": {
+        "passed": 96,
+        "n": 96
+      },
+      "wording": {
+        "passed": 0,
+        "n": 96
+      }
+    },
+    "by_family": {
+      "integer": {
+        "passed": 135,
+        "n": 192
+      },
+      "list": {
+        "passed": 107,
+        "n": 192
+      }
+    },
+    "stress": {
+      "standard": 242,
+      "augmented": 242,
+      "extra": 32
+    }
+  },
+  "ordered-symbols-rclock-17": {
+    "passed": 284,
+    "n": 384,
+    "exact_match": 0.7369791666666666,
+    "syntax_rate": 0.7890625,
+    "by_challenge": {
+      "composition": {
+        "passed": 96,
+        "n": 96
+      },
+      "depth": {
+        "passed": 92,
+        "n": 96
+      },
+      "literal": {
+        "passed": 96,
+        "n": 96
+      },
+      "wording": {
+        "passed": 0,
+        "n": 96
+      }
+    },
+    "by_family": {
+      "integer": {
+        "passed": 143,
+        "n": 192
+      },
+      "list": {
+        "passed": 141,
+        "n": 192
+      }
+    },
+    "stress": {
+      "standard": 284,
+      "augmented": 284,
+      "extra": 32
+    }
+  },
+  "control-flow-memory-17": {
+    "passed": 216,
+    "n": 384,
+    "exact_match": 0.5625,
+    "syntax_rate": 0.9947916666666666,
+    "by_challenge": {
+      "pairing": {
+        "passed": 192,
+        "n": 192
+      },
+      "pairing+wording": {
+        "passed": 24,
+        "n": 192
+      }
+    },
+    "by_family": {
+      "filtered_sum": {
+        "passed": 88,
+        "n": 128
+      },
+      "find": {
+        "passed": 64,
+        "n": 128
+      },
+      "piecewise": {
+        "passed": 64,
+        "n": 128
+      }
+    },
+    "stress": {
+      "standard": 216,
+      "augmented": 216,
+      "extra": 32
+    }
+  },
+  "control-flow-rotary-17": {
+    "passed": 154,
+    "n": 384,
+    "exact_match": 0.4010416666666667,
+    "syntax_rate": 1.0,
+    "by_challenge": {
+      "pairing": {
+        "passed": 154,
+        "n": 192
+      },
+      "pairing+wording": {
+        "passed": 0,
+        "n": 192
+      }
+    },
+    "by_family": {
+      "filtered_sum": {
+        "passed": 54,
+        "n": 128
+      },
+      "find": {
+        "passed": 42,
+        "n": 128
+      },
+      "piecewise": {
+        "passed": 58,
+        "n": 128
+      }
+    },
+    "stress": {
+      "standard": 154,
+      "augmented": 154,
+      "extra": 32
+    }
+  },
+  "ordered-raw-clock-83": {
+    "passed": 191,
+    "n": 384,
+    "exact_match": 0.4973958333333333,
+    "syntax_rate": 0.75,
+    "by_challenge": {
+      "composition": {
+        "passed": 96,
+        "n": 96
+      },
+      "depth": {
+        "passed": 95,
+        "n": 96
+      },
+      "literal": {
+        "passed": 0,
+        "n": 96
+      },
+      "wording": {
+        "passed": 0,
+        "n": 96
+      }
+    },
+    "by_family": {
+      "integer": {
+        "passed": 95,
+        "n": 192
+      },
+      "list": {
+        "passed": 96,
+        "n": 192
+      }
+    },
+    "stress": {
+      "standard": 191,
+      "augmented": 191,
+      "extra": 32
+    }
+  },
+  "ordered-raw-rotary-83": {
+    "passed": 143,
+    "n": 384,
+    "exact_match": 0.3697916666666667,
+    "syntax_rate": 0.9453125,
+    "by_challenge": {
+      "composition": {
+        "passed": 96,
+        "n": 96
+      },
+      "depth": {
+        "passed": 47,
+        "n": 96
+      },
+      "literal": {
+        "passed": 0,
+        "n": 96
+      },
+      "wording": {
+        "passed": 0,
+        "n": 96
+      }
+    },
+    "by_family": {
+      "integer": {
+        "passed": 73,
+        "n": 192
+      },
+      "list": {
+        "passed": 70,
+        "n": 192
+      }
+    },
+    "stress": {
+      "standard": 143,
+      "augmented": 143,
+      "extra": 32
+    }
+  },
+  "ordered-symbols-clock-83": {
+    "passed": 283,
+    "n": 384,
+    "exact_match": 0.7369791666666666,
+    "syntax_rate": 0.75,
+    "by_challenge": {
+      "composition": {
+        "passed": 96,
+        "n": 96
+      },
+      "depth": {
+        "passed": 92,
+        "n": 96
+      },
+      "literal": {
+        "passed": 95,
+        "n": 96
+      },
+      "wording": {
+        "passed": 0,
+        "n": 96
+      }
+    },
+    "by_family": {
+      "integer": {
+        "passed": 141,
+        "n": 192
+      },
+      "list": {
+        "passed": 142,
+        "n": 192
+      }
+    },
+    "stress": {
+      "standard": 283,
+      "augmented": 283,
+      "extra": 32
+    }
+  },
+  "ordered-symbols-rotary-83": {
+    "passed": 251,
+    "n": 384,
+    "exact_match": 0.6536458333333334,
+    "syntax_rate": 0.9270833333333334,
+    "by_challenge": {
+      "composition": {
+        "passed": 93,
+        "n": 96
+      },
+      "depth": {
+        "passed": 62,
+        "n": 96
+      },
+      "literal": {
+        "passed": 96,
+        "n": 96
+      },
+      "wording": {
+        "passed": 0,
+        "n": 96
+      }
+    },
+    "by_family": {
+      "integer": {
+        "passed": 135,
+        "n": 192
+      },
+      "list": {
+        "passed": 116,
+        "n": 192
+      }
+    },
+    "stress": {
+      "standard": 251,
+      "augmented": 251,
+      "extra": 32
+    }
+  },
+  "ordered-symbols-rclock-83": {
+    "passed": 273,
+    "n": 384,
+    "exact_match": 0.7109375,
+    "syntax_rate": 0.765625,
+    "by_challenge": {
+      "composition": {
+        "passed": 96,
+        "n": 96
+      },
+      "depth": {
+        "passed": 81,
+        "n": 96
+      },
+      "literal": {
+        "passed": 96,
+        "n": 96
+      },
+      "wording": {
+        "passed": 0,
+        "n": 96
+      }
+    },
+    "by_family": {
+      "integer": {
+        "passed": 140,
+        "n": 192
+      },
+      "list": {
+        "passed": 133,
+        "n": 192
+      }
+    },
+    "stress": {
+      "standard": 273,
+      "augmented": 273,
+      "extra": 32
+    }
+  },
+  "control-flow-memory-83": {
+    "passed": 224,
+    "n": 384,
+    "exact_match": 0.5833333333333334,
+    "syntax_rate": 0.9713541666666666,
+    "by_challenge": {
+      "pairing": {
+        "passed": 192,
+        "n": 192
+      },
+      "pairing+wording": {
+        "passed": 32,
+        "n": 192
+      }
+    },
+    "by_family": {
+      "filtered_sum": {
+        "passed": 96,
+        "n": 128
+      },
+      "find": {
+        "passed": 64,
+        "n": 128
+      },
+      "piecewise": {
+        "passed": 64,
+        "n": 128
+      }
+    },
+    "stress": {
+      "standard": 224,
+      "augmented": 224,
+      "extra": 32
+    }
+  },
+  "control-flow-rotary-83": {
+    "passed": 192,
+    "n": 384,
+    "exact_match": 0.5,
+    "syntax_rate": 0.9947916666666666,
+    "by_challenge": {
+      "pairing": {
+        "passed": 192,
+        "n": 192
+      },
+      "pairing+wording": {
+        "passed": 0,
+        "n": 192
+      }
+    },
+    "by_family": {
+      "filtered_sum": {
+        "passed": 64,
+        "n": 128
+      },
+      "find": {
+        "passed": 64,
+        "n": 128
+      },
+      "piecewise": {
+        "passed": 64,
+        "n": 128
+      }
+    },
+    "stress": {
+      "standard": 192,
+      "augmented": 192,
+      "extra": 32
+    }
+  },
+  "repair-clock-17": {
+    "passed": 184,
+    "n": 369,
+    "exact_match": 0.4986449864498645,
+    "syntax_rate": 0.7425474254742548,
+    "by_challenge": {
+      "composition": {
+        "passed": 89,
+        "n": 90
+      },
+      "depth": {
+        "passed": 95,
+        "n": 96
+      },
+      "literal": {
+        "passed": 0,
+        "n": 88
+      },
+      "wording": {
+        "passed": 0,
+        "n": 95
+      }
+    },
+    "by_family": {
+      "repair": {
+        "passed": 184,
+        "n": 369
+      }
+    },
+    "stress": null
+  },
+  "repair-rotary-17": {
+    "passed": 144,
+    "n": 369,
+    "exact_match": 0.3875338753387534,
+    "syntax_rate": 0.983739837398374,
+    "by_challenge": {
+      "composition": {
+        "passed": 86,
+        "n": 90
+      },
+      "depth": {
+        "passed": 57,
+        "n": 96
+      },
+      "literal": {
+        "passed": 0,
+        "n": 88
+      },
+      "wording": {
+        "passed": 1,
+        "n": 95
+      }
+    },
+    "by_family": {
+      "repair": {
+        "passed": 144,
+        "n": 369
+      }
+    },
+    "stress": null
+  }
+}

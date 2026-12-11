@@ -11,8 +11,10 @@ if [[ -f "$out/config.json" || -f "$out/last.pt" ]]; then
     echo "Refusing to overwrite an existing run: $out" >&2
     exit 2
 fi
-"$py" -B architecture/train.py --train repair/cache/train-feedback-mix.jsonl \
-    --val repair/cache/val-feedback-mix.jsonl --model "$kind" --steps "$steps" \
+train=${FEEDBACK_TRAIN:-repair/cache/train-feedback-mix.jsonl}
+val=${FEEDBACK_VAL:-repair/cache/val-feedback-mix.jsonl}
+"$py" -B architecture/train.py --train "$train" \
+    --val "$val" --model "$kind" --steps "$steps" \
     --seed "$seed" --width "$width" --batch 24 --threads 1 --out "$out" --val-every 300
 "$py" -B architecture/generate.py --checkpoint "$out/last.pt" --input benchmark/data/val.jsonl \
     --output "$out/first.jsonl"

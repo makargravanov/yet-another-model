@@ -1,0 +1,118 @@
+{
+  "stage": "A; choice fixed using validation, before any test predictions",
+  "max_new_tokens": 192,
+  "models": [
+    {
+      "label": "ordered-raw-clock-17",
+      "checkpoint": "architecture/runs/strong-clock-17/last.pt",
+      "tasks": "benchmark/data/test.jsonl",
+      "checkpoint_sha256": "14f5d5be2ec10f7ee25b97d4722d2044b7cd7e7df49001f1ab52abf336be3a9d",
+      "tasks_sha256": "a5375f6569e5e3365ecc58674c1bd6381590b2d7086367dcd01f15bafeae2c3a"
+    },
+    {
+      "label": "ordered-raw-rotary-17",
+      "checkpoint": "architecture/runs/strong-rotary-17/last.pt",
+      "tasks": "benchmark/data/test.jsonl",
+      "checkpoint_sha256": "a0c7a275c8c92fa4da545b448ffdef2cd87a0d55525d69eaa1fb047043c10a4b",
+      "tasks_sha256": "a5375f6569e5e3365ecc58674c1bd6381590b2d7086367dcd01f15bafeae2c3a"
+    },
+    {
+      "label": "ordered-symbols-clock-17",
+      "checkpoint": "architecture/runs/symbols-clock-17/last.pt",
+      "tasks": "benchmark/data/test.jsonl",
+      "checkpoint_sha256": "742129f1b0944305762707c5dbefd083705073d8c7a76728d39d6b40a720e12c",
+      "tasks_sha256": "a5375f6569e5e3365ecc58674c1bd6381590b2d7086367dcd01f15bafeae2c3a"
+    },
+    {
+      "label": "ordered-symbols-rotary-17",
+      "checkpoint": "architecture/runs/symbols-rotary-17/last.pt",
+      "tasks": "benchmark/data/test.jsonl",
+      "checkpoint_sha256": "c02c89f50eff154510ceeda0baf9213bfcb44b183c279d7836a94cb933b7c476",
+      "tasks_sha256": "a5375f6569e5e3365ecc58674c1bd6381590b2d7086367dcd01f15bafeae2c3a"
+    },
+    {
+      "label": "ordered-symbols-rclock-17",
+      "checkpoint": "architecture/runs/symbols-rclock-17/last.pt",
+      "tasks": "benchmark/data/test.jsonl",
+      "checkpoint_sha256": "36aabba86f922ec6e0cfca4ca772bea0f17a0248df644af3ffc9d90f2dafd2df",
+      "tasks_sha256": "a5375f6569e5e3365ecc58674c1bd6381590b2d7086367dcd01f15bafeae2c3a"
+    },
+    {
+      "label": "control-flow-memory-17",
+      "checkpoint": "rich-results/memory-17/last.pt",
+      "tasks": "benchmark/rich/data/test.jsonl",
+      "checkpoint_sha256": "2de3692fb1c80b8d9098c7d165eb38d64c8997b985cb396d740d9505db735266",
+      "tasks_sha256": "d61d48721cfa0919b19bb5c3e8e385aa69a7a1e17e7a8b588772f49dddedecc0"
+    },
+    {
+      "label": "control-flow-rotary-17",
+      "checkpoint": "rich-results/rotary-17/last.pt",
+      "tasks": "benchmark/rich/data/test.jsonl",
+      "checkpoint_sha256": "78d649293a1e2a7db1e389b82a218937c988f30ca0b96afd33961e5ce735546a",
+      "tasks_sha256": "d61d48721cfa0919b19bb5c3e8e385aa69a7a1e17e7a8b588772f49dddedecc0"
+    },
+    {
+      "label": "ordered-raw-clock-83",
+      "checkpoint": "architecture/runs/strong-clock-83/last.pt",
+      "tasks": "benchmark/data/test.jsonl",
+      "checkpoint_sha256": "93cdfcf1b572e943c4cca2cc3b15252ad08abef7936e54551b8bb1b1ced3632a",
+      "tasks_sha256": "a5375f6569e5e3365ecc58674c1bd6381590b2d7086367dcd01f15bafeae2c3a"
+    },
+    {
+      "label": "ordered-raw-rotary-83",
+      "checkpoint": "architecture/runs/strong-rotary-83/last.pt",
+      "tasks": "benchmark/data/test.jsonl",
+      "checkpoint_sha256": "66054631eb2a587bc49dc0b47e283ada97059c6636cd44fa096bb5326015308c",
+      "tasks_sha256": "a5375f6569e5e3365ecc58674c1bd6381590b2d7086367dcd01f15bafeae2c3a"
+    },
+    {
+      "label": "ordered-symbols-clock-83",
+      "checkpoint": "architecture/runs/symbols-clock-83/last.pt",
+      "tasks": "benchmark/data/test.jsonl",
+      "checkpoint_sha256": "42a2881de54c3f73fcb6d273bef56e3dd0e6df9b516d6ac8c3288cd7939a6dde",
+      "tasks_sha256": "a5375f6569e5e3365ecc58674c1bd6381590b2d7086367dcd01f15bafeae2c3a"
+    },
+    {
+      "label": "ordered-symbols-rotary-83",
+      "checkpoint": "architecture/runs/symbols-rotary-83/last.pt",
+      "tasks": "benchmark/data/test.jsonl",
+      "checkpoint_sha256": "a7897d8dbef7317cc26c70189df6739fe2f5063fa9e882d4bd1ef8e0c580a9b9",
+      "tasks_sha256": "a5375f6569e5e3365ecc58674c1bd6381590b2d7086367dcd01f15bafeae2c3a"
+    },
+    {
+      "label": "ordered-symbols-rclock-83",
+      "checkpoint": "architecture/runs/symbols-rclock-83/last.pt",
+      "tasks": "benchmark/data/test.jsonl",
+      "checkpoint_sha256": "8ad0d27dd4b5c2aa715eb8e1346d98c5c7ecd6d91e8650db4f2b3d1afa046afd",
+      "tasks_sha256": "a5375f6569e5e3365ecc58674c1bd6381590b2d7086367dcd01f15bafeae2c3a"
+    },
+    {
+      "label": "control-flow-memory-83",
+      "checkpoint": "rich-results/memory-83/last.pt",
+      "tasks": "benchmark/rich/data/test.jsonl",
+      "checkpoint_sha256": "9aa16aa6806bece05599b31b03c78e4fe256ec4f397f20285f9ec88b1975b522",
+      "tasks_sha256": "d61d48721cfa0919b19bb5c3e8e385aa69a7a1e17e7a8b588772f49dddedecc0"
+    },
+    {
+      "label": "control-flow-rotary-83",
+      "checkpoint": "rich-results/rotary-83/last.pt",
+      "tasks": "benchmark/rich/data/test.jsonl",
+      "checkpoint_sha256": "9996ab2fd6ee032da87db4dcb84168fa1f52c9c916c037dc85d74cfbabbaa639",
+      "tasks_sha256": "d61d48721cfa0919b19bb5c3e8e385aa69a7a1e17e7a8b588772f49dddedecc0"
+    },
+    {
+      "label": "repair-clock-17",
+      "checkpoint": "repair/runs/mixed-clock-17/last.pt",
+      "tasks": "external/cache/repair-test.jsonl",
+      "checkpoint_sha256": "b274df63f6967006d77dc862be631a6e4c8205a1ae1e5d6eb45ee2f52426ae8c",
+      "tasks_sha256": "0ae4df2d9e965196665b829853665aa5ddd08f228e789f4cd7f8ece90dd27d66"
+    },
+    {
+      "label": "repair-rotary-17",
+      "checkpoint": "repair/runs/mixed-rotary-17/last.pt",
+      "tasks": "external/cache/repair-test.jsonl",
+      "checkpoint_sha256": "9316e6a7e322fe434ff6bf6872cb2e2f5b91511f7fff1dfc834a13bde934ea76",
+      "tasks_sha256": "0ae4df2d9e965196665b829853665aa5ddd08f228e789f4cd7f8ece90dd27d66"
+    }
+  ]
+}
