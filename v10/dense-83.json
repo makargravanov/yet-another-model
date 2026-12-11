@@ -1,0 +1,170 @@
+{
+  "config": {
+    "kind": "dense",
+    "steps": 2400,
+    "seed": 83,
+    "batch": 32,
+    "threads": 1,
+    "lr": 0.0015
+  },
+  "params": 467942,
+  "torch": "2.8.0+cpu",
+  "history": [
+    {
+      "step": 10,
+      "seconds": 0.42,
+      "loss": 5.8749,
+      "dev": {
+        "write_known": 0,
+        "describe_known": 0,
+        "print_0": 0,
+        "print_1": 0,
+        "print_2": 0
+      }
+    },
+    {
+      "step": 50,
+      "seconds": 1.93,
+      "loss": 4.24421,
+      "dev": {
+        "write_known": 0,
+        "describe_known": 0,
+        "print_0": 0,
+        "print_1": 0,
+        "print_2": 0
+      }
+    },
+    {
+      "step": 100,
+      "seconds": 3.8,
+      "loss": 1.55307,
+      "dev": {
+        "write_known": 0,
+        "describe_known": 9,
+        "print_0": 30,
+        "print_1": 30,
+        "print_2": 27
+      }
+    },
+    {
+      "step": 250,
+      "seconds": 9.58,
+      "loss": 0.39745,
+      "dev": {
+        "write_known": 55,
+        "describe_known": 59,
+        "print_0": 32,
+        "print_1": 33,
+        "print_2": 33
+      }
+    },
+    {
+      "step": 500,
+      "seconds": 19.29,
+      "loss": 0.18734,
+      "dev": {
+        "write_known": 64,
+        "describe_known": 64,
+        "print_0": 31,
+        "print_1": 32,
+        "print_2": 32
+      }
+    },
+    {
+      "step": 750,
+      "seconds": 30.03,
+      "loss": 0.15791,
+      "dev": {
+        "write_known": 64,
+        "describe_known": 62,
+        "print_0": 32,
+        "print_1": 33,
+        "print_2": 33
+      }
+    },
+    {
+      "step": 1000,
+      "seconds": 39.7,
+      "loss": 0.14584,
+      "dev": {
+        "write_known": 64,
+        "describe_known": 64,
+        "print_0": 32,
+        "print_1": 32,
+        "print_2": 32
+      }
+    },
+    {
+      "step": 1250,
+      "seconds": 54.46,
+      "loss": 0.13944,
+      "dev": {
+        "write_known": 64,
+        "describe_known": 64,
+        "print_0": 32,
+        "print_1": 32,
+        "print_2": 32
+      }
+    },
+    {
+      "step": 1500,
+      "seconds": 64.24,
+      "loss": 0.13249,
+      "dev": {
+        "write_known": 64,
+        "describe_known": 64,
+        "print_0": 32,
+        "print_1": 32,
+        "print_2": 32
+      }
+    },
+    {
+      "step": 1750,
+      "seconds": 73.91,
+      "loss": 0.12678,
+      "dev": {
+        "write_known": 64,
+        "describe_known": 64,
+        "print_0": 32,
+        "print_1": 31,
+        "print_2": 32
+      }
+    },
+    {
+      "step": 2000,
+      "seconds": 84.07,
+      "loss": 0.12438,
+      "dev": {
+        "write_known": 64,
+        "describe_known": 64,
+        "print_0": 32,
+        "print_1": 32,
+        "print_2": 32
+      }
+    },
+    {
+      "step": 2250,
+      "seconds": 95.6,
+      "loss": 0.12255,
+      "dev": {
+        "write_known": 64,
+        "describe_known": 64,
+        "print_0": 32,
+        "print_1": 31,
+        "print_2": 32
+      }
+    },
+    {
+      "step": 2400,
+      "seconds": 102.3,
+      "loss": 0.12119,
+      "dev": {
+        "write_known": 64,
+        "describe_known": 64,
+        "print_0": 32,
+        "print_1": 32,
+        "print_2": 32
+      }
+    }
+  ]
+}

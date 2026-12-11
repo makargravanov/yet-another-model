@@ -1,0 +1,1418 @@
+{
+  "dense-17": {
+    "test": {
+      "write_known": {
+        "n": 256,
+        "exact": 256,
+        "behavior": 256
+      },
+      "write_pair": {
+        "n": 256,
+        "exact": 232,
+        "behavior": 235
+      },
+      "write_long": {
+        "n": 256,
+        "exact": 0,
+        "behavior": 24
+      },
+      "describe_known": {
+        "n": 256,
+        "exact": 256
+      },
+      "describe_pair": {
+        "n": 256,
+        "exact": 239
+      },
+      "describe_long": {
+        "n": 256,
+        "exact": 0
+      },
+      "print_0": {
+        "n": 256,
+        "exact": 129,
+        "both": 2,
+        "same_answer": 125
+      },
+      "print_1": {
+        "n": 256,
+        "exact": 128,
+        "both": 1,
+        "same_answer": 126
+      },
+      "print_2": {
+        "n": 256,
+        "exact": 127,
+        "both": 1,
+        "same_answer": 125
+      },
+      "print_3": {
+        "n": 256,
+        "exact": 128,
+        "both": 0,
+        "same_answer": 128
+      }
+    },
+    "ablations": {},
+    "examples": {
+      "write_known": [
+        {
+          "first": "Создай функцию change(z). Сначала вычти два, затем раздели на два нацело, затем раздели на два нацело.",
+          "late": "",
+          "answer": "def change(z):\n    return (((z - 2) // 2) // 2)",
+          "predicted": "def change(z):\n    return (((z - 2) // 2) // 2)",
+          "exact": true,
+          "behavior": true
+        }
+      ],
+      "write_pair": [
+        {
+          "first": "Создай функцию convert(v). Сначала удвой, затем возьми модуль, затем прибавь три.",
+          "late": "",
+          "answer": "def convert(v):\n    return (abs((v * 2)) + 3)",
+          "predicted": "def convert(v):\n    return (abs((v * 2)) + 3)",
+          "exact": true,
+          "behavior": true
+        },
+        {
+          "first": "Напиши функцию convert(value). Сначала вычти два, затем смени знак, затем возьми модуль.",
+          "late": "",
+          "answer": "def convert(value):\n    return abs((-(value - 2)))",
+          "predicted": "def convert(value):\n    return abs(-(value - 2)))",
+          "exact": false,
+          "behavior": false
+        }
+      ],
+      "write_long": [
+        {
+          "first": "Реализуй функцию update(z). Сначала удвой, затем удвой, затем смени знак, затем смени знак.",
+          "late": "",
+          "answer": "def update(z):\n    return (-(-((z * 2) * 2)))",
+          "predicted": "def update(z):\n    return (-((z * 2) * 2))",
+          "exact": false,
+          "behavior": false
+        },
+        {
+          "first": "Реализуй функцию update(z). Сначала удвой, затем удвой, затем смени знак, затем смени знак.",
+          "late": "",
+          "answer": "def update(z):\n    return (-(-((z * 2) * 2)))",
+          "predicted": "def update(z):\n    return (-((z * 2) * 2))",
+          "exact": false,
+          "behavior": false
+        }
+      ],
+      "describe_known": [
+        {
+          "first": "Опиши шаги функции.\ndef update(a):\n    return ((a + 3) ** 2)",
+          "late": "",
+          "answer": "Сначала прибавь три, затем возведи в квадрат.",
+          "predicted": "Сначала прибавь три, затем возведи в квадрат.",
+          "exact": true
+        }
+      ],
+      "describe_pair": [
+        {
+          "first": "Опиши шаги функции.\ndef convert(value):\n    return (((value * 2) - 2) - 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем вычти два, затем вычти два.",
+          "predicted": "Сначала удвой, затем вычти два, затем вычти два.",
+          "exact": true
+        },
+        {
+          "first": "Опиши шаги функции.\ndef apply(num):\n    return (abs((-num)) // 2)",
+          "late": "",
+          "answer": "Сначала смени знак, затем возьми модуль, затем раздели на два нацело.",
+          "predicted": "Сначала возьми модуль, затем смени знак, затем раздели на два нацело.",
+          "exact": false
+        }
+      ],
+      "describe_long": [
+        {
+          "first": "Опиши шаги функции.\ndef apply(a):\n    return ((((a * 2) ** 2) - 2) // 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем возведи в квадрат, затем вычти два, затем раздели на два нацело.",
+          "predicted": "Сначала удвой, затем раздели на два нацело, затем раздели на два нацело.",
+          "exact": false
+        },
+        {
+          "first": "Опиши шаги функции.\ndef apply(a):\n    return ((((a * 2) ** 2) - 2) // 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем возведи в квадрат, затем вычти два, затем раздели на два нацело.",
+          "predicted": "Сначала удвой, затем раздели на два нацело, затем раздели на два нацело.",
+          "exact": false
+        }
+      ],
+      "print_0": [
+        {
+          "first": "value = 6\nn = 3",
+          "late": "Что напечатает print(value)?",
+          "answer": "6",
+          "predicted": "6",
+          "exact": true
+        },
+        {
+          "first": "value = 6\nn = 3",
+          "late": "Что напечатает print(n)?",
+          "answer": "3",
+          "predicted": "6",
+          "exact": false
+        }
+      ],
+      "print_1": [
+        {
+          "first": "a = 8\nz = 5\nv = a\nk = z",
+          "late": "Что напечатает print(v)?",
+          "answer": "8",
+          "predicted": "5",
+          "exact": false
+        },
+        {
+          "first": "a = 8\nz = 5\nv = a\nk = z",
+          "late": "Что напечатает print(v)?",
+          "answer": "8",
+          "predicted": "5",
+          "exact": false
+        }
+      ],
+      "print_2": [
+        {
+          "first": "value = 0\nnum = 4\nb = num\nz = value\nk = z\nn = b",
+          "late": "Что напечатает print(k)?",
+          "answer": "0",
+          "predicted": "0",
+          "exact": true
+        },
+        {
+          "first": "value = 0\nnum = 4\nb = num\nz = value\nk = z\nn = b",
+          "late": "Что напечатает print(n)?",
+          "answer": "4",
+          "predicted": "0",
+          "exact": false
+        }
+      ],
+      "print_3": [
+        {
+          "first": "value = 1\nz = 7\nnum = value\nv = z\ny = num\na = v\nx = a\nk = y",
+          "late": "Что напечатает print(x)?",
+          "answer": "7",
+          "predicted": "7",
+          "exact": true
+        },
+        {
+          "first": "value = 1\nz = 7\nnum = value\nv = z\ny = num\na = v\nx = a\nk = y",
+          "late": "Что напечатает print(k)?",
+          "answer": "1",
+          "predicted": "7",
+          "exact": false
+        }
+      ]
+    }
+  },
+  "dense-83": {
+    "test": {
+      "write_known": {
+        "n": 256,
+        "exact": 256,
+        "behavior": 256
+      },
+      "write_pair": {
+        "n": 256,
+        "exact": 233,
+        "behavior": 244
+      },
+      "write_long": {
+        "n": 256,
+        "exact": 0,
+        "behavior": 18
+      },
+      "describe_known": {
+        "n": 256,
+        "exact": 256
+      },
+      "describe_pair": {
+        "n": 256,
+        "exact": 236
+      },
+      "describe_long": {
+        "n": 256,
+        "exact": 0
+      },
+      "print_0": {
+        "n": 256,
+        "exact": 128,
+        "both": 0,
+        "same_answer": 128
+      },
+      "print_1": {
+        "n": 256,
+        "exact": 128,
+        "both": 1,
+        "same_answer": 126
+      },
+      "print_2": {
+        "n": 256,
+        "exact": 125,
+        "both": 0,
+        "same_answer": 125
+      },
+      "print_3": {
+        "n": 256,
+        "exact": 128,
+        "both": 0,
+        "same_answer": 128
+      }
+    },
+    "ablations": {},
+    "examples": {
+      "write_known": [
+        {
+          "first": "Создай функцию change(z). Сначала вычти два, затем раздели на два нацело, затем раздели на два нацело.",
+          "late": "",
+          "answer": "def change(z):\n    return (((z - 2) // 2) // 2)",
+          "predicted": "def change(z):\n    return (((z - 2) // 2) // 2)",
+          "exact": true,
+          "behavior": true
+        }
+      ],
+      "write_pair": [
+        {
+          "first": "Создай функцию convert(v). Сначала удвой, затем возьми модуль, затем прибавь три.",
+          "late": "",
+          "answer": "def convert(v):\n    return (abs((v * 2)) + 3)",
+          "predicted": "def convert(v):\n    return (abs((v * 2)) + 3)",
+          "exact": true,
+          "behavior": true
+        },
+        {
+          "first": "Реализуй функцию change(x). Сначала удвой, затем смени знак, затем возьми модуль.",
+          "late": "",
+          "answer": "def change(x):\n    return abs((-(x * 2)))",
+          "predicted": "def change(x):\n    return abs(-(x * 2))))",
+          "exact": false,
+          "behavior": false
+        }
+      ],
+      "write_long": [
+        {
+          "first": "Реализуй функцию update(z). Сначала удвой, затем удвой, затем смени знак, затем смени знак.",
+          "late": "",
+          "answer": "def update(z):\n    return (-(-((z * 2) * 2)))",
+          "predicted": "def update(z):\n    return (-((z * 2) * 2))",
+          "exact": false,
+          "behavior": false
+        },
+        {
+          "first": "Реализуй функцию update(z). Сначала удвой, затем удвой, затем смени знак, затем смени знак.",
+          "late": "",
+          "answer": "def update(z):\n    return (-(-((z * 2) * 2)))",
+          "predicted": "def update(z):\n    return (-((z * 2) * 2))",
+          "exact": false,
+          "behavior": false
+        }
+      ],
+      "describe_known": [
+        {
+          "first": "Опиши шаги функции.\ndef update(a):\n    return ((a + 3) ** 2)",
+          "late": "",
+          "answer": "Сначала прибавь три, затем возведи в квадрат.",
+          "predicted": "Сначала прибавь три, затем возведи в квадрат.",
+          "exact": true
+        }
+      ],
+      "describe_pair": [
+        {
+          "first": "Опиши шаги функции.\ndef convert(value):\n    return (((value * 2) - 2) - 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем вычти два, затем вычти два.",
+          "predicted": "Сначала удвой, затем вычти два, затем вычти два.",
+          "exact": true
+        },
+        {
+          "first": "Опиши шаги функции.\ndef apply(num):\n    return (abs((-num)) // 2)",
+          "late": "",
+          "answer": "Сначала смени знак, затем возьми модуль, затем раздели на два нацело.",
+          "predicted": "Сначала смени знак, затем раздели на два нацело, затем раздели на два нацело.",
+          "exact": false
+        }
+      ],
+      "describe_long": [
+        {
+          "first": "Опиши шаги функции.\ndef apply(a):\n    return ((((a * 2) ** 2) - 2) // 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем возведи в квадрат, затем вычти два, затем раздели на два нацело.",
+          "predicted": "Сначала удвой, затем возведи в квадрат, затем возведи в квадрат.",
+          "exact": false
+        },
+        {
+          "first": "Опиши шаги функции.\ndef apply(a):\n    return ((((a * 2) ** 2) - 2) // 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем возведи в квадрат, затем вычти два, затем раздели на два нацело.",
+          "predicted": "Сначала удвой, затем возведи в квадрат, затем возведи в квадрат.",
+          "exact": false
+        }
+      ],
+      "print_0": [
+        {
+          "first": "value = 6\nn = 3",
+          "late": "Что напечатает print(value)?",
+          "answer": "6",
+          "predicted": "3",
+          "exact": false
+        },
+        {
+          "first": "value = 6\nn = 3",
+          "late": "Что напечатает print(value)?",
+          "answer": "6",
+          "predicted": "3",
+          "exact": false
+        }
+      ],
+      "print_1": [
+        {
+          "first": "a = 8\nz = 5\nv = a\nk = z",
+          "late": "Что напечатает print(v)?",
+          "answer": "8",
+          "predicted": "5",
+          "exact": false
+        },
+        {
+          "first": "a = 8\nz = 5\nv = a\nk = z",
+          "late": "Что напечатает print(v)?",
+          "answer": "8",
+          "predicted": "5",
+          "exact": false
+        }
+      ],
+      "print_2": [
+        {
+          "first": "value = 0\nnum = 4\nb = num\nz = value\nk = z\nn = b",
+          "late": "Что напечатает print(k)?",
+          "answer": "0",
+          "predicted": "0",
+          "exact": true
+        },
+        {
+          "first": "value = 0\nnum = 4\nb = num\nz = value\nk = z\nn = b",
+          "late": "Что напечатает print(n)?",
+          "answer": "4",
+          "predicted": "0",
+          "exact": false
+        }
+      ],
+      "print_3": [
+        {
+          "first": "value = 1\nz = 7\nnum = value\nv = z\ny = num\na = v\nx = a\nk = y",
+          "late": "Что напечатает print(x)?",
+          "answer": "7",
+          "predicted": "7",
+          "exact": true
+        },
+        {
+          "first": "value = 1\nz = 7\nnum = value\nv = z\ny = num\na = v\nx = a\nk = y",
+          "late": "Что напечатает print(k)?",
+          "answer": "1",
+          "predicted": "7",
+          "exact": false
+        }
+      ]
+    }
+  },
+  "graph-17": {
+    "test": {
+      "write_known": {
+        "n": 256,
+        "exact": 256,
+        "behavior": 256
+      },
+      "write_pair": {
+        "n": 256,
+        "exact": 238,
+        "behavior": 238
+      },
+      "write_long": {
+        "n": 256,
+        "exact": 0,
+        "behavior": 29
+      },
+      "describe_known": {
+        "n": 256,
+        "exact": 256
+      },
+      "describe_pair": {
+        "n": 256,
+        "exact": 220
+      },
+      "describe_long": {
+        "n": 256,
+        "exact": 0
+      },
+      "print_0": {
+        "n": 256,
+        "exact": 130,
+        "both": 2,
+        "same_answer": 126
+      },
+      "print_1": {
+        "n": 256,
+        "exact": 128,
+        "both": 0,
+        "same_answer": 128
+      },
+      "print_2": {
+        "n": 256,
+        "exact": 129,
+        "both": 2,
+        "same_answer": 125
+      },
+      "print_3": {
+        "n": 256,
+        "exact": 127,
+        "both": 0,
+        "same_answer": 127
+      }
+    },
+    "ablations": {
+      "uniform": {
+        "write_known": 246,
+        "write_pair": 216,
+        "write_long": 0,
+        "describe_known": 256,
+        "describe_pair": 216,
+        "describe_long": 0,
+        "print_0": 112,
+        "print_1": 73,
+        "print_2": 61,
+        "print_3": 50
+      },
+      "forget": {
+        "write_known": 256,
+        "write_pair": 237,
+        "write_long": 0,
+        "describe_known": 256,
+        "describe_pair": 221,
+        "describe_long": 0,
+        "print_0": 128,
+        "print_1": 128,
+        "print_2": 130,
+        "print_3": 128
+      },
+      "one_step": {
+        "write_known": 252,
+        "write_pair": 232,
+        "write_long": 0,
+        "describe_known": 256,
+        "describe_pair": 216,
+        "describe_long": 0,
+        "print_0": 128,
+        "print_1": 131,
+        "print_2": 124,
+        "print_3": 130
+      },
+      "reset": {
+        "print_0": 19,
+        "print_1": 25,
+        "print_2": 26,
+        "print_3": 23
+      }
+    },
+    "examples": {
+      "write_known": [
+        {
+          "first": "Создай функцию change(z). Сначала вычти два, затем раздели на два нацело, затем раздели на два нацело.",
+          "late": "",
+          "answer": "def change(z):\n    return (((z - 2) // 2) // 2)",
+          "predicted": "def change(z):\n    return (((z - 2) // 2) // 2)",
+          "exact": true,
+          "behavior": true
+        }
+      ],
+      "write_pair": [
+        {
+          "first": "Создай функцию convert(v). Сначала удвой, затем возьми модуль, затем прибавь три.",
+          "late": "",
+          "answer": "def convert(v):\n    return (abs((v * 2)) + 3)",
+          "predicted": "def convert(v):\n    return (abs((v * 2)) + 3)",
+          "exact": true,
+          "behavior": true
+        },
+        {
+          "first": "Реализуй функцию change(x). Сначала удвой, затем смени знак, затем возьми модуль.",
+          "late": "",
+          "answer": "def change(x):\n    return abs((-(x * 2)))",
+          "predicted": "def change(x):\n    return abs(((x * 2))))",
+          "exact": false,
+          "behavior": false
+        }
+      ],
+      "write_long": [
+        {
+          "first": "Реализуй функцию update(z). Сначала удвой, затем удвой, затем смени знак, затем смени знак.",
+          "late": "",
+          "answer": "def update(z):\n    return (-(-((z * 2) * 2)))",
+          "predicted": "def update(z):\n    return (-((z * 2) * 2))",
+          "exact": false,
+          "behavior": false
+        },
+        {
+          "first": "Реализуй функцию update(z). Сначала удвой, затем удвой, затем смени знак, затем смени знак.",
+          "late": "",
+          "answer": "def update(z):\n    return (-(-((z * 2) * 2)))",
+          "predicted": "def update(z):\n    return (-((z * 2) * 2))",
+          "exact": false,
+          "behavior": false
+        }
+      ],
+      "describe_known": [
+        {
+          "first": "Опиши шаги функции.\ndef update(a):\n    return ((a + 3) ** 2)",
+          "late": "",
+          "answer": "Сначала прибавь три, затем возведи в квадрат.",
+          "predicted": "Сначала прибавь три, затем возведи в квадрат.",
+          "exact": true
+        }
+      ],
+      "describe_pair": [
+        {
+          "first": "Опиши шаги функции.\ndef convert(value):\n    return (((value * 2) - 2) - 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем вычти два, затем вычти два.",
+          "predicted": "Сначала удвой, затем вычти два, затем вычти два.",
+          "exact": true
+        },
+        {
+          "first": "Опиши шаги функции.\ndef update(x):\n    return abs((-(x * 2)))",
+          "late": "",
+          "answer": "Сначала удвой, затем смени знак, затем возьми модуль.",
+          "predicted": "Сначала удвой, затем возьми модуль, затем возьми модуль.",
+          "exact": false
+        }
+      ],
+      "describe_long": [
+        {
+          "first": "Опиши шаги функции.\ndef apply(a):\n    return ((((a * 2) ** 2) - 2) // 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем возведи в квадрат, затем вычти два, затем раздели на два нацело.",
+          "predicted": "Сначала удвой, затем возведи в квадрат, затем вычти два.",
+          "exact": false
+        },
+        {
+          "first": "Опиши шаги функции.\ndef apply(a):\n    return ((((a * 2) ** 2) - 2) // 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем возведи в квадрат, затем вычти два, затем раздели на два нацело.",
+          "predicted": "Сначала удвой, затем возведи в квадрат, затем вычти два.",
+          "exact": false
+        }
+      ],
+      "print_0": [
+        {
+          "first": "value = 6\nn = 3",
+          "late": "Что напечатает print(value)?",
+          "answer": "6",
+          "predicted": "6",
+          "exact": true
+        },
+        {
+          "first": "value = 6\nn = 3",
+          "late": "Что напечатает print(n)?",
+          "answer": "3",
+          "predicted": "6",
+          "exact": false
+        }
+      ],
+      "print_1": [
+        {
+          "first": "a = 8\nz = 5\nv = a\nk = z",
+          "late": "Что напечатает print(v)?",
+          "answer": "8",
+          "predicted": "5",
+          "exact": false
+        },
+        {
+          "first": "a = 8\nz = 5\nv = a\nk = z",
+          "late": "Что напечатает print(v)?",
+          "answer": "8",
+          "predicted": "5",
+          "exact": false
+        }
+      ],
+      "print_2": [
+        {
+          "first": "value = 0\nnum = 4\nb = num\nz = value\nk = z\nn = b",
+          "late": "Что напечатает print(k)?",
+          "answer": "0",
+          "predicted": "0",
+          "exact": true
+        },
+        {
+          "first": "value = 0\nnum = 4\nb = num\nz = value\nk = z\nn = b",
+          "late": "Что напечатает print(n)?",
+          "answer": "4",
+          "predicted": "0",
+          "exact": false
+        }
+      ],
+      "print_3": [
+        {
+          "first": "value = 1\nz = 7\nnum = value\nv = z\ny = num\na = v\nx = a\nk = y",
+          "late": "Что напечатает print(x)?",
+          "answer": "7",
+          "predicted": "7",
+          "exact": true
+        },
+        {
+          "first": "value = 1\nz = 7\nnum = value\nv = z\ny = num\na = v\nx = a\nk = y",
+          "late": "Что напечатает print(k)?",
+          "answer": "1",
+          "predicted": "7",
+          "exact": false
+        }
+      ]
+    }
+  },
+  "graph-83": {
+    "test": {
+      "write_known": {
+        "n": 256,
+        "exact": 256,
+        "behavior": 256
+      },
+      "write_pair": {
+        "n": 256,
+        "exact": 248,
+        "behavior": 249
+      },
+      "write_long": {
+        "n": 256,
+        "exact": 0,
+        "behavior": 29
+      },
+      "describe_known": {
+        "n": 256,
+        "exact": 256
+      },
+      "describe_pair": {
+        "n": 256,
+        "exact": 240
+      },
+      "describe_long": {
+        "n": 256,
+        "exact": 0
+      },
+      "print_0": {
+        "n": 256,
+        "exact": 129,
+        "both": 2,
+        "same_answer": 125
+      },
+      "print_1": {
+        "n": 256,
+        "exact": 125,
+        "both": 0,
+        "same_answer": 125
+      },
+      "print_2": {
+        "n": 256,
+        "exact": 131,
+        "both": 3,
+        "same_answer": 125
+      },
+      "print_3": {
+        "n": 256,
+        "exact": 129,
+        "both": 1,
+        "same_answer": 127
+      }
+    },
+    "ablations": {
+      "uniform": {
+        "write_known": 256,
+        "write_pair": 242,
+        "write_long": 0,
+        "describe_known": 256,
+        "describe_pair": 233,
+        "describe_long": 0,
+        "print_0": 128,
+        "print_1": 113,
+        "print_2": 105,
+        "print_3": 96
+      },
+      "forget": {
+        "write_known": 256,
+        "write_pair": 248,
+        "write_long": 0,
+        "describe_known": 256,
+        "describe_pair": 239,
+        "describe_long": 0,
+        "print_0": 127,
+        "print_1": 131,
+        "print_2": 129,
+        "print_3": 129
+      },
+      "one_step": {
+        "write_known": 255,
+        "write_pair": 228,
+        "write_long": 0,
+        "describe_known": 256,
+        "describe_pair": 234,
+        "describe_long": 0,
+        "print_0": 128,
+        "print_1": 128,
+        "print_2": 127,
+        "print_3": 128
+      },
+      "reset": {
+        "print_0": 19,
+        "print_1": 23,
+        "print_2": 33,
+        "print_3": 22
+      }
+    },
+    "examples": {
+      "write_known": [
+        {
+          "first": "Создай функцию change(z). Сначала вычти два, затем раздели на два нацело, затем раздели на два нацело.",
+          "late": "",
+          "answer": "def change(z):\n    return (((z - 2) // 2) // 2)",
+          "predicted": "def change(z):\n    return (((z - 2) // 2) // 2)",
+          "exact": true,
+          "behavior": true
+        }
+      ],
+      "write_pair": [
+        {
+          "first": "Создай функцию convert(v). Сначала удвой, затем возьми модуль, затем прибавь три.",
+          "late": "",
+          "answer": "def convert(v):\n    return (abs((v * 2)) + 3)",
+          "predicted": "def convert(v):\n    return (abs((v * 2)) + 3)",
+          "exact": true,
+          "behavior": true
+        },
+        {
+          "first": "Создай функцию test_fn(num). Сначала смени знак, затем возьми модуль, затем прибавь три.",
+          "late": "",
+          "answer": "def test_fn(num):\n    return (abs((-num)) + 3)",
+          "predicted": "def test_fn(num):\n    return (abs((num))",
+          "exact": false,
+          "behavior": false
+        }
+      ],
+      "write_long": [
+        {
+          "first": "Реализуй функцию update(z). Сначала удвой, затем удвой, затем смени знак, затем смени знак.",
+          "late": "",
+          "answer": "def update(z):\n    return (-(-((z * 2) * 2)))",
+          "predicted": "def update(z):\n    return (-((z * 2) * 2))",
+          "exact": false,
+          "behavior": false
+        },
+        {
+          "first": "Реализуй функцию update(z). Сначала удвой, затем удвой, затем смени знак, затем смени знак.",
+          "late": "",
+          "answer": "def update(z):\n    return (-(-((z * 2) * 2)))",
+          "predicted": "def update(z):\n    return (-((z * 2) * 2))",
+          "exact": false,
+          "behavior": false
+        }
+      ],
+      "describe_known": [
+        {
+          "first": "Опиши шаги функции.\ndef update(a):\n    return ((a + 3) ** 2)",
+          "late": "",
+          "answer": "Сначала прибавь три, затем возведи в квадрат.",
+          "predicted": "Сначала прибавь три, затем возведи в квадрат.",
+          "exact": true
+        }
+      ],
+      "describe_pair": [
+        {
+          "first": "Опиши шаги функции.\ndef convert(value):\n    return (((value * 2) - 2) - 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем вычти два, затем вычти два.",
+          "predicted": "Сначала удвой, затем вычти два, затем вычти два.",
+          "exact": true
+        },
+        {
+          "first": "Опиши шаги функции.\ndef update(x):\n    return abs((-(x * 2)))",
+          "late": "",
+          "answer": "Сначала удвой, затем смени знак, затем возьми модуль.",
+          "predicted": "Сначала удвой, затем возьми модуль, затем возьми модуль.",
+          "exact": false
+        }
+      ],
+      "describe_long": [
+        {
+          "first": "Опиши шаги функции.\ndef apply(a):\n    return ((((a * 2) ** 2) - 2) // 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем возведи в квадрат, затем вычти два, затем раздели на два нацело.",
+          "predicted": "Сначала удвой, затем возведи в квадрат, затем вычти два.",
+          "exact": false
+        },
+        {
+          "first": "Опиши шаги функции.\ndef apply(a):\n    return ((((a * 2) ** 2) - 2) // 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем возведи в квадрат, затем вычти два, затем раздели на два нацело.",
+          "predicted": "Сначала удвой, затем возведи в квадрат, затем вычти два.",
+          "exact": false
+        }
+      ],
+      "print_0": [
+        {
+          "first": "value = 6\nn = 3",
+          "late": "Что напечатает print(value)?",
+          "answer": "6",
+          "predicted": "6",
+          "exact": true
+        },
+        {
+          "first": "value = 6\nn = 3",
+          "late": "Что напечатает print(n)?",
+          "answer": "3",
+          "predicted": "6",
+          "exact": false
+        }
+      ],
+      "print_1": [
+        {
+          "first": "a = 8\nz = 5\nv = a\nk = z",
+          "late": "Что напечатает print(v)?",
+          "answer": "8",
+          "predicted": "5",
+          "exact": false
+        },
+        {
+          "first": "a = 8\nz = 5\nv = a\nk = z",
+          "late": "Что напечатает print(v)?",
+          "answer": "8",
+          "predicted": "5",
+          "exact": false
+        }
+      ],
+      "print_2": [
+        {
+          "first": "value = 0\nnum = 4\nb = num\nz = value\nk = z\nn = b",
+          "late": "Что напечатает print(k)?",
+          "answer": "0",
+          "predicted": "0",
+          "exact": true
+        },
+        {
+          "first": "value = 0\nnum = 4\nb = num\nz = value\nk = z\nn = b",
+          "late": "Что напечатает print(n)?",
+          "answer": "4",
+          "predicted": "0",
+          "exact": false
+        }
+      ],
+      "print_3": [
+        {
+          "first": "value = 1\nz = 7\nnum = value\nv = z\ny = num\na = v\nx = a\nk = y",
+          "late": "Что напечатает print(x)?",
+          "answer": "7",
+          "predicted": "7",
+          "exact": true
+        },
+        {
+          "first": "value = 1\nz = 7\nnum = value\nv = z\ny = num\na = v\nx = a\nk = y",
+          "late": "Что напечатает print(k)?",
+          "answer": "1",
+          "predicted": "7",
+          "exact": false
+        }
+      ]
+    }
+  },
+  "recurrent-17": {
+    "test": {
+      "write_known": {
+        "n": 256,
+        "exact": 256,
+        "behavior": 256
+      },
+      "write_pair": {
+        "n": 256,
+        "exact": 240,
+        "behavior": 256
+      },
+      "write_long": {
+        "n": 256,
+        "exact": 0,
+        "behavior": 50
+      },
+      "describe_known": {
+        "n": 256,
+        "exact": 256
+      },
+      "describe_pair": {
+        "n": 256,
+        "exact": 241
+      },
+      "describe_long": {
+        "n": 256,
+        "exact": 0
+      },
+      "print_0": {
+        "n": 256,
+        "exact": 256,
+        "both": 128,
+        "same_answer": 0
+      },
+      "print_1": {
+        "n": 256,
+        "exact": 143,
+        "both": 18,
+        "same_answer": 107
+      },
+      "print_2": {
+        "n": 256,
+        "exact": 128,
+        "both": 2,
+        "same_answer": 124
+      },
+      "print_3": {
+        "n": 256,
+        "exact": 131,
+        "both": 9,
+        "same_answer": 113
+      }
+    },
+    "ablations": {
+      "uniform": {
+        "write_known": 256,
+        "write_pair": 239,
+        "write_long": 0,
+        "describe_known": 256,
+        "describe_pair": 234,
+        "describe_long": 0,
+        "print_0": 256,
+        "print_1": 107,
+        "print_2": 95,
+        "print_3": 70
+      },
+      "forget": {
+        "write_known": 256,
+        "write_pair": 240,
+        "write_long": 0,
+        "describe_known": 256,
+        "describe_pair": 241,
+        "describe_long": 0,
+        "print_0": 256,
+        "print_1": 142,
+        "print_2": 128,
+        "print_3": 132
+      },
+      "one_step": {
+        "write_known": 232,
+        "write_pair": 213,
+        "write_long": 0,
+        "describe_known": 256,
+        "describe_pair": 221,
+        "describe_long": 0,
+        "print_0": 256,
+        "print_1": 137,
+        "print_2": 128,
+        "print_3": 132
+      },
+      "no_table": {
+        "print_0": 120,
+        "print_1": 125,
+        "print_2": 119,
+        "print_3": 137
+      },
+      "reset": {
+        "print_0": 31,
+        "print_1": 22,
+        "print_2": 18,
+        "print_3": 26
+      }
+    },
+    "examples": {
+      "write_known": [
+        {
+          "first": "Создай функцию change(z). Сначала вычти два, затем раздели на два нацело, затем раздели на два нацело.",
+          "late": "",
+          "answer": "def change(z):\n    return (((z - 2) // 2) // 2)",
+          "predicted": "def change(z):\n    return (((z - 2) // 2) // 2)",
+          "exact": true,
+          "behavior": true
+        }
+      ],
+      "write_pair": [
+        {
+          "first": "Создай функцию convert(v). Сначала удвой, затем возьми модуль, затем прибавь три.",
+          "late": "",
+          "answer": "def convert(v):\n    return (abs((v * 2)) + 3)",
+          "predicted": "def convert(v):\n    return (abs((v * 2)) + 3)",
+          "exact": true,
+          "behavior": true
+        },
+        {
+          "first": "Напиши функцию update(x). Сначала смени знак, затем возьми модуль, затем возведи в квадрат.",
+          "late": "",
+          "answer": "def update(x):\n    return (abs((-x)) ** 2)",
+          "predicted": "def update(x):\n    return (abs(-(-x)) ** 2)",
+          "exact": false,
+          "behavior": true
+        }
+      ],
+      "write_long": [
+        {
+          "first": "Реализуй функцию update(z). Сначала удвой, затем удвой, затем смени знак, затем смени знак.",
+          "late": "",
+          "answer": "def update(z):\n    return (-(-((z * 2) * 2)))",
+          "predicted": "def update(z):\n    return (-(-(z * 2) * 2))",
+          "exact": false,
+          "behavior": true
+        },
+        {
+          "first": "Реализуй функцию update(z). Сначала удвой, затем удвой, затем смени знак, затем смени знак.",
+          "late": "",
+          "answer": "def update(z):\n    return (-(-((z * 2) * 2)))",
+          "predicted": "def update(z):\n    return (-(-(z * 2) * 2))",
+          "exact": false,
+          "behavior": true
+        }
+      ],
+      "describe_known": [
+        {
+          "first": "Опиши шаги функции.\ndef update(a):\n    return ((a + 3) ** 2)",
+          "late": "",
+          "answer": "Сначала прибавь три, затем возведи в квадрат.",
+          "predicted": "Сначала прибавь три, затем возведи в квадрат.",
+          "exact": true
+        }
+      ],
+      "describe_pair": [
+        {
+          "first": "Опиши шаги функции.\ndef convert(value):\n    return (((value * 2) - 2) - 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем вычти два, затем вычти два.",
+          "predicted": "Сначала удвой, затем вычти два, затем вычти два.",
+          "exact": true
+        },
+        {
+          "first": "Опиши шаги функции.\ndef process(value):\n    return abs((-value))",
+          "late": "",
+          "answer": "Сначала смени знак, затем возьми модуль.",
+          "predicted": "Сначала смени знак, затем смени знак.",
+          "exact": false
+        }
+      ],
+      "describe_long": [
+        {
+          "first": "Опиши шаги функции.\ndef apply(a):\n    return ((((a * 2) ** 2) - 2) // 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем возведи в квадрат, затем вычти два, затем раздели на два нацело.",
+          "predicted": "Сначала удвой, затем возведи в квадрат, затем вычти два.",
+          "exact": false
+        },
+        {
+          "first": "Опиши шаги функции.\ndef apply(a):\n    return ((((a * 2) ** 2) - 2) // 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем возведи в квадрат, затем вычти два, затем раздели на два нацело.",
+          "predicted": "Сначала удвой, затем возведи в квадрат, затем вычти два.",
+          "exact": false
+        }
+      ],
+      "print_0": [
+        {
+          "first": "value = 6\nn = 3",
+          "late": "Что напечатает print(value)?",
+          "answer": "6",
+          "predicted": "6",
+          "exact": true
+        }
+      ],
+      "print_1": [
+        {
+          "first": "a = 8\nz = 5\nv = a\nk = z",
+          "late": "Что напечатает print(v)?",
+          "answer": "8",
+          "predicted": "5",
+          "exact": false
+        },
+        {
+          "first": "a = 8\nz = 5\nv = a\nk = z",
+          "late": "Что напечатает print(v)?",
+          "answer": "8",
+          "predicted": "5",
+          "exact": false
+        }
+      ],
+      "print_2": [
+        {
+          "first": "value = 0\nnum = 4\nb = num\nz = value\nk = z\nn = b",
+          "late": "Что напечатает print(k)?",
+          "answer": "0",
+          "predicted": "0",
+          "exact": true
+        },
+        {
+          "first": "value = 0\nnum = 4\nb = num\nz = value\nk = z\nn = b",
+          "late": "Что напечатает print(n)?",
+          "answer": "4",
+          "predicted": "0",
+          "exact": false
+        }
+      ],
+      "print_3": [
+        {
+          "first": "value = 1\nz = 7\nnum = value\nv = z\ny = num\na = v\nx = a\nk = y",
+          "late": "Что напечатает print(x)?",
+          "answer": "7",
+          "predicted": "1",
+          "exact": false
+        },
+        {
+          "first": "value = 1\nz = 7\nnum = value\nv = z\ny = num\na = v\nx = a\nk = y",
+          "late": "Что напечатает print(x)?",
+          "answer": "7",
+          "predicted": "1",
+          "exact": false
+        }
+      ]
+    }
+  },
+  "recurrent-83": {
+    "test": {
+      "write_known": {
+        "n": 256,
+        "exact": 256,
+        "behavior": 256
+      },
+      "write_pair": {
+        "n": 256,
+        "exact": 256,
+        "behavior": 256
+      },
+      "write_long": {
+        "n": 256,
+        "exact": 0,
+        "behavior": 45
+      },
+      "describe_known": {
+        "n": 256,
+        "exact": 256
+      },
+      "describe_pair": {
+        "n": 256,
+        "exact": 249
+      },
+      "describe_long": {
+        "n": 256,
+        "exact": 0
+      },
+      "print_0": {
+        "n": 256,
+        "exact": 256,
+        "both": 128,
+        "same_answer": 0
+      },
+      "print_1": {
+        "n": 256,
+        "exact": 128,
+        "both": 3,
+        "same_answer": 122
+      },
+      "print_2": {
+        "n": 256,
+        "exact": 131,
+        "both": 7,
+        "same_answer": 117
+      },
+      "print_3": {
+        "n": 256,
+        "exact": 128,
+        "both": 3,
+        "same_answer": 122
+      }
+    },
+    "ablations": {
+      "uniform": {
+        "write_known": 256,
+        "write_pair": 256,
+        "write_long": 0,
+        "describe_known": 256,
+        "describe_pair": 249,
+        "describe_long": 0,
+        "print_0": 256,
+        "print_1": 98,
+        "print_2": 73,
+        "print_3": 90
+      },
+      "forget": {
+        "write_known": 256,
+        "write_pair": 256,
+        "write_long": 0,
+        "describe_known": 256,
+        "describe_pair": 249,
+        "describe_long": 0,
+        "print_0": 256,
+        "print_1": 126,
+        "print_2": 130,
+        "print_3": 130
+      },
+      "one_step": {
+        "write_known": 225,
+        "write_pair": 168,
+        "write_long": 0,
+        "describe_known": 256,
+        "describe_pair": 248,
+        "describe_long": 0,
+        "print_0": 256,
+        "print_1": 125,
+        "print_2": 123,
+        "print_3": 128
+      },
+      "no_table": {
+        "print_0": 124,
+        "print_1": 122,
+        "print_2": 125,
+        "print_3": 118
+      },
+      "reset": {
+        "print_0": 22,
+        "print_1": 24,
+        "print_2": 27,
+        "print_3": 27
+      }
+    },
+    "examples": {
+      "write_known": [
+        {
+          "first": "Создай функцию change(z). Сначала вычти два, затем раздели на два нацело, затем раздели на два нацело.",
+          "late": "",
+          "answer": "def change(z):\n    return (((z - 2) // 2) // 2)",
+          "predicted": "def change(z):\n    return (((z - 2) // 2) // 2)",
+          "exact": true,
+          "behavior": true
+        }
+      ],
+      "write_pair": [
+        {
+          "first": "Создай функцию convert(v). Сначала удвой, затем возьми модуль, затем прибавь три.",
+          "late": "",
+          "answer": "def convert(v):\n    return (abs((v * 2)) + 3)",
+          "predicted": "def convert(v):\n    return (abs((v * 2)) + 3)",
+          "exact": true,
+          "behavior": true
+        }
+      ],
+      "write_long": [
+        {
+          "first": "Реализуй функцию update(z). Сначала удвой, затем удвой, затем смени знак, затем смени знак.",
+          "late": "",
+          "answer": "def update(z):\n    return (-(-((z * 2) * 2)))",
+          "predicted": "def update(z):\n    return (-(-(z * 2) * 2))",
+          "exact": false,
+          "behavior": true
+        },
+        {
+          "first": "Реализуй функцию update(z). Сначала удвой, затем удвой, затем смени знак, затем смени знак.",
+          "late": "",
+          "answer": "def update(z):\n    return (-(-((z * 2) * 2)))",
+          "predicted": "def update(z):\n    return (-(-(z * 2) * 2))",
+          "exact": false,
+          "behavior": true
+        }
+      ],
+      "describe_known": [
+        {
+          "first": "Опиши шаги функции.\ndef update(a):\n    return ((a + 3) ** 2)",
+          "late": "",
+          "answer": "Сначала прибавь три, затем возведи в квадрат.",
+          "predicted": "Сначала прибавь три, затем возведи в квадрат.",
+          "exact": true
+        }
+      ],
+      "describe_pair": [
+        {
+          "first": "Опиши шаги функции.\ndef convert(value):\n    return (((value * 2) - 2) - 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем вычти два, затем вычти два.",
+          "predicted": "Сначала удвой, затем вычти два, затем вычти два.",
+          "exact": true
+        },
+        {
+          "first": "Опиши шаги функции.\ndef solve(x):\n    return abs((-x))",
+          "late": "",
+          "answer": "Сначала смени знак, затем возьми модуль.",
+          "predicted": "Сначала смени знак, затем смени знак.",
+          "exact": false
+        }
+      ],
+      "describe_long": [
+        {
+          "first": "Опиши шаги функции.\ndef apply(a):\n    return ((((a * 2) ** 2) - 2) // 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем возведи в квадрат, затем вычти два, затем раздели на два нацело.",
+          "predicted": "Сначала удвой, затем возведи в квадрат, затем вычти два.",
+          "exact": false
+        },
+        {
+          "first": "Опиши шаги функции.\ndef apply(a):\n    return ((((a * 2) ** 2) - 2) // 2)",
+          "late": "",
+          "answer": "Сначала удвой, затем возведи в квадрат, затем вычти два, затем раздели на два нацело.",
+          "predicted": "Сначала удвой, затем возведи в квадрат, затем вычти два.",
+          "exact": false
+        }
+      ],
+      "print_0": [
+        {
+          "first": "value = 6\nn = 3",
+          "late": "Что напечатает print(value)?",
+          "answer": "6",
+          "predicted": "6",
+          "exact": true
+        }
+      ],
+      "print_1": [
+        {
+          "first": "a = 8\nz = 5\nv = a\nk = z",
+          "late": "Что напечатает print(v)?",
+          "answer": "8",
+          "predicted": "5",
+          "exact": false
+        },
+        {
+          "first": "a = 8\nz = 5\nv = a\nk = z",
+          "late": "Что напечатает print(v)?",
+          "answer": "8",
+          "predicted": "5",
+          "exact": false
+        }
+      ],
+      "print_2": [
+        {
+          "first": "value = 0\nnum = 4\nb = num\nz = value\nk = z\nn = b",
+          "late": "Что напечатает print(k)?",
+          "answer": "0",
+          "predicted": "4",
+          "exact": false
+        },
+        {
+          "first": "value = 0\nnum = 4\nb = num\nz = value\nk = z\nn = b",
+          "late": "Что напечатает print(k)?",
+          "answer": "0",
+          "predicted": "4",
+          "exact": false
+        }
+      ],
+      "print_3": [
+        {
+          "first": "value = 1\nz = 7\nnum = value\nv = z\ny = num\na = v\nx = a\nk = y",
+          "late": "Что напечатает print(x)?",
+          "answer": "7",
+          "predicted": "7",
+          "exact": true
+        },
+        {
+          "first": "value = 1\nz = 7\nnum = value\nv = z\ny = num\na = v\nx = a\nk = y",
+          "late": "Что напечатает print(k)?",
+          "answer": "1",
+          "predicted": "7",
+          "exact": false
+        }
+      ]
+    }
+  }
+}
