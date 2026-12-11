@@ -1,0 +1,534 @@
+{
+  "one_rewrite": {
+    "programs": 128,
+    "questions": 256,
+    "correct": 256,
+    "all_correct": 128,
+    "exhausted": 0,
+    "reads": 384,
+    "matching_stop": 256,
+    "examples": [
+      {
+        "source": "r = 4\nz = r\nr = 7",
+        "question": "Что напечатает print(r)?",
+        "expected": "7",
+        "predicted": "7",
+        "reads": 1,
+        "halted": true
+      }
+    ]
+  },
+  "snapshots": {
+    "programs": 64,
+    "questions": 576,
+    "correct": 576,
+    "all_correct": 64,
+    "exhausted": 0,
+    "reads": 1088,
+    "matching_stop": 576,
+    "examples": [
+      {
+        "source": "счётчик = 8\ntemp_0 = счётчик\nсчётчик = 4\ntemp_1 = счётчик\nсчётчик = 1\ntemp_2 = счётчик\nсчётчик = 6\ntemp_3 = счётчик\nсчётчик = 0\ntemp_4 = счётчик\nсчётчик = 7\ntemp_5 = счётчик\nсчётчик = 5\ntemp_6 = счётчик\nсчётчик = 2\ntemp_7 = счётчик\nсчётчик = 9",
+        "question": "Что напечатает print(temp_0)?",
+        "expected": "8",
+        "predicted": "8",
+        "reads": 2,
+        "halted": true
+      }
+    ]
+  },
+  "caps": {
+    "programs": 128,
+    "questions": 256,
+    "correct": 256,
+    "all_correct": 128,
+    "exhausted": 0,
+    "reads": 1280,
+    "matching_stop": 256,
+    "examples": [
+      {
+        "source": "A = 0\nB = 8\nC = 2\nD = 9\nE = 7\nF = 5\nG = F\nH = G\nI = D\nJ = I\nK = J\nL = K\nM = H\nN = M",
+        "question": "Что напечатает print(L)?",
+        "expected": "9",
+        "predicted": "9",
+        "reads": 5,
+        "halted": true
+      }
+    ]
+  },
+  "long_names": {
+    "programs": 128,
+    "questions": 256,
+    "correct": 256,
+    "all_correct": 128,
+    "exhausted": 0,
+    "reads": 1280,
+    "matching_stop": 256,
+    "examples": [
+      {
+        "source": "item_0 = 0\nitem_1 = 8\nitem_2 = 2\nitem_3 = 9\nitem_4 = 7\nitem_5 = 5\nitem_6 = item_5\nitem_7 = item_6\nitem_8 = item_3\nitem_9 = item_8\nitem_10 = item_9\nitem_11 = item_10\nitem_12 = item_7\nitem_13 = item_12",
+        "question": "Что напечатает print(item_11)?",
+        "expected": "9",
+        "predicted": "9",
+        "reads": 5,
+        "halted": true
+      }
+    ]
+  },
+  "rewire": {
+    "programs": 256,
+    "questions": 256,
+    "correct": 256,
+    "all_correct": 256,
+    "exhausted": 0,
+    "reads": 2816,
+    "matching_stop": 256,
+    "examples": [
+      {
+        "source": "j = 4\nb = 5\np = 2\nvalue = 3\nd = p\nf = d\nnum = f\nz = j\nt = z\ng = t\nx = g\nk = 6\nq = x\nn = q\no = num\nr = 8\nm = n\nl = m\ny = o\nw = y\nc = l\nu = c\ne = w\nv = e\na = v\ns = a",
+        "question": "Что напечатает print(u)?",
+        "expected": "4",
+        "predicted": "4",
+        "reads": 11,
+        "halted": true
+      }
+    ]
+  },
+  "depth_4": {
+    "programs": 128,
+    "questions": 256,
+    "correct": 256,
+    "all_correct": 128,
+    "exhausted": 0,
+    "reads": 1280,
+    "matching_stop": 256,
+    "examples": [
+      {
+        "source": "j = 0\ny = 8\nr = 2\np = 9\ni = 7\nnum = 5\nk = num\nh = k\nz = p\nt = z\nv = t\nm = v\nl = h\nx = l",
+        "question": "Что напечатает print(m)?",
+        "expected": "9",
+        "predicted": "9",
+        "reads": 5,
+        "halted": true
+      }
+    ]
+  },
+  "depth_10": {
+    "programs": 128,
+    "questions": 256,
+    "correct": 256,
+    "all_correct": 128,
+    "exhausted": 0,
+    "reads": 2816,
+    "matching_stop": 256,
+    "examples": [
+      {
+        "source": "j = 4\nb = 5\np = 2\nvalue = 3\nd = p\nf = d\nnum = f\nz = j\nt = z\ng = t\nx = g\nk = 6\nq = x\nn = q\no = num\nr = 8\nm = n\nl = m\ny = o\nw = y\nc = l\nu = c\ne = w\nv = e\na = v\ns = a",
+        "question": "Что напечатает print(u)?",
+        "expected": "4",
+        "predicted": "4",
+        "reads": 11,
+        "halted": true
+      }
+    ]
+  },
+  "depth_10_long_names": {
+    "programs": 128,
+    "questions": 256,
+    "correct": 256,
+    "all_correct": 128,
+    "exhausted": 0,
+    "reads": 2816,
+    "matching_stop": 256,
+    "examples": [
+      {
+        "source": "item_0 = 4\nitem_1 = 5\nitem_2 = 2\nitem_3 = 3\nitem_4 = item_2\nitem_5 = item_4\nitem_6 = item_5\nitem_7 = item_0\nitem_8 = item_7\nitem_9 = item_8\nitem_10 = item_9\nitem_11 = 6\nitem_12 = item_10\nitem_13 = item_12\nitem_14 = item_6\nitem_15 = 8\nitem_16 = item_13\nitem_17 = item_16\nitem_18 = item_14\nitem_19 = item_18\nitem_20 = item_17\nitem_21 = item_20\nitem_22 = item_19\nitem_23 = item_22\nitem_24 = item_23\nitem_25 = item_24",
+        "question": "Что напечатает print(item_21)?",
+        "expected": "4",
+        "predicted": "4",
+        "reads": 11,
+        "halted": true
+      }
+    ]
+  },
+  "width_10": {
+    "programs": 64,
+    "questions": 640,
+    "correct": 640,
+    "all_correct": 64,
+    "exhausted": 0,
+    "reads": 640,
+    "matching_stop": 640,
+    "examples": [
+      {
+        "source": "a = 4\ni = 2\nnum = 7\nvalue = 3\nj = 6\nr = 8\nt = 5\nc = 9\nl = 0\nk = 1",
+        "question": "Что напечатает print(a)?",
+        "expected": "4",
+        "predicted": "4",
+        "reads": 1,
+        "halted": true
+      }
+    ]
+  },
+  "width_16": {
+    "programs": 64,
+    "questions": 1024,
+    "correct": 1024,
+    "all_correct": 64,
+    "exhausted": 0,
+    "reads": 1024,
+    "matching_stop": 1024,
+    "examples": [
+      {
+        "source": "l = 9\nk = 3\nc = 1\nw = 7\no = 0\np = 1\nm = 7\nd = 3\nr = 2\nf = 9\na = 5\nz = 6\nx = 8\nh = 0\ng = 4\ns = 9",
+        "question": "Что напечатает print(l)?",
+        "expected": "9",
+        "predicted": "9",
+        "reads": 1,
+        "halted": true
+      }
+    ]
+  },
+  "width_24": {
+    "programs": 64,
+    "questions": 1536,
+    "correct": 1536,
+    "all_correct": 64,
+    "exhausted": 0,
+    "reads": 1536,
+    "matching_stop": 1536,
+    "examples": [
+      {
+        "source": "b = 0\nf = 4\nu = 3\ns = 1\ne = 0\nz = 7\ng = 6\nm = 5\nx = 9\nn = 1\nl = 3\nr = 9\nt = 4\nk = 7\nq = 4\nj = 4\np = 6\ni = 2\nd = 5\nc = 5\no = 9\ny = 8\nw = 3\nvalue = 8",
+        "question": "Что напечатает print(b)?",
+        "expected": "0",
+        "predicted": "0",
+        "reads": 1,
+        "halted": true
+      }
+    ]
+  },
+  "mixed_depth": {
+    "programs": 32,
+    "questions": 832,
+    "correct": 832,
+    "all_correct": 32,
+    "exhausted": 0,
+    "reads": 4352,
+    "matching_stop": 832,
+    "examples": [
+      {
+        "source": "f = 3\na = 7\ne = 6\nu = 5\nk = f\nnum = k\nx = 2\nq = num\nr = 4\ny = x\np = q\nt = p\nj = y\nm = t\nz = j\no = m\nb = o\nc = z\ni = c\nv = i\nl = v\nvalue = b\nn = value\ng = l\nw = g\nd = w",
+        "question": "Что напечатает print(f)?",
+        "expected": "3",
+        "predicted": "3",
+        "reads": 1,
+        "halted": true
+      }
+    ]
+  },
+  "unseen_programs": {
+    "programs": 128,
+    "questions": 2161,
+    "correct": 2161,
+    "all_correct": 128,
+    "exhausted": 0,
+    "reads": 4129,
+    "examples": [
+      {
+        "source": "field_54_new = 2\nfield_79_new = 3\nfield_56_new = 4\nfield_17_new = 0\nfield_61_new = 1\nfield_21_new = 8\nfield_49_new = 7\nfield_16_new = 6\nfield_56_new = field_17_new\nfield_17_new = field_16_new\nfield_21_new = field_21_new\nfield_61_new = field_17_new\nfield_54_new = 1\nfield_24_new = field_56_new\nfield_31_new = field_16_new\nfield_59_new = 4\nfield_51_new = field_61_new\nfield_61_new = field_61_new\nfield_79_new = field_17_new\nfield_56_new = field_54_new\nfield_25_new = field_51_new\nfield_56_new = field_56_new\nfield_56_new = field_56_new\nfield_46_new = field_61_new\nfield_22_new = 8\nfield_70_new = 6\nfield_67_new = field_79_new\nfield_70_new = field_17_new",
+        "question": "Чему равно field_54_new?",
+        "expected": "1",
+        "predicted": "1",
+        "reads": 1,
+        "halted": true
+      }
+    ]
+  },
+  "copies_3": {
+    "programs": 10,
+    "questions": 20,
+    "correct": 20,
+    "all_correct": 10,
+    "exhausted": 0,
+    "reads": 30,
+    "matching_stop": 20,
+    "examples": [
+      {
+        "source": "value = 0\ncopy_0 = value\ncopy_1 = value\ncopy_2 = value",
+        "question": "Что напечатает print(value)?",
+        "expected": "0",
+        "predicted": "0",
+        "reads": 1,
+        "halted": true
+      }
+    ]
+  },
+  "copies_12": {
+    "programs": 10,
+    "questions": 20,
+    "correct": 20,
+    "all_correct": 10,
+    "exhausted": 0,
+    "reads": 30,
+    "matching_stop": 20,
+    "examples": [
+      {
+        "source": "value = 0\ncopy_0 = value\ncopy_1 = value\ncopy_2 = value\ncopy_3 = value\ncopy_4 = value\ncopy_5 = value\ncopy_6 = value\ncopy_7 = value\ncopy_8 = value\ncopy_9 = value\ncopy_10 = value\ncopy_11 = value",
+        "question": "Что напечатает print(value)?",
+        "expected": "0",
+        "predicted": "0",
+        "reads": 1,
+        "halted": true
+      }
+    ]
+  },
+  "copies_16": {
+    "programs": 10,
+    "questions": 20,
+    "correct": 20,
+    "all_correct": 10,
+    "exhausted": 0,
+    "reads": 30,
+    "matching_stop": 20,
+    "examples": [
+      {
+        "source": "value = 0\ncopy_0 = value\ncopy_1 = value\ncopy_2 = value\ncopy_3 = value\ncopy_4 = value\ncopy_5 = value\ncopy_6 = value\ncopy_7 = value\ncopy_8 = value\ncopy_9 = value\ncopy_10 = value\ncopy_11 = value\ncopy_12 = value\ncopy_13 = value\ncopy_14 = value\ncopy_15 = value",
+        "question": "Что напечатает print(value)?",
+        "expected": "0",
+        "predicted": "0",
+        "reads": 1,
+        "halted": true
+      }
+    ]
+  },
+  "copies_32": {
+    "programs": 10,
+    "questions": 20,
+    "correct": 20,
+    "all_correct": 10,
+    "exhausted": 0,
+    "reads": 30,
+    "matching_stop": 20,
+    "examples": [
+      {
+        "source": "value = 0\ncopy_0 = value\ncopy_1 = value\ncopy_2 = value\ncopy_3 = value\ncopy_4 = value\ncopy_5 = value\ncopy_6 = value\ncopy_7 = value\ncopy_8 = value\ncopy_9 = value\ncopy_10 = value\ncopy_11 = value\ncopy_12 = value\ncopy_13 = value\ncopy_14 = value\ncopy_15 = value\ncopy_16 = value\ncopy_17 = value\ncopy_18 = value\ncopy_19 = value\ncopy_20 = value\ncopy_21 = value\ncopy_22 = value\ncopy_23 = value\ncopy_24 = value\ncopy_25 = value\ncopy_26 = value\ncopy_27 = value\ncopy_28 = value\ncopy_29 = value\ncopy_30 = value\ncopy_31 = value",
+        "question": "Что напечатает print(value)?",
+        "expected": "0",
+        "predicted": "0",
+        "reads": 1,
+        "halted": true
+      }
+    ]
+  },
+  "one_rewrite_live": {
+    "programs": 128,
+    "questions": 256,
+    "correct": 128,
+    "all_correct": 0,
+    "exhausted": 0,
+    "reads": 384,
+    "matching_stop": 256,
+    "examples": [
+      {
+        "source": "r = 4\nz = r\nr = 7",
+        "question": "Что напечатает print(r)?",
+        "expected": "7",
+        "predicted": "7",
+        "reads": 1,
+        "halted": true
+      },
+      {
+        "source": "r = 4\nz = r\nr = 7",
+        "question": "Что напечатает print(z)?",
+        "expected": "4",
+        "predicted": "7",
+        "reads": 2,
+        "halted": true
+      }
+    ]
+  },
+  "one_rewrite_add": {
+    "programs": 128,
+    "questions": 256,
+    "correct": 181,
+    "all_correct": 53,
+    "exhausted": 0,
+    "reads": 384,
+    "matching_stop": 256,
+    "examples": [
+      {
+        "source": "r = 4\nz = r\nr = 7",
+        "question": "Что напечатает print(r)?",
+        "expected": "7",
+        "predicted": "4",
+        "reads": 1,
+        "halted": true
+      },
+      {
+        "source": "l = 3\ne = l\nl = 0",
+        "question": "Что напечатает print(l)?",
+        "expected": "0",
+        "predicted": "3",
+        "reads": 1,
+        "halted": true
+      }
+    ]
+  },
+  "snapshots_live": {
+    "programs": 64,
+    "questions": 576,
+    "correct": 64,
+    "all_correct": 0,
+    "exhausted": 0,
+    "reads": 1088,
+    "matching_stop": 576,
+    "examples": [
+      {
+        "source": "счётчик = 8\ntemp_0 = счётчик\nсчётчик = 4\ntemp_1 = счётчик\nсчётчик = 1\ntemp_2 = счётчик\nсчётчик = 6\ntemp_3 = счётчик\nсчётчик = 0\ntemp_4 = счётчик\nсчётчик = 7\ntemp_5 = счётчик\nсчётчик = 5\ntemp_6 = счётчик\nсчётчик = 2\ntemp_7 = счётчик\nсчётчик = 9",
+        "question": "Что напечатает print(temp_0)?",
+        "expected": "8",
+        "predicted": "9",
+        "reads": 2,
+        "halted": true
+      },
+      {
+        "source": "счётчик = 8\ntemp_0 = счётчик\nсчётчик = 4\ntemp_1 = счётчик\nсчётчик = 1\ntemp_2 = счётчик\nсчётчик = 6\ntemp_3 = счётчик\nсчётчик = 0\ntemp_4 = счётчик\nсчётчик = 7\ntemp_5 = счётчик\nсчётчик = 5\ntemp_6 = счётчик\nсчётчик = 2\ntemp_7 = счётчик\nсчётчик = 9",
+        "question": "Что напечатает print(temp_1)?",
+        "expected": "4",
+        "predicted": "9",
+        "reads": 2,
+        "halted": true
+      }
+    ]
+  },
+  "snapshots_add": {
+    "programs": 64,
+    "questions": 576,
+    "correct": 192,
+    "all_correct": 0,
+    "exhausted": 0,
+    "reads": 1088,
+    "matching_stop": 576,
+    "examples": [
+      {
+        "source": "счётчик = 8\ntemp_0 = счётчик\nсчётчик = 4\ntemp_1 = счётчик\nсчётчик = 1\ntemp_2 = счётчик\nсчётчик = 6\ntemp_3 = счётчик\nсчётчик = 0\ntemp_4 = счётчик\nсчётчик = 7\ntemp_5 = счётчик\nсчётчик = 5\ntemp_6 = счётчик\nсчётчик = 2\ntemp_7 = счётчик\nсчётчик = 9",
+        "question": "Что напечатает print(temp_0)?",
+        "expected": "8",
+        "predicted": "8",
+        "reads": 2,
+        "halted": true
+      },
+      {
+        "source": "счётчик = 8\ntemp_0 = счётчик\nсчётчик = 4\ntemp_1 = счётчик\nсчётчик = 1\ntemp_2 = счётчик\nсчётчик = 6\ntemp_3 = счётчик\nсчётчик = 0\ntemp_4 = счётчик\nсчётчик = 7\ntemp_5 = счётчик\nсчётчик = 5\ntemp_6 = счётчик\nсчётчик = 2\ntemp_7 = счётчик\nсчётчик = 9",
+        "question": "Что напечатает print(temp_2)?",
+        "expected": "1",
+        "predicted": "4",
+        "reads": 2,
+        "halted": true
+      }
+    ]
+  },
+  "depth_10_cap5": {
+    "programs": 128,
+    "questions": 256,
+    "correct": 29,
+    "all_correct": 0,
+    "exhausted": 256,
+    "reads": 1280,
+    "matching_stop": 0,
+    "examples": [
+      {
+        "source": "j = 4\nb = 5\np = 2\nvalue = 3\nd = p\nf = d\nnum = f\nz = j\nt = z\ng = t\nx = g\nk = 6\nq = x\nn = q\no = num\nr = 8\nm = n\nl = m\ny = o\nw = y\nc = l\nu = c\ne = w\nv = e\na = v\ns = a",
+        "question": "Что напечатает print(u)?",
+        "expected": "4",
+        "predicted": "6",
+        "reads": 5,
+        "halted": false
+      },
+      {
+        "source": "j = 4\nb = 5\np = 2\nvalue = 3\nd = p\nf = d\nnum = f\nz = j\nt = z\ng = t\nx = g\nk = 6\nq = x\nn = q\no = num\nr = 8\nm = n\nl = m\ny = o\nw = y\nc = l\nu = c\ne = w\nv = e\na = v\ns = a",
+        "question": "Что напечатает print(s)?",
+        "expected": "2",
+        "predicted": "6",
+        "reads": 5,
+        "halted": false
+      }
+    ]
+  },
+  "mixed_depth_soft": {
+    "programs": 32,
+    "questions": 832,
+    "correct": 832,
+    "all_correct": 32,
+    "exhausted": 0,
+    "reads": 4352,
+    "matching_stop": 832,
+    "examples": [
+      {
+        "source": "f = 3\na = 7\ne = 6\nu = 5\nk = f\nnum = k\nx = 2\nq = num\nr = 4\ny = x\np = q\nt = p\nj = y\nm = t\nz = j\no = m\nb = o\nc = z\ni = c\nv = i\nl = v\nvalue = b\nn = value\ng = l\nw = g\nd = w",
+        "question": "Что напечатает print(f)?",
+        "expected": "3",
+        "predicted": "3",
+        "reads": 1,
+        "halted": true
+      }
+    ]
+  },
+  "snapshots_soft": {
+    "programs": 64,
+    "questions": 576,
+    "correct": 576,
+    "all_correct": 64,
+    "exhausted": 0,
+    "reads": 1088,
+    "matching_stop": 576,
+    "examples": [
+      {
+        "source": "счётчик = 8\ntemp_0 = счётчик\nсчётчик = 4\ntemp_1 = счётчик\nсчётчик = 1\ntemp_2 = счётчик\nсчётчик = 6\ntemp_3 = счётчик\nсчётчик = 0\ntemp_4 = счётчик\nсчётчик = 7\ntemp_5 = счётчик\nсчётчик = 5\ntemp_6 = счётчик\nсчётчик = 2\ntemp_7 = счётчик\nсчётчик = 9",
+        "question": "Что напечатает print(temp_0)?",
+        "expected": "8",
+        "predicted": "8",
+        "reads": 2,
+        "halted": true
+      }
+    ]
+  },
+  "copies_32_soft": {
+    "programs": 10,
+    "questions": 20,
+    "correct": 20,
+    "all_correct": 10,
+    "exhausted": 0,
+    "reads": 70,
+    "matching_stop": 0,
+    "examples": [
+      {
+        "source": "value = 0\ncopy_0 = value\ncopy_1 = value\ncopy_2 = value\ncopy_3 = value\ncopy_4 = value\ncopy_5 = value\ncopy_6 = value\ncopy_7 = value\ncopy_8 = value\ncopy_9 = value\ncopy_10 = value\ncopy_11 = value\ncopy_12 = value\ncopy_13 = value\ncopy_14 = value\ncopy_15 = value\ncopy_16 = value\ncopy_17 = value\ncopy_18 = value\ncopy_19 = value\ncopy_20 = value\ncopy_21 = value\ncopy_22 = value\ncopy_23 = value\ncopy_24 = value\ncopy_25 = value\ncopy_26 = value\ncopy_27 = value\ncopy_28 = value\ncopy_29 = value\ncopy_30 = value\ncopy_31 = value",
+        "question": "Что напечатает print(value)?",
+        "expected": "0",
+        "predicted": "0",
+        "reads": 3,
+        "halted": true
+      }
+    ]
+  },
+  "unseen_programs_soft": {
+    "programs": 128,
+    "questions": 2161,
+    "correct": 2161,
+    "all_correct": 128,
+    "exhausted": 0,
+    "reads": 4129,
+    "examples": [
+      {
+        "source": "field_54_new = 2\nfield_79_new = 3\nfield_56_new = 4\nfield_17_new = 0\nfield_61_new = 1\nfield_21_new = 8\nfield_49_new = 7\nfield_16_new = 6\nfield_56_new = field_17_new\nfield_17_new = field_16_new\nfield_21_new = field_21_new\nfield_61_new = field_17_new\nfield_54_new = 1\nfield_24_new = field_56_new\nfield_31_new = field_16_new\nfield_59_new = 4\nfield_51_new = field_61_new\nfield_61_new = field_61_new\nfield_79_new = field_17_new\nfield_56_new = field_54_new\nfield_25_new = field_51_new\nfield_56_new = field_56_new\nfield_56_new = field_56_new\nfield_46_new = field_61_new\nfield_22_new = 8\nfield_70_new = 6\nfield_67_new = field_79_new\nfield_70_new = field_17_new",
+        "question": "Чему равно field_54_new?",
+        "expected": "1",
+        "predicted": "1",
+        "reads": 1,
+        "halted": true
+      }
+    ]
+  }
+}

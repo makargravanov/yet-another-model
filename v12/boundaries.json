@@ -1,0 +1,554 @@
+{
+  "single-17": {
+    "stream": {
+      "correct": 1024,
+      "questions": 1024
+    },
+    "parentheses": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 10,
+      "all_correct": 10,
+      "exhausted": 0,
+      "reads": 100,
+      "examples": [
+        {
+          "source": "x0 = 0\ny = (x0)",
+          "question": "Чему равно y?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 1,
+          "halted": true
+        },
+        {
+          "source": "x10 = 1\ny = (x10)",
+          "question": "Чему равно y?",
+          "expected": "1",
+          "predicted": "0",
+          "reads": 1,
+          "halted": true
+        }
+      ]
+    },
+    "triple": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 10,
+      "all_correct": 10,
+      "exhausted": 0,
+      "reads": 100,
+      "examples": [
+        {
+          "source": "x0 = 0\ny = (((x0)))",
+          "question": "Чему равно y?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 1,
+          "halted": true
+        },
+        {
+          "source": "x10 = 1\ny = (((x10)))",
+          "question": "Чему равно y?",
+          "expected": "1",
+          "predicted": "0",
+          "reads": 1,
+          "halted": true
+        }
+      ]
+    },
+    "addition": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 10,
+      "all_correct": 10,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "x = 0\ny = 0\nz = x + y",
+          "question": "Чему равно z?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        },
+        {
+          "source": "x = 1\ny = 0\nz = x + y",
+          "question": "Чему равно z?",
+          "expected": "1",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    },
+    "multi_digit": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 0,
+      "all_correct": 0,
+      "exhausted": 0,
+      "reads": 100,
+      "examples": [
+        {
+          "source": "counter = 10",
+          "question": "Чему равно counter?",
+          "expected": "10",
+          "predicted": "0",
+          "reads": 1,
+          "halted": true
+        },
+        {
+          "source": "counter = 11",
+          "question": "Чему равно counter?",
+          "expected": "11",
+          "predicted": "0",
+          "reads": 1,
+          "halted": true
+        }
+      ]
+    },
+    "spacing": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 100,
+      "all_correct": 100,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "amount0=0\nsaved =amount0\namount0= 0",
+          "question": "Чему равно saved?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    },
+    "untrained_question": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 100,
+      "all_correct": 100,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "amount = 0\nsaved = amount\namount = 0",
+          "question": "What is saved?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    }
+  },
+  "single-83": {
+    "stream": {
+      "correct": 1024,
+      "questions": 1024
+    },
+    "parentheses": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 10,
+      "all_correct": 10,
+      "exhausted": 0,
+      "reads": 100,
+      "examples": [
+        {
+          "source": "x0 = 0\ny = (x0)",
+          "question": "Чему равно y?",
+          "expected": "0",
+          "predicted": "3",
+          "reads": 1,
+          "halted": true
+        },
+        {
+          "source": "x1 = 0\ny = (x1)",
+          "question": "Чему равно y?",
+          "expected": "0",
+          "predicted": "3",
+          "reads": 1,
+          "halted": true
+        }
+      ]
+    },
+    "triple": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 10,
+      "all_correct": 10,
+      "exhausted": 0,
+      "reads": 100,
+      "examples": [
+        {
+          "source": "x0 = 0\ny = (((x0)))",
+          "question": "Чему равно y?",
+          "expected": "0",
+          "predicted": "3",
+          "reads": 1,
+          "halted": true
+        },
+        {
+          "source": "x1 = 0\ny = (((x1)))",
+          "question": "Чему равно y?",
+          "expected": "0",
+          "predicted": "3",
+          "reads": 1,
+          "halted": true
+        }
+      ]
+    },
+    "addition": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 10,
+      "all_correct": 10,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "x = 0\ny = 0\nz = x + y",
+          "question": "Чему равно z?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        },
+        {
+          "source": "x = 1\ny = 0\nz = x + y",
+          "question": "Чему равно z?",
+          "expected": "1",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    },
+    "multi_digit": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 0,
+      "all_correct": 0,
+      "exhausted": 0,
+      "reads": 100,
+      "examples": [
+        {
+          "source": "counter = 10",
+          "question": "Чему равно counter?",
+          "expected": "10",
+          "predicted": "3",
+          "reads": 1,
+          "halted": true
+        },
+        {
+          "source": "counter = 11",
+          "question": "Чему равно counter?",
+          "expected": "11",
+          "predicted": "3",
+          "reads": 1,
+          "halted": true
+        }
+      ]
+    },
+    "spacing": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 100,
+      "all_correct": 100,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "amount0=0\nsaved =amount0\namount0= 0",
+          "question": "Чему равно saved?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    },
+    "untrained_question": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 100,
+      "all_correct": 100,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "amount = 0\nsaved = amount\namount = 0",
+          "question": "What is saved?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    }
+  },
+  "varied-17": {
+    "stream": {
+      "correct": 1024,
+      "questions": 1024
+    },
+    "parentheses": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 100,
+      "all_correct": 100,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "x0 = 0\ny = (x0)",
+          "question": "Чему равно y?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    },
+    "triple": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 100,
+      "all_correct": 100,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "x0 = 0\ny = (((x0)))",
+          "question": "Чему равно y?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    },
+    "addition": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 10,
+      "all_correct": 10,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "x = 0\ny = 0\nz = x + y",
+          "question": "Чему равно z?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        },
+        {
+          "source": "x = 1\ny = 0\nz = x + y",
+          "question": "Чему равно z?",
+          "expected": "1",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    },
+    "multi_digit": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 0,
+      "all_correct": 0,
+      "exhausted": 100,
+      "reads": 2400,
+      "examples": [
+        {
+          "source": "counter = 10",
+          "question": "Чему равно counter?",
+          "expected": "10",
+          "predicted": "3",
+          "reads": 24,
+          "halted": false
+        },
+        {
+          "source": "counter = 11",
+          "question": "Чему равно counter?",
+          "expected": "11",
+          "predicted": "3",
+          "reads": 24,
+          "halted": false
+        }
+      ]
+    },
+    "spacing": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 100,
+      "all_correct": 100,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "amount0=0\nsaved =amount0\namount0= 0",
+          "question": "Чему равно saved?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    },
+    "untrained_question": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 100,
+      "all_correct": 100,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "amount = 0\nsaved = amount\namount = 0",
+          "question": "What is saved?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    }
+  },
+  "varied-83": {
+    "stream": {
+      "correct": 1024,
+      "questions": 1024
+    },
+    "parentheses": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 100,
+      "all_correct": 100,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "x0 = 0\ny = (x0)",
+          "question": "Чему равно y?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    },
+    "triple": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 100,
+      "all_correct": 100,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "x0 = 0\ny = (((x0)))",
+          "question": "Чему равно y?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    },
+    "addition": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 10,
+      "all_correct": 10,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "x = 0\ny = 0\nz = x + y",
+          "question": "Чему равно z?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        },
+        {
+          "source": "x = 1\ny = 0\nz = x + y",
+          "question": "Чему равно z?",
+          "expected": "1",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    },
+    "multi_digit": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 0,
+      "all_correct": 0,
+      "exhausted": 100,
+      "reads": 2400,
+      "examples": [
+        {
+          "source": "counter = 10",
+          "question": "Чему равно counter?",
+          "expected": "10",
+          "predicted": "7",
+          "reads": 24,
+          "halted": false
+        },
+        {
+          "source": "counter = 11",
+          "question": "Чему равно counter?",
+          "expected": "11",
+          "predicted": "7",
+          "reads": 24,
+          "halted": false
+        }
+      ]
+    },
+    "spacing": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 100,
+      "all_correct": 100,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "amount0=0\nsaved =amount0\namount0= 0",
+          "question": "Чему равно saved?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    },
+    "untrained_question": {
+      "programs": 100,
+      "questions": 100,
+      "correct": 100,
+      "all_correct": 100,
+      "exhausted": 0,
+      "reads": 200,
+      "examples": [
+        {
+          "source": "amount = 0\nsaved = amount\namount = 0",
+          "question": "What is saved?",
+          "expected": "0",
+          "predicted": "0",
+          "reads": 2,
+          "halted": true
+        }
+      ]
+    }
+  }
+}

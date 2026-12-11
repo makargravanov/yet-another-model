@@ -1,0 +1,93 @@
+{
+  "config": {
+    "economy": false,
+    "single": true,
+    "steps": 600,
+    "seed": 83
+  },
+  "params": 428686,
+  "trainable": 4628,
+  "history": [
+    {
+      "step": 1,
+      "loss": 6.635471,
+      "dev": {
+        "correct": 15,
+        "halted": 79,
+        "mean_reads": 10.55
+      }
+    },
+    {
+      "step": 25,
+      "loss": 1.556531,
+      "dev": {
+        "correct": 111,
+        "halted": 128,
+        "mean_reads": 1.0
+      }
+    },
+    {
+      "step": 50,
+      "loss": 0.068245,
+      "dev": {
+        "correct": 128,
+        "halted": 128,
+        "mean_reads": 1.18
+      }
+    },
+    {
+      "step": 100,
+      "loss": 0.00549,
+      "dev": {
+        "correct": 128,
+        "halted": 128,
+        "mean_reads": 1.18
+      }
+    },
+    {
+      "step": 200,
+      "loss": 0.001518,
+      "dev": {
+        "correct": 128,
+        "halted": 128,
+        "mean_reads": 1.18
+      }
+    },
+    {
+      "step": 300,
+      "loss": 0.001138,
+      "dev": {
+        "correct": 128,
+        "halted": 128,
+        "mean_reads": 1.18
+      }
+    },
+    {
+      "step": 400,
+      "loss": 0.000976,
+      "dev": {
+        "correct": 128,
+        "halted": 128,
+        "mean_reads": 1.18
+      }
+    },
+    {
+      "step": 500,
+      "loss": 0.000732,
+      "dev": {
+        "correct": 128,
+        "halted": 128,
+        "mean_reads": 1.18
+      }
+    },
+    {
+      "step": 600,
+      "loss": 0.000635,
+      "dev": {
+        "correct": 128,
+        "halted": 128,
+        "mean_reads": 1.18
+      }
+    }
+  ]
+}
