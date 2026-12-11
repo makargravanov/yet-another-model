@@ -34,6 +34,29 @@ def mlp(width, inner, dropout):
                          nn.Linear(inner, width), nn.Dropout(dropout))
 
 
+def clock_ticks(rate, hidden, mode):
+    """Prefix positions, measured independently in source and generated text."""
+    if mode == "diagonal":
+        return hidden.new_ones((*hidden.shape[:2], 1)).cumsum(1)
+    logits = rate(hidden)
+    if mode == "paced":
+        return (1.0 + 0.6 * (0.5 * logits).tanh()).cumsum(1)
+    return (0.03 + 1.94 * logits.sigmoid()).cumsum(1)
+
+
+def install_rates(module, width, mode):
+    module.source_rate = None
+    module.target_rate = None
+    if mode in ("clock", "paced"):
+        module.source_rate = nn.Linear(width, 1)
+        module.target_rate = nn.Sequential(nn.LayerNorm(width), nn.Linear(width, 1))
+        if mode == "paced":
+            # Start on the diagonal instead of committing to a random speed.
+            for projection in (module.source_rate, module.target_rate[-1]):
+                nn.init.zeros_(projection.weight)
+                nn.init.zeros_(projection.bias)
+
+
 class CursorMemory(Generator):
     """Two reads from a prompt tape per emitted token.
 
@@ -43,7 +66,7 @@ class CursorMemory(Generator):
     time all shifts and both reads can run in parallel across target tokens.
     """
 
-    def __init__(self, vocab, width=96, dropout=0.0, cursor=True, clock=False):
+    def __init__(self, vocab, width=96, dropout=0.0, cursor=True, clock=None):
         super().__init__(vocab, width, dropout)
         if width % 2:
             raise ValueError("Recurrent width must be even")
@@ -67,12 +90,7 @@ class CursorMemory(Generator):
             # Both streams learn monotonically increasing coordinates, without
             # any alignment labels. Small learned increments can effectively
             # skip punctuation or linger across a long generated expression.
-            self.source_rate = nn.Linear(width, 1)
-            self.target_rate = nn.Sequential(nn.LayerNorm(width), nn.Linear(width, 1))
-
-    @staticmethod
-    def ticks(logits):
-        return (0.03 + 1.94 * logits.sigmoid()).cumsum(1)
+            install_rates(self, width, clock)
 
     def encode(self, prompts):
         valid = prompts != 0
@@ -91,7 +109,7 @@ class CursorMemory(Generator):
         keys, values = self.key_value(tape).chunk(2, dim=-1)
         memory = (keys.transpose(1, 2), values, valid[:, None, :], summary.transpose(0, 1).contiguous())
         if self.clock:
-            positions = self.ticks(self.source_rate(tape)).transpose(1, 2)
+            positions = clock_ticks(self.source_rate, tape, self.clock).transpose(1, 2)
             return (*memory, positions)
         return memory
 
@@ -115,7 +133,7 @@ class CursorMemory(Generator):
         if self.clock:
             # No normalization by target length: the end of the continuation
             # cannot be known at inference. Only prior accumulated ticks carry.
-            target = self.ticks(self.target_rate(trace)) + state[2]
+            target = clock_ticks(self.target_rate, trace, self.clock) + state[2]
             penalty = (memory[4] - target).abs() * 0.25
             scores = scores - penalty
         first = scores.masked_fill(~valid, -torch.inf).softmax(-1)
@@ -204,7 +222,7 @@ class TransformerBlock(nn.Module):
 class Transformer(Generator):
     """Two encoder and two decoder blocks by default, sinusoidal positions."""
 
-    def __init__(self, vocab, width, inner, dropout=0.0, layers=2, rotary=False):
+    def __init__(self, vocab, width, inner, dropout=0.0, layers=2, rotary=False, clock=None):
         super().__init__(vocab, width, dropout)
         self.rotary = rotary
         self.encoder = nn.ModuleList(TransformerBlock(width, inner, dropout, False, rotary)
@@ -216,6 +234,9 @@ class Transformer(Generator):
         angle = pos * torch.exp(-math.log(10000) * torch.arange(0, width, 2) / width)
         table = torch.stack([angle.sin(), angle.cos()], dim=2).flatten(1)
         self.register_buffer("positions", table, persistent=False)
+        self.clock = clock
+        if clock:
+            install_rates(self, width, clock)
 
     def embed(self, tokens, start=0):
         if self.rotary:
@@ -229,24 +250,39 @@ class Transformer(Generator):
         for block in self.encoder:
             x = block(x, mask)[0]
         x = self.tape_norm(x)
-        return [block.cross.kv(x) for block in self.decoder], mask
+        memory = [block.cross.kv(x) for block in self.decoder], mask
+        if self.clock:
+            positions = clock_ticks(self.source_rate, x, self.clock).transpose(1, 2)
+            return (*memory, positions)
+        return memory
 
     def decode(self, memory, prefixes, state=None):
-        tapes, mask = memory
+        tapes, mask = memory[:2]
         start = state[0][0].size(2) if state else 0
         x = self.embed(prefixes, start)
+        if self.clock:
+            # Hybrid control: retain rotary attention, add a shared cross-
+            # attention bias. Target ticks use only the last token embedding.
+            target = clock_ticks(self.target_rate, x, self.clock)
+            if state is not None:
+                target = target + state[-1]
+            bias = -0.25 * (memory[2] - target).abs()
+            mask = bias.unsqueeze(1).masked_fill(~mask, -torch.inf)
         cache = []
         for i, block in enumerate(self.decoder):
             x, kv = block(x, mask, tapes[i], state[i] if state else None)
             cache.append(kv)
+        if self.clock:
+            cache.append(target[:, -1:])
         return self.project(x), cache
 
 
 def build(kind, vocab, width=96, dropout=0.0):
     """Choose Transformer FFN size to match the *actual* recurrent parameter budget."""
-    if kind in ("memory", "nocursor", "clock"):
-        return CursorMemory(vocab, width, dropout, cursor=kind == "memory", clock=kind == "clock")
-    if kind not in ("transformer", "rotary"):
+    if kind in ("memory", "nocursor", "clock", "diagonal", "paced"):
+        clock = kind if kind in ("clock", "diagonal", "paced") else None
+        return CursorMemory(vocab, width, dropout, cursor=kind == "memory", clock=clock)
+    if kind not in ("transformer", "rotary", "rclock"):
         raise ValueError(f"Unknown kind: {kind}")
     tw = 8 * round(width * (2 / 3) / 8)
     with torch.random.fork_rng(devices=[]):
@@ -256,4 +292,5 @@ def build(kind, vocab, width=96, dropout=0.0):
     inner = 1 + round((budget - base) / (4 * (2 * tw + 1)))
     if inner < tw:
         raise ValueError("Model too small for matching a dense Transformer")
-    return Transformer(vocab, tw, inner, dropout, rotary=kind == "rotary")
+    return Transformer(vocab, tw, inner, dropout, rotary=kind != "transformer",
+                       clock="paced" if kind == "rclock" else None)

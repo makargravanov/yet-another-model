@@ -1,0 +1,72 @@
+{
+  "clock-aliases": {
+    "n": 96,
+    "passed": 96,
+    "pass_at_1": 1.0,
+    "syntax_rate": 1.0,
+    "supported_rate": 1.0
+  },
+  "clock-connectors": {
+    "n": 96,
+    "passed": 96,
+    "pass_at_1": 1.0,
+    "syntax_rate": 1.0,
+    "supported_rate": 1.0
+  },
+  "clock-familiar": {
+    "n": 96,
+    "passed": 96,
+    "pass_at_1": 1.0,
+    "syntax_rate": 1.0,
+    "supported_rate": 1.0
+  },
+  "clock-order": {
+    "n": 96,
+    "passed": 0,
+    "pass_at_1": 0.0,
+    "syntax_rate": 0.03125,
+    "supported_rate": 0.03125
+  },
+  "clock-original": {
+    "n": 96,
+    "passed": 0,
+    "pass_at_1": 0.0,
+    "syntax_rate": 0.0,
+    "supported_rate": 0.0
+  },
+  "rotary-aliases": {
+    "n": 96,
+    "passed": 96,
+    "pass_at_1": 1.0,
+    "syntax_rate": 1.0,
+    "supported_rate": 1.0
+  },
+  "rotary-connectors": {
+    "n": 96,
+    "passed": 96,
+    "pass_at_1": 1.0,
+    "syntax_rate": 1.0,
+    "supported_rate": 1.0
+  },
+  "rotary-familiar": {
+    "n": 96,
+    "passed": 96,
+    "pass_at_1": 1.0,
+    "syntax_rate": 1.0,
+    "supported_rate": 1.0
+  },
+  "rotary-order": {
+    "n": 96,
+    "passed": 1,
+    "pass_at_1": 0.010416666666666666,
+    "syntax_rate": 0.8854166666666666,
+    "supported_rate": 0.8854166666666666
+  },
+  "rotary-original": {
+    "n": 96,
+    "passed": 0,
+    "pass_at_1": 0.0,
+    "syntax_rate": 0.875,
+    "supported_rate": 0.875
+  }
+}

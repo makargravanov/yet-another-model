@@ -18,12 +18,13 @@ def fingerprint(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def encode_prompt(vocab, text):
-    return torch.tensor([BOS, *vocab.encode(text), EOS], dtype=torch.long)
+def encode_prompt(vocab, text, bindings=None):
+    return torch.tensor([BOS, *vocab.encode(text, bindings), EOS], dtype=torch.long)
 
 
 def encode_pair(vocab, row):
-    return encode_prompt(vocab, row["prompt"]), encode_prompt(vocab, row["code"])
+    bindings = vocab.bindings(row["prompt"])
+    return encode_prompt(vocab, row["prompt"], bindings), encode_prompt(vocab, row["code"], bindings)
 
 
 def batch(pairs):
@@ -32,7 +33,7 @@ def batch(pairs):
             pad_sequence(codes, batch_first=True, padding_value=PAD))
 
 
-def shuffled_batches(pairs, size, rng):
+def shuffled_batches(pairs, size, rng, perturb=None):
     """Shuffle each epoch then bucket by length locally, with no row discarded."""
     order = list(range(len(pairs)))
     while True:
@@ -43,7 +44,10 @@ def shuffled_batches(pairs, size, rng):
             buckets = [pool[j:j + size] for j in range(0, len(pool), size)]
             rng.shuffle(buckets)
             for bucket in buckets:
-                yield batch([pairs[i] for i in bucket])
+                group = [pairs[i] for i in bucket]
+                if perturb is not None:
+                    group = [(perturb(x), y) for x, y in group]
+                yield batch(group)
 
 
 def continuation_batches(vocab, corpus, size, rng, window=48):

@@ -18,6 +18,7 @@ from architecture.common import (batch, continuation_batches, encode_pair, finge
                                  rows, shuffled_batches)
 from architecture.lex import PAD, Vocabulary
 from architecture.models import build, parameter_count
+from architecture.perturb import SourceVariations
 
 
 def arguments():
@@ -26,7 +27,7 @@ def arguments():
     p.add_argument("--vocab-train", help="Alternate train split for the shared tokenizer only")
     p.add_argument("--val", required=True)
     p.add_argument("--out", required=True)
-    p.add_argument("--model", choices=["memory", "nocursor", "clock", "transformer", "rotary"], required=True)
+    p.add_argument("--model", choices=["memory", "nocursor", "clock", "diagonal", "paced", "transformer", "rotary", "rclock"], required=True)
     p.add_argument("--init", choices=["random", "lexical", "shuffled"], default="random")
     p.add_argument("--width", type=int, default=96, help="Recurrent width defining paired budget")
     p.add_argument("--steps", type=int, default=1000)
@@ -37,6 +38,10 @@ def arguments():
     p.add_argument("--batch", type=int, default=24)
     p.add_argument("--lr", type=float, default=0.002)
     p.add_argument("--dropout", type=float, default=0.0)
+    p.add_argument("--move-header", type=float, default=0.0,
+                   help="Train-only probability of moving an initial signature clause to the end")
+    p.add_argument("--byte-rate", type=float, default=0.0,
+                   help="Train-only probability of decomposing a prompt word into UTF-8 bytes")
     p.add_argument("--symbols", type=int, default=0, help="Local reversible numeral slots (0=off)")
     p.add_argument("--max-tokens", type=int, default=1024)
     p.add_argument("--val-every", type=int, default=250)
@@ -147,13 +152,17 @@ def main(args):
     if args.presteps:
         phases.append(("pretrain", args.presteps, continuation_batches(
             vocab, corpus, args.batch, random.Random(args.seed + 113))))
-    phases.append(("train", args.steps, shuffled_batches(pairs, args.batch, random.Random(args.seed))))
+    perturb = None
+    if args.move_header or args.byte_rate:
+        perturb = SourceVariations(vocab, args.seed, args.move_header, args.byte_rate)
+    train_stream = shuffled_batches(pairs, args.batch, random.Random(args.seed), perturb)
+    phases.append(("train", args.steps, train_stream))
     total_cpu = total_wall = 0.0
     for phase, steps, stream in phases:
         # Restart Adam moments, LR schedule and dropout seed at the paired fine-tune boundary.
         torch.manual_seed(args.seed + (phase == "pretrain"))
         opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=0.01)
-        running = seen = tokens = block = 0
+        running = seen = tokens = block = source_tokens = 0
         best = math.inf
         for step in range(1, steps + 1):
             t0, c0 = time.monotonic(), time.process_time()
@@ -163,6 +172,7 @@ def main(args):
             total_wall += time.monotonic() - t0
             total_cpu += time.process_time() - c0
             tokens += count
+            source_tokens += x.ne(PAD).sum().item()
             seen += x.size(0)
             running += loss
             block += 1
@@ -172,6 +182,9 @@ def main(args):
             meta = dict(event=phase, step=step, examples=seen, target_tokens=tokens,
                         lr=lr, train_nll=running / block, train_wall_sec=round(total_wall, 4),
                         train_cpu_sec=round(total_cpu, 4))
+            meta["source_tokens"] = source_tokens
+            if phase == "train" and perturb is not None:
+                meta.update(moved_headers=perturb.moved, byte_words=perturb.decomposed)
             running = block = 0
             if should_validate:
                 meta.update(validate(model, val_batches))

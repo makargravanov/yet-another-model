@@ -1,0 +1,18 @@
+{
+  "all_references_pass": true,
+  "audit_only": true,
+  "cases": 157,
+  "overlap_rule": "No ID, casefolded prompt or local-identifier-normalized AST overlap; not a claim of semantic novelty.",
+  "reference_sets_checked": {
+    "benchmark/data/test.jsonl": 384,
+    "benchmark/data/train.jsonl": 4096,
+    "benchmark/data/val.jsonl": 384,
+    "benchmark/rich/data/test.jsonl": 384,
+    "benchmark/rich/data/train.jsonl": 4608,
+    "benchmark/rich/data/val.jsonl": 384,
+    "external/cache/humaneval-literal-slice.jsonl": 37
+  },
+  "sha256": "755a063e6911224aab6a98f340fc9dc5db51fa92a078fc80c051c1978dd00232",
+  "tasks": 24,
+  "version": "utility-audit-v1"
+}

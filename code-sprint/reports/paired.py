@@ -33,7 +33,7 @@ def score(tasks, predictions, judge):
     return model
 
 
-def comparison(tasks, a, b, groups=("family", "challenge"), examples=4):
+def comparison(tasks, a, b, groups=("suite", "family", "challenge"), examples=4):
     accumulators = defaultdict(Counter)
     pairs = []
     for id_, row in tasks.items():
