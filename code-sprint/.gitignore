@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.gz
+*.zip
+*.log
+*.jsonl
+**/data/
+**/cache/

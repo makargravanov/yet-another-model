@@ -1,0 +1,44 @@
+# Code sprint
+
+An English-to-Python coding experiment with matched small models. Primary outcome:
+greedy unrestricted code that passes guarded functional tests, not exact text match
+or token loss. Source and compact reports live here. Training datasets, downloaded
+corpora, checkpoints and logs are deliberately not committed.
+
+## Comparison rules
+
+- Same input/target data, tokenizer, max budgets and seeds for each paired model
+  comparison. Report active parameters, steps, training CPU and decoding time.
+- Select candidates on validation. Treat held-out composition, wording, literals,
+  program depth and the separately reported public audit as different tests.
+- Evaluate behavior with the lab's bounded interpreter; never natively execute a
+  generated Python program. Unsupported constructs count as failures in the named
+  benchmark. Keep the public slice label; this is not the full HumanEval protocol.
+- Compare generated code only; no task-specific output correction applied to one
+  model and not its control. Do not claim general coding superiority from a
+  restricted synthetic task set.
+
+## English data and public audit
+
+```bash
+python corpus/fetch_english.py
+python -m unittest -v external.test_preparation
+python external/prepare_humaneval_slice.py --reference-check
+```
+
+The optional [pretraining corpus](corpus/README.md) is pinned English tutorial text
+and selected basic Python algorithms. The external slice is derived by static AST
+matching of literal assertions; neither upstream tests nor reference programs run
+natively. Public audit data are not used in training or selecting settings. The
+prepared answers are kept local and all exclusions counted. Source:
+[OpenAI HumanEval](https://github.com/openai/human-eval), MIT licence.
+
+The optional repair set is derived separately in the original split. It changes one
+AST operator or literal and retains only a mutation that fails some but not all
+cases. No case is revealed in the prompt.
+
+```bash
+python external/prepare_repair.py benchmark/data/test.jsonl external/cache/repair-test.jsonl
+python reports/paired.py benchmark/data/test.jsonl predictions-a.jsonl predictions-b.jsonl \
+  --out reports/paired-test.json
+```

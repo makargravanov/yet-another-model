@@ -1,0 +1,138 @@
+{
+  "balanced_dataset_sha256": "23d8fb0db7aa0491a1d1a91f4e36c6107bc4850c6fcfc8c1984fa2e7cac6b750",
+  "dataset_sha256": "9935b58c24615ba51e476b8411cff8eb38dd396448d7c67ac6b1dcf5835efb8d",
+  "records": 229,
+  "chars_by_kind": {
+    "prose": 208564,
+    "code": 49151
+  },
+  "sources": [
+    {
+      "source": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/introduction.rst",
+      "kind": "prose",
+      "license": "PSF-2.0",
+      "source_sha256": "2a2bba97766cd2d161513975b3ba1123978647cebab19ad5d5e1a3e4491bc787"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/controlflow.rst",
+      "kind": "prose",
+      "license": "PSF-2.0",
+      "source_sha256": "23844cf6d42e67063c7ef9354a2529da7c0b02266e46d9d3823d5f6c0f1b7809"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/datastructures.rst",
+      "kind": "prose",
+      "license": "PSF-2.0",
+      "source_sha256": "eddd812992aa24ed1c213b8fb1ab6ff43197352c4b8df6d1586438fd8e1cfa52"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/classes.rst",
+      "kind": "prose",
+      "license": "PSF-2.0",
+      "source_sha256": "6c4a8fd872dbb07ff76f3d09bb73dfa2edf9634abd4b0d68206606d4c230b997"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/errors.rst",
+      "kind": "prose",
+      "license": "PSF-2.0",
+      "source_sha256": "0c09ca192cd9a88c2d60362f78a51915d8957dd4e8bbc5947dc48d036e96166a"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/modules.rst",
+      "kind": "prose",
+      "license": "PSF-2.0",
+      "source_sha256": "05cae16853afbe75e901f26bfd66a0e2c36a64c2631997cc2bbc33d2f22a4380"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/inputoutput.rst",
+      "kind": "prose",
+      "license": "PSF-2.0",
+      "source_sha256": "2fb6533d10638f2e16a0d8a0fd3743fa5281450992b44936b9f72d756cd4f194"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/stdlib.rst",
+      "kind": "prose",
+      "license": "PSF-2.0",
+      "source_sha256": "4f6bc514620c5c6298a699064b94562268eba56486acc5f4360bad4589886021"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/stdlib2.rst",
+      "kind": "prose",
+      "license": "PSF-2.0",
+      "source_sha256": "59def21a3170a29c8a623b97fe327983657e4dae02d252d28ff6a33c8120b141"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/TheAlgorithms/Python/9059f70e80e3be3c987b9e7c20d63f5053b0d440/sorts/insertion_sort.py",
+      "kind": "code",
+      "license": "MIT",
+      "source_sha256": "2b244e03a5831e74fc615090828949d6155b56eb1e898e34e021c73ac0723b75"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/TheAlgorithms/Python/9059f70e80e3be3c987b9e7c20d63f5053b0d440/sorts/selection_sort.py",
+      "kind": "code",
+      "license": "MIT",
+      "source_sha256": "b127ba324e56ee5282b62b3336bc3c7e6e750414916c0222f6039cefb4bf2fa0"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/TheAlgorithms/Python/9059f70e80e3be3c987b9e7c20d63f5053b0d440/sorts/bubble_sort.py",
+      "kind": "code",
+      "license": "MIT",
+      "source_sha256": "6d35fcc577638b72f5e6865e71edda8cea02295faa213a74fbedaed1b53597a8"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/TheAlgorithms/Python/9059f70e80e3be3c987b9e7c20d63f5053b0d440/sorts/merge_sort.py",
+      "kind": "code",
+      "license": "MIT",
+      "source_sha256": "c37c47ef9c269dc5024ca579433f7c0cd7e61e3bb35e4885bbcebd9a24e2d9a3"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/TheAlgorithms/Python/9059f70e80e3be3c987b9e7c20d63f5053b0d440/sorts/quick_sort.py",
+      "kind": "code",
+      "license": "MIT",
+      "source_sha256": "2cdf0918efd16829cd4ac63a11b675e73b61ec77cf58f9d470f5c0730ec301c4"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/TheAlgorithms/Python/9059f70e80e3be3c987b9e7c20d63f5053b0d440/sorts/cocktail_shaker_sort.py",
+      "kind": "code",
+      "license": "MIT",
+      "source_sha256": "8290e33901c996127ca489e5e14b75dcea34e43cdfcd996a094b6c13c4706d0e"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/TheAlgorithms/Python/9059f70e80e3be3c987b9e7c20d63f5053b0d440/searches/binary_search.py",
+      "kind": "code",
+      "license": "MIT",
+      "source_sha256": "806dcbccdf28691b8b584deca62edc0da0a55adf19e9ac15ee3755b97f6ca8c3"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/TheAlgorithms/Python/9059f70e80e3be3c987b9e7c20d63f5053b0d440/searches/linear_search.py",
+      "kind": "code",
+      "license": "MIT",
+      "source_sha256": "1336d1906f4a77f0eaf8f8a49d2395bde1517d67deb3e6d94af67c4f9f9405d4"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/TheAlgorithms/Python/9059f70e80e3be3c987b9e7c20d63f5053b0d440/maths/euclidean_distance.py",
+      "kind": "code",
+      "license": "MIT",
+      "source_sha256": "00d03d949cc63271148cc57ad2ff164903a57b2e811ff8531f9ebf3260e770a2"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/TheAlgorithms/Python/9059f70e80e3be3c987b9e7c20d63f5053b0d440/maths/extended_euclidean_algorithm.py",
+      "kind": "code",
+      "license": "MIT",
+      "source_sha256": "932d502e02bc3a6fe680a8185159cba3757556f91427758d2cfe288ee6d07f16"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/TheAlgorithms/Python/9059f70e80e3be3c987b9e7c20d63f5053b0d440/maths/trapezoidal_rule.py",
+      "kind": "code",
+      "license": "MIT",
+      "source_sha256": "e7caf079a5a345b17f8723de93138f70fcdb7df8307c9dc7766cb929722e0a36"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/TheAlgorithms/Python/9059f70e80e3be3c987b9e7c20d63f5053b0d440/maths/polynomials/single_indeterminate_operations.py",
+      "kind": "code",
+      "license": "MIT",
+      "source_sha256": "bc4fd0b2b68b0f1666d42fff722499c2cd72c119f678dbbcc4ef7b990f12c91e"
+    }
+  ],
+  "failures": []
+}
