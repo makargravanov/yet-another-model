@@ -23,9 +23,10 @@ from architecture.models import build, parameter_count
 def arguments():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--train", required=True)
+    p.add_argument("--vocab-train", help="Alternate train split for the shared tokenizer only")
     p.add_argument("--val", required=True)
     p.add_argument("--out", required=True)
-    p.add_argument("--model", choices=["memory", "nocursor", "transformer", "rotary"], required=True)
+    p.add_argument("--model", choices=["memory", "nocursor", "clock", "transformer", "rotary"], required=True)
     p.add_argument("--init", choices=["random", "lexical", "shuffled"], default="random")
     p.add_argument("--width", type=int, default=96, help="Recurrent width defining paired budget")
     p.add_argument("--steps", type=int, default=1000)
@@ -36,6 +37,7 @@ def arguments():
     p.add_argument("--batch", type=int, default=24)
     p.add_argument("--lr", type=float, default=0.002)
     p.add_argument("--dropout", type=float, default=0.0)
+    p.add_argument("--symbols", type=int, default=0, help="Local reversible numeral slots (0=off)")
     p.add_argument("--max-tokens", type=int, default=1024)
     p.add_argument("--val-every", type=int, default=250)
     p.add_argument("--log-every", type=int, default=50)
@@ -110,8 +112,11 @@ def main(args):
     if any(row.get("split", "val") not in ("val", "validation", "dev") for row in val):
         raise ValueError("Use a validation split, not test, for optimization")
     corpus = rows(args.pretrain) if args.pretrain else []
-    texts = [row[k] for row in train for k in ("prompt", "code")]
-    vocab = Vocabulary.fit(texts + [row["text"] for row in corpus], args.max_tokens)
+    lex_rows = rows(args.vocab_train) if args.vocab_train else train
+    if not lex_rows or any(row.get("split", "train") != "train" for row in lex_rows):
+        raise ValueError("Vocabulary data must be a non-empty train split")
+    texts = [row[k] for row in lex_rows for k in ("prompt", "code")]
+    vocab = Vocabulary.fit(texts + [row["text"] for row in corpus], args.max_tokens, symbols=args.symbols)
     model = build(args.model, len(vocab.tokens), args.width, args.dropout)
     if parameter_count(model) > 10_000_000:
         raise ValueError("Model exceeds the experiment's 10M limit")
@@ -122,7 +127,8 @@ def main(args):
     config = dict(vars(args), params=parameter_count(model), embedding=list(model.embedding.weight.shape),
                   train_n=len(train), val_n=len(val), init_stats=init_stats, torch=str(torch.__version__),
                   fingerprints={k: fingerprint(v) for k, v in
-                                (("train", args.train), ("val", args.val), ("corpus", args.pretrain)) if v})
+                                (("train", args.train), ("val", args.val),
+                                 ("corpus", args.pretrain), ("vocab_train", args.vocab_train)) if v})
     (run / "config.json").write_text(json.dumps(config, indent=2) + "\n")
     emit(event="start", **config)
 

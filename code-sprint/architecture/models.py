@@ -43,11 +43,12 @@ class CursorMemory(Generator):
     time all shifts and both reads can run in parallel across target tokens.
     """
 
-    def __init__(self, vocab, width=96, dropout=0.0, cursor=True):
+    def __init__(self, vocab, width=96, dropout=0.0, cursor=True, clock=False):
         super().__init__(vocab, width, dropout)
         if width % 2:
             raise ValueError("Recurrent width must be even")
         self.cursor = cursor
+        self.clock = clock
         self.left = nn.GRU(width, width // 2, batch_first=True)
         self.right = nn.GRU(width, width // 2, batch_first=True)
         self.tape_norm = nn.LayerNorm(width)
@@ -62,6 +63,16 @@ class CursorMemory(Generator):
             self.move = nn.Linear(width, 6)
         self.merge = nn.Linear(width * 2, width)
         self.mlp = mlp(width, 2 * width, dropout)
+        if clock:
+            # Both streams learn monotonically increasing coordinates, without
+            # any alignment labels. Small learned increments can effectively
+            # skip punctuation or linger across a long generated expression.
+            self.source_rate = nn.Linear(width, 1)
+            self.target_rate = nn.Sequential(nn.LayerNorm(width), nn.Linear(width, 1))
+
+    @staticmethod
+    def ticks(logits):
+        return (0.03 + 1.94 * logits.sigmoid()).cumsum(1)
 
     def encode(self, prompts):
         valid = prompts != 0
@@ -76,8 +87,13 @@ class CursorMemory(Generator):
         last = (lengths - 1)[..., None].expand(-1, -1, left.size(-1))
         summary = torch.cat([h.gather(1, last) for h in (left, right)], -1)
         tape = torch.cat([left, right.gather(1, rev[..., None].expand_as(right))], -1)
-        keys, values = self.key_value(self.tape_norm(tape)).chunk(2, dim=-1)
-        return keys.transpose(1, 2), values, valid[:, None, :], summary.transpose(0, 1).contiguous()
+        tape = self.tape_norm(tape)
+        keys, values = self.key_value(tape).chunk(2, dim=-1)
+        memory = (keys.transpose(1, 2), values, valid[:, None, :], summary.transpose(0, 1).contiguous())
+        if self.clock:
+            positions = self.ticks(self.source_rate(tape)).transpose(1, 2)
+            return (*memory, positions)
+        return memory
 
     def move_prior(self, context, first, previous):
         history = torch.cat([previous, first[:, :-1]], 1)
@@ -89,21 +105,31 @@ class CursorMemory(Generator):
         return trust.sigmoid() * shifted.clamp_min(1e-5).log()
 
     def decode(self, memory, prefixes, state=None):
-        keys, values, valid, summary = memory
+        keys, values, valid, summary = memory[:4]
         if state is None:
-            state = summary, summary, torch.zeros_like(valid, dtype=values.dtype)
+            size = 1 if self.clock else keys.size(2)
+            state = summary, summary, values.new_zeros((keys.size(0), 1, size))
         trace, h1 = self.controller(self.drop(self.embedding(prefixes)), state[0])
         scale = keys.size(1) ** -0.5
         scores = (self.first_query(trace) @ keys) * scale
+        if self.clock:
+            # No normalization by target length: the end of the continuation
+            # cannot be known at inference. Only prior accumulated ticks carry.
+            target = self.ticks(self.target_rate(trace)) + state[2]
+            penalty = (memory[4] - target).abs() * 0.25
+            scores = scores - penalty
         first = scores.masked_fill(~valid, -torch.inf).softmax(-1)
         combined = self.mix(torch.cat([trace, first @ values], -1))
         context, h2 = self.update(self.drop(combined), state[1])
         logits = (self.second_query(context) @ keys) * scale
         if self.cursor:
             logits = logits + self.move_prior(context, first, state[2])
+        if self.clock:
+            logits = logits - penalty
         second = logits.masked_fill(~valid, -torch.inf).softmax(-1)
         hidden = context + self.merge(torch.cat([trace, second @ values], -1))
-        return self.project(hidden + self.mlp(hidden)), (h1, h2, first[:, -1:])
+        carry = target[:, -1:] if self.clock else first[:, -1:]
+        return self.project(hidden + self.mlp(hidden)), (h1, h2, carry)
 
 
 class Attention(nn.Module):
@@ -218,8 +244,8 @@ class Transformer(Generator):
 
 def build(kind, vocab, width=96, dropout=0.0):
     """Choose Transformer FFN size to match the *actual* recurrent parameter budget."""
-    if kind in ("memory", "nocursor"):
-        return CursorMemory(vocab, width, dropout, cursor=kind == "memory")
+    if kind in ("memory", "nocursor", "clock"):
+        return CursorMemory(vocab, width, dropout, cursor=kind == "memory", clock=kind == "clock")
     if kind not in ("transformer", "rotary"):
         raise ValueError(f"Unknown kind: {kind}")
     tw = 8 * round(width * (2 / 3) / 8)

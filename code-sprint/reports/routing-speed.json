@@ -1,0 +1,82 @@
+[
+  {
+    "kind": "dense",
+    "params": 315750,
+    "prompt_tokens": 64,
+    "decode_tokens": 64,
+    "encoder_ms": 1.6685,
+    "decoder_ms": 48.9319,
+    "encoded_bytes": 49600,
+    "decode_cache_bytes": 1024
+  },
+  {
+    "kind": "routed",
+    "params": 315750,
+    "prompt_tokens": 64,
+    "decode_tokens": 64,
+    "encoder_ms": 1.7519,
+    "decoder_ms": 102.4503,
+    "encoded_bytes": 52672,
+    "decode_cache_bytes": 800
+  },
+  {
+    "kind": "dense",
+    "params": 315750,
+    "prompt_tokens": 256,
+    "decode_tokens": 64,
+    "encoder_ms": 23.0054,
+    "decoder_ms": 65.7783,
+    "encoded_bytes": 197248,
+    "decode_cache_bytes": 1792
+  },
+  {
+    "kind": "routed",
+    "params": 315750,
+    "prompt_tokens": 256,
+    "decode_tokens": 64,
+    "encoder_ms": 14.3128,
+    "decoder_ms": 109.4085,
+    "encoded_bytes": 209536,
+    "decode_cache_bytes": 896
+  },
+  {
+    "kind": "dense",
+    "params": 315750,
+    "prompt_tokens": 1024,
+    "decode_tokens": 64,
+    "encoder_ms": 52.4886,
+    "decoder_ms": 80.2738,
+    "encoded_bytes": 787840,
+    "decode_cache_bytes": 4864
+  },
+  {
+    "kind": "routed",
+    "params": 315750,
+    "prompt_tokens": 1024,
+    "decode_tokens": 64,
+    "encoder_ms": 55.6709,
+    "decoder_ms": 105.2615,
+    "encoded_bytes": 836992,
+    "decode_cache_bytes": 1280
+  },
+  {
+    "kind": "dense",
+    "params": 315750,
+    "prompt_tokens": 4096,
+    "decode_tokens": 64,
+    "encoder_ms": 265.3828,
+    "decoder_ms": 133.9102,
+    "encoded_bytes": 3150208,
+    "decode_cache_bytes": 17152
+  },
+  {
+    "kind": "routed",
+    "params": 315750,
+    "prompt_tokens": 4096,
+    "decode_tokens": 64,
+    "encoder_ms": 209.3712,
+    "decoder_ms": 118.5144,
+    "encoded_bytes": 3346816,
+    "decode_cache_bytes": 2816
+  }
+]

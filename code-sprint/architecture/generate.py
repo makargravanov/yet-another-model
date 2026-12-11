@@ -18,8 +18,8 @@ from architecture.models import build
 
 def load(path):
     checkpoint = torch.load(path, map_location="cpu", weights_only=True)
-    vocab = Vocabulary(checkpoint["tokens"])
     config = checkpoint["config"]
+    vocab = Vocabulary(checkpoint["tokens"], config.get("symbols", 0))
     model = build(config["model"], len(vocab.tokens), config["width"])
     model.load_state_dict(checkpoint["state_dict"])
     return model.eval(), vocab, checkpoint["meta"]
@@ -46,15 +46,16 @@ def generate(model, vocab, inputs, batch_size=48, max_new_tokens=192):
     predictions, capped, count = [], 0, 0
     for start in range(0, len(inputs), batch_size):
         batch = inputs[start:start + batch_size]
-        x = pad_sequence([encode_prompt(vocab, row["prompt"]) for row in batch],
+        bindings = [vocab.bindings(row["prompt"]) for row in batch]
+        x = pad_sequence([encode_prompt(vocab, row["prompt"], bind) for row, bind in zip(batch, bindings)],
                          batch_first=True, padding_value=PAD)
         if x.size(1) > 2048:
             raise ValueError("A prompt exceeds the paired 2048-token context")
-        for sample, ids in zip(batch, greedy(model, x, max_new_tokens)):
+        for sample, bind, ids in zip(batch, bindings, greedy(model, x, max_new_tokens)):
             if EOS not in ids:
                 capped += 1
             count += ids.index(EOS) + 1 if EOS in ids else len(ids)
-            predictions.append({"id": sample["id"], "code": vocab.decode(ids)})
+            predictions.append({"id": sample["id"], "code": vocab.decode(ids, bind)})
     return predictions, dict(capped=capped, generated_tokens=count)
 
 
