@@ -1,0 +1,63 @@
+{
+  "mode": "span",
+  "seed": 83,
+  "steps": 1500,
+  "batch": 32,
+  "torch": "2.8.0+cpu",
+  "train_examples": 16384,
+  "curve": [
+    {
+      "step": 300,
+      "cpu": 19.650120417,
+      "validation": {
+        "correct": 55,
+        "total": 512,
+        "both": 0,
+        "pairs": 256
+      }
+    },
+    {
+      "step": 600,
+      "cpu": 39.32634411199996,
+      "validation": {
+        "correct": 279,
+        "total": 512,
+        "both": 128,
+        "pairs": 256
+      }
+    },
+    {
+      "step": 900,
+      "cpu": 59.21363408999996,
+      "validation": {
+        "correct": 326,
+        "total": 512,
+        "both": 128,
+        "pairs": 256
+      }
+    },
+    {
+      "step": 1200,
+      "cpu": 78.66007834599989,
+      "validation": {
+        "correct": 384,
+        "total": 512,
+        "both": 128,
+        "pairs": 256
+      }
+    },
+    {
+      "step": 1500,
+      "cpu": 97.32171481199977,
+      "validation": {
+        "correct": 384,
+        "total": 512,
+        "both": 128,
+        "pairs": 256
+      }
+    }
+  ],
+  "data_sha256": "737d2866e9965f66d5f97ff2262432a507df131c98f9bc5e02605f83cad3906f",
+  "order_sha256": "e8802ce4660b3934e2295f49e465fb0879bc26e2452961cdbe2c495c7171c637",
+  "active_params": 76283
+}

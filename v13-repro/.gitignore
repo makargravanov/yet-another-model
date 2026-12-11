@@ -4,3 +4,4 @@ RusLit/
 runs/*.pt
 memory_followup/runs-*/*.pt
 *.log
+span_followup/runs/*.pt

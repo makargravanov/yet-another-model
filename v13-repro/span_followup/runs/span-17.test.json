@@ -1,0 +1,606 @@
+{
+  "familiar": {
+    "correct": 511,
+    "total": 512,
+    "both": 255,
+    "pairs": 256,
+    "swapped_correct": 512,
+    "all_four": 255,
+    "missing_eos": 0,
+    "samples": {
+      "all_four": [
+        {
+          "prompt": "Сегодня Вера по пути купила сыр. Сегодня Инна на рынке купила сок. Что купила Вера?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "сыр",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Вера по пути купила сыр. Сегодня Инна на рынке купила сок. Что купила Инна?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Вера по пути купила сок. Сегодня Инна на рынке купила сыр. Что купила Вера?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Вера по пути купила сок. Сегодня Инна на рынке купила сыр. Что купила Инна?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "сыр",
+          "eos": true
+        }
+      ],
+      "error": [
+        {
+          "prompt": "Сегодня сыр на рынке купила Лена. Сегодня сок купила Даша. Что купила Лена?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "шар",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня сыр на рынке купила Лена. Сегодня сок купила Даша. Что купила Даша?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня сок на рынке купила Лена. Сегодня сыр купила Даша. Что купила Лена?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня сок на рынке купила Лена. Сегодня сыр купила Даша. Что купила Даша?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "сыр",
+          "eos": true
+        }
+      ]
+    },
+    "ablate": {
+      "window": {
+        "correct": 154,
+        "total": 512,
+        "both": 36,
+        "pairs": 256,
+        "swapped_correct": 151,
+        "all_four": 28
+      },
+      "uniform": {
+        "correct": 53,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 53,
+        "all_four": 0
+      },
+      "timing": {
+        "correct": 53,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 53,
+        "all_four": 0
+      },
+      "wrong_key": {
+        "correct": 0,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 0,
+        "all_four": 0
+      },
+      "no_read": {
+        "correct": 50,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 49,
+        "all_four": 0
+      }
+    }
+  },
+  "mixed": {
+    "correct": 492,
+    "total": 512,
+    "both": 236,
+    "pairs": 256,
+    "swapped_correct": 483,
+    "all_four": 208,
+    "missing_eos": 0,
+    "samples": {
+      "error": [
+        {
+          "prompt": "Сегодня Вера по пути купила сыр. Сегодня сок на рынке купила Инна. Что купила Вера?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "сыр",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Вера по пути купила сыр. Сегодня сок на рынке купила Инна. Что купила Инна?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Вера по пути купила сок. Сегодня сыр на рынке купила Инна. Что купила Вера?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Вера по пути купила сок. Сегодня сыр на рынке купила Инна. Что купила Инна?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "шар",
+          "eos": true
+        }
+      ],
+      "all_four": [
+        {
+          "prompt": "Сегодня Женя купила мел. Сегодня сок по пути купила Соня. Что купила Женя?\nОтвет: ",
+          "answer": "мел",
+          "predicted": "мел",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Женя купила мел. Сегодня сок по пути купила Соня. Что купила Соня?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Женя купила сок. Сегодня мел по пути купила Соня. Что купила Женя?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Женя купила сок. Сегодня мел по пути купила Соня. Что купила Соня?\nОтвет: ",
+          "answer": "мел",
+          "predicted": "мел",
+          "eos": true
+        }
+      ]
+    },
+    "ablate": {
+      "window": {
+        "correct": 165,
+        "total": 512,
+        "both": 10,
+        "pairs": 256,
+        "swapped_correct": 172,
+        "all_four": 0
+      },
+      "uniform": {
+        "correct": 53,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 53,
+        "all_four": 0
+      },
+      "timing": {
+        "correct": 53,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 53,
+        "all_four": 0
+      },
+      "wrong_key": {
+        "correct": 18,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 24,
+        "all_four": 0
+      },
+      "no_read": {
+        "correct": 50,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 49,
+        "all_four": 0
+      }
+    }
+  },
+  "post": {
+    "correct": 511,
+    "total": 512,
+    "both": 255,
+    "pairs": 256,
+    "swapped_correct": 510,
+    "all_four": 253,
+    "missing_eos": 0,
+    "samples": {
+      "all_four": [
+        {
+          "prompt": "Сегодня Вера купила по пути сыр. Сегодня Инна купила на рынке сок. Что купила Вера?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "сыр",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Вера купила по пути сыр. Сегодня Инна купила на рынке сок. Что купила Инна?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Вера купила по пути сок. Сегодня Инна купила на рынке сыр. Что купила Вера?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Вера купила по пути сок. Сегодня Инна купила на рынке сыр. Что купила Инна?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "сыр",
+          "eos": true
+        }
+      ],
+      "error": [
+        {
+          "prompt": "Сегодня Маша купила на рынке лук. Сегодня Соня купила там сыр. Что купила Маша?\nОтвет: ",
+          "answer": "лук",
+          "predicted": "лук",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Маша купила на рынке лук. Сегодня Соня купила там сыр. Что купила Соня?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "сыр",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Маша купила на рынке сыр. Сегодня Соня купила там лук. Что купила Маша?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "шар",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Маша купила на рынке сыр. Сегодня Соня купила там лук. Что купила Соня?\nОтвет: ",
+          "answer": "лук",
+          "predicted": "лук",
+          "eos": true
+        }
+      ]
+    },
+    "ablate": {
+      "window": {
+        "correct": 161,
+        "total": 512,
+        "both": 28,
+        "pairs": 256,
+        "swapped_correct": 164,
+        "all_four": 22
+      },
+      "uniform": {
+        "correct": 53,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 53,
+        "all_four": 0
+      },
+      "timing": {
+        "correct": 53,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 53,
+        "all_four": 0
+      },
+      "wrong_key": {
+        "correct": 0,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 0,
+        "all_four": 0
+      },
+      "no_read": {
+        "correct": 50,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 49,
+        "all_four": 0
+      }
+    }
+  },
+  "long": {
+    "correct": 492,
+    "total": 512,
+    "both": 237,
+    "pairs": 256,
+    "swapped_correct": 491,
+    "all_four": 230,
+    "missing_eos": 0,
+    "samples": {
+      "all_four": [
+        {
+          "prompt": "Сегодня Вера на рынке рядом с домом купила сыр. Сегодня Инна по пути домой в лавке купила сок. Что купила Вера?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "сыр",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Вера на рынке рядом с домом купила сыр. Сегодня Инна по пути домой в лавке купила сок. Что купила Инна?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Вера на рынке рядом с домом купила сок. Сегодня Инна по пути домой в лавке купила сыр. Что купила Вера?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня Вера на рынке рядом с домом купила сок. Сегодня Инна по пути домой в лавке купила сыр. Что купила Инна?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "сыр",
+          "eos": true
+        }
+      ],
+      "error": [
+        {
+          "prompt": "Сегодня сыр на рынке рядом с домом купила Таня. Сегодня лук на рынке рядом с домом купила Нина. Что купила Таня?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "шар",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня сыр на рынке рядом с домом купила Таня. Сегодня лук на рынке рядом с домом купила Нина. Что купила Нина?\nОтвет: ",
+          "answer": "лук",
+          "predicted": "лук",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня лук на рынке рядом с домом купила Таня. Сегодня сыр на рынке рядом с домом купила Нина. Что купила Таня?\nОтвет: ",
+          "answer": "лук",
+          "predicted": "лук",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня лук на рынке рядом с домом купила Таня. Сегодня сыр на рынке рядом с домом купила Нина. Что купила Нина?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "шар",
+          "eos": true
+        }
+      ]
+    },
+    "ablate": {
+      "window": {
+        "correct": 54,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 53,
+        "all_four": 0
+      },
+      "uniform": {
+        "correct": 53,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 53,
+        "all_four": 0
+      },
+      "timing": {
+        "correct": 53,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 53,
+        "all_four": 0
+      },
+      "wrong_key": {
+        "correct": 0,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 0,
+        "all_four": 0
+      },
+      "no_read": {
+        "correct": 50,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 49,
+        "all_four": 0
+      }
+    }
+  },
+  "old_qa": {
+    "correct": 499,
+    "total": 512,
+    "both": 243,
+    "pairs": 256,
+    "swapped_correct": 497,
+    "all_four": 236,
+    "missing_eos": 0,
+    "samples": {
+      "all_four": [
+        {
+          "prompt": "Сегодня сок купила Инна, а сыр купила Вера. Что купила Вера?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "сыр",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня сок купила Инна, а сыр купила Вера. Что купила Инна?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня сыр купила Инна, а сок купила Вера. Что купила Вера?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Сегодня сыр купила Инна, а сок купила Вера. Что купила Инна?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "сыр",
+          "eos": true
+        }
+      ],
+      "error": [
+        {
+          "prompt": "Соня купила сыр. Маша купила сок. Что купила Соня?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Соня купила сыр. Маша купила сок. Что купила Маша?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Соня купила сок. Маша купила сыр. Что купила Соня?\nОтвет: ",
+          "answer": "сок",
+          "predicted": "сок",
+          "eos": true
+        },
+        {
+          "prompt": "Соня купила сок. Маша купила сыр. Что купила Маша?\nОтвет: ",
+          "answer": "сыр",
+          "predicted": "шар",
+          "eos": true
+        }
+      ]
+    },
+    "ablate": {
+      "window": {
+        "correct": 282,
+        "total": 512,
+        "both": 128,
+        "pairs": 256,
+        "swapped_correct": 282,
+        "all_four": 128
+      },
+      "uniform": {
+        "correct": 53,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 53,
+        "all_four": 0
+      },
+      "timing": {
+        "correct": 53,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 53,
+        "all_four": 0
+      },
+      "wrong_key": {
+        "correct": 8,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 10,
+        "all_four": 0
+      },
+      "no_read": {
+        "correct": 50,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 49,
+        "all_four": 0
+      }
+    }
+  },
+  "python": {
+    "correct": 96,
+    "total": 512,
+    "both": 7,
+    "pairs": 256,
+    "swapped_correct": 109,
+    "all_four": 0,
+    "missing_eos": 0,
+    "samples": {
+      "error": [
+        {
+          "prompt": "d = 9\nk = 4\nЧто выведет print(d)?\nОтвет: ",
+          "answer": "9",
+          "predicted": "9",
+          "eos": true
+        },
+        {
+          "prompt": "d = 9\nk = 4\nЧто выведет print(k)?\nОтвет: ",
+          "answer": "4",
+          "predicted": "6",
+          "eos": true
+        },
+        {
+          "prompt": "d = 4\nk = 9\nЧто выведет print(d)?\nОтвет: ",
+          "answer": "4",
+          "predicted": "8",
+          "eos": true
+        },
+        {
+          "prompt": "d = 4\nk = 9\nЧто выведет print(k)?\nОтвет: ",
+          "answer": "9",
+          "predicted": "9",
+          "eos": true
+        }
+      ]
+    },
+    "ablate": {
+      "window": {
+        "correct": 65,
+        "total": 512,
+        "both": 5,
+        "pairs": 256,
+        "swapped_correct": 75,
+        "all_four": 0
+      },
+      "uniform": {
+        "correct": 55,
+        "total": 512,
+        "both": 0,
+        "pairs": 256,
+        "swapped_correct": 55,
+        "all_four": 0
+      },
+      "timing": {
+        "correct": 79,
+        "total": 512,
+        "both": 3,
+        "pairs": 256,
+        "swapped_correct": 80,
+        "all_four": 1
+      },
+      "wrong_key": {
+        "correct": 45,
+        "total": 512,
+        "both": 2,
+        "pairs": 256,
+        "swapped_correct": 52,
+        "all_four": 0
+      },
+      "no_read": {
+        "correct": 59,
+        "total": 512,
+        "both": 1,
+        "pairs": 256,
+        "swapped_correct": 56,
+        "all_four": 0
+      }
+    }
+  }
+}
