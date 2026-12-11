@@ -1,0 +1,306 @@
+{
+  "combined": {
+    "control": {
+      "exact": 683,
+      "passed": 684,
+      "statuses": {
+        "pass": 684,
+        "rejected": 73,
+        "runtime": 40,
+        "syntax": 223,
+        "wrong": 126
+      }
+    },
+    "delta": -14,
+    "independent": {
+      "exact": 668,
+      "passed": 670,
+      "statuses": {
+        "pass": 670,
+        "rejected": 45,
+        "runtime": 20,
+        "syntax": 306,
+        "unsupported": 1,
+        "wrong": 104
+      }
+    },
+    "n": 1146,
+    "paired": {
+      "both": 644,
+      "control_only": 40,
+      "neither": 436,
+      "treatment_only": 26
+    },
+    "suites": {
+      "control_flow": {
+        "control": {
+          "exact": 172,
+          "passed": 173,
+          "statuses": {
+            "pass": 173,
+            "rejected": 16,
+            "runtime": 36,
+            "syntax": 89,
+            "wrong": 70
+          }
+        },
+        "delta": -20,
+        "independent": {
+          "exact": 151,
+          "passed": 153,
+          "statuses": {
+            "pass": 153,
+            "rejected": 17,
+            "runtime": 19,
+            "syntax": 128,
+            "unsupported": 1,
+            "wrong": 66
+          }
+        },
+        "n": 384,
+        "paired": {
+          "both": 153,
+          "control_only": 20,
+          "neither": 211
+        }
+      },
+      "repair": {
+        "control": {
+          "exact": 244,
+          "passed": 244,
+          "statuses": {
+            "pass": 244,
+            "rejected": 27,
+            "runtime": 3,
+            "syntax": 69,
+            "wrong": 35
+          }
+        },
+        "delta": -4,
+        "independent": {
+          "exact": 240,
+          "passed": 240,
+          "statuses": {
+            "pass": 240,
+            "rejected": 18,
+            "runtime": 1,
+            "syntax": 92,
+            "wrong": 27
+          }
+        },
+        "n": 378,
+        "paired": {
+          "both": 226,
+          "control_only": 18,
+          "neither": 120,
+          "treatment_only": 14
+        }
+      },
+      "synthesis": {
+        "control": {
+          "exact": 267,
+          "passed": 267,
+          "statuses": {
+            "pass": 267,
+            "rejected": 30,
+            "runtime": 1,
+            "syntax": 65,
+            "wrong": 21
+          }
+        },
+        "delta": 10,
+        "independent": {
+          "exact": 277,
+          "passed": 277,
+          "statuses": {
+            "pass": 277,
+            "rejected": 10,
+            "syntax": 86,
+            "wrong": 11
+          }
+        },
+        "n": 384,
+        "paired": {
+          "both": 265,
+          "control_only": 2,
+          "neither": 105,
+          "treatment_only": 12
+        }
+      }
+    }
+  },
+  "exploratory": true,
+  "natural": {
+    "control": {
+      "exact": 0,
+      "passed": 0,
+      "statuses": {
+        "rejected": 1,
+        "syntax": 5
+      }
+    },
+    "delta": 0,
+    "independent": {
+      "exact": 0,
+      "passed": 0,
+      "statuses": {
+        "rejected": 3,
+        "runtime": 1,
+        "syntax": 2
+      }
+    },
+    "n": 6,
+    "paired": {
+      "neither": 6
+    }
+  },
+  "natural_diagnostics": {
+    "max_target_tokens": 111,
+    "prompts_with_unknown_words": 5
+  },
+  "runs": {
+    "control": {
+      "params": 318918,
+      "stream": {
+        "epochs": [
+          {
+            "examples": 12746,
+            "natural": 0,
+            "natural_by_epoch_quintile": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "steps": 532
+          },
+          {
+            "examples": 12746,
+            "natural": 0,
+            "natural_by_epoch_quintile": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "steps": 532
+          },
+          {
+            "examples": 10464,
+            "natural": 0,
+            "natural_by_epoch_quintile": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "steps": 436
+          }
+        ],
+        "examples": 35956,
+        "presentations": 0,
+        "source_tokens": 3103699,
+        "steps": 1500,
+        "target_tokens": 1863879,
+        "unique": 0,
+        "unique_exposures_histogram": {}
+      },
+      "synthetic_val_nll": 0.2452572655103717,
+      "train_cpu_sec": 175.7861,
+      "train_wall_sec": 190.8813,
+      "vocab_size": 545
+    },
+    "independent": {
+      "params": 318918,
+      "stream": {
+        "epochs": [
+          {
+            "examples": 12746,
+            "natural": 255,
+            "natural_by_epoch_quintile": [
+              51,
+              42,
+              49,
+              64,
+              49
+            ],
+            "steps": 532
+          },
+          {
+            "examples": 12746,
+            "natural": 255,
+            "natural_by_epoch_quintile": [
+              42,
+              50,
+              56,
+              47,
+              60
+            ],
+            "steps": 532
+          },
+          {
+            "examples": 10464,
+            "natural": 216,
+            "natural_by_epoch_quintile": [
+              52,
+              45,
+              60,
+              55,
+              4
+            ],
+            "steps": 436
+          }
+        ],
+        "examples": 35956,
+        "presentations": 726,
+        "source_tokens": 3093205,
+        "steps": 1500,
+        "target_tokens": 1855077,
+        "unique": 25,
+        "unique_exposures_histogram": {
+          "27": 3,
+          "28": 6,
+          "29": 10,
+          "30": 2,
+          "31": 2,
+          "32": 1,
+          "33": 1
+        }
+      },
+      "synthetic_val_nll": 0.2761216564412409,
+      "train_cpu_sec": 175.5774,
+      "train_wall_sec": 176.3141,
+      "vocab_size": 545
+    }
+  },
+  "shared_vocab_fingerprint": "ad66d271bacf6aeadf922b3b7b0d5e0ac03c160937a93636d481931764d4d31b",
+  "train_groups": 14,
+  "training_fit_not_validation": {
+    "control": {
+      "exact": 0,
+      "passed": 0,
+      "statuses": {
+        "rejected": 7,
+        "runtime": 2,
+        "syntax": 14,
+        "wrong": 2
+      }
+    },
+    "delta": 25,
+    "independent": {
+      "exact": 25,
+      "passed": 25,
+      "statuses": {
+        "pass": 25
+      }
+    },
+    "n": 25,
+    "paired": {
+      "treatment_only": 25
+    }
+  },
+  "val_groups": 5
+}

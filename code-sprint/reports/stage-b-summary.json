@@ -1,0 +1,235 @@
+{
+  "17": {
+    "models": {
+      "dual": {
+        "by_suite": {
+          "synthesis": {
+            "total": 384,
+            "passed": 285
+          },
+          "non_repair": {
+            "total": 768,
+            "passed": 474
+          },
+          "control_flow": {
+            "total": 384,
+            "passed": 189
+          },
+          "repair": {
+            "total": 369,
+            "passed": 271
+          }
+        },
+        "mixed_pass": 745,
+        "mixed_n": 1137,
+        "public_pass": 0,
+        "public_n": 37,
+        "independent_pass": 0,
+        "independent_n": 24,
+        "inference_cpu": 12.011451196,
+        "inference_wall": 12.03520444600008,
+        "generated_tokens": 77394
+      },
+      "rclock": {
+        "by_suite": {
+          "synthesis": {
+            "total": 384,
+            "passed": 278
+          },
+          "non_repair": {
+            "total": 768,
+            "passed": 464
+          },
+          "control_flow": {
+            "total": 384,
+            "passed": 186
+          },
+          "repair": {
+            "total": 369,
+            "passed": 243
+          }
+        },
+        "mixed_pass": 707,
+        "mixed_n": 1137,
+        "public_pass": 0,
+        "public_n": 37,
+        "independent_pass": 0,
+        "independent_n": 24,
+        "inference_cpu": 13.842535493,
+        "inference_wall": 13.902240845000051,
+        "generated_tokens": 68439
+      },
+      "rotary": {
+        "by_suite": {
+          "synthesis": {
+            "total": 384,
+            "passed": 223
+          },
+          "non_repair": {
+            "total": 768,
+            "passed": 410
+          },
+          "control_flow": {
+            "total": 384,
+            "passed": 187
+          },
+          "repair": {
+            "total": 369,
+            "passed": 222
+          }
+        },
+        "mixed_pass": 632,
+        "mixed_n": 1137,
+        "public_pass": 0,
+        "public_n": 37,
+        "independent_pass": 0,
+        "independent_n": 24,
+        "inference_cpu": 16.324840671,
+        "inference_wall": 16.35458221800036,
+        "generated_tokens": 76822
+      }
+    },
+    "dual_vs_rclock": {
+      "synthesis": {
+        "neither": 96,
+        "both": 275,
+        "dual_only": 10,
+        "rclock_only": 3
+      },
+      "non_repair": {
+        "neither": 288,
+        "both": 458,
+        "dual_only": 16,
+        "rclock_only": 6
+      },
+      "control_flow": {
+        "neither": 192,
+        "both": 183,
+        "rclock_only": 3,
+        "dual_only": 6
+      },
+      "repair": {
+        "neither": 95,
+        "both": 240,
+        "dual_only": 31,
+        "rclock_only": 3
+      }
+    }
+  },
+  "83": {
+    "models": {
+      "dual": {
+        "by_suite": {
+          "synthesis": {
+            "total": 384,
+            "passed": 284
+          },
+          "non_repair": {
+            "total": 768,
+            "passed": 476
+          },
+          "control_flow": {
+            "total": 384,
+            "passed": 192
+          },
+          "repair": {
+            "total": 369,
+            "passed": 270
+          }
+        },
+        "mixed_pass": 746,
+        "mixed_n": 1137,
+        "public_pass": 0,
+        "public_n": 37,
+        "independent_pass": 0,
+        "independent_n": 24,
+        "inference_cpu": 8.51530968,
+        "inference_wall": 8.591505173999849,
+        "generated_tokens": 72649
+      },
+      "rclock": {
+        "by_suite": {
+          "synthesis": {
+            "total": 384,
+            "passed": 276
+          },
+          "non_repair": {
+            "total": 768,
+            "passed": 467
+          },
+          "control_flow": {
+            "total": 384,
+            "passed": 191
+          },
+          "repair": {
+            "total": 369,
+            "passed": 236
+          }
+        },
+        "mixed_pass": 703,
+        "mixed_n": 1137,
+        "public_pass": 0,
+        "public_n": 37,
+        "independent_pass": 0,
+        "independent_n": 24,
+        "inference_cpu": 14.620785850999999,
+        "inference_wall": 14.636515415999838,
+        "generated_tokens": 67400
+      },
+      "rotary": {
+        "by_suite": {
+          "synthesis": {
+            "total": 384,
+            "passed": 242
+          },
+          "non_repair": {
+            "total": 768,
+            "passed": 403
+          },
+          "control_flow": {
+            "total": 384,
+            "passed": 161
+          },
+          "repair": {
+            "total": 369,
+            "passed": 215
+          }
+        },
+        "mixed_pass": 618,
+        "mixed_n": 1137,
+        "public_pass": 0,
+        "public_n": 37,
+        "independent_pass": 0,
+        "independent_n": 24,
+        "inference_cpu": 14.535802699,
+        "inference_wall": 14.578373143000135,
+        "generated_tokens": 67945
+      }
+    },
+    "dual_vs_rclock": {
+      "synthesis": {
+        "neither": 98,
+        "both": 274,
+        "dual_only": 10,
+        "rclock_only": 2
+      },
+      "non_repair": {
+        "neither": 290,
+        "both": 465,
+        "dual_only": 11,
+        "rclock_only": 2
+      },
+      "control_flow": {
+        "neither": 192,
+        "both": 191,
+        "dual_only": 1
+      },
+      "repair": {
+        "neither": 98,
+        "both": 235,
+        "dual_only": 35,
+        "rclock_only": 1
+      }
+    }
+  }
+}

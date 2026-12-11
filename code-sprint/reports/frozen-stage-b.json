@@ -1,0 +1,132 @@
+{
+  "stage": "B; dual selected by synthetic validation before all audit predictions; same-width two Transformer controls",
+  "max_new_tokens": 192,
+  "models": [
+    {
+      "label": "mixed-dual-17",
+      "checkpoint": "architecture/runs/dual-combined-17/last.pt",
+      "tasks": "combined/cache/test.jsonl",
+      "checkpoint_sha256": "6674d0389f2ce23304c62779cde12f8d5d537989b5331b60458765d0976dfd96",
+      "tasks_sha256": "ee350d163ae995eea1cf8708122e488873c71ce396b5b7d08989ac5f61c45e9a"
+    },
+    {
+      "label": "literal-public-dual-17",
+      "checkpoint": "architecture/runs/dual-combined-17/last.pt",
+      "tasks": "external/cache/humaneval-literal-slice.jsonl",
+      "checkpoint_sha256": "6674d0389f2ce23304c62779cde12f8d5d537989b5331b60458765d0976dfd96",
+      "tasks_sha256": "ee55f1f14093740c3127501f33cac36de4185b8cda70f0f95747e3306942f061"
+    },
+    {
+      "label": "new-utilities-dual-17",
+      "checkpoint": "architecture/runs/dual-combined-17/last.pt",
+      "tasks": "benchmark/cache/human-style.jsonl",
+      "checkpoint_sha256": "6674d0389f2ce23304c62779cde12f8d5d537989b5331b60458765d0976dfd96",
+      "tasks_sha256": "755a063e6911224aab6a98f340fc9dc5db51fa92a078fc80c051c1978dd00232"
+    },
+    {
+      "label": "mixed-rotary-17",
+      "checkpoint": "combined/runs/symbols-rotary-w128-17/last.pt",
+      "tasks": "combined/cache/test.jsonl",
+      "checkpoint_sha256": "9cb770679af7fbc10b35f23d0609055a56fead504393f54b95988e633ada0385",
+      "tasks_sha256": "ee350d163ae995eea1cf8708122e488873c71ce396b5b7d08989ac5f61c45e9a"
+    },
+    {
+      "label": "literal-public-rotary-17",
+      "checkpoint": "combined/runs/symbols-rotary-w128-17/last.pt",
+      "tasks": "external/cache/humaneval-literal-slice.jsonl",
+      "checkpoint_sha256": "9cb770679af7fbc10b35f23d0609055a56fead504393f54b95988e633ada0385",
+      "tasks_sha256": "ee55f1f14093740c3127501f33cac36de4185b8cda70f0f95747e3306942f061"
+    },
+    {
+      "label": "new-utilities-rotary-17",
+      "checkpoint": "combined/runs/symbols-rotary-w128-17/last.pt",
+      "tasks": "benchmark/cache/human-style.jsonl",
+      "checkpoint_sha256": "9cb770679af7fbc10b35f23d0609055a56fead504393f54b95988e633ada0385",
+      "tasks_sha256": "755a063e6911224aab6a98f340fc9dc5db51fa92a078fc80c051c1978dd00232"
+    },
+    {
+      "label": "mixed-rclock-17",
+      "checkpoint": "architecture/runs/rclock-combined-17/last.pt",
+      "tasks": "combined/cache/test.jsonl",
+      "checkpoint_sha256": "b0ff27a738630ba8299e24e4dbfffc974f3aa7debc3071cd55194c7e11f4f026",
+      "tasks_sha256": "ee350d163ae995eea1cf8708122e488873c71ce396b5b7d08989ac5f61c45e9a"
+    },
+    {
+      "label": "literal-public-rclock-17",
+      "checkpoint": "architecture/runs/rclock-combined-17/last.pt",
+      "tasks": "external/cache/humaneval-literal-slice.jsonl",
+      "checkpoint_sha256": "b0ff27a738630ba8299e24e4dbfffc974f3aa7debc3071cd55194c7e11f4f026",
+      "tasks_sha256": "ee55f1f14093740c3127501f33cac36de4185b8cda70f0f95747e3306942f061"
+    },
+    {
+      "label": "new-utilities-rclock-17",
+      "checkpoint": "architecture/runs/rclock-combined-17/last.pt",
+      "tasks": "benchmark/cache/human-style.jsonl",
+      "checkpoint_sha256": "b0ff27a738630ba8299e24e4dbfffc974f3aa7debc3071cd55194c7e11f4f026",
+      "tasks_sha256": "755a063e6911224aab6a98f340fc9dc5db51fa92a078fc80c051c1978dd00232"
+    },
+    {
+      "label": "mixed-dual-83",
+      "checkpoint": "architecture/runs/dual-combined-83/last.pt",
+      "tasks": "combined/cache/test.jsonl",
+      "checkpoint_sha256": "980f8f10b3bd1351c146df62dd3e2962039ce9ae3561d9eed573d0b09628c34b",
+      "tasks_sha256": "ee350d163ae995eea1cf8708122e488873c71ce396b5b7d08989ac5f61c45e9a"
+    },
+    {
+      "label": "literal-public-dual-83",
+      "checkpoint": "architecture/runs/dual-combined-83/last.pt",
+      "tasks": "external/cache/humaneval-literal-slice.jsonl",
+      "checkpoint_sha256": "980f8f10b3bd1351c146df62dd3e2962039ce9ae3561d9eed573d0b09628c34b",
+      "tasks_sha256": "ee55f1f14093740c3127501f33cac36de4185b8cda70f0f95747e3306942f061"
+    },
+    {
+      "label": "new-utilities-dual-83",
+      "checkpoint": "architecture/runs/dual-combined-83/last.pt",
+      "tasks": "benchmark/cache/human-style.jsonl",
+      "checkpoint_sha256": "980f8f10b3bd1351c146df62dd3e2962039ce9ae3561d9eed573d0b09628c34b",
+      "tasks_sha256": "755a063e6911224aab6a98f340fc9dc5db51fa92a078fc80c051c1978dd00232"
+    },
+    {
+      "label": "mixed-rotary-83",
+      "checkpoint": "architecture/runs/rotary-combined-83/last.pt",
+      "tasks": "combined/cache/test.jsonl",
+      "checkpoint_sha256": "87e3203d8aab180ef449bc43ba1a274e655c9b6b0c4f82b64ea29990b568a78f",
+      "tasks_sha256": "ee350d163ae995eea1cf8708122e488873c71ce396b5b7d08989ac5f61c45e9a"
+    },
+    {
+      "label": "literal-public-rotary-83",
+      "checkpoint": "architecture/runs/rotary-combined-83/last.pt",
+      "tasks": "external/cache/humaneval-literal-slice.jsonl",
+      "checkpoint_sha256": "87e3203d8aab180ef449bc43ba1a274e655c9b6b0c4f82b64ea29990b568a78f",
+      "tasks_sha256": "ee55f1f14093740c3127501f33cac36de4185b8cda70f0f95747e3306942f061"
+    },
+    {
+      "label": "new-utilities-rotary-83",
+      "checkpoint": "architecture/runs/rotary-combined-83/last.pt",
+      "tasks": "benchmark/cache/human-style.jsonl",
+      "checkpoint_sha256": "87e3203d8aab180ef449bc43ba1a274e655c9b6b0c4f82b64ea29990b568a78f",
+      "tasks_sha256": "755a063e6911224aab6a98f340fc9dc5db51fa92a078fc80c051c1978dd00232"
+    },
+    {
+      "label": "mixed-rclock-83",
+      "checkpoint": "architecture/runs/rclock-combined-83/last.pt",
+      "tasks": "combined/cache/test.jsonl",
+      "checkpoint_sha256": "a37f1be48caa2375bca1e32f7b8d05907ea028655f83a160d1d186d3f4900371",
+      "tasks_sha256": "ee350d163ae995eea1cf8708122e488873c71ce396b5b7d08989ac5f61c45e9a"
+    },
+    {
+      "label": "literal-public-rclock-83",
+      "checkpoint": "architecture/runs/rclock-combined-83/last.pt",
+      "tasks": "external/cache/humaneval-literal-slice.jsonl",
+      "checkpoint_sha256": "a37f1be48caa2375bca1e32f7b8d05907ea028655f83a160d1d186d3f4900371",
+      "tasks_sha256": "ee55f1f14093740c3127501f33cac36de4185b8cda70f0f95747e3306942f061"
+    },
+    {
+      "label": "new-utilities-rclock-83",
+      "checkpoint": "architecture/runs/rclock-combined-83/last.pt",
+      "tasks": "benchmark/cache/human-style.jsonl",
+      "checkpoint_sha256": "a37f1be48caa2375bca1e32f7b8d05907ea028655f83a160d1d186d3f4900371",
+      "tasks_sha256": "755a063e6911224aab6a98f340fc9dc5db51fa92a078fc80c051c1978dd00232"
+    }
+  ]
+}

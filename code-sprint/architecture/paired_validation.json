@@ -1,0 +1,326 @@
+{
+  "split": "mixed validation, not test",
+  "settings": {
+    "width": 128,
+    "batch": 24,
+    "steps": 1800,
+    "threads": 1,
+    "symbols": 8,
+    "lr": 0.002,
+    "dropout": 0.0,
+    "presteps": 0,
+    "init": "random",
+    "move_header": 0,
+    "byte_rate": 0,
+    "fingerprints": {
+      "train": "13501d4452794d2ede4b032ade3526c18628826a6ae4629c3112376589ae4d9d",
+      "val": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241"
+    }
+  },
+  "seeds": [
+    17,
+    83
+  ],
+  "comparisons": {
+    "all": {
+      "rotary": {
+        "by_seed": {
+          "17": {
+            "n": 1146,
+            "dual": 753,
+            "baseline": 643,
+            "dual_only": 114,
+            "baseline_only": 4,
+            "both": 639,
+            "neither": 389
+          },
+          "83": {
+            "n": 1146,
+            "dual": 758,
+            "baseline": 635,
+            "dual_only": 123,
+            "baseline_only": 0,
+            "both": 635,
+            "neither": 388
+          }
+        },
+        "dual_wins_same_ids_both_seeds": 60,
+        "baseline_wins_same_ids_both_seeds": 0
+      },
+      "rclock": {
+        "by_seed": {
+          "17": {
+            "n": 1146,
+            "dual": 753,
+            "baseline": 737,
+            "dual_only": 26,
+            "baseline_only": 10,
+            "both": 727,
+            "neither": 383
+          },
+          "83": {
+            "n": 1146,
+            "dual": 758,
+            "baseline": 727,
+            "dual_only": 33,
+            "baseline_only": 2,
+            "both": 725,
+            "neither": 386
+          }
+        },
+        "dual_wins_same_ids_both_seeds": 14,
+        "baseline_wins_same_ids_both_seeds": 2
+      }
+    },
+    "without_repair": {
+      "rotary": {
+        "by_seed": {
+          "17": {
+            "n": 768,
+            "dual": 474,
+            "baseline": 408,
+            "dual_only": 70,
+            "baseline_only": 4,
+            "both": 404,
+            "neither": 290
+          },
+          "83": {
+            "n": 768,
+            "dual": 478,
+            "baseline": 398,
+            "dual_only": 80,
+            "baseline_only": 0,
+            "both": 398,
+            "neither": 290
+          }
+        },
+        "dual_wins_same_ids_both_seeds": 36,
+        "baseline_wins_same_ids_both_seeds": 0
+      },
+      "rclock": {
+        "by_seed": {
+          "17": {
+            "n": 768,
+            "dual": 474,
+            "baseline": 471,
+            "dual_only": 10,
+            "baseline_only": 7,
+            "both": 464,
+            "neither": 287
+          },
+          "83": {
+            "n": 768,
+            "dual": 478,
+            "baseline": 473,
+            "dual_only": 6,
+            "baseline_only": 1,
+            "both": 472,
+            "neither": 289
+          }
+        },
+        "dual_wins_same_ids_both_seeds": 1,
+        "baseline_wins_same_ids_both_seeds": 1
+      }
+    },
+    "repair_only": {
+      "rotary": {
+        "by_seed": {
+          "17": {
+            "n": 378,
+            "dual": 279,
+            "baseline": 235,
+            "dual_only": 44,
+            "baseline_only": 0,
+            "both": 235,
+            "neither": 99
+          },
+          "83": {
+            "n": 378,
+            "dual": 280,
+            "baseline": 237,
+            "dual_only": 43,
+            "baseline_only": 0,
+            "both": 237,
+            "neither": 98
+          }
+        },
+        "dual_wins_same_ids_both_seeds": 24,
+        "baseline_wins_same_ids_both_seeds": 0
+      },
+      "rclock": {
+        "by_seed": {
+          "17": {
+            "n": 378,
+            "dual": 279,
+            "baseline": 266,
+            "dual_only": 16,
+            "baseline_only": 3,
+            "both": 263,
+            "neither": 96
+          },
+          "83": {
+            "n": 378,
+            "dual": 280,
+            "baseline": 254,
+            "dual_only": 27,
+            "baseline_only": 1,
+            "both": 253,
+            "neither": 97
+          }
+        },
+        "dual_wins_same_ids_both_seeds": 13,
+        "baseline_wins_same_ids_both_seeds": 1
+      }
+    },
+    "wording": {
+      "rotary": {
+        "by_seed": {
+          "17": {
+            "n": 384,
+            "dual": 0,
+            "baseline": 0,
+            "dual_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "neither": 384
+          },
+          "83": {
+            "n": 384,
+            "dual": 0,
+            "baseline": 0,
+            "dual_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "neither": 384
+          }
+        },
+        "dual_wins_same_ids_both_seeds": 0,
+        "baseline_wins_same_ids_both_seeds": 0
+      },
+      "rclock": {
+        "by_seed": {
+          "17": {
+            "n": 384,
+            "dual": 0,
+            "baseline": 4,
+            "dual_only": 0,
+            "baseline_only": 4,
+            "both": 0,
+            "neither": 380
+          },
+          "83": {
+            "n": 384,
+            "dual": 0,
+            "baseline": 0,
+            "dual_only": 0,
+            "baseline_only": 0,
+            "both": 0,
+            "neither": 384
+          }
+        },
+        "dual_wins_same_ids_both_seeds": 0,
+        "baseline_wins_same_ids_both_seeds": 0
+      }
+    },
+    "synthesis_depth": {
+      "rotary": {
+        "by_seed": {
+          "17": {
+            "n": 96,
+            "dual": 94,
+            "baseline": 34,
+            "dual_only": 60,
+            "baseline_only": 0,
+            "both": 34,
+            "neither": 2
+          },
+          "83": {
+            "n": 96,
+            "dual": 94,
+            "baseline": 52,
+            "dual_only": 42,
+            "baseline_only": 0,
+            "both": 52,
+            "neither": 2
+          }
+        },
+        "dual_wins_same_ids_both_seeds": 34,
+        "baseline_wins_same_ids_both_seeds": 0
+      },
+      "rclock": {
+        "by_seed": {
+          "17": {
+            "n": 96,
+            "dual": 94,
+            "baseline": 89,
+            "dual_only": 6,
+            "baseline_only": 1,
+            "both": 88,
+            "neither": 1
+          },
+          "83": {
+            "n": 96,
+            "dual": 94,
+            "baseline": 90,
+            "dual_only": 5,
+            "baseline_only": 1,
+            "both": 89,
+            "neither": 1
+          }
+        },
+        "dual_wins_same_ids_both_seeds": 1,
+        "baseline_wins_same_ids_both_seeds": 1
+      }
+    },
+    "control_flow": {
+      "rotary": {
+        "by_seed": {
+          "17": {
+            "n": 384,
+            "dual": 188,
+            "baseline": 188,
+            "dual_only": 4,
+            "baseline_only": 4,
+            "both": 184,
+            "neither": 192
+          },
+          "83": {
+            "n": 384,
+            "dual": 192,
+            "baseline": 155,
+            "dual_only": 37,
+            "baseline_only": 0,
+            "both": 155,
+            "neither": 192
+          }
+        },
+        "dual_wins_same_ids_both_seeds": 2,
+        "baseline_wins_same_ids_both_seeds": 0
+      },
+      "rclock": {
+        "by_seed": {
+          "17": {
+            "n": 384,
+            "dual": 188,
+            "baseline": 189,
+            "dual_only": 3,
+            "baseline_only": 4,
+            "both": 185,
+            "neither": 192
+          },
+          "83": {
+            "n": 384,
+            "dual": 192,
+            "baseline": 191,
+            "dual_only": 1,
+            "baseline_only": 0,
+            "both": 191,
+            "neither": 192
+          }
+        },
+        "dual_wins_same_ids_both_seeds": 0,
+        "baseline_wins_same_ids_both_seeds": 0
+      }
+    }
+  }
+}
