@@ -1,0 +1,67 @@
+{
+  "status": "Prospective exploratory follow-up on known validation prompts; independent of the closed held-out stage",
+  "model": "stencil",
+  "seeds": [
+    17,
+    83
+  ],
+  "settings": {
+    "width": 128,
+    "batch": 24,
+    "steps": 1800,
+    "threads": 1,
+    "symbols": 8,
+    "lr": 0.002,
+    "dropout": 0.0,
+    "presteps": 0,
+    "init": "random",
+    "move_header": 0,
+    "byte_rate": 0,
+    "fingerprints": {
+      "train": "13501d4452794d2ede4b032ade3526c18628826a6ae4629c3112376589ae4d9d",
+      "val": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241"
+    }
+  },
+  "generation": {
+    "greedy": true,
+    "batch": 48,
+    "max_new_tokens": 192,
+    "threads": 1
+  },
+  "steps": [
+    600,
+    1200,
+    1800
+  ],
+  "controls": [
+    "dual",
+    "rotary",
+    "rclock"
+  ],
+  "selection": "No selection: both seeds, same full training schedule, final checkpoints regardless of scores",
+  "primary": "Greedy functional passes on 768 mixed validation prompts excluding paired full-spec repairs",
+  "secondary": [
+    "All 1146 prompts",
+    "Pipeline synthesis",
+    "Control flow",
+    "Full-spec repair",
+    "Unfamiliar wording",
+    "Exact and syntax counts",
+    "Training CPU seconds",
+    "Batched generation time and token counts"
+  ],
+  "matched_cpu": "For each pair choose target=min(final train CPU seconds). Report both closest saved times (may exceed target, earlier on ties) and latest not above target. Only 600/1200/1800 are considered. No interpolation or changes to schedule.",
+  "timing": "One thread, batch one. Compare 64, 128 and 1024 prompt tokens at 32 and 128 fixed decode tokens; 7 repetitions at width 128, vocabulary 474.",
+  "files": {
+    "mixed_curves_17.json": "f6c159e3fbe964198e4422f8ed2665a354927525540c6dffa17b1e4a67553a54",
+    "mixed_curves_83.json": "782de2d4557ccc94254dd7dd907c8c5d421d9334c102462bedaee8ed11877639",
+    "mixed_validation_17.json": "b6d526e0aa62ea2171fec2e4f0fbf45285c1eee0900fd40a53880cc232442de2",
+    "mixed_validation_83.json": "41379a8da84026855729e19804c091ee58a0d50caf9c25b54c46bd16cc0bf95b",
+    "models.py": "27a723ffe2e2a37d4328045ae6f9cc49115fdcf5fd9f82a407bd4aaaad0ce5bb",
+    "stencil.py": "fbc2d8e58435f4c98e31683bfc345105264454bd83bbb996b929c7d7ec251ef3",
+    "train.py": "4625126382d145af19f0c91e95c13c3d2462026a7d2a7be740ce18db4ba1f5aa",
+    "lex.py": "5cf1b033732b8f1112eec2ebe4f6611eeee6fc971bc101f497f8b0bd35fb187a",
+    "generate.py": "5ed0ec65e1cace1bc1dd3543686e864feb54b67c28d54f54fda60af7e08740e0",
+    "common.py": "1ab969fb95179db6727a95aff237db7d24c7c5d469fa4e7d3b0d19e050115391"
+  }
+}

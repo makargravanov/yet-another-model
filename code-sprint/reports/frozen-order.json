@@ -1,0 +1,90 @@
+{
+  "stage": "order test modes frozen after paired validation",
+  "max_new_tokens": 192,
+  "models": [
+    {
+      "label": "ordered-dual-17",
+      "checkpoint": "order/runs/dual-17/last.pt",
+      "tasks": "order/cache/test-ordered.jsonl",
+      "checkpoint_sha256": "5366bb82b22c5f79b711193afaa22654a9411bfd29a8d6a42cbdcbd863aa5d2b",
+      "tasks_sha256": "9d5289a14234390288d626dc910ec92997315e8aa5838290454ac2ff528c57ac"
+    },
+    {
+      "label": "shuffled-dual-17",
+      "checkpoint": "order/runs/dual-17/last.pt",
+      "tasks": "order/cache/test-shuffled.jsonl",
+      "checkpoint_sha256": "5366bb82b22c5f79b711193afaa22654a9411bfd29a8d6a42cbdcbd863aa5d2b",
+      "tasks_sha256": "7109065482398131ca9b96dd033b264449ea6a9ed3c25187c02507901aab1893"
+    },
+    {
+      "label": "reverse-dual-17",
+      "checkpoint": "order/runs/dual-17/last.pt",
+      "tasks": "order/cache/test-reverse.jsonl",
+      "checkpoint_sha256": "5366bb82b22c5f79b711193afaa22654a9411bfd29a8d6a42cbdcbd863aa5d2b",
+      "tasks_sha256": "49ba96488332d8811339ee427ac2078ce7ede5ec503a9c6f09b59e21a6821b21"
+    },
+    {
+      "label": "ordered-rclock-17",
+      "checkpoint": "order/runs/rclock-17/last.pt",
+      "tasks": "order/cache/test-ordered.jsonl",
+      "checkpoint_sha256": "a5fb7c4f9c5fb6f56c1014d61671ddb60d3fdc20002e66b25dfb84e0f29b060c",
+      "tasks_sha256": "9d5289a14234390288d626dc910ec92997315e8aa5838290454ac2ff528c57ac"
+    },
+    {
+      "label": "shuffled-rclock-17",
+      "checkpoint": "order/runs/rclock-17/last.pt",
+      "tasks": "order/cache/test-shuffled.jsonl",
+      "checkpoint_sha256": "a5fb7c4f9c5fb6f56c1014d61671ddb60d3fdc20002e66b25dfb84e0f29b060c",
+      "tasks_sha256": "7109065482398131ca9b96dd033b264449ea6a9ed3c25187c02507901aab1893"
+    },
+    {
+      "label": "reverse-rclock-17",
+      "checkpoint": "order/runs/rclock-17/last.pt",
+      "tasks": "order/cache/test-reverse.jsonl",
+      "checkpoint_sha256": "a5fb7c4f9c5fb6f56c1014d61671ddb60d3fdc20002e66b25dfb84e0f29b060c",
+      "tasks_sha256": "49ba96488332d8811339ee427ac2078ce7ede5ec503a9c6f09b59e21a6821b21"
+    },
+    {
+      "label": "ordered-dual-83",
+      "checkpoint": "order/runs/dual-83/last.pt",
+      "tasks": "order/cache/test-ordered.jsonl",
+      "checkpoint_sha256": "873cb176a6f053dbfc70930c9d79e617b1742fdbedc00b3ee8198e792fa46b16",
+      "tasks_sha256": "9d5289a14234390288d626dc910ec92997315e8aa5838290454ac2ff528c57ac"
+    },
+    {
+      "label": "shuffled-dual-83",
+      "checkpoint": "order/runs/dual-83/last.pt",
+      "tasks": "order/cache/test-shuffled.jsonl",
+      "checkpoint_sha256": "873cb176a6f053dbfc70930c9d79e617b1742fdbedc00b3ee8198e792fa46b16",
+      "tasks_sha256": "7109065482398131ca9b96dd033b264449ea6a9ed3c25187c02507901aab1893"
+    },
+    {
+      "label": "reverse-dual-83",
+      "checkpoint": "order/runs/dual-83/last.pt",
+      "tasks": "order/cache/test-reverse.jsonl",
+      "checkpoint_sha256": "873cb176a6f053dbfc70930c9d79e617b1742fdbedc00b3ee8198e792fa46b16",
+      "tasks_sha256": "49ba96488332d8811339ee427ac2078ce7ede5ec503a9c6f09b59e21a6821b21"
+    },
+    {
+      "label": "ordered-rclock-83",
+      "checkpoint": "order/runs/rclock-83/last.pt",
+      "tasks": "order/cache/test-ordered.jsonl",
+      "checkpoint_sha256": "a8dc06c317c06ee3a588128320286be88948631697223f717286dc1d927130db",
+      "tasks_sha256": "9d5289a14234390288d626dc910ec92997315e8aa5838290454ac2ff528c57ac"
+    },
+    {
+      "label": "shuffled-rclock-83",
+      "checkpoint": "order/runs/rclock-83/last.pt",
+      "tasks": "order/cache/test-shuffled.jsonl",
+      "checkpoint_sha256": "a8dc06c317c06ee3a588128320286be88948631697223f717286dc1d927130db",
+      "tasks_sha256": "7109065482398131ca9b96dd033b264449ea6a9ed3c25187c02507901aab1893"
+    },
+    {
+      "label": "reverse-rclock-83",
+      "checkpoint": "order/runs/rclock-83/last.pt",
+      "tasks": "order/cache/test-reverse.jsonl",
+      "checkpoint_sha256": "a8dc06c317c06ee3a588128320286be88948631697223f717286dc1d927130db",
+      "tasks_sha256": "49ba96488332d8811339ee427ac2078ce7ede5ec503a9c6f09b59e21a6821b21"
+    }
+  ]
+}
