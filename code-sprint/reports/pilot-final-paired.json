@@ -1,0 +1,112 @@
+{
+  "paired": {
+    "all": {
+      "neither": 265,
+      "total": 384,
+      "both": 52,
+      "a_only": 67,
+      "a_pass": 119,
+      "b_pass": 52
+    },
+    "family/integer": {
+      "neither": 128,
+      "total": 192,
+      "both": 25,
+      "a_only": 39,
+      "a_pass": 64,
+      "b_pass": 25
+    },
+    "challenge/wording": {
+      "neither": 95,
+      "total": 96,
+      "a_only": 1,
+      "a_pass": 1,
+      "b_pass": 0
+    },
+    "challenge/depth": {
+      "neither": 75,
+      "total": 96,
+      "a_only": 19,
+      "both": 2,
+      "a_pass": 21,
+      "b_pass": 2
+    },
+    "challenge/composition": {
+      "both": 50,
+      "total": 96,
+      "a_only": 46,
+      "a_pass": 96,
+      "b_pass": 50
+    },
+    "family/list": {
+      "neither": 137,
+      "total": 192,
+      "both": 27,
+      "a_only": 28,
+      "a_pass": 55,
+      "b_pass": 27
+    },
+    "challenge/literal": {
+      "neither": 95,
+      "total": 96,
+      "a_only": 1,
+      "a_pass": 1,
+      "b_pass": 0
+    }
+  },
+  "discordant_examples": [
+    {
+      "id": "386419ac6be60615",
+      "direction": "a_only",
+      "prompt": "Write solve(x) for an integer: reduce modulo 2, then subtract 9, then multiply by 6. Return the result.",
+      "a_status": "pass",
+      "b_status": "wrong",
+      "a_output": "def solve(x):\n    x = x % 2\n    x = x - 9\n    x = x * 6\n    return x",
+      "b_output": "def solve(x):\n    x = x % 2\n    x = x - 6\n    x = x * 6\n    return x"
+    },
+    {
+      "id": "aef1502a1597e36d",
+      "direction": "a_only",
+      "prompt": "Write solve(x) for an integer: subtract it from 4, then multiply by 8, then subtract it from 5, then multiply by 7, then negate it. Return the result.",
+      "a_status": "pass",
+      "b_status": "wrong",
+      "a_output": "def solve(x):\n    x = 4 - x\n    x = x * 8\n    x = 5 - x\n    x = x * 7\n    x = -x\n    return x",
+      "b_output": "def solve(x):\n    x = 4 - x\n    x = x * 8\n    x = x - 7\n    x = x - 7\n    x = - x\n    return x"
+    },
+    {
+      "id": "cd2e61affaf1c6db",
+      "direction": "a_only",
+      "prompt": "Implement solve(x) on a list of integers. Add 6 to each item. Then keep items greater than 9. Then use stride 4 starting at index zero. Return it.",
+      "a_status": "pass",
+      "b_status": "wrong",
+      "a_output": "def solve(x):\n    x = [v + 6 for v in x]\n    x = [v for v in x if v > 9]\n    x = x[::4]\n    return x",
+      "b_output": "def solve(x):\n    x = [v + 6 for v in x]\n    x = [v for v in x if v > 5]\n    x = x[::4]\n    return x"
+    },
+    {
+      "id": "1c52a6b4f947abf4",
+      "direction": "a_only",
+      "prompt": "Write solve(x) for an integer: subtract 9, then take the absolute value, then divide by 9 rounding down, then add 2. Return the result.",
+      "a_status": "pass",
+      "b_status": "wrong",
+      "a_output": "def solve(x):\n    x = x - 9\n    x = abs(x)\n    x = x // 9\n    x = x + 2\n    return x",
+      "b_output": "def solve(x):\n    x = x - 9\n    x = abs(x)\n    x = x // 2\n    x = x + 2\n    return x"
+    }
+  ],
+  "a_status": {
+    "wrong": 221,
+    "syntax": 35,
+    "pass": 119,
+    "rejected": 9
+  },
+  "b_status": {
+    "wrong": 302,
+    "pass": 52,
+    "syntax": 19,
+    "runtime": 11
+  },
+  "checksums": {
+    "tasks": "a074414334dde5e61457fe810fe11f4bc18e5debe6894174a6956193b3c9b4ed",
+    "a": "0ac1f090b2aa9fbd424a595ccc797ad44f8fb8099f4c52e21d537dc1230485dd",
+    "b": "56e812aefd16723826f058865ae5b17d3791adf5b690b05aba146053fae5c170"
+  }
+}

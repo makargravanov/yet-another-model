@@ -1,0 +1,233 @@
+"""A recurrent cursor memory and a pre-LN encoder/decoder Transformer.
+
+Both condition on the complete English prompt and generate every code token.
+Neither sees future solution tokens, unit tests or task-family annotations.
+"""
+import math
+
+import torch
+from torch import nn
+from torch.nn import functional as F
+
+
+def parameter_count(model):
+    return sum(p.numel() for p in model.parameters() if p.requires_grad)
+
+
+class Generator(nn.Module):
+    def __init__(self, vocab, width, dropout):
+        super().__init__()
+        self.embedding = nn.Embedding(vocab, width)
+        nn.init.normal_(self.embedding.weight, std=0.12)
+        self.drop = nn.Dropout(dropout)
+        self.final_norm = nn.LayerNorm(width)
+
+    def project(self, hidden):
+        return F.linear(self.final_norm(hidden), self.embedding.weight)
+
+    def forward(self, prompts, prefixes):
+        return self.decode(self.encode(prompts), prefixes)[0]
+
+
+def mlp(width, inner, dropout):
+    return nn.Sequential(nn.LayerNorm(width), nn.Linear(width, inner), nn.GELU(),
+                         nn.Linear(inner, width), nn.Dropout(dropout))
+
+
+class CursorMemory(Generator):
+    """Two reads from a prompt tape per emitted token.
+
+    The first read asks where the decoder is. The second can refine content
+    matches via a learned shift of the previous token's first address. Shifts
+    are local on the tape; content addressing itself is dense. At training
+    time all shifts and both reads can run in parallel across target tokens.
+    """
+
+    def __init__(self, vocab, width=96, dropout=0.0, cursor=True):
+        super().__init__(vocab, width, dropout)
+        if width % 2:
+            raise ValueError("Recurrent width must be even")
+        self.cursor = cursor
+        self.left = nn.GRU(width, width // 2, batch_first=True)
+        self.right = nn.GRU(width, width // 2, batch_first=True)
+        self.tape_norm = nn.LayerNorm(width)
+        self.key_value = nn.Linear(width, 2 * width, bias=False)
+
+        self.controller = nn.GRU(width, width, batch_first=True)
+        self.first_query = nn.Sequential(nn.LayerNorm(width), nn.Linear(width, width))
+        self.mix = nn.Linear(width * 2, width)
+        self.update = nn.GRU(width, width, batch_first=True)
+        self.second_query = nn.Sequential(nn.LayerNorm(width), nn.Linear(width, width))
+        if cursor:
+            self.move = nn.Linear(width, 6)
+        self.merge = nn.Linear(width * 2, width)
+        self.mlp = mlp(width, 2 * width, dropout)
+
+    def encode(self, prompts):
+        valid = prompts != 0
+        lengths = valid.sum(1, keepdim=True)
+        x = self.drop(self.embedding(prompts))
+        # Reverse each unpadded prefix separately. A padded suffix must not
+        # affect the backward state or another example's free prediction.
+        rev = (lengths - 1 - torch.arange(x.size(1), device=x.device)).clamp_min(0)
+        reverse = rev[..., None].expand_as(x)
+        left = self.left(x)[0]
+        right = self.right(x.gather(1, reverse))[0]
+        last = (lengths - 1)[..., None].expand(-1, -1, left.size(-1))
+        summary = torch.cat([h.gather(1, last) for h in (left, right)], -1)
+        tape = torch.cat([left, right.gather(1, rev[..., None].expand_as(right))], -1)
+        keys, values = self.key_value(self.tape_norm(tape)).chunk(2, dim=-1)
+        return keys.transpose(1, 2), values, valid[:, None, :], summary.transpose(0, 1).contiguous()
+
+    def move_prior(self, context, first, previous):
+        history = torch.cat([previous, first[:, :-1]], 1)
+        padded = F.pad(history, (2, 2))
+        # Learned local transition distribution: back two, back one, stay,
+        # forward one, forward two (orientation reflected by unfold).
+        shifts, trust = self.move(context).split((5, 1), -1)
+        shifted = (padded.unfold(2, 5, 1) * shifts.softmax(-1).unsqueeze(2)).sum(-1)
+        return trust.sigmoid() * shifted.clamp_min(1e-5).log()
+
+    def decode(self, memory, prefixes, state=None):
+        keys, values, valid, summary = memory
+        if state is None:
+            state = summary, summary, torch.zeros_like(valid, dtype=values.dtype)
+        trace, h1 = self.controller(self.drop(self.embedding(prefixes)), state[0])
+        scale = keys.size(1) ** -0.5
+        scores = (self.first_query(trace) @ keys) * scale
+        first = scores.masked_fill(~valid, -torch.inf).softmax(-1)
+        combined = self.mix(torch.cat([trace, first @ values], -1))
+        context, h2 = self.update(self.drop(combined), state[1])
+        logits = (self.second_query(context) @ keys) * scale
+        if self.cursor:
+            logits = logits + self.move_prior(context, first, state[2])
+        second = logits.masked_fill(~valid, -torch.inf).softmax(-1)
+        hidden = context + self.merge(torch.cat([trace, second @ values], -1))
+        return self.project(hidden + self.mlp(hidden)), (h1, h2, first[:, -1:])
+
+
+class Attention(nn.Module):
+    """Multi-head dot product attention, including an incremental KV cache."""
+
+    def __init__(self, width, heads=4, rotary=False):
+        super().__init__()
+        if width % heads:
+            raise ValueError("Transformer width must be divisible by head count")
+        self.heads = heads
+        self.rotary = rotary
+        if rotary:
+            d = width // heads
+            if d % 2:
+                raise ValueError("Rotary head width must be even")
+            pos = torch.arange(2048, dtype=torch.float32)[:, None]
+            phase = pos * torch.exp(-math.log(10000) * torch.arange(0, d, 2) / d)
+            self.register_buffer("cos", phase.cos(), persistent=False)
+            self.register_buffer("sin", phase.sin(), persistent=False)
+        self.query = nn.Linear(width, width)
+        self.key_value = nn.Linear(width, 2 * width)
+        self.output = nn.Linear(width, width)
+
+    def _heads(self, x):
+        return x.unflatten(-1, (self.heads, -1)).transpose(1, 2)
+
+    def rotate(self, x, offset):
+        if not self.rotary:
+            return x
+        end = offset + x.size(-2)
+        c, s = self.cos[offset:end], self.sin[offset:end]
+        a, b = x.chunk(2, dim=-1)
+        return torch.cat([a * c - b * s, a * s + b * c], dim=-1)
+
+    def kv(self, x, offset=0):
+        k, v = self.key_value(x).chunk(2, dim=-1)
+        return self.rotate(self._heads(k), offset), self._heads(v)
+
+    def forward(self, x, kv, mask=None, causal=False, offset=0):
+        q = self.rotate(self._heads(self.query(x)), offset)
+        h = F.scaled_dot_product_attention(q, *kv, attn_mask=mask, is_causal=causal)
+        return self.output(h.transpose(1, 2).reshape_as(x))
+
+
+class TransformerBlock(nn.Module):
+    def __init__(self, width, inner, dropout, decoder, rotary):
+        super().__init__()
+        self.norm = nn.LayerNorm(width)
+        self.attn = Attention(width, rotary=rotary)
+        self.drop = nn.Dropout(dropout)
+        self.mlp = mlp(width, inner, dropout)
+        if decoder:
+            self.cross_norm = nn.LayerNorm(width)
+            self.cross = Attention(width, rotary=rotary)
+
+    def forward(self, x, mask, tape=None, previous=None):
+        z = self.norm(x)
+        offset = previous[0].size(2) if previous is not None else 0
+        kv = self.attn.kv(z, offset)
+        if previous is not None:
+            if x.size(1) != 1:
+                raise ValueError("Incremental decoding appends one token")
+            kv = tuple(torch.cat([old, new], dim=2) for old, new in zip(previous, kv))
+        if tape is None:
+            x = x + self.drop(self.attn(z, kv, mask=mask))
+        else:
+            x = x + self.drop(self.attn(z, kv, causal=previous is None, offset=offset))
+            x = x + self.drop(self.cross(self.cross_norm(x), tape, mask=mask, offset=offset))
+        return x + self.mlp(x), kv
+
+
+class Transformer(Generator):
+    """Two encoder and two decoder blocks by default, sinusoidal positions."""
+
+    def __init__(self, vocab, width, inner, dropout=0.0, layers=2, rotary=False):
+        super().__init__(vocab, width, dropout)
+        self.rotary = rotary
+        self.encoder = nn.ModuleList(TransformerBlock(width, inner, dropout, False, rotary)
+                                     for _ in range(layers))
+        self.decoder = nn.ModuleList(TransformerBlock(width, inner, dropout, True, rotary)
+                                     for _ in range(layers))
+        self.tape_norm = nn.LayerNorm(width)
+        pos = torch.arange(2048, dtype=torch.float32)[:, None]
+        angle = pos * torch.exp(-math.log(10000) * torch.arange(0, width, 2) / width)
+        table = torch.stack([angle.sin(), angle.cos()], dim=2).flatten(1)
+        self.register_buffer("positions", table, persistent=False)
+
+    def embed(self, tokens, start=0):
+        if self.rotary:
+            return self.drop(self.embedding(tokens))
+        pos = self.positions[start:start + tokens.size(1)]
+        return self.drop(self.embedding(tokens) + 0.12 * pos)
+
+    def encode(self, prompts):
+        x = self.embed(prompts)
+        mask = (prompts != 0)[:, None, None, :]
+        for block in self.encoder:
+            x = block(x, mask)[0]
+        x = self.tape_norm(x)
+        return [block.cross.kv(x) for block in self.decoder], mask
+
+    def decode(self, memory, prefixes, state=None):
+        tapes, mask = memory
+        start = state[0][0].size(2) if state else 0
+        x = self.embed(prefixes, start)
+        cache = []
+        for i, block in enumerate(self.decoder):
+            x, kv = block(x, mask, tapes[i], state[i] if state else None)
+            cache.append(kv)
+        return self.project(x), cache
+
+
+def build(kind, vocab, width=96, dropout=0.0):
+    """Choose Transformer FFN size to match the *actual* recurrent parameter budget."""
+    if kind in ("memory", "nocursor"):
+        return CursorMemory(vocab, width, dropout, cursor=kind == "memory")
+    if kind not in ("transformer", "rotary"):
+        raise ValueError(f"Unknown kind: {kind}")
+    tw = 8 * round(width * (2 / 3) / 8)
+    with torch.random.fork_rng(devices=[]):
+        budget = parameter_count(CursorMemory(vocab, width))
+        base = parameter_count(Transformer(vocab, tw, 1))
+    # Each of four feed-forward expansions adds 2 * tw weights + 1 bias.
+    inner = 1 + round((budget - base) / (4 * (2 * tw + 1)))
+    if inner < tw:
+        raise ValueError("Model too small for matching a dense Transformer")
+    return Transformer(vocab, tw, inner, dropout, rotary=kind == "rotary")

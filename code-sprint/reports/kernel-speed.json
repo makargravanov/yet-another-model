@@ -1,0 +1,170 @@
+{
+  "torch": "2.8.0+cpu",
+  "threads": 1,
+  "arch": "x86_64",
+  "samples": 5,
+  "vocab": 512,
+  "width": 96,
+  "rows": [
+    {
+      "kind": "memory",
+      "params": 315750,
+      "prompt_tokens": 32,
+      "decode_tokens": 32,
+      "encoder_ms": 0.9944,
+      "decoder_ms": 10.8269,
+      "encoded_bytes": 24992,
+      "decode_cache_bytes": 896
+    },
+    {
+      "kind": "transformer",
+      "params": 315516,
+      "prompt_tokens": 32,
+      "decode_tokens": 32,
+      "encoder_ms": 0.5453,
+      "decoder_ms": 11.7568,
+      "encoded_bytes": 32800,
+      "decode_cache_bytes": 32768
+    },
+    {
+      "kind": "memory",
+      "params": 315750,
+      "prompt_tokens": 128,
+      "decode_tokens": 32,
+      "encoder_ms": 3.2967,
+      "decoder_ms": 11.4355,
+      "encoded_bytes": 98816,
+      "decode_cache_bytes": 1280
+    },
+    {
+      "kind": "transformer",
+      "params": 315516,
+      "prompt_tokens": 128,
+      "decode_tokens": 32,
+      "encoder_ms": 1.162,
+      "decoder_ms": 13.057,
+      "encoded_bytes": 131200,
+      "decode_cache_bytes": 32768
+    },
+    {
+      "kind": "memory",
+      "params": 315750,
+      "prompt_tokens": 512,
+      "decode_tokens": 32,
+      "encoder_ms": 11.2123,
+      "decoder_ms": 12.2238,
+      "encoded_bytes": 394112,
+      "decode_cache_bytes": 2816
+    },
+    {
+      "kind": "transformer",
+      "params": 315516,
+      "prompt_tokens": 512,
+      "decode_tokens": 32,
+      "encoder_ms": 5.1926,
+      "decoder_ms": 12.3105,
+      "encoded_bytes": 524800,
+      "decode_cache_bytes": 32768
+    },
+    {
+      "kind": "memory",
+      "params": 315750,
+      "prompt_tokens": 1024,
+      "decode_tokens": 32,
+      "encoder_ms": 22.8489,
+      "decoder_ms": 14.0663,
+      "encoded_bytes": 787840,
+      "decode_cache_bytes": 4864
+    },
+    {
+      "kind": "transformer",
+      "params": 315516,
+      "prompt_tokens": 1024,
+      "decode_tokens": 32,
+      "encoder_ms": 17.2732,
+      "decoder_ms": 14.1941,
+      "encoded_bytes": 1049600,
+      "decode_cache_bytes": 32768
+    },
+    {
+      "kind": "memory",
+      "params": 315750,
+      "prompt_tokens": 32,
+      "decode_tokens": 128,
+      "encoder_ms": 1.0103,
+      "decoder_ms": 43.2414,
+      "encoded_bytes": 24992,
+      "decode_cache_bytes": 896
+    },
+    {
+      "kind": "transformer",
+      "params": 315516,
+      "prompt_tokens": 32,
+      "decode_tokens": 128,
+      "encoder_ms": 0.6686,
+      "decoder_ms": 46.041,
+      "encoded_bytes": 32800,
+      "decode_cache_bytes": 131072
+    },
+    {
+      "kind": "memory",
+      "params": 315750,
+      "prompt_tokens": 128,
+      "decode_tokens": 128,
+      "encoder_ms": 3.0994,
+      "decoder_ms": 42.9912,
+      "encoded_bytes": 98816,
+      "decode_cache_bytes": 1280
+    },
+    {
+      "kind": "transformer",
+      "params": 315516,
+      "prompt_tokens": 128,
+      "decode_tokens": 128,
+      "encoder_ms": 1.2403,
+      "decoder_ms": 46.3017,
+      "encoded_bytes": 131200,
+      "decode_cache_bytes": 131072
+    },
+    {
+      "kind": "memory",
+      "params": 315750,
+      "prompt_tokens": 512,
+      "decode_tokens": 128,
+      "encoder_ms": 11.4981,
+      "decoder_ms": 48.3751,
+      "encoded_bytes": 394112,
+      "decode_cache_bytes": 2816
+    },
+    {
+      "kind": "transformer",
+      "params": 315516,
+      "prompt_tokens": 512,
+      "decode_tokens": 128,
+      "encoder_ms": 5.4777,
+      "decoder_ms": 50.1705,
+      "encoded_bytes": 524800,
+      "decode_cache_bytes": 131072
+    },
+    {
+      "kind": "memory",
+      "params": 315750,
+      "prompt_tokens": 1024,
+      "decode_tokens": 128,
+      "encoder_ms": 22.6949,
+      "decoder_ms": 52.8416,
+      "encoded_bytes": 787840,
+      "decode_cache_bytes": 4864
+    },
+    {
+      "kind": "transformer",
+      "params": 315516,
+      "prompt_tokens": 1024,
+      "decode_tokens": 128,
+      "encoder_ms": 18.0459,
+      "decoder_ms": 54.2892,
+      "encoded_bytes": 1049600,
+      "decode_cache_bytes": 131072
+    }
+  ]
+}

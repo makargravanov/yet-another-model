@@ -1,0 +1,904 @@
+[
+  {
+    "kind": "memory",
+    "step": 200,
+    "params": 305478,
+    "score": {
+      "by_challenge": {
+        "composition": {
+          "exact_match": 0.010416666666666666,
+          "n": 96,
+          "pass_at_1": 0.010416666666666666,
+          "passed": 1,
+          "statuses": {
+            "pass": 1,
+            "wrong": 95
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        },
+        "depth": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "syntax": 3,
+            "wrong": 93
+          },
+          "supported_rate": 0.96875,
+          "syntax_rate": 0.96875
+        },
+        "literal": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "wrong": 96
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        },
+        "wording": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "syntax": 14,
+            "wrong": 82
+          },
+          "supported_rate": 0.8541666666666666,
+          "syntax_rate": 0.8541666666666666
+        }
+      },
+      "by_family": {
+        "integer": {
+          "exact_match": 0.0,
+          "n": 192,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "syntax": 14,
+            "wrong": 178
+          },
+          "supported_rate": 0.9270833333333334,
+          "syntax_rate": 0.9270833333333334
+        },
+        "list": {
+          "exact_match": 0.005208333333333333,
+          "n": 192,
+          "pass_at_1": 0.005208333333333333,
+          "passed": 1,
+          "statuses": {
+            "pass": 1,
+            "syntax": 3,
+            "wrong": 188
+          },
+          "supported_rate": 0.984375,
+          "syntax_rate": 0.984375
+        }
+      },
+      "exact_match": 0.0026041666666666665,
+      "n": 384,
+      "pass_at_1": 0.0026041666666666665,
+      "passed": 1,
+      "statuses": {
+        "pass": 1,
+        "syntax": 17,
+        "wrong": 366
+      },
+      "supported_rate": 0.9557291666666666,
+      "syntax_rate": 0.9557291666666666
+    },
+    "generate": {
+      "capped": 0,
+      "generated_tokens": 18404,
+      "wall_sec": 1.2433622710000236,
+      "cpu_sec": 1.243161162,
+      "examples": 384,
+      "step": 200,
+      "threads": 1,
+      "batch": 48,
+      "max_new_tokens": 192,
+      "input_sha256": "a074414334dde5e61457fe810fe11f4bc18e5debe6894174a6956193b3c9b4ed",
+      "checkpoint_sha256": "e90a3fe8d58163b10f0acda60b656dff1bbf304c633f292fe3f7ecf5722d00f0"
+    },
+    "train_cpu_sec": 17.4495,
+    "seed": 17
+  },
+  {
+    "kind": "memory",
+    "step": 400,
+    "params": 305478,
+    "score": {
+      "by_challenge": {
+        "composition": {
+          "exact_match": 0.40625,
+          "n": 96,
+          "pass_at_1": 0.4791666666666667,
+          "passed": 46,
+          "statuses": {
+            "pass": 46,
+            "wrong": 50
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        },
+        "depth": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.010416666666666666,
+          "passed": 1,
+          "statuses": {
+            "pass": 1,
+            "syntax": 1,
+            "wrong": 94
+          },
+          "supported_rate": 0.9895833333333334,
+          "syntax_rate": 0.9895833333333334
+        },
+        "literal": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "wrong": 96
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        },
+        "wording": {
+          "exact_match": 0.010416666666666666,
+          "n": 96,
+          "pass_at_1": 0.010416666666666666,
+          "passed": 1,
+          "statuses": {
+            "pass": 1,
+            "syntax": 58,
+            "wrong": 37
+          },
+          "supported_rate": 0.3958333333333333,
+          "syntax_rate": 0.3958333333333333
+        }
+      },
+      "by_family": {
+        "integer": {
+          "exact_match": 0.15625,
+          "n": 192,
+          "pass_at_1": 0.16145833333333334,
+          "passed": 31,
+          "statuses": {
+            "pass": 31,
+            "syntax": 14,
+            "wrong": 147
+          },
+          "supported_rate": 0.9270833333333334,
+          "syntax_rate": 0.9270833333333334
+        },
+        "list": {
+          "exact_match": 0.052083333333333336,
+          "n": 192,
+          "pass_at_1": 0.08854166666666667,
+          "passed": 17,
+          "statuses": {
+            "pass": 17,
+            "syntax": 45,
+            "wrong": 130
+          },
+          "supported_rate": 0.765625,
+          "syntax_rate": 0.765625
+        }
+      },
+      "exact_match": 0.10416666666666667,
+      "n": 384,
+      "pass_at_1": 0.125,
+      "passed": 48,
+      "statuses": {
+        "pass": 48,
+        "syntax": 59,
+        "wrong": 277
+      },
+      "supported_rate": 0.8463541666666666,
+      "syntax_rate": 0.8463541666666666
+    },
+    "generate": {
+      "capped": 0,
+      "generated_tokens": 20930,
+      "wall_sec": 2.8352175349999698,
+      "cpu_sec": 2.4849188030000002,
+      "examples": 384,
+      "step": 400,
+      "threads": 1,
+      "batch": 48,
+      "max_new_tokens": 192,
+      "input_sha256": "a074414334dde5e61457fe810fe11f4bc18e5debe6894174a6956193b3c9b4ed",
+      "checkpoint_sha256": "25dd892ab8ca2a3f64d5a63069e24d28bc8a7353cd1688b33bf866422a693b05"
+    },
+    "train_cpu_sec": 35.2957,
+    "seed": 17
+  },
+  {
+    "kind": "memory",
+    "step": 800,
+    "params": 305478,
+    "score": {
+      "by_challenge": {
+        "composition": {
+          "exact_match": 0.9895833333333334,
+          "n": 96,
+          "pass_at_1": 0.9895833333333334,
+          "passed": 95,
+          "statuses": {
+            "pass": 95,
+            "wrong": 1
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        },
+        "depth": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "wrong": 96
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        },
+        "literal": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.010416666666666666,
+          "passed": 1,
+          "statuses": {
+            "pass": 1,
+            "wrong": 95
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        },
+        "wording": {
+          "exact_match": 0.020833333333333332,
+          "n": 96,
+          "pass_at_1": 0.020833333333333332,
+          "passed": 2,
+          "statuses": {
+            "pass": 2,
+            "rejected": 9,
+            "syntax": 35,
+            "wrong": 50
+          },
+          "supported_rate": 0.6354166666666666,
+          "syntax_rate": 0.6354166666666666
+        }
+      },
+      "by_family": {
+        "integer": {
+          "exact_match": 0.2604166666666667,
+          "n": 192,
+          "pass_at_1": 0.265625,
+          "passed": 51,
+          "statuses": {
+            "pass": 51,
+            "rejected": 2,
+            "syntax": 9,
+            "wrong": 130
+          },
+          "supported_rate": 0.953125,
+          "syntax_rate": 0.953125
+        },
+        "list": {
+          "exact_match": 0.24479166666666666,
+          "n": 192,
+          "pass_at_1": 0.24479166666666666,
+          "passed": 47,
+          "statuses": {
+            "pass": 47,
+            "rejected": 7,
+            "syntax": 26,
+            "wrong": 112
+          },
+          "supported_rate": 0.8645833333333334,
+          "syntax_rate": 0.8645833333333334
+        }
+      },
+      "exact_match": 0.2526041666666667,
+      "n": 384,
+      "pass_at_1": 0.2552083333333333,
+      "passed": 98,
+      "statuses": {
+        "pass": 98,
+        "rejected": 9,
+        "syntax": 35,
+        "wrong": 242
+      },
+      "supported_rate": 0.9088541666666666,
+      "syntax_rate": 0.9088541666666666
+    },
+    "generate": {
+      "capped": 0,
+      "generated_tokens": 20763,
+      "wall_sec": 1.9435157429999776,
+      "cpu_sec": 1.9424283169999998,
+      "examples": 384,
+      "step": 800,
+      "threads": 1,
+      "batch": 48,
+      "max_new_tokens": 192,
+      "input_sha256": "a074414334dde5e61457fe810fe11f4bc18e5debe6894174a6956193b3c9b4ed",
+      "checkpoint_sha256": "bc947f9ee839a6f01e853e8f196df34d16b5aafd56c3704b10f1b200162a62ce"
+    },
+    "train_cpu_sec": 71.4321,
+    "seed": 17
+  },
+  {
+    "kind": "memory",
+    "step": 1200,
+    "params": 305478,
+    "score": {
+      "by_challenge": {
+        "composition": {
+          "exact_match": 1.0,
+          "n": 96,
+          "pass_at_1": 1.0,
+          "passed": 96,
+          "statuses": {
+            "pass": 96
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        },
+        "depth": {
+          "exact_match": 0.21875,
+          "n": 96,
+          "pass_at_1": 0.21875,
+          "passed": 21,
+          "statuses": {
+            "pass": 21,
+            "wrong": 75
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        },
+        "literal": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.010416666666666666,
+          "passed": 1,
+          "statuses": {
+            "pass": 1,
+            "wrong": 95
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        },
+        "wording": {
+          "exact_match": 0.010416666666666666,
+          "n": 96,
+          "pass_at_1": 0.010416666666666666,
+          "passed": 1,
+          "statuses": {
+            "pass": 1,
+            "rejected": 9,
+            "syntax": 35,
+            "wrong": 51
+          },
+          "supported_rate": 0.6354166666666666,
+          "syntax_rate": 0.6354166666666666
+        }
+      },
+      "by_family": {
+        "integer": {
+          "exact_match": 0.328125,
+          "n": 192,
+          "pass_at_1": 0.3333333333333333,
+          "passed": 64,
+          "statuses": {
+            "pass": 64,
+            "rejected": 2,
+            "syntax": 10,
+            "wrong": 116
+          },
+          "supported_rate": 0.9479166666666666,
+          "syntax_rate": 0.9479166666666666
+        },
+        "list": {
+          "exact_match": 0.2864583333333333,
+          "n": 192,
+          "pass_at_1": 0.2864583333333333,
+          "passed": 55,
+          "statuses": {
+            "pass": 55,
+            "rejected": 7,
+            "syntax": 25,
+            "wrong": 105
+          },
+          "supported_rate": 0.8697916666666666,
+          "syntax_rate": 0.8697916666666666
+        }
+      },
+      "exact_match": 0.3072916666666667,
+      "n": 384,
+      "pass_at_1": 0.3098958333333333,
+      "passed": 119,
+      "statuses": {
+        "pass": 119,
+        "rejected": 9,
+        "syntax": 35,
+        "wrong": 221
+      },
+      "supported_rate": 0.9088541666666666,
+      "syntax_rate": 0.9088541666666666
+    },
+    "generate": {
+      "capped": 0,
+      "generated_tokens": 21715,
+      "wall_sec": 1.9959813909999866,
+      "cpu_sec": 1.92021073,
+      "examples": 384,
+      "step": 1200,
+      "threads": 1,
+      "batch": 48,
+      "max_new_tokens": 192,
+      "input_sha256": "a074414334dde5e61457fe810fe11f4bc18e5debe6894174a6956193b3c9b4ed",
+      "checkpoint_sha256": "f45f7f323d86501b59725503fe35162b2da839ca065812eecfbf95e3d585bf06"
+    },
+    "train_cpu_sec": 112.1661,
+    "seed": 17
+  },
+  {
+    "kind": "transformer",
+    "step": 200,
+    "params": 305572,
+    "score": {
+      "by_challenge": {
+        "composition": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "syntax": 47,
+            "wrong": 49
+          },
+          "supported_rate": 0.5104166666666666,
+          "syntax_rate": 0.5104166666666666
+        },
+        "depth": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "syntax": 48,
+            "wrong": 48
+          },
+          "supported_rate": 0.5,
+          "syntax_rate": 0.5
+        },
+        "literal": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "syntax": 48,
+            "wrong": 48
+          },
+          "supported_rate": 0.5,
+          "syntax_rate": 0.5
+        },
+        "wording": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "syntax": 22,
+            "wrong": 74
+          },
+          "supported_rate": 0.7708333333333334,
+          "syntax_rate": 0.7708333333333334
+        }
+      },
+      "by_family": {
+        "integer": {
+          "exact_match": 0.0,
+          "n": 192,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "wrong": 192
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        },
+        "list": {
+          "exact_match": 0.0,
+          "n": 192,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "syntax": 165,
+            "wrong": 27
+          },
+          "supported_rate": 0.140625,
+          "syntax_rate": 0.140625
+        }
+      },
+      "exact_match": 0.0,
+      "n": 384,
+      "pass_at_1": 0.0,
+      "passed": 0,
+      "statuses": {
+        "syntax": 165,
+        "wrong": 219
+      },
+      "supported_rate": 0.5703125,
+      "syntax_rate": 0.5703125
+    },
+    "generate": {
+      "capped": 0,
+      "generated_tokens": 16934,
+      "wall_sec": 1.857529382999985,
+      "cpu_sec": 1.8498553960000002,
+      "examples": 384,
+      "step": 200,
+      "threads": 1,
+      "batch": 48,
+      "max_new_tokens": 192,
+      "input_sha256": "a074414334dde5e61457fe810fe11f4bc18e5debe6894174a6956193b3c9b4ed",
+      "checkpoint_sha256": "30ed9623e4d12dc415c3dcdb338dc3dbd716c0ddd48a5b7feacc51ef87117552"
+    },
+    "train_cpu_sec": 12.8062,
+    "seed": 17
+  },
+  {
+    "kind": "transformer",
+    "step": 400,
+    "params": 305572,
+    "score": {
+      "by_challenge": {
+        "composition": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "syntax": 1,
+            "wrong": 95
+          },
+          "supported_rate": 0.9895833333333334,
+          "syntax_rate": 0.9895833333333334
+        },
+        "depth": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "syntax": 11,
+            "wrong": 85
+          },
+          "supported_rate": 0.8854166666666666,
+          "syntax_rate": 0.8854166666666666
+        },
+        "literal": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "syntax": 1,
+            "wrong": 95
+          },
+          "supported_rate": 0.9895833333333334,
+          "syntax_rate": 0.9895833333333334
+        },
+        "wording": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "wrong": 96
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        }
+      },
+      "by_family": {
+        "integer": {
+          "exact_match": 0.0,
+          "n": 192,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "wrong": 192
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        },
+        "list": {
+          "exact_match": 0.0,
+          "n": 192,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "syntax": 13,
+            "wrong": 179
+          },
+          "supported_rate": 0.9322916666666666,
+          "syntax_rate": 0.9322916666666666
+        }
+      },
+      "exact_match": 0.0,
+      "n": 384,
+      "pass_at_1": 0.0,
+      "passed": 0,
+      "statuses": {
+        "syntax": 13,
+        "wrong": 371
+      },
+      "supported_rate": 0.9661458333333334,
+      "syntax_rate": 0.9661458333333334
+    },
+    "generate": {
+      "capped": 0,
+      "generated_tokens": 19450,
+      "wall_sec": 2.9114428550000184,
+      "cpu_sec": 2.5702722970000003,
+      "examples": 384,
+      "step": 400,
+      "threads": 1,
+      "batch": 48,
+      "max_new_tokens": 192,
+      "input_sha256": "a074414334dde5e61457fe810fe11f4bc18e5debe6894174a6956193b3c9b4ed",
+      "checkpoint_sha256": "189658cd869d981a1f4227105da64fa06dc3fc19cb33e63b96525ca7dbe0f2b1"
+    },
+    "train_cpu_sec": 25.9663,
+    "seed": 17
+  },
+  {
+    "kind": "transformer",
+    "step": 800,
+    "params": 305572,
+    "score": {
+      "by_challenge": {
+        "composition": {
+          "exact_match": 0.010416666666666666,
+          "n": 96,
+          "pass_at_1": 0.010416666666666666,
+          "passed": 1,
+          "statuses": {
+            "pass": 1,
+            "runtime": 1,
+            "syntax": 5,
+            "wrong": 89
+          },
+          "supported_rate": 0.9479166666666666,
+          "syntax_rate": 0.9479166666666666
+        },
+        "depth": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "syntax": 27,
+            "unsupported": 3,
+            "wrong": 66
+          },
+          "supported_rate": 0.6875,
+          "syntax_rate": 0.71875
+        },
+        "literal": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "runtime": 1,
+            "syntax": 7,
+            "unsupported": 1,
+            "wrong": 87
+          },
+          "supported_rate": 0.9166666666666666,
+          "syntax_rate": 0.9270833333333334
+        },
+        "wording": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "runtime": 1,
+            "syntax": 22,
+            "wrong": 73
+          },
+          "supported_rate": 0.7708333333333334,
+          "syntax_rate": 0.7708333333333334
+        }
+      },
+      "by_family": {
+        "integer": {
+          "exact_match": 0.005208333333333333,
+          "n": 192,
+          "pass_at_1": 0.005208333333333333,
+          "passed": 1,
+          "statuses": {
+            "pass": 1,
+            "runtime": 1,
+            "wrong": 190
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        },
+        "list": {
+          "exact_match": 0.0,
+          "n": 192,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "runtime": 2,
+            "syntax": 61,
+            "unsupported": 4,
+            "wrong": 125
+          },
+          "supported_rate": 0.6614583333333334,
+          "syntax_rate": 0.6822916666666666
+        }
+      },
+      "exact_match": 0.0026041666666666665,
+      "n": 384,
+      "pass_at_1": 0.0026041666666666665,
+      "passed": 1,
+      "statuses": {
+        "pass": 1,
+        "runtime": 3,
+        "syntax": 61,
+        "unsupported": 4,
+        "wrong": 315
+      },
+      "supported_rate": 0.8307291666666666,
+      "syntax_rate": 0.8411458333333334
+    },
+    "generate": {
+      "capped": 1,
+      "generated_tokens": 23986,
+      "wall_sec": 3.94634471400002,
+      "cpu_sec": 3.910175948,
+      "examples": 384,
+      "step": 800,
+      "threads": 1,
+      "batch": 48,
+      "max_new_tokens": 192,
+      "input_sha256": "a074414334dde5e61457fe810fe11f4bc18e5debe6894174a6956193b3c9b4ed",
+      "checkpoint_sha256": "1108f52ad02265e1b42f1852761bdfd74267413b9104e96c01d5ee2950072fd8"
+    },
+    "train_cpu_sec": 52.4698,
+    "seed": 17
+  },
+  {
+    "kind": "transformer",
+    "step": 1200,
+    "params": 305572,
+    "score": {
+      "by_challenge": {
+        "composition": {
+          "exact_match": 0.5208333333333334,
+          "n": 96,
+          "pass_at_1": 0.5208333333333334,
+          "passed": 50,
+          "statuses": {
+            "pass": 50,
+            "wrong": 46
+          },
+          "supported_rate": 1.0,
+          "syntax_rate": 1.0
+        },
+        "depth": {
+          "exact_match": 0.020833333333333332,
+          "n": 96,
+          "pass_at_1": 0.020833333333333332,
+          "passed": 2,
+          "statuses": {
+            "pass": 2,
+            "runtime": 4,
+            "syntax": 7,
+            "wrong": 83
+          },
+          "supported_rate": 0.9270833333333334,
+          "syntax_rate": 0.9270833333333334
+        },
+        "literal": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "runtime": 1,
+            "syntax": 3,
+            "wrong": 92
+          },
+          "supported_rate": 0.96875,
+          "syntax_rate": 0.96875
+        },
+        "wording": {
+          "exact_match": 0.0,
+          "n": 96,
+          "pass_at_1": 0.0,
+          "passed": 0,
+          "statuses": {
+            "runtime": 6,
+            "syntax": 9,
+            "wrong": 81
+          },
+          "supported_rate": 0.90625,
+          "syntax_rate": 0.90625
+        }
+      },
+      "by_family": {
+        "integer": {
+          "exact_match": 0.13020833333333334,
+          "n": 192,
+          "pass_at_1": 0.13020833333333334,
+          "passed": 25,
+          "statuses": {
+            "pass": 25,
+            "runtime": 2,
+            "syntax": 3,
+            "wrong": 162
+          },
+          "supported_rate": 0.984375,
+          "syntax_rate": 0.984375
+        },
+        "list": {
+          "exact_match": 0.140625,
+          "n": 192,
+          "pass_at_1": 0.140625,
+          "passed": 27,
+          "statuses": {
+            "pass": 27,
+            "runtime": 9,
+            "syntax": 16,
+            "wrong": 140
+          },
+          "supported_rate": 0.9166666666666666,
+          "syntax_rate": 0.9166666666666666
+        }
+      },
+      "exact_match": 0.13541666666666666,
+      "n": 384,
+      "pass_at_1": 0.13541666666666666,
+      "passed": 52,
+      "statuses": {
+        "pass": 52,
+        "runtime": 11,
+        "syntax": 19,
+        "wrong": 302
+      },
+      "supported_rate": 0.9505208333333334,
+      "syntax_rate": 0.9505208333333334
+    },
+    "generate": {
+      "capped": 1,
+      "generated_tokens": 24883,
+      "wall_sec": 3.6905427130000135,
+      "cpu_sec": 3.635003643,
+      "examples": 384,
+      "step": 1200,
+      "threads": 1,
+      "batch": 48,
+      "max_new_tokens": 192,
+      "input_sha256": "a074414334dde5e61457fe810fe11f4bc18e5debe6894174a6956193b3c9b4ed",
+      "checkpoint_sha256": "7e19f386aaf766868a375966ae5bd03feda036a4a90679a1d932262653c6d060"
+    },
+    "train_cpu_sec": 82.0721,
+    "seed": 17
+  }
+]

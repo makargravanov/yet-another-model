@@ -1,0 +1,184 @@
+"""Train paired conditional code generators under equal example budgets."""
+import argparse
+import json
+import math
+import os
+from pathlib import Path
+import random
+import sys
+import time
+
+import torch
+from torch.nn import functional as F
+
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from architecture.common import (batch, continuation_batches, encode_pair, fingerprint,
+                                 rows, shuffled_batches)
+from architecture.lex import PAD, Vocabulary
+from architecture.models import build, parameter_count
+
+
+def arguments():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--train", required=True)
+    p.add_argument("--val", required=True)
+    p.add_argument("--out", required=True)
+    p.add_argument("--model", choices=["memory", "nocursor", "transformer", "rotary"], required=True)
+    p.add_argument("--init", choices=["random", "lexical", "shuffled"], default="random")
+    p.add_argument("--width", type=int, default=96, help="Recurrent width defining paired budget")
+    p.add_argument("--steps", type=int, default=1000)
+    p.add_argument("--pretrain", help="JSONL of {text}; included in tokenizer even if presteps=0")
+    p.add_argument("--presteps", type=int, default=0)
+    p.add_argument("--seed", type=int, default=17)
+    p.add_argument("--threads", type=int, default=1)
+    p.add_argument("--batch", type=int, default=24)
+    p.add_argument("--lr", type=float, default=0.002)
+    p.add_argument("--dropout", type=float, default=0.0)
+    p.add_argument("--max-tokens", type=int, default=1024)
+    p.add_argument("--val-every", type=int, default=250)
+    p.add_argument("--log-every", type=int, default=50)
+    p.add_argument("--snapshots", type=int, nargs="*", default=[])
+    args = p.parse_args()
+    if args.presteps and not args.pretrain:
+        p.error("--presteps requires --pretrain")
+    if min(args.threads, args.steps, args.batch, args.val_every, args.log_every) < 1:
+        p.error("Positive threads, steps, batch, val-every and log-every are required")
+    if args.presteps < 0:
+        p.error("Presteps cannot be negative")
+    return args
+
+
+@torch.inference_mode()
+def validate(model, batches):
+    model.eval()
+    total_loss, correct, count = 0.0, 0, 0
+    for prompts, codes in batches:
+        y = codes[:, 1:]
+        valid = y.ne(PAD)
+        pred = model(prompts, codes[:, :-1])
+        total_loss += F.cross_entropy(pred.flatten(0, 1), y.flatten(), ignore_index=PAD,
+                                      reduction="sum").item()
+        correct += ((pred.argmax(-1) == y) & valid).sum().item()
+        count += valid.sum().item()
+    model.train()
+    return {"val_nll": total_loss / count, "val_token_acc": correct / count}
+
+
+def lr_multiplier(step, steps):
+    warmup = min(50, max(1, steps // 10))
+    if step <= warmup:
+        return step / warmup
+    ratio = (step - warmup) / max(1, steps - warmup)
+    return 0.25 + 0.75 * 0.5 * (1 + math.cos(math.pi * ratio))
+
+
+def learn(model, optimizer, prompts, codes, lr):
+    for group in optimizer.param_groups:
+        group["lr"] = lr
+    optimizer.zero_grad(set_to_none=True)
+    logits = model(prompts, codes[:, :-1])
+    y = codes[:, 1:]
+    loss = F.cross_entropy(logits.flatten(0, 1), y.flatten(), ignore_index=PAD)
+    loss.backward()
+    torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0, error_if_nonfinite=True)
+    optimizer.step()
+    return loss.item(), y.ne(PAD).sum().item()
+
+
+def main(args):
+    torch.set_num_threads(args.threads)
+    torch.manual_seed(args.seed)
+    run = Path(args.out)
+    run.mkdir(parents=True, exist_ok=True)
+    if (run / "events.jsonl").exists():
+        raise FileExistsError(f"Won't overwrite {run}: choose a new --out")
+    started = time.monotonic()
+
+    def emit(**info):
+        line = {"wall_sec": round(time.monotonic() - started, 4), **info}
+        with (run / "events.jsonl").open("a", encoding="utf-8") as file:
+            print(json.dumps(line), file=file)
+        print(json.dumps(line), flush=True)
+
+    train, val = rows(args.train), rows(args.val)
+    if not train or not val:
+        raise ValueError("Empty split")
+    if any(row.get("split", "train") != "train" for row in train):
+        raise ValueError("Training data includes non-train rows")
+    if any(row.get("split", "val") not in ("val", "validation", "dev") for row in val):
+        raise ValueError("Use a validation split, not test, for optimization")
+    corpus = rows(args.pretrain) if args.pretrain else []
+    texts = [row[k] for row in train for k in ("prompt", "code")]
+    vocab = Vocabulary.fit(texts + [row["text"] for row in corpus], args.max_tokens)
+    model = build(args.model, len(vocab.tokens), args.width, args.dropout)
+    if parameter_count(model) > 10_000_000:
+        raise ValueError("Model exceeds the experiment's 10M limit")
+    init_stats = None
+    if args.init != "random":
+        from prior.lexical import initialize
+        init_stats = initialize(model.embedding, vocab, train, args.init)
+    config = dict(vars(args), params=parameter_count(model), embedding=list(model.embedding.weight.shape),
+                  train_n=len(train), val_n=len(val), init_stats=init_stats, torch=str(torch.__version__),
+                  fingerprints={k: fingerprint(v) for k, v in
+                                (("train", args.train), ("val", args.val), ("corpus", args.pretrain)) if v})
+    (run / "config.json").write_text(json.dumps(config, indent=2) + "\n")
+    emit(event="start", **config)
+
+    def save(name, meta):
+        state = {"config": config, "tokens": vocab.tokens,
+                 "state_dict": model.state_dict(), "meta": meta}
+        path = run / f"{name}.pt"
+        tmp = path.with_suffix(".tmp")
+        torch.save(state, tmp)
+        os.replace(tmp, path)
+
+    pairs = [encode_pair(vocab, r) for r in train]
+    validation = [encode_pair(vocab, r) for r in val]
+    val_batches = [batch(validation[i:i + args.batch]) for i in range(0, len(val), args.batch)]
+    phases = []
+    if args.presteps:
+        phases.append(("pretrain", args.presteps, continuation_batches(
+            vocab, corpus, args.batch, random.Random(args.seed + 113))))
+    phases.append(("train", args.steps, shuffled_batches(pairs, args.batch, random.Random(args.seed))))
+    total_cpu = total_wall = 0.0
+    for phase, steps, stream in phases:
+        # Restart Adam moments, LR schedule and dropout seed at the paired fine-tune boundary.
+        torch.manual_seed(args.seed + (phase == "pretrain"))
+        opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=0.01)
+        running = seen = tokens = block = 0
+        best = math.inf
+        for step in range(1, steps + 1):
+            t0, c0 = time.monotonic(), time.process_time()
+            x, y = next(stream)
+            lr = args.lr * lr_multiplier(step, steps)
+            loss, count = learn(model, opt, x, y, lr)
+            total_wall += time.monotonic() - t0
+            total_cpu += time.process_time() - c0
+            tokens += count
+            seen += x.size(0)
+            running += loss
+            block += 1
+            should_validate = phase == "train" and (step % args.val_every == 0 or step == steps)
+            if step % args.log_every and not should_validate and step != steps and step not in args.snapshots:
+                continue
+            meta = dict(event=phase, step=step, examples=seen, target_tokens=tokens,
+                        lr=lr, train_nll=running / block, train_wall_sec=round(total_wall, 4),
+                        train_cpu_sec=round(total_cpu, 4))
+            running = block = 0
+            if should_validate:
+                meta.update(validate(model, val_batches))
+                if meta["val_nll"] < best:
+                    best = meta["val_nll"]
+                    save("best", meta)
+                save("last", meta)
+            if phase == "train" and step in args.snapshots:
+                save(f"step-{step}", meta)
+            if phase == "pretrain" and step == steps:
+                save("pretrained", meta)
+            emit(**meta)
+
+
+if __name__ == "__main__":
+    main(arguments())
