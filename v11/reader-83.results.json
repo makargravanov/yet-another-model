@@ -1,0 +1,890 @@
+{
+  "depth_0": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 1.0,
+    "example": {
+      "source": "value = 5\nx = 9\ns = 2\nb = 4\nh = 0\nu = 8",
+      "question": "Что напечатает print(h)?",
+      "expected": "0",
+      "output": "0",
+      "correct": true,
+      "reads": 1,
+      "required": 1,
+      "halted": true
+    },
+    "failure": null
+  },
+  "depth_1": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 2.0,
+    "example": {
+      "source": "num = 4\nw = 7\nx = 6\nc = 1\nvalue = 0\nn = value\nk = 9\nh = w",
+      "question": "Что напечатает print(n)?",
+      "expected": "0",
+      "output": "0",
+      "correct": true,
+      "reads": 2,
+      "required": 2,
+      "halted": true
+    },
+    "failure": null
+  },
+  "depth_2": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 3.0,
+    "example": {
+      "source": "y = 6\nz = 3\nnum = 7\ni = 8\nl = 9\nn = 5\nx = n\nd = y\no = x\na = d",
+      "question": "Что напечатает print(o)?",
+      "expected": "5",
+      "output": "5",
+      "correct": true,
+      "reads": 3,
+      "required": 3,
+      "halted": true
+    },
+    "failure": null
+  },
+  "depth_3": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 4.0,
+    "example": {
+      "source": "f = 3\nw = 5\na = 1\nl = 4\nd = 2\ng = l\ny = 8\nb = g\nn = b\nq = y\nm = q\nz = m",
+      "question": "Что напечатает print(z)?",
+      "expected": "8",
+      "output": "8",
+      "correct": true,
+      "reads": 4,
+      "required": 4,
+      "halted": true
+    },
+    "failure": null
+  },
+  "depth_4": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 5.0,
+    "example": {
+      "source": "j = 0\ny = 8\nr = 2\np = 9\ni = 7\nnum = 5\nk = num\nh = k\nz = p\nt = z\nv = t\nm = v\nl = h\nx = l",
+      "question": "Что напечатает print(m)?",
+      "expected": "9",
+      "output": "9",
+      "correct": true,
+      "reads": 5,
+      "required": 5,
+      "halted": true
+    },
+    "failure": null
+  },
+  "limit1_4": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 17,
+    "all_correct": 0,
+    "correct_per_position": [
+      9,
+      8
+    ],
+    "matching_stop": 0,
+    "exhausted": 256,
+    "mean_reads": 1.0,
+    "example": {
+      "source": "j = 0\ny = 8\nr = 2\np = 9\ni = 7\nnum = 5\nk = num\nh = k\nz = p\nt = z\nv = t\nm = v\nl = h\nx = l",
+      "question": "Что напечатает print(m)?",
+      "expected": "9",
+      "output": "7",
+      "correct": false,
+      "reads": 1,
+      "required": 5,
+      "halted": false
+    },
+    "failure": {
+      "source": "j = 0\ny = 8\nr = 2\np = 9\ni = 7\nnum = 5\nk = num\nh = k\nz = p\nt = z\nv = t\nm = v\nl = h\nx = l",
+      "question": "Что напечатает print(m)?",
+      "expected": "9",
+      "output": "7",
+      "correct": false,
+      "reads": 1,
+      "required": 5,
+      "halted": false
+    }
+  },
+  "erase_4": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 23,
+    "all_correct": 0,
+    "correct_per_position": [
+      9,
+      14
+    ],
+    "matching_stop": 0,
+    "exhausted": 0,
+    "mean_reads": 1.0,
+    "example": {
+      "source": "j = 0\ny = 8\nr = 2\np = 9\ni = 7\nnum = 5\nk = num\nh = k\nz = p\nt = z\nv = t\nm = v\nl = h\nx = l",
+      "question": "Что напечатает print(m)?",
+      "expected": "9",
+      "output": "5",
+      "correct": false,
+      "reads": 1,
+      "required": 5,
+      "halted": true
+    },
+    "failure": {
+      "source": "j = 0\ny = 8\nr = 2\np = 9\ni = 7\nnum = 5\nk = num\nh = k\nz = p\nt = z\nv = t\nm = v\nl = h\nx = l",
+      "question": "Что напечатает print(m)?",
+      "expected": "9",
+      "output": "5",
+      "correct": false,
+      "reads": 1,
+      "required": 5,
+      "halted": true
+    }
+  },
+  "no_slots_4": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 5.0,
+    "example": {
+      "source": "j = 0\ny = 8\nr = 2\np = 9\ni = 7\nnum = 5\nk = num\nh = k\nz = p\nt = z\nv = t\nm = v\nl = h\nx = l",
+      "question": "Что напечатает print(m)?",
+      "expected": "9",
+      "output": "9",
+      "correct": true,
+      "reads": 5,
+      "required": 5,
+      "halted": true
+    },
+    "failure": null
+  },
+  "fixed5_4": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 0,
+    "exhausted": 256,
+    "mean_reads": 5.0,
+    "example": {
+      "source": "j = 0\ny = 8\nr = 2\np = 9\ni = 7\nnum = 5\nk = num\nh = k\nz = p\nt = z\nv = t\nm = v\nl = h\nx = l",
+      "question": "Что напечатает print(m)?",
+      "expected": "9",
+      "output": "9",
+      "correct": true,
+      "reads": 5,
+      "required": 5,
+      "halted": false
+    },
+    "failure": null
+  },
+  "depth_5": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 6.0,
+    "example": {
+      "source": "value = 6\nnum = 2\ns = 0\nk = 8\nd = 1\nm = 7\nw = num\nh = m\ny = h\nu = w\nr = y\ne = r\np = e\ng = u\nv = g\na = v",
+      "question": "Что напечатает print(p)?",
+      "expected": "7",
+      "output": "7",
+      "correct": true,
+      "reads": 6,
+      "required": 6,
+      "halted": true
+    },
+    "failure": null
+  },
+  "depth_6": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 7.0,
+    "example": {
+      "source": "b = 1\na = 8\ne = 5\nnum = a\nv = 7\ns = 0\nr = num\np = s\ny = r\nl = p\nq = 9\no = l\nf = o\nj = f\nh = j\nc = y\ng = c\nu = g",
+      "question": "Что напечатает print(u)?",
+      "expected": "8",
+      "output": "8",
+      "correct": true,
+      "reads": 7,
+      "required": 7,
+      "halted": true
+    },
+    "failure": null
+  },
+  "depth_8": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 9.0,
+    "example": {
+      "source": "a = 3\nz = 0\nd = 8\nk = 9\nnum = 4\nm = 1\nj = k\ni = j\no = m\nv = i\nw = v\nx = w\nl = o\ns = x\nc = l\np = s\nr = c\nvalue = r\ng = value\ne = g\nq = p\nu = e",
+      "question": "Что напечатает print(q)?",
+      "expected": "9",
+      "output": "9",
+      "correct": true,
+      "reads": 9,
+      "required": 9,
+      "halted": true
+    },
+    "failure": null
+  },
+  "depth_10": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 11.0,
+    "example": {
+      "source": "j = 4\nb = 5\np = 2\nvalue = 3\nd = p\nf = d\nnum = f\nz = j\nt = z\ng = t\nx = g\nk = 6\nq = x\nn = q\no = num\nr = 8\nm = n\nl = m\ny = o\nw = y\nc = l\nu = c\ne = w\nv = e\na = v\ns = a",
+      "question": "Что напечатает print(u)?",
+      "expected": "4",
+      "output": "4",
+      "correct": true,
+      "reads": 11,
+      "required": 11,
+      "halted": true
+    },
+    "failure": null
+  },
+  "limit1_10": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 25,
+    "all_correct": 2,
+    "correct_per_position": [
+      18,
+      7
+    ],
+    "matching_stop": 0,
+    "exhausted": 256,
+    "mean_reads": 1.0,
+    "example": {
+      "source": "j = 4\nb = 5\np = 2\nvalue = 3\nd = p\nf = d\nnum = f\nz = j\nt = z\ng = t\nx = g\nk = 6\nq = x\nn = q\no = num\nr = 8\nm = n\nl = m\ny = o\nw = y\nc = l\nu = c\ne = w\nv = e\na = v\ns = a",
+      "question": "Что напечатает print(u)?",
+      "expected": "4",
+      "output": "9",
+      "correct": false,
+      "reads": 1,
+      "required": 11,
+      "halted": false
+    },
+    "failure": {
+      "source": "j = 4\nb = 5\np = 2\nvalue = 3\nd = p\nf = d\nnum = f\nz = j\nt = z\ng = t\nx = g\nk = 6\nq = x\nn = q\no = num\nr = 8\nm = n\nl = m\ny = o\nw = y\nc = l\nu = c\ne = w\nv = e\na = v\ns = a",
+      "question": "Что напечатает print(u)?",
+      "expected": "4",
+      "output": "9",
+      "correct": false,
+      "reads": 1,
+      "required": 11,
+      "halted": false
+    }
+  },
+  "erase_10": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 29,
+    "all_correct": 0,
+    "correct_per_position": [
+      19,
+      10
+    ],
+    "matching_stop": 0,
+    "exhausted": 0,
+    "mean_reads": 1.0,
+    "example": {
+      "source": "j = 4\nb = 5\np = 2\nvalue = 3\nd = p\nf = d\nnum = f\nz = j\nt = z\ng = t\nx = g\nk = 6\nq = x\nn = q\no = num\nr = 8\nm = n\nl = m\ny = o\nw = y\nc = l\nu = c\ne = w\nv = e\na = v\ns = a",
+      "question": "Что напечатает print(u)?",
+      "expected": "4",
+      "output": "5",
+      "correct": false,
+      "reads": 1,
+      "required": 11,
+      "halted": true
+    },
+    "failure": {
+      "source": "j = 4\nb = 5\np = 2\nvalue = 3\nd = p\nf = d\nnum = f\nz = j\nt = z\ng = t\nx = g\nk = 6\nq = x\nn = q\no = num\nr = 8\nm = n\nl = m\ny = o\nw = y\nc = l\nu = c\ne = w\nv = e\na = v\ns = a",
+      "question": "Что напечатает print(u)?",
+      "expected": "4",
+      "output": "5",
+      "correct": false,
+      "reads": 1,
+      "required": 11,
+      "halted": true
+    }
+  },
+  "no_slots_10": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 11.0,
+    "example": {
+      "source": "j = 4\nb = 5\np = 2\nvalue = 3\nd = p\nf = d\nnum = f\nz = j\nt = z\ng = t\nx = g\nk = 6\nq = x\nn = q\no = num\nr = 8\nm = n\nl = m\ny = o\nw = y\nc = l\nu = c\ne = w\nv = e\na = v\ns = a",
+      "question": "Что напечатает print(u)?",
+      "expected": "4",
+      "output": "4",
+      "correct": true,
+      "reads": 11,
+      "required": 11,
+      "halted": true
+    },
+    "failure": null
+  },
+  "fixed5_10": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 16,
+    "all_correct": 0,
+    "correct_per_position": [
+      9,
+      7
+    ],
+    "matching_stop": 0,
+    "exhausted": 256,
+    "mean_reads": 5.0,
+    "example": {
+      "source": "j = 4\nb = 5\np = 2\nvalue = 3\nd = p\nf = d\nnum = f\nz = j\nt = z\ng = t\nx = g\nk = 6\nq = x\nn = q\no = num\nr = 8\nm = n\nl = m\ny = o\nw = y\nc = l\nu = c\ne = w\nv = e\na = v\ns = a",
+      "question": "Что напечатает print(u)?",
+      "expected": "4",
+      "output": "9",
+      "correct": false,
+      "reads": 5,
+      "required": 11,
+      "halted": false
+    },
+    "failure": {
+      "source": "j = 4\nb = 5\np = 2\nvalue = 3\nd = p\nf = d\nnum = f\nz = j\nt = z\ng = t\nx = g\nk = 6\nq = x\nn = q\no = num\nr = 8\nm = n\nl = m\ny = o\nw = y\nc = l\nu = c\ne = w\nv = e\na = v\ns = a",
+      "question": "Что напечатает print(u)?",
+      "expected": "4",
+      "output": "9",
+      "correct": false,
+      "reads": 5,
+      "required": 11,
+      "halted": false
+    }
+  },
+  "limit5_10": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 16,
+    "all_correct": 0,
+    "correct_per_position": [
+      9,
+      7
+    ],
+    "matching_stop": 0,
+    "exhausted": 256,
+    "mean_reads": 5.0,
+    "example": {
+      "source": "j = 4\nb = 5\np = 2\nvalue = 3\nd = p\nf = d\nnum = f\nz = j\nt = z\ng = t\nx = g\nk = 6\nq = x\nn = q\no = num\nr = 8\nm = n\nl = m\ny = o\nw = y\nc = l\nu = c\ne = w\nv = e\na = v\ns = a",
+      "question": "Что напечатает print(u)?",
+      "expected": "4",
+      "output": "9",
+      "correct": false,
+      "reads": 5,
+      "required": 11,
+      "halted": false
+    },
+    "failure": {
+      "source": "j = 4\nb = 5\np = 2\nvalue = 3\nd = p\nf = d\nnum = f\nz = j\nt = z\ng = t\nx = g\nk = 6\nq = x\nn = q\no = num\nr = 8\nm = n\nl = m\ny = o\nw = y\nc = l\nu = c\ne = w\nv = e\na = v\ns = a",
+      "question": "Что напечатает print(u)?",
+      "expected": "4",
+      "output": "9",
+      "correct": false,
+      "reads": 5,
+      "required": 11,
+      "halted": false
+    }
+  },
+  "old_depth_0": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 1.0,
+    "example": {
+      "source": "value = 6\nn = 3",
+      "question": "Что напечатает print(value)?",
+      "expected": "6",
+      "output": "6",
+      "correct": true,
+      "reads": 1,
+      "required": 1,
+      "halted": true
+    },
+    "failure": null
+  },
+  "old_depth_1": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 2.0,
+    "example": {
+      "source": "a = 8\nz = 5\nv = a\nk = z",
+      "question": "Что напечатает print(v)?",
+      "expected": "8",
+      "output": "8",
+      "correct": true,
+      "reads": 2,
+      "required": 2,
+      "halted": true
+    },
+    "failure": null
+  },
+  "old_depth_2": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 3.0,
+    "example": {
+      "source": "value = 0\nnum = 4\nb = num\nz = value\nk = z\nn = b",
+      "question": "Что напечатает print(k)?",
+      "expected": "0",
+      "output": "0",
+      "correct": true,
+      "reads": 3,
+      "required": 3,
+      "halted": true
+    },
+    "failure": null
+  },
+  "old_depth_3": {
+    "questions": 256,
+    "sources": 128,
+    "correct": 256,
+    "all_correct": 128,
+    "correct_per_position": [
+      128,
+      128
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 4.0,
+    "example": {
+      "source": "value = 1\nz = 7\nnum = value\nv = z\ny = num\na = v\nx = a\nk = y",
+      "question": "Что напечатает print(x)?",
+      "expected": "7",
+      "output": "7",
+      "correct": true,
+      "reads": 4,
+      "required": 4,
+      "halted": true
+    },
+    "failure": null
+  },
+  "old_width_2": {
+    "questions": 128,
+    "sources": 64,
+    "correct": 128,
+    "all_correct": 64,
+    "correct_per_position": [
+      64,
+      64
+    ],
+    "matching_stop": 128,
+    "exhausted": 0,
+    "mean_reads": 1.0,
+    "example": {
+      "source": "x = 2\nn = 3",
+      "question": "Что напечатает print(x)?",
+      "expected": "2",
+      "output": "2",
+      "correct": true,
+      "reads": 1,
+      "required": 1,
+      "halted": true
+    },
+    "failure": null
+  },
+  "old_width_3": {
+    "questions": 192,
+    "sources": 64,
+    "correct": 192,
+    "all_correct": 64,
+    "correct_per_position": [
+      64,
+      64,
+      64
+    ],
+    "matching_stop": 192,
+    "exhausted": 0,
+    "mean_reads": 1.0,
+    "example": {
+      "source": "k = 6\nn = 3\nz = 5",
+      "question": "Что напечатает print(k)?",
+      "expected": "6",
+      "output": "6",
+      "correct": true,
+      "reads": 1,
+      "required": 1,
+      "halted": true
+    },
+    "failure": null
+  },
+  "old_width_4": {
+    "questions": 256,
+    "sources": 64,
+    "correct": 256,
+    "all_correct": 64,
+    "correct_per_position": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "matching_stop": 256,
+    "exhausted": 0,
+    "mean_reads": 1.0,
+    "example": {
+      "source": "n = 1\ny = 4\nvalue = 0\nk = 8",
+      "question": "Что напечатает print(n)?",
+      "expected": "1",
+      "output": "1",
+      "correct": true,
+      "reads": 1,
+      "required": 1,
+      "halted": true
+    },
+    "failure": null
+  },
+  "old_width_6": {
+    "questions": 384,
+    "sources": 64,
+    "correct": 384,
+    "all_correct": 64,
+    "correct_per_position": [
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "matching_stop": 384,
+    "exhausted": 0,
+    "mean_reads": 1.0,
+    "example": {
+      "source": "b = 0\nk = 2\nx = 3\nnum = 5\nv = 4\nvalue = 6",
+      "question": "Что напечатает print(b)?",
+      "expected": "0",
+      "output": "0",
+      "correct": true,
+      "reads": 1,
+      "required": 1,
+      "halted": true
+    },
+    "failure": null
+  },
+  "old_width_8": {
+    "questions": 512,
+    "sources": 64,
+    "correct": 512,
+    "all_correct": 64,
+    "correct_per_position": [
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "matching_stop": 512,
+    "exhausted": 0,
+    "mean_reads": 1.0,
+    "example": {
+      "source": "x = 9\nn = 6\nk = 5\nv = 7\nnum = 1\nz = 3\ny = 2\nvalue = 8",
+      "question": "Что напечатает print(x)?",
+      "expected": "9",
+      "output": "9",
+      "correct": true,
+      "reads": 1,
+      "required": 1,
+      "halted": true
+    },
+    "failure": null
+  },
+  "width_10": {
+    "questions": 640,
+    "sources": 64,
+    "correct": 640,
+    "all_correct": 64,
+    "correct_per_position": [
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "matching_stop": 640,
+    "exhausted": 0,
+    "mean_reads": 1.0,
+    "example": {
+      "source": "a = 4\ni = 2\nnum = 7\nvalue = 3\nj = 6\nr = 8\nt = 5\nc = 9\nl = 0\nk = 1",
+      "question": "Что напечатает print(a)?",
+      "expected": "4",
+      "output": "4",
+      "correct": true,
+      "reads": 1,
+      "required": 1,
+      "halted": true
+    },
+    "failure": null
+  },
+  "width_16": {
+    "questions": 1024,
+    "sources": 64,
+    "correct": 1024,
+    "all_correct": 64,
+    "correct_per_position": [
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "matching_stop": 1024,
+    "exhausted": 0,
+    "mean_reads": 1.0,
+    "example": {
+      "source": "l = 9\nk = 3\nc = 1\nw = 7\no = 0\np = 1\nm = 7\nd = 3\nr = 2\nf = 9\na = 5\nz = 6\nx = 8\nh = 0\ng = 4\ns = 9",
+      "question": "Что напечатает print(l)?",
+      "expected": "9",
+      "output": "9",
+      "correct": true,
+      "reads": 1,
+      "required": 1,
+      "halted": true
+    },
+    "failure": null
+  },
+  "width_24": {
+    "questions": 1536,
+    "sources": 64,
+    "correct": 1533,
+    "all_correct": 61,
+    "correct_per_position": [
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      63,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      63,
+      64,
+      64,
+      64,
+      64,
+      64,
+      63,
+      64
+    ],
+    "matching_stop": 1536,
+    "exhausted": 0,
+    "mean_reads": 1.0,
+    "example": {
+      "source": "b = 0\nf = 4\nu = 3\ns = 1\ne = 0\nz = 7\ng = 6\nm = 5\nx = 9\nn = 1\nl = 3\nr = 9\nt = 4\nk = 7\nq = 4\nj = 4\np = 6\ni = 2\nd = 5\nc = 5\no = 9\ny = 8\nw = 3\nvalue = 8",
+      "question": "Что напечатает print(b)?",
+      "expected": "0",
+      "output": "0",
+      "correct": true,
+      "reads": 1,
+      "required": 1,
+      "halted": true
+    },
+    "failure": {
+      "source": "h = 0\nz = 3\ni = 6\nj = 6\nw = 1\nc = 2\nf = 4\na = 9\np = 1\nn = 7\nv = 4\no = 7\nq = 1\nb = 8\ns = 3\nu = 7\nl = 3\ny = 2\ng = 2\nvalue = 7\nx = 6\ne = 5\nr = 5\nt = 6",
+      "question": "Что напечатает print(r)?",
+      "expected": "5",
+      "output": "6",
+      "correct": false,
+      "reads": 1,
+      "required": 1,
+      "halted": true
+    }
+  },
+  "mixed_depth": {
+    "questions": 832,
+    "sources": 32,
+    "correct": 832,
+    "all_correct": 32,
+    "correct_per_position": [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "matching_stop": 832,
+    "exhausted": 0,
+    "mean_reads": 5.231,
+    "example": {
+      "source": "f = 3\na = 7\ne = 6\nu = 5\nk = f\nnum = k\nx = 2\nq = num\nr = 4\ny = x\np = q\nt = p\nj = y\nm = t\nz = j\no = m\nb = o\nc = z\ni = c\nv = i\nl = v\nvalue = b\nn = value\ng = l\nw = g\nd = w",
+      "question": "Что напечатает print(f)?",
+      "expected": "3",
+      "output": "3",
+      "correct": true,
+      "reads": 1,
+      "required": 1,
+      "halted": true
+    },
+    "failure": null
+  }
+}
