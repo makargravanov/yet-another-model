@@ -1,0 +1,62 @@
+{
+  "split": "mixed validation",
+  "settings": {
+    "seed": 17,
+    "width": 128,
+    "batch": 24,
+    "steps": 1800,
+    "threads": 1,
+    "symbols": 8,
+    "lr": 0.002,
+    "dropout": 0.0,
+    "presteps": 0,
+    "init": "random",
+    "move_header": 0.0,
+    "byte_rate": 0.0,
+    "fingerprints": {
+      "train": "13501d4452794d2ede4b032ade3526c18628826a6ae4629c3112376589ae4d9d",
+      "val": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241"
+    }
+  },
+  "candidates": {
+    "memory": {
+      "model": "memory",
+      "address_loss": 0,
+      "passed": 517,
+      "exact": 517,
+      "final_train_cpu_sec": 272.1246,
+      "validation_predictions_sha256": "c6ea63a3dc054441cc501ca58e83ef18e4e3ef5c3edb67222eebf8eef2728c62"
+    },
+    "clock": {
+      "model": "clock",
+      "address_loss": 0,
+      "passed": 1,
+      "exact": 1,
+      "final_train_cpu_sec": 271.3195,
+      "validation_predictions_sha256": "563433369e91d2cf36a5526661de219c022f355562dba31c533944ce02a950a4"
+    },
+    "dual": {
+      "model": "dual",
+      "address_loss": 0.0,
+      "passed": 753,
+      "exact": 753,
+      "final_train_cpu_sec": 270.8117,
+      "validation_predictions_sha256": "c154b2a971fd9544a77a02cc3718d97b65233c395a75bc72fef9e40f3d291afd"
+    },
+    "endpoint": {
+      "model": "clock",
+      "address_loss": 0.1,
+      "passed": 693,
+      "exact": 693,
+      "final_train_cpu_sec": 267.0091,
+      "validation_predictions_sha256": "9fc70ccbad844ea2b8a268a3f874b3ca1b749b3dc8495f6c2c097d620e017a57"
+    }
+  },
+  "criterion": "Max final pass count, then exact matches, then lower training CPU seconds",
+  "chosen": "dual",
+  "replication_seed": 83,
+  "controls": [
+    "rotary",
+    "rclock"
+  ]
+}

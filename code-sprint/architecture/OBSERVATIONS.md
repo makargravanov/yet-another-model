@@ -81,6 +81,11 @@ understanding. Numeric magnitudes are hidden when slots are used.
 |---|---:|---:|---:|---:|
 | RoPE, 306,084 weights | 247 / 251 | 57 / 59 | 95 / 96 | 0 / 0 |
 | Recurrent clock, 306,050 weights | 276 / 284 | 84 / 92 | 96 / 96 | 0 / 0 |
+| RoPE + bounded clock, 306,342 weights | 284 / 272 | 92 / 80 | 96 / 96 | 0 / 0 |
+
+Against the clock-augmented Transformer the recurrent result is **lower on
+seed 17 and higher on 83**. Neither architecture is established as the winner.
+It is the learned positional bias that looks promising for this narrow family.
 
 At step 1,000 under the lower training CPU budget, the slotted clock got
 276 / 285 in 89.96 / 90.49 s vs 247 / 251 in 93.79 / 92.66 s for full
@@ -124,3 +129,75 @@ For the matched diagnostic, generate the validation prompt files with
 `python -m benchmark.wording`, then run
 `python architecture/wording.py RUN_A RUN_B` on unslotted models.
 Each run writes a `wording.json` report; the variants share the same IDs.
+
+### Perturbations, validation seed 17, no slots
+
+| Training-only option | Clock /384 | RoPE /384 | Clock unseen wording /96 | RoPE unseen wording /96 |
+|---|---:|---:|---:|---:|
+| Neither | 188 | 148 | 0 | 0 |
+| Move signature clause, probability 0.5 | 192 | 136 | 0 | 0 |
+| Spell multi-letter words as bytes, probability 0.15 | 0 | 145 | 0 | 2 |
+| Both | 196 | 121 | 4 | 0 |
+
+Both byte-perturbed recurrent runs produce **384 syntactically valid**
+functions. One passes none and the other passes all 96 composition and
+96 depth tasks. The perturbations therefore interact sharply in this seed.
+Single-seed instability and the complete lack of unseen literal transfer here
+are reasons not to use this as a universal training prescription. The byte
+treatment increases source tokens from 1,611,511 to roughly 1,922,000.
+
+## Inference cost
+
+Run `python architecture/timing.py` from the directory above this one to
+repeat the random-token latency probe. Batch 1, one CPU thread, median of
+seven trials, same 64 input and 128 continuation tokens, no EOS, no sampling:
+
+| Model | Encode, ms | Decode, ms | Prompt tape, KiB | Decoder cache, KiB |
+|---|---:|---:|---:|---:|
+| Recurrent clock | 1.8 | 44.0 | 48.7 | 0.8 |
+| RoPE | 1.1 | 63.7 | 96.1 | 128 |
+| RoPE + bounded clock | 1.2 | 67.6 | 96.3 | 128 |
+
+These measurements concern the specific CPU kernels, not end-to-end task
+accuracy, accelerator latency, or peak memory. The recurrent decoder cache
+has a fixed number of states; the prompt tape grows with prompt length and
+both attention reads still score every source token. See `timing.json`
+for architecture/width metadata and longer input measurements.
+
+## Does the model need the buggy function?
+
+The seed-17 **mixed** runs below used width 128, 1,800 updates and eight
+numeral slots. Every one of the 378 repairs has an independently generated
+synthesis counterpart with the same English specification, reference and
+behavioral probes. A high repair score may mean **regeneration**, not editing.
+These prompts were used only for validation. No training or inference used
+test feedback.
+
+| Variant | Dual passes | Dual byte-identical | RoPE passes | RoPE byte-identical |
+|---|---:|---:|---:|---:|
+| Original specification, repair instruction and buggy function | 279 | 378 | 235 | 378 |
+| Specification alone (paired synthesis result) | 280 | 294 | 214 | 228 |
+| Keep repair instruction but no function | 280 | 312 | 148 | 148 |
+| Same, numeral slots pinned | 280 | 336 | 148 | 153 |
+| Blank code with equal-length space IDs, slots pinned | 280 | 332 | 172 | 189 |
+| Reverse buggy assignment lines, slots pinned | 279 | 377 | 234 | 288 |
+
+All counts /378. Identity compares the generated code, without stripping
+trailing whitespace, with that model's original repair output. Pinning
+avoids reassigning local numeric IDs when the prompt changes. In omission
+conditions no hidden-only numeral can be decoded. Reversal preserves the
+entire token multiset and changes 375 prompts. On those 375, dual retained
+374 byte-identical outputs and RoPE retained 285. The blanked inputs are
+intentional token-level corruptions, not natural English.
+
+All 279 original dual repair successes were reproduced **byte for byte**
+when the buggy implementation was omitted. For RoPE, simply omitting the
+implementation preserved 142 successes (132 byte-identical), lost 93 and
+gained six. Its sensitivity is not by itself evidence that it semantically
+understands the bug. These results motivated separate tasks where the
+specification alone cannot reconstruct the answer.
+
+Reproduce with `python architecture/repair_probe.py DUAL_RUN ROTARY_RUN
+--val combined/cache/val.jsonl --out architecture/repair_validation.json`.
+Raw predictions and per-ID case verdicts stay local under
+`architecture/runs/repair-probe/`.

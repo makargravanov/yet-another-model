@@ -1,0 +1,18 @@
+{
+  "checkpoints": [
+    {
+      "kind": "memory",
+      "checkpoint": "patch/runs/memory-17/last.pt",
+      "checkpoint_sha256": "c3f831970921dc89edb2d6a43fc5d166293917ea8d9f35c0ccdbbe9082b09f96"
+    },
+    {
+      "kind": "rclock",
+      "checkpoint": "patch/runs/rclock-17/last.pt",
+      "checkpoint_sha256": "0bc0e71023df7057b5db8783db4b6a401fe0b0e483a074ed2c575a5b7d563802"
+    }
+  ],
+  "tasks": "patch/cache/test.jsonl",
+  "tasks_sha256": "758df32856856cdc7a43254045822396eb283cf5a75bebb010fcb3ead88722d8",
+  "seed": 17,
+  "protocol": "one full-function decode; AST and guarded behavior"
+}

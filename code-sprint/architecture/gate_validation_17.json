@@ -1,0 +1,103 @@
+{
+  "validation": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241",
+  "forced_at_inference": true,
+  "runs": {
+    "dual-combined-17": {
+      "seed": 17,
+      "step": 1800,
+      "checkpoint": "6674d0389f2ce23304c62779cde12f8d5d537989b5331b60458765d0976dfd96",
+      "scores": {
+        "learned": {
+          "n": 1146,
+          "passed": 753,
+          "exact": 753,
+          "syntax": 836,
+          "statuses": {
+            "syntax": 310,
+            "pass": 753,
+            "wrong": 20,
+            "runtime": 63
+          },
+          "by_task": {
+            "synthesis": 286,
+            "control_flow": 188,
+            "repair": 279
+          },
+          "by_challenge": {
+            "depth": 188,
+            "composition": 191,
+            "literal": 186,
+            "pairing": 188
+          }
+        },
+        "always_cursor": {
+          "identical_outputs": 0,
+          "n": 1146,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 263,
+          "statuses": {
+            "syntax": 883,
+            "unsupported": 100,
+            "wrong": 75,
+            "runtime": 88
+          },
+          "by_task": {},
+          "by_challenge": {}
+        },
+        "half": {
+          "identical_outputs": 595,
+          "n": 1146,
+          "passed": 554,
+          "exact": 554,
+          "syntax": 779,
+          "statuses": {
+            "syntax": 367,
+            "pass": 554,
+            "wrong": 119,
+            "rejected": 51,
+            "unsupported": 12,
+            "runtime": 43
+          },
+          "by_task": {
+            "synthesis": 218,
+            "control_flow": 103,
+            "repair": 233
+          },
+          "by_challenge": {
+            "depth": 130,
+            "composition": 161,
+            "literal": 160,
+            "pairing": 103
+          }
+        },
+        "always_clock": {
+          "identical_outputs": 521,
+          "n": 1146,
+          "passed": 451,
+          "exact": 450,
+          "syntax": 772,
+          "statuses": {
+            "syntax": 374,
+            "wrong": 79,
+            "pass": 451,
+            "rejected": 110,
+            "unsupported": 34,
+            "runtime": 98
+          },
+          "by_task": {
+            "synthesis": 163,
+            "control_flow": 133,
+            "repair": 155
+          },
+          "by_challenge": {
+            "composition": 133,
+            "literal": 106,
+            "depth": 79,
+            "pairing": 133
+          }
+        }
+      }
+    }
+  }
+}

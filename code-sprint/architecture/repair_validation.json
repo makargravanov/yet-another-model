@@ -1,0 +1,152 @@
+{
+  "split": "mixed validation, not test",
+  "val_sha256": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241",
+  "runs": {
+    "dual-combined-17": {
+      "model": "dual",
+      "seed": 17,
+      "step": 1800,
+      "symbols": 8,
+      "checkpoint_sha256": "6674d0389f2ce23304c62779cde12f8d5d537989b5331b60458765d0976dfd96",
+      "records_sha256": "ba0b0ea788900922344d74845e8eac847256aeef96d4e685d00ae5bc8fe49bfe",
+      "variants": {
+        "original": {
+          "n": 378,
+          "passed": 279,
+          "identical": 378,
+          "identical_pass": 279,
+          "both_pass": 279,
+          "gained": 0,
+          "lost": 0
+        },
+        "synthesis": {
+          "n": 378,
+          "passed": 280,
+          "identical": 294,
+          "identical_pass": 279,
+          "both_pass": 279,
+          "gained": 1,
+          "lost": 0
+        },
+        "request_only": {
+          "n": 378,
+          "passed": 280,
+          "identical": 312,
+          "identical_pass": 279,
+          "both_pass": 279,
+          "gained": 1,
+          "lost": 0
+        },
+        "request_pinned": {
+          "n": 378,
+          "passed": 280,
+          "identical": 336,
+          "identical_pass": 279,
+          "both_pass": 279,
+          "gained": 1,
+          "lost": 0
+        },
+        "blank_pinned": {
+          "n": 378,
+          "passed": 280,
+          "identical": 332,
+          "identical_pass": 279,
+          "both_pass": 279,
+          "gained": 1,
+          "lost": 0
+        },
+        "reverse_pinned": {
+          "n": 378,
+          "passed": 279,
+          "identical": 377,
+          "identical_pass": 279,
+          "both_pass": 279,
+          "gained": 0,
+          "lost": 0
+        },
+        "reverse_changed_only": {
+          "n": 375,
+          "passed": 276,
+          "identical": 374,
+          "identical_pass": 276,
+          "both_pass": 276,
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "symbols-rotary-w128-17": {
+      "model": "rotary",
+      "seed": 17,
+      "step": 1800,
+      "symbols": 8,
+      "checkpoint_sha256": "9cb770679af7fbc10b35f23d0609055a56fead504393f54b95988e633ada0385",
+      "records_sha256": "e438ec5a6962ca51ce9e2cc5d60e2a76429fa35404fabed23092b5e3ac6bb769",
+      "variants": {
+        "original": {
+          "n": 378,
+          "passed": 235,
+          "identical": 378,
+          "identical_pass": 235,
+          "both_pass": 235,
+          "gained": 0,
+          "lost": 0
+        },
+        "synthesis": {
+          "n": 378,
+          "passed": 214,
+          "identical": 228,
+          "identical_pass": 207,
+          "both_pass": 207,
+          "gained": 7,
+          "lost": 28
+        },
+        "request_only": {
+          "n": 378,
+          "passed": 148,
+          "identical": 148,
+          "identical_pass": 132,
+          "both_pass": 142,
+          "gained": 6,
+          "lost": 93
+        },
+        "request_pinned": {
+          "n": 378,
+          "passed": 148,
+          "identical": 153,
+          "identical_pass": 134,
+          "both_pass": 142,
+          "gained": 6,
+          "lost": 93
+        },
+        "blank_pinned": {
+          "n": 378,
+          "passed": 172,
+          "identical": 189,
+          "identical_pass": 163,
+          "both_pass": 167,
+          "gained": 5,
+          "lost": 68
+        },
+        "reverse_pinned": {
+          "n": 378,
+          "passed": 234,
+          "identical": 288,
+          "identical_pass": 227,
+          "both_pass": 228,
+          "gained": 6,
+          "lost": 7
+        },
+        "reverse_changed_only": {
+          "n": 375,
+          "passed": 231,
+          "identical": 285,
+          "identical_pass": 224,
+          "both_pass": 225,
+          "gained": 6,
+          "lost": 7
+        }
+      }
+    }
+  }
+}

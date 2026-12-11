@@ -27,7 +27,7 @@ def events(path):
 
 def collect(root):
     configs=[]
-    for parent in ("architecture/runs","prior/runs","repair/runs","planning/runs","rich-results"):
+    for parent in ("architecture/runs","prior/runs","repair/runs","planning/runs","rich-results","combined/runs","patch/runs","wording/runs","order/runs"):
         base=root/parent
         configs.extend(sorted(base.glob("*/config.json")))
     rows=[]
