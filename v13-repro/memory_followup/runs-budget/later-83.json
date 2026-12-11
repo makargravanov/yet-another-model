@@ -1,0 +1,252 @@
+{
+  "mode": "later",
+  "seed": 83,
+  "steps": 750,
+  "batch": 32,
+  "torch": "2.8.0+cpu",
+  "train_examples": 16384,
+  "curve": [
+    {
+      "step": 300,
+      "cpu": 11.946467218999985,
+      "val": {
+        "qa": {
+          "correct": 78,
+          "total": 256,
+          "both": 10,
+          "pairs": 128
+        },
+        "value_first": {
+          "correct": 16,
+          "total": 128,
+          "both": 0,
+          "pairs": 64
+        },
+        "overall": {
+          "correct": 101,
+          "total": 512,
+          "both": 10,
+          "pairs": 256
+        },
+        "python": {
+          "correct": 23,
+          "total": 256,
+          "both": 0,
+          "pairs": 128
+        },
+        "direct": {
+          "correct": 11,
+          "total": 140,
+          "both": 0,
+          "pairs": 70
+        },
+        "copy": {
+          "correct": 12,
+          "total": 116,
+          "both": 0,
+          "pairs": 58
+        },
+        "key_first": {
+          "correct": 62,
+          "total": 128,
+          "both": 10,
+          "pairs": 64
+        }
+      }
+    },
+    {
+      "step": 600,
+      "cpu": 23.29329213499997,
+      "val": {
+        "qa": {
+          "correct": 143,
+          "total": 256,
+          "both": 64,
+          "pairs": 128
+        },
+        "value_first": {
+          "correct": 15,
+          "total": 128,
+          "both": 0,
+          "pairs": 64
+        },
+        "overall": {
+          "correct": 390,
+          "total": 512,
+          "both": 183,
+          "pairs": 256
+        },
+        "python": {
+          "correct": 247,
+          "total": 256,
+          "both": 119,
+          "pairs": 128
+        },
+        "direct": {
+          "correct": 140,
+          "total": 140,
+          "both": 70,
+          "pairs": 70
+        },
+        "copy": {
+          "correct": 107,
+          "total": 116,
+          "both": 49,
+          "pairs": 58
+        },
+        "key_first": {
+          "correct": 128,
+          "total": 128,
+          "both": 64,
+          "pairs": 64
+        }
+      }
+    },
+    {
+      "step": 750,
+      "cpu": 28.88691727899997,
+      "val": {
+        "qa": {
+          "correct": 143,
+          "total": 256,
+          "both": 64,
+          "pairs": 128
+        },
+        "value_first": {
+          "correct": 15,
+          "total": 128,
+          "both": 0,
+          "pairs": 64
+        },
+        "overall": {
+          "correct": 399,
+          "total": 512,
+          "both": 192,
+          "pairs": 256
+        },
+        "python": {
+          "correct": 256,
+          "total": 256,
+          "both": 128,
+          "pairs": 128
+        },
+        "direct": {
+          "correct": 140,
+          "total": 140,
+          "both": 70,
+          "pairs": 70
+        },
+        "copy": {
+          "correct": 116,
+          "total": 116,
+          "both": 58,
+          "pairs": 58
+        },
+        "key_first": {
+          "correct": 128,
+          "total": 128,
+          "both": 64,
+          "pairs": 64
+        }
+      }
+    }
+  ],
+  "data_sha256": "a9610fda713b7c6ab80115044f810903c9d053600ad127d27e5fe1a0a7373580",
+  "order_sha256": "df86d6bc6c5e89a1bc7e0ea2db60566f1b09a10b5f9743596b4b95c86399b031",
+  "active_params": 68497,
+  "test": {
+    "qa": {
+      "correct": 287,
+      "total": 512,
+      "both": 128,
+      "pairs": 256,
+      "both_before_and_after_swap": 128
+    },
+    "value_first": {
+      "correct": 31,
+      "total": 256,
+      "both": 0,
+      "pairs": 128,
+      "both_before_and_after_swap": 0
+    },
+    "overall": {
+      "correct": 799,
+      "total": 1024,
+      "both": 384,
+      "pairs": 512,
+      "both_before_and_after_swap": 384
+    },
+    "python": {
+      "correct": 512,
+      "total": 512,
+      "both": 256,
+      "pairs": 256,
+      "both_before_and_after_swap": 256
+    },
+    "direct": {
+      "correct": 268,
+      "total": 268,
+      "both": 134,
+      "pairs": 134,
+      "both_before_and_after_swap": 134
+    },
+    "copy": {
+      "correct": 244,
+      "total": 244,
+      "both": 122,
+      "pairs": 122,
+      "both_before_and_after_swap": 122
+    },
+    "key_first": {
+      "correct": 256,
+      "total": 256,
+      "both": 128,
+      "pairs": 128,
+      "both_before_and_after_swap": 128
+    }
+  },
+  "no_read": {
+    "qa": {
+      "correct": 54,
+      "total": 512,
+      "both": 2,
+      "pairs": 256
+    },
+    "value_first": {
+      "correct": 26,
+      "total": 256,
+      "both": 2,
+      "pairs": 128
+    },
+    "overall": {
+      "correct": 110,
+      "total": 1024,
+      "both": 2,
+      "pairs": 512
+    },
+    "python": {
+      "correct": 56,
+      "total": 512,
+      "both": 0,
+      "pairs": 256
+    },
+    "direct": {
+      "correct": 30,
+      "total": 268,
+      "both": 0,
+      "pairs": 134
+    },
+    "copy": {
+      "correct": 26,
+      "total": 244,
+      "both": 0,
+      "pairs": 122
+    },
+    "key_first": {
+      "correct": 28,
+      "total": 256,
+      "both": 0,
+      "pairs": 128
+    }
+  }
+}

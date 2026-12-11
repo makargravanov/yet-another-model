@@ -1,0 +1,133 @@
+{
+  "exact": {
+    "qa": {
+      "correct": 57,
+      "total": 512,
+      "both": 1,
+      "pairs": 256
+    },
+    "value_first": {
+      "correct": 34,
+      "total": 256,
+      "both": 1,
+      "pairs": 128
+    },
+    "overall": {
+      "correct": 312,
+      "total": 1024,
+      "both": 12,
+      "pairs": 512
+    },
+    "python": {
+      "correct": 255,
+      "total": 512,
+      "both": 11,
+      "pairs": 256
+    },
+    "direct": {
+      "correct": 127,
+      "total": 268,
+      "both": 0,
+      "pairs": 134
+    },
+    "copy": {
+      "correct": 128,
+      "total": 244,
+      "both": 11,
+      "pairs": 122
+    },
+    "key_first": {
+      "correct": 23,
+      "total": 256,
+      "both": 0,
+      "pairs": 128
+    }
+  },
+  "no_eos": 0,
+  "pairs": {
+    "value_first_miss": [
+      {
+        "prompt": "Сегодня сок купила Инна, а сыр купила Вера. Что купила Вера?\nОтвет: ",
+        "expected": "сыр",
+        "observed": "сок",
+        "eos": true
+      },
+      {
+        "prompt": "Сегодня сок купила Инна, а сыр купила Вера. Что купила Инна?\nОтвет: ",
+        "expected": "сок",
+        "observed": "суп",
+        "eos": true
+      }
+    ],
+    "direct_miss": [
+      {
+        "prompt": "d = 9\nk = 4\nЧто выведет print(d)?\nОтвет: ",
+        "expected": "9",
+        "observed": "9",
+        "eos": true
+      },
+      {
+        "prompt": "d = 9\nk = 4\nЧто выведет print(k)?\nОтвет: ",
+        "expected": "4",
+        "observed": "9",
+        "eos": true
+      }
+    ],
+    "copy_miss": [
+      {
+        "prompt": "c = 6\nj = c\nc = 7\nЧто выведет print(c)?\nОтвет: ",
+        "expected": "7",
+        "observed": "7",
+        "eos": true
+      },
+      {
+        "prompt": "c = 6\nj = c\nc = 7\nЧто выведет print(j)?\nОтвет: ",
+        "expected": "6",
+        "observed": "7",
+        "eos": true
+      }
+    ],
+    "key_first_miss": [
+      {
+        "prompt": "Алла купила лак. Рита купила рис. Что купила Рита?\nОтвет: ",
+        "expected": "рис",
+        "observed": "сок",
+        "eos": true
+      },
+      {
+        "prompt": "Алла купила лак. Рита купила рис. Что купила Алла?\nОтвет: ",
+        "expected": "лак",
+        "observed": "суп",
+        "eos": true
+      }
+    ],
+    "value_first_both": [
+      {
+        "prompt": "Сегодня сок купила Вера, а суп купила Лена. Что купила Вера?\nОтвет: ",
+        "expected": "сок",
+        "observed": "сок",
+        "eos": true
+      },
+      {
+        "prompt": "Сегодня сок купила Вера, а суп купила Лена. Что купила Лена?\nОтвет: ",
+        "expected": "суп",
+        "observed": "суп",
+        "eos": true
+      }
+    ],
+    "copy_both": [
+      {
+        "prompt": "d = 1\nk = d\nd = 4\nЧто выведет print(k)?\nОтвет: ",
+        "expected": "1",
+        "observed": "1",
+        "eos": true
+      },
+      {
+        "prompt": "d = 1\nk = d\nd = 4\nЧто выведет print(d)?\nОтвет: ",
+        "expected": "4",
+        "observed": "4",
+        "eos": true
+      }
+    ]
+  }
+}

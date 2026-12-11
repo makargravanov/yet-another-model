@@ -1,0 +1,300 @@
+{
+  "mode": "now",
+  "seed": 17,
+  "steps": 1200,
+  "batch": 32,
+  "torch": "2.8.0+cpu",
+  "train_examples": 16384,
+  "curve": [
+    {
+      "step": 300,
+      "cpu": 11.98236218099999,
+      "val": {
+        "qa": {
+          "correct": 30,
+          "total": 256,
+          "both": 0,
+          "pairs": 128
+        },
+        "value_first": {
+          "correct": 16,
+          "total": 128,
+          "both": 0,
+          "pairs": 64
+        },
+        "overall": {
+          "correct": 56,
+          "total": 512,
+          "both": 0,
+          "pairs": 256
+        },
+        "python": {
+          "correct": 26,
+          "total": 256,
+          "both": 0,
+          "pairs": 128
+        },
+        "direct": {
+          "correct": 18,
+          "total": 140,
+          "both": 0,
+          "pairs": 70
+        },
+        "copy": {
+          "correct": 8,
+          "total": 116,
+          "both": 0,
+          "pairs": 58
+        },
+        "key_first": {
+          "correct": 14,
+          "total": 128,
+          "both": 0,
+          "pairs": 64
+        }
+      }
+    },
+    {
+      "step": 600,
+      "cpu": 23.337585910000037,
+      "val": {
+        "qa": {
+          "correct": 28,
+          "total": 256,
+          "both": 2,
+          "pairs": 128
+        },
+        "value_first": {
+          "correct": 17,
+          "total": 128,
+          "both": 2,
+          "pairs": 64
+        },
+        "overall": {
+          "correct": 51,
+          "total": 512,
+          "both": 2,
+          "pairs": 256
+        },
+        "python": {
+          "correct": 23,
+          "total": 256,
+          "both": 0,
+          "pairs": 128
+        },
+        "direct": {
+          "correct": 11,
+          "total": 140,
+          "both": 0,
+          "pairs": 70
+        },
+        "copy": {
+          "correct": 12,
+          "total": 116,
+          "both": 0,
+          "pairs": 58
+        },
+        "key_first": {
+          "correct": 11,
+          "total": 128,
+          "both": 0,
+          "pairs": 64
+        }
+      }
+    },
+    {
+      "step": 900,
+      "cpu": 34.919208728000015,
+      "val": {
+        "qa": {
+          "correct": 29,
+          "total": 256,
+          "both": 0,
+          "pairs": 128
+        },
+        "value_first": {
+          "correct": 15,
+          "total": 128,
+          "both": 0,
+          "pairs": 64
+        },
+        "overall": {
+          "correct": 107,
+          "total": 512,
+          "both": 0,
+          "pairs": 256
+        },
+        "python": {
+          "correct": 78,
+          "total": 256,
+          "both": 0,
+          "pairs": 128
+        },
+        "direct": {
+          "correct": 39,
+          "total": 140,
+          "both": 0,
+          "pairs": 70
+        },
+        "copy": {
+          "correct": 39,
+          "total": 116,
+          "both": 0,
+          "pairs": 58
+        },
+        "key_first": {
+          "correct": 14,
+          "total": 128,
+          "both": 0,
+          "pairs": 64
+        }
+      }
+    },
+    {
+      "step": 1200,
+      "cpu": 46.17693414500001,
+      "val": {
+        "qa": {
+          "correct": 31,
+          "total": 256,
+          "both": 3,
+          "pairs": 128
+        },
+        "value_first": {
+          "correct": 17,
+          "total": 128,
+          "both": 1,
+          "pairs": 64
+        },
+        "overall": {
+          "correct": 154,
+          "total": 512,
+          "both": 6,
+          "pairs": 256
+        },
+        "python": {
+          "correct": 123,
+          "total": 256,
+          "both": 3,
+          "pairs": 128
+        },
+        "direct": {
+          "correct": 66,
+          "total": 140,
+          "both": 0,
+          "pairs": 70
+        },
+        "copy": {
+          "correct": 57,
+          "total": 116,
+          "both": 3,
+          "pairs": 58
+        },
+        "key_first": {
+          "correct": 14,
+          "total": 128,
+          "both": 2,
+          "pairs": 64
+        }
+      }
+    }
+  ],
+  "data_sha256": "a9610fda713b7c6ab80115044f810903c9d053600ad127d27e5fe1a0a7373580",
+  "order_sha256": "46eac1e372f92cd9dc1cb9359ef1387136edc99ed3ea8e7cd7977e5c931747c2",
+  "active_params": 68237,
+  "test": {
+    "qa": {
+      "correct": 57,
+      "total": 512,
+      "both": 1,
+      "pairs": 256,
+      "both_before_and_after_swap": 0
+    },
+    "value_first": {
+      "correct": 34,
+      "total": 256,
+      "both": 1,
+      "pairs": 128,
+      "both_before_and_after_swap": 0
+    },
+    "overall": {
+      "correct": 312,
+      "total": 1024,
+      "both": 12,
+      "pairs": 512,
+      "both_before_and_after_swap": 1
+    },
+    "python": {
+      "correct": 255,
+      "total": 512,
+      "both": 11,
+      "pairs": 256,
+      "both_before_and_after_swap": 1
+    },
+    "direct": {
+      "correct": 127,
+      "total": 268,
+      "both": 0,
+      "pairs": 134,
+      "both_before_and_after_swap": 0
+    },
+    "copy": {
+      "correct": 128,
+      "total": 244,
+      "both": 11,
+      "pairs": 122,
+      "both_before_and_after_swap": 1
+    },
+    "key_first": {
+      "correct": 23,
+      "total": 256,
+      "both": 0,
+      "pairs": 128,
+      "both_before_and_after_swap": 0
+    }
+  },
+  "no_read": {
+    "qa": {
+      "correct": 58,
+      "total": 512,
+      "both": 2,
+      "pairs": 256
+    },
+    "value_first": {
+      "correct": 36,
+      "total": 256,
+      "both": 2,
+      "pairs": 128
+    },
+    "overall": {
+      "correct": 301,
+      "total": 1024,
+      "both": 3,
+      "pairs": 512
+    },
+    "python": {
+      "correct": 243,
+      "total": 512,
+      "both": 1,
+      "pairs": 256
+    },
+    "direct": {
+      "correct": 130,
+      "total": 268,
+      "both": 0,
+      "pairs": 134
+    },
+    "copy": {
+      "correct": 113,
+      "total": 244,
+      "both": 1,
+      "pairs": 122
+    },
+    "key_first": {
+      "correct": 22,
+      "total": 256,
+      "both": 0,
+      "pairs": 128
+    }
+  }
+}
