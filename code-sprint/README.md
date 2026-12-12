@@ -53,5 +53,6 @@ python reports/paired.py benchmark/data/test.jsonl predictions-a.jsonl predictio
 - [Guard-compatible official MBPP partitions](benchmark/MBPP.md)
 - [First natural-data transfer comparison](natural_mix/MBPP-v1.md)
 - [Broader English coding validation and stress checks](broad_mix/PRIMARY-17.md)
+- [Local-identifier canonicalization](broad_mix/ALPHA.md)
 - [Reversible names and novel identifiers](natural_mix/ARG-SLOTS.md)
 - [Train-only learned-clock initialization controls](prior/clock_init/README.md)

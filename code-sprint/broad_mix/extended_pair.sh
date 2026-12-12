@@ -19,15 +19,16 @@ if [[ ! -s "$root/READY" ]]; then
 from pathlib import Path
 import sys
 from benchmark.evaluate import read_jsonl
+from benchmark.oci_extend import Holdout
 p=Path(sys.argv[1])
 orig=p/"original-filtered.jsonl"
 new=p/"broad-filtered.jsonl"
 if not new.read_bytes().startswith(orig.read_bytes()):
     raise ValueError("Both pools must include the same original vetted prefix.")
 a,b,dev=map(read_jsonl,(orig,new,"broad_mix/cache/broad-val.jsonl"))
-val_groups={r["group_sha256"] for r in dev.values()}
+sealed=Holdout(dev.values())
 if ((a.keys() - b.keys()) or (b.keys() & dev.keys())
-    or any(d.get("group_sha256") in val_groups or d["split"]!="train" for d in b.values())):
+    or any(sealed.collisions(d) or d["split"]!="train" for d in b.values())):
     raise ValueError("Group/ID leakage or non-train row in the extended pool.")
 PY
     "$py" -B natural_mix/prepare.py --natural "$src/original-filtered.jsonl" --fraction .70 --out "$root/control"

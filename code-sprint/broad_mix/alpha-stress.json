@@ -1,0 +1,21 @@
+{
+  "n": 128,
+  "new_cases": 2617,
+  "tasks_with_probe": 128,
+  "cases_sha256": "d6f146bca64bd03c3eeee40c0063cde6cdae3796c36a63e346e099c3c932350c",
+  "note": "Differential reference consistency on perturbed valid literal inputs, not benchmark validity or formal equivalence.",
+  "models": {
+    "stencil-locals-control-17": {
+      "original_passed": 18,
+      "original_passed_with_probes": 18,
+      "stress_passed": 18,
+      "new_probes_on_covered_tasks": 375
+    },
+    "stencil-locals-alpha-17": {
+      "original_passed": 18,
+      "original_passed_with_probes": 18,
+      "stress_passed": 18,
+      "new_probes_on_covered_tasks": 370
+    }
+  }
+}

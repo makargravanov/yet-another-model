@@ -76,3 +76,27 @@ whole lexical units plus bytes. Stencil width128, same seed17 and 1,800
 steps under identical source rows and targets; token counts and resulting
 batch bucket channels can differ. The quality metric remains actual
 execution in the guard, not shorter text. See [static token counts](token-counts.json).
+
+## Budgeted English tutorial continuation
+
+On Stencil width128, compare 1,800 paired English→Python updates with
+320 prefix→continuation updates on the pinned Python tutorial (184
+English-prose chunks that can contain tutorial code examples) and 1,480
+paired updates. Both fit the *same* 1,024-token vocabulary including the
+tutorial, use the same seed and restore the stage-specific optimizer
+schedule, and get 1,800 total updates. This is a fixed update tradeoff,
+not equal CPU seconds, data tokens, or paired exposures. No continuation
+from a validation or test source. Existing short toy pretraining runs are
+reported separately; this pilot targets broader English training.
+
+## Closing the test
+
+The official-role 113-case slice remains sealed during development.
+After completing the planned base- and expanded-data comparisons,
+freeze all intended final checkpoints with `broad_mix.freeze_mbpp` and
+the pre-existing MBPP data checksum. Include all predeclared baseline
+families within a cohort; do not cherry-pick by previous held-out
+results. Then invoke `reports/eval_frozen.py` exactly once per checkpoint
+under full-function greedy generation and the ordinary guard. Keep
+the held-out scores separate from 128 internal OCI and 16 MBPP-dev
+results. Do not iterate based on those held-out predictions.
