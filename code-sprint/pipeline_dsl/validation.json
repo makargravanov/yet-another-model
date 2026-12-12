@@ -1,0 +1,862 @@
+{
+  "checkpoints": {
+    "stencil-python-17": "e865f3384ad987ed7ca6004b9f1e1407ae976055c1d7e63fb3c8f53de5c385a7",
+    "stencil-python-83": "df378959eb4257c9de40c48a17f4aaec3cc8711fb58575cb19a4525e4b69e17f",
+    "stencil-dsl-17": "7c0b4612a6be9faa4ba5e3592f9d0e14a445efc13eec6637d55dcf660b6a252b",
+    "stencil-dsl-83": "33291772ee741493c7b20cc71f2ef91146f1e8f4affa7fb7e5f723a79fee7148",
+    "rotary-python-17": "7316dfe0d4d85cae2b2d6ff9931aedfa87bd12c83e08c5ab8ae3cefaf29903a6",
+    "rotary-python-83": "6d135b68266165e9a29cde05c8f44668d1e21d9fef890016e6660bfa13aa2661",
+    "rotary-dsl-17": "c25f20a8e2748226e25338ad54866f7f9969d2fbb2abeafacd162320399053e2",
+    "rotary-dsl-83": "937a7bbc7db7ec063991d1bdccb014e9650d45b6973946cf5c3f15949df7f6d0"
+  },
+  "data": "17241d0fa566b79723a3743d2b18699a89e3c09933c074b6ae7d6e82e4048f37",
+  "scorer": "49864cd66d5f91a79f38cca9221098431b5243c637111c7a1fd69fdeb240cf3d",
+  "compiler": "83c78954815a7cd43276dcf494bb224f13d23918c803a1e3fef81399a95cd8f0",
+  "max_new_tokens": 192,
+  "batch": 48,
+  "cohorts": {
+    "stencil-python-17": {
+      "parameters": 526566,
+      "exposure": {
+        "train_cpu_sec": 97.3873,
+        "examples": 28744,
+        "target_tokens": 1498458,
+        "source_tokens": 1611511
+      },
+      "val": {
+        "passed": 283,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            48,
+            48
+          ],
+          "integer/composition": [
+            48,
+            48
+          ],
+          "list/literal": [
+            48,
+            48
+          ],
+          "integer/literal": [
+            48,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "list/depth": [
+            46,
+            48
+          ],
+          "list/composition": [
+            45,
+            48
+          ]
+        },
+        "statuses": {
+          "syntax": 56,
+          "rejected": 9,
+          "pass": 283,
+          "wrong": 34,
+          "runtime": 2
+        },
+        "cpu_sec": 2.307,
+        "compiler_cpu_sec": 0.0002,
+        "capped": 0,
+        "generated_tokens": 27591
+      },
+      "test": {
+        "passed": 283,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "list/composition": [
+            47,
+            48
+          ],
+          "list/depth": [
+            44,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            48,
+            48
+          ],
+          "integer/composition": [
+            48,
+            48
+          ],
+          "integer/literal": [
+            48,
+            48
+          ],
+          "list/literal": [
+            48,
+            48
+          ]
+        },
+        "statuses": {
+          "syntax": 54,
+          "pass": 283,
+          "runtime": 5,
+          "wrong": 28,
+          "rejected": 14
+        },
+        "cpu_sec": 2.5496,
+        "compiler_cpu_sec": 0.0002,
+        "capped": 0,
+        "generated_tokens": 28063
+      }
+    },
+    "stencil-python-83": {
+      "parameters": 526566,
+      "exposure": {
+        "train_cpu_sec": 96.3371,
+        "examples": 28744,
+        "target_tokens": 1498318,
+        "source_tokens": 1611567
+      },
+      "val": {
+        "passed": 289,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            48,
+            48
+          ],
+          "integer/composition": [
+            48,
+            48
+          ],
+          "list/literal": [
+            48,
+            48
+          ],
+          "integer/literal": [
+            48,
+            48
+          ],
+          "list/wording": [
+            1,
+            48
+          ],
+          "list/depth": [
+            48,
+            48
+          ],
+          "list/composition": [
+            48,
+            48
+          ]
+        },
+        "statuses": {
+          "syntax": 63,
+          "pass": 289,
+          "rejected": 3,
+          "wrong": 28,
+          "unsupported": 1
+        },
+        "cpu_sec": 2.6758,
+        "compiler_cpu_sec": 0.0002,
+        "capped": 0,
+        "generated_tokens": 28642
+      },
+      "test": {
+        "passed": 285,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "list/composition": [
+            48,
+            48
+          ],
+          "list/depth": [
+            45,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            48,
+            48
+          ],
+          "integer/composition": [
+            48,
+            48
+          ],
+          "integer/literal": [
+            48,
+            48
+          ],
+          "list/literal": [
+            48,
+            48
+          ]
+        },
+        "statuses": {
+          "wrong": 28,
+          "pass": 285,
+          "syntax": 65,
+          "rejected": 5,
+          "unsupported": 1
+        },
+        "cpu_sec": 2.787,
+        "compiler_cpu_sec": 0.0003,
+        "capped": 0,
+        "generated_tokens": 29018
+      }
+    },
+    "stencil-dsl-17": {
+      "parameters": 526566,
+      "exposure": {
+        "train_cpu_sec": 58.1202,
+        "examples": 28744,
+        "target_tokens": 559565,
+        "source_tokens": 1611521
+      },
+      "val": {
+        "passed": 157,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            2,
+            48
+          ],
+          "integer/composition": [
+            33,
+            48
+          ],
+          "list/literal": [
+            42,
+            48
+          ],
+          "integer/literal": [
+            39,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "list/depth": [
+            0,
+            48
+          ],
+          "list/composition": [
+            41,
+            48
+          ]
+        },
+        "statuses": {
+          "wrong": 171,
+          "unsupported": 56,
+          "pass": 157
+        },
+        "cpu_sec": 0.9147,
+        "compiler_cpu_sec": 0.0016,
+        "capped": 0,
+        "generated_tokens": 7704
+      },
+      "test": {
+        "passed": 157,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "list/composition": [
+            37,
+            48
+          ],
+          "list/depth": [
+            0,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            1,
+            48
+          ],
+          "integer/composition": [
+            36,
+            48
+          ],
+          "integer/literal": [
+            42,
+            48
+          ],
+          "list/literal": [
+            41,
+            48
+          ]
+        },
+        "statuses": {
+          "unsupported": 75,
+          "pass": 157,
+          "wrong": 152
+        },
+        "cpu_sec": 1.7887,
+        "compiler_cpu_sec": 0.0019,
+        "capped": 1,
+        "generated_tokens": 7997
+      }
+    },
+    "stencil-dsl-83": {
+      "parameters": 526566,
+      "exposure": {
+        "train_cpu_sec": 57.8043,
+        "examples": 28744,
+        "target_tokens": 559581,
+        "source_tokens": 1611543
+      },
+      "val": {
+        "passed": 142,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            1,
+            48
+          ],
+          "integer/composition": [
+            22,
+            48
+          ],
+          "list/literal": [
+            41,
+            48
+          ],
+          "integer/literal": [
+            41,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "list/depth": [
+            0,
+            48
+          ],
+          "list/composition": [
+            37,
+            48
+          ]
+        },
+        "statuses": {
+          "unsupported": 115,
+          "wrong": 127,
+          "pass": 142
+        },
+        "cpu_sec": 2.0307,
+        "compiler_cpu_sec": 0.0014,
+        "capped": 2,
+        "generated_tokens": 8492
+      },
+      "test": {
+        "passed": 143,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "list/composition": [
+            34,
+            48
+          ],
+          "list/depth": [
+            0,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            0,
+            48
+          ],
+          "integer/composition": [
+            27,
+            48
+          ],
+          "integer/literal": [
+            42,
+            48
+          ],
+          "list/literal": [
+            40,
+            48
+          ]
+        },
+        "statuses": {
+          "unsupported": 116,
+          "pass": 143,
+          "wrong": 125
+        },
+        "cpu_sec": 0.9718,
+        "compiler_cpu_sec": 0.0015,
+        "capped": 0,
+        "generated_tokens": 8117
+      }
+    },
+    "rotary-python-17": {
+      "parameters": 526520,
+      "exposure": {
+        "train_cpu_sec": 134.1113,
+        "examples": 28744,
+        "target_tokens": 1498458,
+        "source_tokens": 1611511
+      },
+      "val": {
+        "passed": 242,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            36,
+            48
+          ],
+          "integer/composition": [
+            48,
+            48
+          ],
+          "list/literal": [
+            48,
+            48
+          ],
+          "integer/literal": [
+            46,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "list/depth": [
+            17,
+            48
+          ],
+          "list/composition": [
+            47,
+            48
+          ]
+        },
+        "statuses": {
+          "wrong": 110,
+          "pass": 242,
+          "syntax": 28,
+          "unsupported": 1,
+          "runtime": 3
+        },
+        "cpu_sec": 5.0894,
+        "compiler_cpu_sec": 0.0002,
+        "capped": 3,
+        "generated_tokens": 27784
+      },
+      "test": {
+        "passed": 232,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "list/composition": [
+            44,
+            48
+          ],
+          "list/depth": [
+            12,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            34,
+            48
+          ],
+          "integer/composition": [
+            47,
+            48
+          ],
+          "integer/literal": [
+            48,
+            48
+          ],
+          "list/literal": [
+            47,
+            48
+          ]
+        },
+        "statuses": {
+          "wrong": 107,
+          "pass": 232,
+          "syntax": 39,
+          "unsupported": 1,
+          "runtime": 4,
+          "rejected": 1
+        },
+        "cpu_sec": 5.071,
+        "compiler_cpu_sec": 0.0003,
+        "capped": 3,
+        "generated_tokens": 28517
+      }
+    },
+    "rotary-python-83": {
+      "parameters": 526520,
+      "exposure": {
+        "train_cpu_sec": 135.8773,
+        "examples": 28744,
+        "target_tokens": 1498318,
+        "source_tokens": 1611567
+      },
+      "val": {
+        "passed": 243,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            39,
+            48
+          ],
+          "integer/composition": [
+            48,
+            48
+          ],
+          "list/literal": [
+            47,
+            48
+          ],
+          "integer/literal": [
+            48,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "list/depth": [
+            16,
+            48
+          ],
+          "list/composition": [
+            45,
+            48
+          ]
+        },
+        "statuses": {
+          "syntax": 53,
+          "wrong": 77,
+          "pass": 243,
+          "runtime": 8,
+          "rejected": 3
+        },
+        "cpu_sec": 5.8425,
+        "compiler_cpu_sec": 0.0008,
+        "capped": 10,
+        "generated_tokens": 29428
+      },
+      "test": {
+        "passed": 245,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "list/composition": [
+            48,
+            48
+          ],
+          "list/depth": [
+            15,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            42,
+            48
+          ],
+          "integer/composition": [
+            47,
+            48
+          ],
+          "integer/literal": [
+            48,
+            48
+          ],
+          "list/literal": [
+            45,
+            48
+          ]
+        },
+        "statuses": {
+          "wrong": 71,
+          "pass": 245,
+          "syntax": 54,
+          "rejected": 5,
+          "runtime": 9
+        },
+        "cpu_sec": 5.373,
+        "compiler_cpu_sec": 0.0002,
+        "capped": 6,
+        "generated_tokens": 29513
+      }
+    },
+    "rotary-dsl-17": {
+      "parameters": 526520,
+      "exposure": {
+        "train_cpu_sec": 88.1153,
+        "examples": 28744,
+        "target_tokens": 559565,
+        "source_tokens": 1611521
+      },
+      "val": {
+        "passed": 190,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            0,
+            48
+          ],
+          "integer/composition": [
+            46,
+            48
+          ],
+          "list/literal": [
+            48,
+            48
+          ],
+          "integer/literal": [
+            48,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "list/depth": [
+            0,
+            48
+          ],
+          "list/composition": [
+            48,
+            48
+          ]
+        },
+        "statuses": {
+          "wrong": 171,
+          "unsupported": 12,
+          "pass": 190,
+          "runtime": 11
+        },
+        "cpu_sec": 1.014,
+        "compiler_cpu_sec": 0.0017,
+        "capped": 0,
+        "generated_tokens": 8335
+      },
+      "test": {
+        "passed": 191,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "list/composition": [
+            48,
+            48
+          ],
+          "list/depth": [
+            0,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            2,
+            48
+          ],
+          "integer/composition": [
+            46,
+            48
+          ],
+          "integer/literal": [
+            48,
+            48
+          ],
+          "list/literal": [
+            47,
+            48
+          ]
+        },
+        "statuses": {
+          "wrong": 177,
+          "pass": 191,
+          "runtime": 11,
+          "unsupported": 5
+        },
+        "cpu_sec": 1.2318,
+        "compiler_cpu_sec": 0.0016,
+        "capped": 0,
+        "generated_tokens": 8237
+      }
+    },
+    "rotary-dsl-83": {
+      "parameters": 526520,
+      "exposure": {
+        "train_cpu_sec": 89.5718,
+        "examples": 28744,
+        "target_tokens": 559581,
+        "source_tokens": 1611543
+      },
+      "val": {
+        "passed": 192,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            0,
+            48
+          ],
+          "integer/composition": [
+            48,
+            48
+          ],
+          "list/literal": [
+            48,
+            48
+          ],
+          "integer/literal": [
+            48,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "list/depth": [
+            0,
+            48
+          ],
+          "list/composition": [
+            48,
+            48
+          ]
+        },
+        "statuses": {
+          "unsupported": 30,
+          "wrong": 162,
+          "pass": 192
+        },
+        "cpu_sec": 1.1667,
+        "compiler_cpu_sec": 0.0017,
+        "capped": 0,
+        "generated_tokens": 8303
+      },
+      "test": {
+        "passed": 192,
+        "n": 384,
+        "by_challenge": {
+          "integer/wording": [
+            0,
+            48
+          ],
+          "list/composition": [
+            48,
+            48
+          ],
+          "list/depth": [
+            0,
+            48
+          ],
+          "list/wording": [
+            0,
+            48
+          ],
+          "integer/depth": [
+            0,
+            48
+          ],
+          "integer/composition": [
+            48,
+            48
+          ],
+          "integer/literal": [
+            48,
+            48
+          ],
+          "list/literal": [
+            48,
+            48
+          ]
+        },
+        "statuses": {
+          "wrong": 175,
+          "pass": 192,
+          "unsupported": 17
+        },
+        "cpu_sec": 1.4488,
+        "compiler_cpu_sec": 0.0017,
+        "capped": 0,
+        "generated_tokens": 8255
+      }
+    }
+  }
+}

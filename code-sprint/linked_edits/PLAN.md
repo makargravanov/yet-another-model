@@ -22,3 +22,16 @@ distinct changes to the same source. Test both direct greedy and
 source-legal candidate ranking, with no case-based selection.
 This still checks train-generated source styles and finite operations,
 not a new independent general coding benchmark.
+
+## Small independent practical follow-up
+
+Freeze the second batch of 16 hand-written behavior requests over eight
+mini-functions and checkpoint hashes before producing any outputs. Sites
+for opposite requests live in the same original source. Both intended
+changes, their untouched original, and the behavior after applying the
+other intended change are distinguished by 4–5 hand-specified probes.
+Reject exact normalized structure overlaps with the training sources and
+with the prior 16-task practical audit. Do not select or train on either
+audit. Main practical result is source-legal ranking; greedy and explicit
+same-ID prompts are controls. Include uniform candidate expectations to
+put these small counts in context.

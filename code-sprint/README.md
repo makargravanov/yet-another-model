@@ -52,6 +52,7 @@ python reports/paired.py benchmark/data/test.jsonl predictions-a.jsonl predictio
 - [Genuine local code editing](reports/repair-study.md)
 - [Routing across reordered instructions](reports/order.md)
 - [Stencil efficiency and held-out extension](reports/stencil-extension.md)
+- [Direct Python versus a typed operation language](pipeline_dsl/RESULTS.md)
 - [Guard-compatible official MBPP partitions](benchmark/MBPP.md)
 - [First natural-data transfer comparison](natural_mix/MBPP-v1.md)
 - [Broader English coding validation and stress checks](broad_mix/PRIMARY-17.md)
