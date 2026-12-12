@@ -54,7 +54,16 @@ def arguments():
     p.add_argument("--val-every", type=int, default=250)
     p.add_argument("--log-every", type=int, default=50)
     p.add_argument("--snapshots", type=int, nargs="*", default=[])
+    p.add_argument("--recover", action="store_true",
+                   help="Atomically checkpoint single-phase CPU training at logged steps")
+    p.add_argument("--pause-after", type=int, default=0,
+                   help="Optional exact pause at this step, then resume with --recover")
     args = p.parse_args()
+    if args.recover and (args.presteps or args.init!="random"):
+        p.error("--recover supports one paired phase with random initialization")
+    if args.pause_after and (not args.recover or not 1<=args.pause_after<args.steps
+                             or args.pause_after%args.log_every):
+        p.error("--pause-after needs --recover and a nonfinal logged step")
     if args.arg_control and not args.arg_slots:
         p.error("--arg-control requires --arg-slots")
     if args.address_loss < 0 or (args.address_loss and args.model not in (
@@ -126,7 +135,9 @@ def main(args):
     torch.manual_seed(args.seed)
     run = Path(args.out)
     run.mkdir(parents=True, exist_ok=True)
-    if (run / "events.jsonl").exists():
+    recovering = getattr(args,"recover",False)
+    pause_after = getattr(args,"pause_after",0)
+    if (run / "events.jsonl").exists() and not recovering:
         raise FileExistsError(f"Won't overwrite {run}: choose a new --out")
     started = time.monotonic()
 
@@ -166,8 +177,32 @@ def main(args):
                   fingerprints={k: fingerprint(v) for k, v in
                                 (("train", args.train), ("val", args.val),
                                  ("corpus", args.pretrain), ("vocab_train", args.vocab_train)) if v})
-    (run / "config.json").write_text(json.dumps(config, indent=2) + "\n")
-    emit(event="start", **config)
+    config.pop("recover",None)
+    config.pop("pause_after",None)
+    config_path=run/"config.json"
+    recover=None
+    restored=None
+    if recovering:
+        from architecture.recovery import Recovery,engine_id
+        config["recovery_engine_sha256"]=engine_id()
+        recover=Recovery(run,config)
+        if config_path.is_file():
+            if json.loads(config_path.read_text())!=config:
+                raise ValueError(f"{run}: refuse recovery with changed code, data or arguments")
+            restored=recover.load()
+            completed=restored["step"] if restored else 0
+            recover.trim_events(completed)
+            if completed==args.steps:
+                if not (run/"last.pt").is_file():
+                    raise ValueError("Missing complete inference checkpoint")
+                return
+            emit(event="resume",step=completed)
+        else:
+            config_path.write_text(json.dumps(config,indent=2)+"\n")
+            emit(event="start",**config)
+    else:
+        config_path.write_text(json.dumps(config,indent=2)+"\n")
+        emit(event="start",**config)
 
     def save(name, meta):
         state = {"config": config, "tokens": vocab.tokens,
@@ -198,7 +233,19 @@ def main(args):
         opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=0.01)
         running = seen = tokens = block = source_tokens = mismatch = 0
         best = math.inf
-        for step in range(1, steps + 1):
+        start=0
+        if restored is not None:
+            start=restored["step"]
+            model.load_state_dict(restored["model"])
+            opt.load_state_dict(restored["optimizer"])
+            # Sampler and perturbation RNGs restart from their initial seeds.
+            # Replay only CPU batch construction, not forward/backward updates.
+            for _ in range(start):
+                next(stream)
+            torch.set_rng_state(restored["torch_rng"])
+            seen,tokens,source_tokens,total_wall,total_cpu=restored["counters"]
+            best=restored["best"]
+        for step in range(start+1, steps+1):
             t0, c0 = time.monotonic(), time.process_time()
             x, y = next(stream)
             lr = args.lr * lr_multiplier(step, steps)
@@ -235,6 +282,10 @@ def main(args):
             if phase == "pretrain" and step == steps:
                 save("pretrained", meta)
             emit(**meta)
+            if recover is not None:
+                recover.save(step,model,opt,(seen,tokens,source_tokens,total_wall,total_cpu),best)
+                if step==pause_after:
+                    return
 
 
 if __name__ == "__main__":
