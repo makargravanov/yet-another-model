@@ -7,7 +7,7 @@ from pathlib import Path
 import torch
 
 ENGINE_FILES = ("train.py", "recovery.py", "common.py", "lex.py", "hybrid.py", "models.py",
-                "stencil.py", "perturb.py")
+                "stencil.py", "perturb.py", "recursive_controller.py")
 
 
 def engine_id():

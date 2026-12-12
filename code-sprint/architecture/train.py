@@ -27,7 +27,7 @@ def arguments():
     p.add_argument("--vocab-train", help="Alternate train split for the shared tokenizer only")
     p.add_argument("--val", required=True)
     p.add_argument("--out", required=True)
-    p.add_argument("--model", choices=["memory", "nocursor", "clock", "diagonal", "paced", "dual", "stencil", "transformer", "rotary", "rclock"], required=True)
+    p.add_argument("--model", choices=["memory", "nocursor", "clock", "diagonal", "paced", "dual", "dual-recursive", "stencil", "transformer", "rotary", "rclock"], required=True)
     p.add_argument("--init", choices=["random", "lexical", "shuffled"], default="random")
     p.add_argument("--width", type=int, default=96, help="Recurrent width defining paired budget")
     p.add_argument("--steps", type=int, default=1000)
@@ -67,7 +67,7 @@ def arguments():
     if args.arg_control and not args.arg_slots:
         p.error("--arg-control requires --arg-slots")
     if args.address_loss < 0 or (args.address_loss and args.model not in (
-            "clock", "paced", "dual", "stencil", "rclock")):
+            "clock", "paced", "dual", "dual-recursive", "stencil", "rclock")):
         p.error("--address-loss must be nonnegative and requires learned clock rates")
     if args.presteps and not args.pretrain:
         p.error("--presteps requires --pretrain")

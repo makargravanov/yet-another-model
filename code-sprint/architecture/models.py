@@ -306,8 +306,12 @@ class Transformer(Generator):
 
 def build(kind, vocab, width=96, dropout=0.0):
     """Choose Transformer FFN size to match the *actual* recurrent parameter budget."""
-    if kind == "dual":
-        return CursorMemory(vocab, width, dropout, cursor=True, clock="paced")
+    if kind in ("dual", "dual-recursive"):
+        model = CursorMemory(vocab, width, dropout, cursor=True, clock="paced")
+        if kind == "dual-recursive":
+            from .recursive_controller import replace_controller
+            return replace_controller(model, width, dropout)
+        return model
     if kind in ("memory", "nocursor", "clock", "diagonal", "paced"):
         clock = kind if kind in ("clock", "diagonal", "paced") else None
         return CursorMemory(vocab, width, dropout, cursor=kind == "memory", clock=clock)
