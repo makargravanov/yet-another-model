@@ -11,10 +11,10 @@ class RecursiveController(nn.Module):
     The partial chunk is cached as embeddings and replayed on each decode
     token. No future token influences an earlier output or the prior carry.
     """
-    def __init__(self, width, inner, dropout, chunk_size=16):
+    def __init__(self, width, inner, dropout, chunk_size=16, *, heads=4):
         super().__init__()
         self.chunk_size = chunk_size
-        self.block = TransformerBlock(width, inner, dropout, decoder=False, rotary=True)
+        self.block = TransformerBlock(width, inner, dropout, decoder=False, rotary=True, heads=heads)
 
     def forward(self, inputs, state):
         if isinstance(state, torch.Tensor):

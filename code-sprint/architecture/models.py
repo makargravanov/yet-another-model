@@ -216,15 +216,15 @@ class Attention(nn.Module):
 
 
 class TransformerBlock(nn.Module):
-    def __init__(self, width, inner, dropout, decoder, rotary):
+    def __init__(self, width, inner, dropout, decoder, rotary, *, heads=4):
         super().__init__()
         self.norm = nn.LayerNorm(width)
-        self.attn = Attention(width, rotary=rotary)
+        self.attn = Attention(width, heads=heads, rotary=rotary)
         self.drop = nn.Dropout(dropout)
         self.mlp = mlp(width, inner, dropout)
         if decoder:
             self.cross_norm = nn.LayerNorm(width)
-            self.cross = Attention(width, rotary=rotary)
+            self.cross = Attention(width, heads=heads, rotary=rotary)
 
     def forward(self, x, mask, tape=None, previous=None):
         z = self.norm(x)

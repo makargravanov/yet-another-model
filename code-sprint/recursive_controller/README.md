@@ -49,3 +49,6 @@ versus 33.3 ms for the GRU. With 512 input tokens it took 71.5 versus 38.1 ms.
 The implementation replays the partial chunk; these results do not rule
 out caching inside the recurrent block or using another recurrence schedule.
 [Metrics](validation.json) · [Equal-work runtime](timing.json).
+
+A separate [v16 writer study](V16.md) isolates the much smaller input GRU
+of the upstream character-level workspace model; it is not the same task.

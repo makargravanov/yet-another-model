@@ -1,0 +1,222 @@
+{
+  "gru-17": {
+    "variant": "gru",
+    "seed": 17,
+    "train_cpu_seconds": 38.08,
+    "steps": 850,
+    "writer_parameters": 9667,
+    "folds": {
+      "ask_0": {
+        "n": 256,
+        "pass_count": 256,
+        "cpu_seconds": 0.355
+      },
+      "ask_1": {
+        "n": 256,
+        "pass_count": 256,
+        "cpu_seconds": 0.3211
+      },
+      "ask_2": {
+        "n": 256,
+        "pass_count": 256,
+        "cpu_seconds": 0.3048
+      },
+      "ask_3": {
+        "n": 256,
+        "pass_count": 256,
+        "cpu_seconds": 0.3178
+      },
+      "extra_4": {
+        "n": 256,
+        "pass_count": 50,
+        "cpu_seconds": 0.4133
+      },
+      "extra_6": {
+        "n": 256,
+        "pass_count": 47,
+        "cpu_seconds": 0.5138
+      },
+      "fresh": {
+        "n": 256,
+        "pass_count": 145,
+        "cpu_seconds": 0.2693
+      },
+      "prefix": {
+        "n": 256,
+        "pass_count": 49,
+        "cpu_seconds": 0.7717
+      },
+      "overwrite": {
+        "n": 256,
+        "pass_count": 256,
+        "cpu_seconds": 0.1446
+      }
+    },
+    "replay_sha256": "9935b58c24615ba51e476b8411cff8eb38dd396448d7c67ac6b1dcf5835efb8d"
+  },
+  "gru-83": {
+    "variant": "gru",
+    "seed": 83,
+    "train_cpu_seconds": 37.1,
+    "steps": 850,
+    "writer_parameters": 9667,
+    "folds": {
+      "ask_0": {
+        "n": 256,
+        "pass_count": 256,
+        "cpu_seconds": 0.2912
+      },
+      "ask_1": {
+        "n": 256,
+        "pass_count": 256,
+        "cpu_seconds": 0.2906
+      },
+      "ask_2": {
+        "n": 256,
+        "pass_count": 256,
+        "cpu_seconds": 0.2874
+      },
+      "ask_3": {
+        "n": 256,
+        "pass_count": 221,
+        "cpu_seconds": 0.2853
+      },
+      "extra_4": {
+        "n": 256,
+        "pass_count": 72,
+        "cpu_seconds": 0.5192
+      },
+      "extra_6": {
+        "n": 256,
+        "pass_count": 80,
+        "cpu_seconds": 0.5206
+      },
+      "fresh": {
+        "n": 256,
+        "pass_count": 77,
+        "cpu_seconds": 0.285
+      },
+      "prefix": {
+        "n": 256,
+        "pass_count": 43,
+        "cpu_seconds": 0.6492
+      },
+      "overwrite": {
+        "n": 256,
+        "pass_count": 256,
+        "cpu_seconds": 0.1507
+      }
+    },
+    "replay_sha256": "9935b58c24615ba51e476b8411cff8eb38dd396448d7c67ac6b1dcf5835efb8d"
+  },
+  "recursive-17": {
+    "variant": "recursive",
+    "seed": 17,
+    "train_cpu_seconds": 51.43,
+    "steps": 850,
+    "writer_parameters": 9669,
+    "folds": {
+      "ask_0": {
+        "n": 256,
+        "pass_count": 256,
+        "cpu_seconds": 0.3768
+      },
+      "ask_1": {
+        "n": 256,
+        "pass_count": 256,
+        "cpu_seconds": 0.3471
+      },
+      "ask_2": {
+        "n": 256,
+        "pass_count": 256,
+        "cpu_seconds": 0.3404
+      },
+      "ask_3": {
+        "n": 256,
+        "pass_count": 256,
+        "cpu_seconds": 0.3473
+      },
+      "extra_4": {
+        "n": 256,
+        "pass_count": 66,
+        "cpu_seconds": 0.4104
+      },
+      "extra_6": {
+        "n": 256,
+        "pass_count": 65,
+        "cpu_seconds": 0.7347
+      },
+      "fresh": {
+        "n": 256,
+        "pass_count": 113,
+        "cpu_seconds": 0.3014
+      },
+      "prefix": {
+        "n": 256,
+        "pass_count": 57,
+        "cpu_seconds": 0.7354
+      },
+      "overwrite": {
+        "n": 256,
+        "pass_count": 256,
+        "cpu_seconds": 0.1831
+      }
+    },
+    "replay_sha256": "9935b58c24615ba51e476b8411cff8eb38dd396448d7c67ac6b1dcf5835efb8d"
+  },
+  "recursive-83": {
+    "variant": "recursive",
+    "seed": 83,
+    "train_cpu_seconds": 49.55,
+    "steps": 850,
+    "writer_parameters": 9669,
+    "folds": {
+      "ask_0": {
+        "n": 256,
+        "pass_count": 147,
+        "cpu_seconds": 0.3617
+      },
+      "ask_1": {
+        "n": 256,
+        "pass_count": 131,
+        "cpu_seconds": 0.313
+      },
+      "ask_2": {
+        "n": 256,
+        "pass_count": 129,
+        "cpu_seconds": 0.3166
+      },
+      "ask_3": {
+        "n": 256,
+        "pass_count": 129,
+        "cpu_seconds": 0.3156
+      },
+      "extra_4": {
+        "n": 256,
+        "pass_count": 125,
+        "cpu_seconds": 0.4076
+      },
+      "extra_6": {
+        "n": 256,
+        "pass_count": 117,
+        "cpu_seconds": 0.5329
+      },
+      "fresh": {
+        "n": 256,
+        "pass_count": 111,
+        "cpu_seconds": 0.3178
+      },
+      "prefix": {
+        "n": 256,
+        "pass_count": 43,
+        "cpu_seconds": 0.8096
+      },
+      "overwrite": {
+        "n": 256,
+        "pass_count": 229,
+        "cpu_seconds": 0.1815
+      }
+    },
+    "replay_sha256": "9935b58c24615ba51e476b8411cff8eb38dd396448d7c67ac6b1dcf5835efb8d"
+  }
+}
