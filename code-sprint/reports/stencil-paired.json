@@ -1,0 +1,38 @@
+{
+  "dual/17": {
+    "stencil_only": 4,
+    "comparator_only": 0,
+    "both": 474,
+    "n": 768
+  },
+  "rclock/17": {
+    "stencil_only": 16,
+    "comparator_only": 2,
+    "both": 462,
+    "n": 768
+  },
+  "rotary/17": {
+    "stencil_only": 68,
+    "comparator_only": 0,
+    "both": 410,
+    "n": 768
+  },
+  "dual/83": {
+    "stencil_only": 3,
+    "comparator_only": 20,
+    "both": 456,
+    "n": 768
+  },
+  "rclock/83": {
+    "stencil_only": 12,
+    "comparator_only": 20,
+    "both": 447,
+    "n": 768
+  },
+  "rotary/83": {
+    "stencil_only": 70,
+    "comparator_only": 14,
+    "both": 389,
+    "n": 768
+  }
+}

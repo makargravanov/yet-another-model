@@ -38,3 +38,29 @@ python natural_mix/prepare.py --natural broad_mix/cache/broad-train.jsonl \
 bash broad_mix/run.sh stencil
 bash broad_mix/run.sh rclock
 ```
+
+## Additional development controls
+
+- **Body-only completion at inference.** Give the decoder only the exact,
+  explicitly requested public `def solve(...):` line from the English input.
+  Free generation of the rest, same total token cap including the supplied
+  line, no expected result, tests, reference, syntax filters or reranking.
+  This is a separate practical task from generating the full function.
+- **Canonical local names in training outputs.** Preserve input prose and
+  public signature, statically alpha-normalize provably safe local bindings,
+  keep all cases and IDs unchanged. Both arms get the same augmented
+  train-only vocabulary covering both target spellings. Same train rows,
+  seed, model, width and update budget. Shorter target encodings may change
+  token count and length-bucketing, so report CPU and number of tokens and
+  use functional rather than exact strings for the primary comparison.
+
+## Parameter scaling gate
+
+If any complete width-128 primary run reaches at least 8/128 on the
+structurally grouped internal development set or at least 1/16 on MBPP dev,
+run all three architecture arms again at width224, approximately 1.67M
+trainable parameters, unchanged steps/seed/vocabulary/data. This gate
+uses development metrics only. Preserve all three results, even if worse.
+This is scaling at fixed exposure, not at equal compute across widths.
+If the gate fails, spend time on data/conditioning rather than blindly
+increasing parameter count.
