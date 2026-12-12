@@ -1,0 +1,113 @@
+{
+  "seed": 17,
+  "params": 7521,
+  "mode": "warm",
+  "steps": 750,
+  "history": [
+    {
+      "step": 50,
+      "train_digit": 0.53,
+      "allocated": 2.763,
+      "loss": 13.8231,
+      "cpu": 1.81
+    },
+    {
+      "step": 100,
+      "train_digit": 0.777,
+      "allocated": 3.024,
+      "loss": 7.5855,
+      "cpu": 4.48
+    },
+    {
+      "step": 150,
+      "train_digit": 0.908,
+      "allocated": 3.38,
+      "loss": 3.9589,
+      "cpu": 7.62
+    },
+    {
+      "step": 200,
+      "train_digit": 0.924,
+      "allocated": 3.382,
+      "loss": 2.883,
+      "cpu": 11.51
+    },
+    {
+      "step": 250,
+      "train_digit": 0.919,
+      "allocated": 4.428,
+      "loss": 2.2576,
+      "cpu": 15.87
+    },
+    {
+      "step": 300,
+      "train_digit": 0.937,
+      "allocated": 4.32,
+      "loss": 1.6056,
+      "cpu": 20.3
+    },
+    {
+      "step": 350,
+      "train_digit": 0.907,
+      "allocated": 4.214,
+      "loss": 1.8086,
+      "cpu": 25.39
+    },
+    {
+      "step": 400,
+      "train_digit": 0.967,
+      "allocated": 4.174,
+      "loss": 0.9423,
+      "cpu": 30.06
+    },
+    {
+      "step": 450,
+      "train_digit": 0.999,
+      "allocated": 3.666,
+      "loss": 0.4495,
+      "cpu": 33.5
+    },
+    {
+      "step": 500,
+      "train_digit": 0.96,
+      "allocated": 4.266,
+      "loss": 0.6606,
+      "cpu": 38.24
+    },
+    {
+      "step": 550,
+      "train_digit": 0.967,
+      "allocated": 4.16,
+      "loss": 0.6041,
+      "cpu": 42.88
+    },
+    {
+      "step": 600,
+      "train_digit": 0.99,
+      "allocated": 4.04,
+      "loss": 0.3874,
+      "cpu": 47.56
+    },
+    {
+      "step": 650,
+      "train_digit": 0.979,
+      "allocated": 4.48,
+      "loss": 0.4199,
+      "cpu": 51.5
+    },
+    {
+      "step": 700,
+      "train_digit": 0.993,
+      "allocated": 4.02,
+      "loss": 0.2555,
+      "cpu": 55.72
+    },
+    {
+      "step": 750,
+      "train_digit": 0.98,
+      "allocated": 4.26,
+      "loss": 0.3368,
+      "cpu": 60.57
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "ask_3": {
+    "n": 256,
+    "correct_all_positions": {
+      "inside": 256,
+      "key": 256,
+      "allocate": 256,
+      "query": 256
+    },
+    "cell_count": 256,
+    "all_links": 256,
+    "all_links_and_question": 256,
+    "digit_ordered": 256,
+    "digit_last_only": 256,
+    "digit_no_shift": 256
+  },
+  "fresh": {
+    "n": 256,
+    "correct_all_positions": {
+      "inside": 256,
+      "key": 256,
+      "allocate": 256,
+      "query": 256
+    },
+    "cell_count": 256,
+    "all_links": 256,
+    "all_links_and_question": 256,
+    "digit_ordered": 256,
+    "digit_last_only": 256,
+    "digit_no_shift": 256
+  },
+  "prefix": {
+    "n": 256,
+    "correct_all_positions": {
+      "inside": 256,
+      "key": 256,
+      "allocate": 256,
+      "query": 256
+    },
+    "cell_count": 256,
+    "all_links": 256,
+    "all_links_and_question": 256,
+    "digit_ordered": 256,
+    "digit_last_only": 256,
+    "digit_no_shift": 256
+  },
+  "suffix": {
+    "n": 256,
+    "correct_all_positions": {
+      "inside": 256,
+      "key": 256,
+      "allocate": 256,
+      "query": 256
+    },
+    "cell_count": 256,
+    "all_links": 256,
+    "all_links_and_question": 256,
+    "digit_ordered": 256,
+    "digit_last_only": 128,
+    "digit_no_shift": 256
+  },
+  "middle": {
+    "n": 256,
+    "correct_all_positions": {
+      "inside": 256,
+      "key": 256,
+      "allocate": 256,
+      "query": 256
+    },
+    "cell_count": 256,
+    "all_links": 256,
+    "all_links_and_question": 256,
+    "digit_ordered": 256,
+    "digit_last_only": 128,
+    "digit_no_shift": 256
+  },
+  "long_middle": {
+    "n": 256,
+    "correct_all_positions": {
+      "inside": 256,
+      "key": 256,
+      "allocate": 256,
+      "query": 256
+    },
+    "cell_count": 256,
+    "all_links": 256,
+    "all_links_and_question": 256,
+    "digit_ordered": 256,
+    "digit_last_only": 128,
+    "digit_no_shift": 0
+  },
+  "anagram": {
+    "n": 256,
+    "correct_all_positions": {
+      "inside": 256,
+      "key": 256,
+      "allocate": 256,
+      "query": 256
+    },
+    "cell_count": 256,
+    "all_links": 256,
+    "all_links_and_question": 256,
+    "digit_ordered": 256,
+    "digit_last_only": 145,
+    "digit_no_shift": 128
+  },
+  "indexes": {
+    "n": 256,
+    "correct_all_positions": {
+      "inside": 256,
+      "key": 256,
+      "allocate": 256,
+      "query": 256
+    },
+    "cell_count": 256,
+    "all_links": 256,
+    "all_links_and_question": 256,
+    "digit_ordered": 256,
+    "digit_last_only": 236,
+    "digit_no_shift": 255
+  },
+  "copy_and_reassign": {
+    "n": 256,
+    "correct_all_positions": {
+      "inside": 256,
+      "key": 256,
+      "allocate": 256,
+      "query": 256
+    },
+    "cell_count": 256,
+    "all_links": 256,
+    "all_links_and_question": 256,
+    "digit_ordered": 256,
+    "digit_last_only": 256,
+    "digit_no_shift": 256
+  },
+  "upper": {
+    "n": 256,
+    "correct_all_positions": {
+      "inside": 0,
+      "key": 0,
+      "allocate": 0,
+      "query": 0
+    },
+    "cell_count": 0,
+    "all_links": 0,
+    "all_links_and_question": 0,
+    "digit_ordered": 0,
+    "digit_last_only": 0,
+    "digit_no_shift": 0
+  },
+  "names": {
+    "n": 256,
+    "correct_all_positions": {
+      "inside": 0,
+      "key": 256,
+      "allocate": 70,
+      "query": 256
+    },
+    "cell_count": 70,
+    "all_links": 70,
+    "all_links_and_question": 70,
+    "digit_ordered": 169,
+    "digit_last_only": 123,
+    "digit_no_shift": 132
+  },
+  "full_names": {
+    "n": 256,
+    "correct_all_positions": {
+      "inside": 0,
+      "key": 256,
+      "allocate": 256,
+      "query": 256
+    },
+    "cell_count": 256,
+    "all_links": 256,
+    "all_links_and_question": 256,
+    "digit_ordered": 252,
+    "digit_last_only": 128,
+    "digit_no_shift": 243
+  }
+}

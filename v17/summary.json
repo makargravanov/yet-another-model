@@ -1,0 +1,1414 @@
+{
+  "seeds": [
+    17,
+    83
+  ],
+  "answer": {
+    "fixed": {
+      "spaces_1": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "copy_and_reassign": {
+        "seeds": [
+          216,
+          214
+        ],
+        "hits": 430,
+        "n": 512,
+        "percent": 83.984,
+        "joint": 179,
+        "groups": 256
+      },
+      "ask_3": {
+        "seeds": [
+          131,
+          129
+        ],
+        "hits": 260,
+        "n": 512,
+        "percent": 50.781,
+        "joint": 28,
+        "groups": 256
+      },
+      "fresh": {
+        "seeds": [
+          100,
+          111
+        ],
+        "hits": 211,
+        "n": 512,
+        "percent": 41.211,
+        "joint": 26,
+        "groups": 256
+      },
+      "prefix": {
+        "seeds": [
+          57,
+          43
+        ],
+        "hits": 100,
+        "n": 512,
+        "percent": 19.531,
+        "joint": 5,
+        "groups": 256
+      },
+      "suffix": {
+        "seeds": [
+          40,
+          50
+        ],
+        "hits": 90,
+        "n": 512,
+        "percent": 17.578,
+        "joint": 1,
+        "groups": 256
+      },
+      "middle": {
+        "seeds": [
+          41,
+          19
+        ],
+        "hits": 60,
+        "n": 512,
+        "percent": 11.719,
+        "joint": 2,
+        "groups": 256
+      },
+      "anagram": {
+        "seeds": [
+          32,
+          71
+        ],
+        "hits": 103,
+        "n": 512,
+        "percent": 20.117,
+        "joint": 6,
+        "groups": 256
+      },
+      "indexes": {
+        "seeds": [
+          34,
+          16
+        ],
+        "hits": 50,
+        "n": 512,
+        "percent": 9.766,
+        "joint": 0,
+        "groups": 256
+      },
+      "names": {
+        "seeds": [
+          0,
+          0
+        ],
+        "hits": 0,
+        "n": 512,
+        "percent": 0.0,
+        "joint": 0,
+        "groups": 256
+      },
+      "full_names": {
+        "seeds": [
+          0,
+          0
+        ],
+        "hits": 0,
+        "n": 512,
+        "percent": 0.0,
+        "joint": 0,
+        "groups": 256
+      }
+    },
+    "dense": {
+      "ask_3": {
+        "seeds": [
+          8,
+          40
+        ],
+        "hits": 48,
+        "n": 512,
+        "percent": 9.375,
+        "joint": 1,
+        "groups": 256
+      },
+      "spaces_1": {
+        "seeds": [
+          180,
+          150
+        ],
+        "hits": 330,
+        "n": 512,
+        "percent": 64.453,
+        "joint": 101,
+        "groups": 256
+      },
+      "prefix": {
+        "seeds": [
+          25,
+          59
+        ],
+        "hits": 84,
+        "n": 512,
+        "percent": 16.406,
+        "joint": 2,
+        "groups": 256
+      },
+      "copy_and_reassign": {
+        "seeds": [
+          47,
+          64
+        ],
+        "hits": 111,
+        "n": 512,
+        "percent": 21.68,
+        "joint": 0,
+        "groups": 256
+      }
+    }
+  },
+  "short": {
+    "fixed": {
+      "spaces_1": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "copy_and_reassign": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "ask_3": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "fresh": {
+        "seeds": [
+          95,
+          64
+        ],
+        "hits": 159,
+        "n": 512,
+        "percent": 31.055,
+        "joint": 16,
+        "groups": 256
+      },
+      "prefix": {
+        "seeds": [
+          176,
+          0
+        ],
+        "hits": 176,
+        "n": 512,
+        "percent": 34.375,
+        "joint": 58,
+        "groups": 256
+      },
+      "suffix": {
+        "seeds": [
+          126,
+          128
+        ],
+        "hits": 254,
+        "n": 512,
+        "percent": 49.609,
+        "joint": 1,
+        "groups": 256
+      },
+      "middle": {
+        "seeds": [
+          50,
+          20
+        ],
+        "hits": 70,
+        "n": 512,
+        "percent": 13.672,
+        "joint": 4,
+        "groups": 256
+      },
+      "anagram": {
+        "seeds": [
+          94,
+          77
+        ],
+        "hits": 171,
+        "n": 512,
+        "percent": 33.398,
+        "joint": 19,
+        "groups": 256
+      },
+      "indexes": {
+        "seeds": [
+          55,
+          18
+        ],
+        "hits": 73,
+        "n": 512,
+        "percent": 14.258,
+        "joint": 5,
+        "groups": 256
+      },
+      "names": {
+        "seeds": [
+          0,
+          0
+        ],
+        "hits": 0,
+        "n": 512,
+        "percent": 0.0,
+        "joint": 0,
+        "groups": 256
+      },
+      "full_names": {
+        "seeds": [
+          0,
+          0
+        ],
+        "hits": 0,
+        "n": 512,
+        "percent": 0.0,
+        "joint": 0,
+        "groups": 256
+      }
+    }
+  },
+  "warm": {
+    "fixed": {
+      "spaces_1": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "copy_and_reassign": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "ask_3": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "fresh": {
+        "seeds": [
+          256,
+          255
+        ],
+        "hits": 511,
+        "n": 512,
+        "percent": 99.805,
+        "joint": 255,
+        "groups": 256
+      },
+      "prefix": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "suffix": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "middle": {
+        "seeds": [
+          215,
+          256
+        ],
+        "hits": 471,
+        "n": 512,
+        "percent": 91.992,
+        "joint": 215,
+        "groups": 256
+      },
+      "anagram": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "indexes": {
+        "seeds": [
+          254,
+          252
+        ],
+        "hits": 506,
+        "n": 512,
+        "percent": 98.828,
+        "joint": 250,
+        "groups": 256
+      },
+      "names": {
+        "seeds": [
+          251,
+          173
+        ],
+        "hits": 424,
+        "n": 512,
+        "percent": 82.812,
+        "joint": 181,
+        "groups": 256
+      },
+      "full_names": {
+        "seeds": [
+          71,
+          85
+        ],
+        "hits": 156,
+        "n": 512,
+        "percent": 30.469,
+        "joint": 11,
+        "groups": 256
+      }
+    }
+  },
+  "guided": {
+    "fixed": {
+      "spaces_1": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "spaces_4": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "spaces_8": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "code_3": {
+        "seeds": [
+          384,
+          384
+        ],
+        "hits": 768,
+        "n": 768,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "copy_and_reassign": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "chain_1": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "chain_2": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "ask_0": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "ask_1": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "ask_2": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "ask_3": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "overwrite": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "common_prefix": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "common_suffix": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "code_renamed": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "tabs": {
+        "seeds": [
+          139,
+          110
+        ],
+        "hits": 249,
+        "n": 512,
+        "percent": 48.633,
+        "joint": 28,
+        "groups": 256
+      },
+      "fresh": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "prefix": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "suffix": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "extra_4": {
+        "seeds": [
+          0,
+          0
+        ],
+        "hits": 0,
+        "n": 512,
+        "percent": 0.0,
+        "joint": 0,
+        "groups": 256
+      },
+      "extra_6": {
+        "seeds": [
+          0,
+          0
+        ],
+        "hits": 0,
+        "n": 512,
+        "percent": 0.0,
+        "joint": 0,
+        "groups": 256
+      },
+      "extra_8": {
+        "seeds": [
+          0,
+          0
+        ],
+        "hits": 0,
+        "n": 512,
+        "percent": 0.0,
+        "joint": 0,
+        "groups": 256
+      },
+      "middle": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "long_middle": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "anagram": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "indexes": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "upper": {
+        "seeds": [
+          0,
+          174
+        ],
+        "hits": 174,
+        "n": 512,
+        "percent": 33.984,
+        "joint": 47,
+        "groups": 256
+      },
+      "single_upper": {
+        "seeds": [
+          223,
+          117
+        ],
+        "hits": 340,
+        "n": 512,
+        "percent": 66.406,
+        "joint": 126,
+        "groups": 256
+      },
+      "names": {
+        "seeds": [
+          169,
+          185
+        ],
+        "hits": 354,
+        "n": 512,
+        "percent": 69.141,
+        "joint": 105,
+        "groups": 256
+      },
+      "full_names": {
+        "seeds": [
+          252,
+          246
+        ],
+        "hits": 498,
+        "n": 512,
+        "percent": 97.266,
+        "joint": 242,
+        "groups": 256
+      }
+    },
+    "automatic": {
+      "ask_3": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 4.0,
+        "capped": 0
+      },
+      "fresh": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 4.0,
+        "capped": 0
+      },
+      "prefix": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 4.0,
+        "capped": 0
+      },
+      "suffix": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 4.0,
+        "capped": 0
+      },
+      "middle": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 4.0,
+        "capped": 0
+      },
+      "copy_and_reassign": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 1.5,
+        "capped": 0
+      },
+      "names": {
+        "seeds": [
+          158,
+          185
+        ],
+        "hits": 343,
+        "n": 512,
+        "percent": 66.992,
+        "joint": 94,
+        "groups": 256,
+        "steps": 3.5137,
+        "capped": 0
+      },
+      "full_names": {
+        "seeds": [
+          252,
+          246
+        ],
+        "hits": 498,
+        "n": 512,
+        "percent": 97.266,
+        "joint": 242,
+        "groups": 256,
+        "steps": 4.0,
+        "capped": 0
+      },
+      "anagram": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 4.0,
+        "capped": 0
+      },
+      "indexes": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 4.0,
+        "capped": 0
+      },
+      "ask_0": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 1.0,
+        "capped": 0
+      },
+      "ask_1": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 2.0,
+        "capped": 0
+      },
+      "ask_2": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 3.0,
+        "capped": 0
+      },
+      "extra_4": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 5.0,
+        "capped": 0
+      },
+      "extra_6": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 7.0,
+        "capped": 0
+      },
+      "extra_8": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 9.0,
+        "capped": 0
+      },
+      "long_middle": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256,
+        "steps": 4.0,
+        "capped": 0
+      },
+      "single_upper": {
+        "seeds": [
+          222,
+          114
+        ],
+        "hits": 336,
+        "n": 512,
+        "percent": 65.625,
+        "joint": 123,
+        "groups": 256,
+        "steps": 3.7559,
+        "capped": 0
+      }
+    },
+    "early": {
+      "0": {
+        "seeds": [
+          0,
+          0
+        ],
+        "hits": 0,
+        "n": 512,
+        "percent": 0.0,
+        "joint": 0,
+        "groups": 256
+      },
+      "1": {
+        "seeds": [
+          0,
+          0
+        ],
+        "hits": 0,
+        "n": 512,
+        "percent": 0.0,
+        "joint": 0,
+        "groups": 256
+      },
+      "2": {
+        "seeds": [
+          0,
+          0
+        ],
+        "hits": 0,
+        "n": 512,
+        "percent": 0.0,
+        "joint": 0,
+        "groups": 256
+      },
+      "3": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      }
+    },
+    "unlink": {
+      "ask_0": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "ask_3": {
+        "seeds": [
+          0,
+          0
+        ],
+        "hits": 0,
+        "n": 512,
+        "percent": 0.0,
+        "joint": 0,
+        "groups": 256
+      },
+      "suffix": {
+        "seeds": [
+          0,
+          0
+        ],
+        "hits": 0,
+        "n": 512,
+        "percent": 0.0,
+        "joint": 0,
+        "groups": 256
+      }
+    },
+    "depths": {
+      "4": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "6": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      },
+      "8": {
+        "seeds": [
+          256,
+          256
+        ],
+        "hits": 512,
+        "n": 512,
+        "percent": 100.0,
+        "joint": 256,
+        "groups": 256
+      }
+    },
+    "donor": {
+      "matches_donor": 512,
+      "original": {
+        "seeds": [
+          0,
+          0
+        ],
+        "hits": 0,
+        "n": 512,
+        "percent": 0.0,
+        "joint": 0,
+        "groups": 256
+      }
+    }
+  },
+  "v16": {
+    "spaces_1": 100.0,
+    "spaces_4": 100.0,
+    "spaces_8": 100.0,
+    "code_3": 100.0,
+    "copy_and_reassign": 50.0,
+    "chain_1": 100.0,
+    "chain_2": 100.0,
+    "ask_0": 100.0,
+    "ask_1": 100.0,
+    "ask_2": 100.0,
+    "ask_3": 98.242,
+    "overwrite": 100.0,
+    "common_prefix": 90.039,
+    "common_suffix": 48.242,
+    "code_renamed": 89.844,
+    "tabs": 80.469,
+    "fresh": 52.93,
+    "prefix": 19.141,
+    "suffix": 23.047,
+    "extra_4": 77.344,
+    "extra_6": 26.367,
+    "extra_8": 16.797
+  },
+  "links": {
+    "ask_3": {
+      "n": 512,
+      "cell_count": 512,
+      "all_links": 512,
+      "all_links_and_question": 512,
+      "digit_ordered": 512,
+      "digit_last_only": 512,
+      "digit_no_shift": 512,
+      "correct_all_positions": {
+        "inside": 512,
+        "key": 512,
+        "allocate": 512,
+        "query": 512
+      }
+    },
+    "fresh": {
+      "n": 512,
+      "cell_count": 512,
+      "all_links": 512,
+      "all_links_and_question": 512,
+      "digit_ordered": 512,
+      "digit_last_only": 512,
+      "digit_no_shift": 512,
+      "correct_all_positions": {
+        "inside": 512,
+        "key": 512,
+        "allocate": 512,
+        "query": 512
+      }
+    },
+    "prefix": {
+      "n": 512,
+      "cell_count": 512,
+      "all_links": 512,
+      "all_links_and_question": 512,
+      "digit_ordered": 512,
+      "digit_last_only": 512,
+      "digit_no_shift": 512,
+      "correct_all_positions": {
+        "inside": 512,
+        "key": 512,
+        "allocate": 512,
+        "query": 512
+      }
+    },
+    "suffix": {
+      "n": 512,
+      "cell_count": 512,
+      "all_links": 512,
+      "all_links_and_question": 512,
+      "digit_ordered": 512,
+      "digit_last_only": 256,
+      "digit_no_shift": 512,
+      "correct_all_positions": {
+        "inside": 512,
+        "key": 512,
+        "allocate": 512,
+        "query": 512
+      }
+    },
+    "middle": {
+      "n": 512,
+      "cell_count": 512,
+      "all_links": 512,
+      "all_links_and_question": 512,
+      "digit_ordered": 512,
+      "digit_last_only": 256,
+      "digit_no_shift": 512,
+      "correct_all_positions": {
+        "inside": 512,
+        "key": 512,
+        "allocate": 512,
+        "query": 512
+      }
+    },
+    "long_middle": {
+      "n": 512,
+      "cell_count": 512,
+      "all_links": 512,
+      "all_links_and_question": 512,
+      "digit_ordered": 512,
+      "digit_last_only": 256,
+      "digit_no_shift": 23,
+      "correct_all_positions": {
+        "inside": 512,
+        "key": 512,
+        "allocate": 512,
+        "query": 512
+      }
+    },
+    "anagram": {
+      "n": 512,
+      "cell_count": 512,
+      "all_links": 512,
+      "all_links_and_question": 512,
+      "digit_ordered": 512,
+      "digit_last_only": 292,
+      "digit_no_shift": 256,
+      "correct_all_positions": {
+        "inside": 512,
+        "key": 512,
+        "allocate": 512,
+        "query": 512
+      }
+    },
+    "indexes": {
+      "n": 512,
+      "cell_count": 512,
+      "all_links": 512,
+      "all_links_and_question": 512,
+      "digit_ordered": 512,
+      "digit_last_only": 472,
+      "digit_no_shift": 508,
+      "correct_all_positions": {
+        "inside": 512,
+        "key": 512,
+        "allocate": 512,
+        "query": 512
+      }
+    },
+    "copy_and_reassign": {
+      "n": 512,
+      "cell_count": 512,
+      "all_links": 512,
+      "all_links_and_question": 512,
+      "digit_ordered": 512,
+      "digit_last_only": 512,
+      "digit_no_shift": 512,
+      "correct_all_positions": {
+        "inside": 512,
+        "key": 512,
+        "allocate": 512,
+        "query": 512
+      }
+    },
+    "upper": {
+      "n": 512,
+      "cell_count": 72,
+      "all_links": 72,
+      "all_links_and_question": 71,
+      "digit_ordered": 174,
+      "digit_last_only": 175,
+      "digit_no_shift": 173,
+      "correct_all_positions": {
+        "inside": 236,
+        "key": 216,
+        "allocate": 72,
+        "query": 256
+      }
+    },
+    "names": {
+      "n": 512,
+      "cell_count": 326,
+      "all_links": 196,
+      "all_links_and_question": 196,
+      "digit_ordered": 354,
+      "digit_last_only": 249,
+      "digit_no_shift": 286,
+      "correct_all_positions": {
+        "inside": 0,
+        "key": 512,
+        "allocate": 326,
+        "query": 512
+      }
+    },
+    "full_names": {
+      "n": 512,
+      "cell_count": 512,
+      "all_links": 512,
+      "all_links_and_question": 512,
+      "digit_ordered": 498,
+      "digit_last_only": 256,
+      "digit_no_shift": 444,
+      "correct_all_positions": {
+        "inside": 0,
+        "key": 512,
+        "allocate": 512,
+        "query": 512
+      }
+    }
+  },
+  "retention": {
+    "write_known": {
+      "seeds": [
+        396,
+        396
+      ],
+      "hits": 792,
+      "n": 794,
+      "percent": 99.748,
+      "joint": 792,
+      "groups": 794,
+      "changed_correctness": 0
+    },
+    "write_novel": {
+      "seeds": [
+        160,
+        154
+      ],
+      "hits": 314,
+      "n": 768,
+      "percent": 40.885,
+      "joint": 314,
+      "groups": 768,
+      "changed_correctness": 0
+    },
+    "story_3": {
+      "seeds": [
+        383,
+        383
+      ],
+      "hits": 766,
+      "n": 768,
+      "percent": 99.74,
+      "joint": 254,
+      "groups": 256,
+      "changed_correctness": 0
+    }
+  },
+  "prose": {
+    "symbols_per_seed": 12288,
+    "v15": 2.50421014059516,
+    "v16": 2.5044551473483017,
+    "v17": 2.506996556198013
+  },
+  "transfer": {
+    "four": {
+      "seeds": [
+        372,
+        345
+      ],
+      "hits": 717,
+      "n": 1024,
+      "percent": 70.02,
+      "joint": 23,
+      "groups": 256
+    },
+    "auto": {
+      "seeds": [
+        508,
+        510
+      ],
+      "hits": 1018,
+      "n": 1024,
+      "percent": 99.414,
+      "joint": 250,
+      "groups": 256,
+      "steps": 3.8857421875,
+      "capped": 0
+    },
+    "sixteen": {
+      "seeds": [
+        505,
+        510
+      ],
+      "hits": 1015,
+      "n": 1024,
+      "percent": 99.121,
+      "joint": 247,
+      "groups": 256
+    }
+  }
+}

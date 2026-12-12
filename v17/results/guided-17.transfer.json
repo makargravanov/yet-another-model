@@ -1,0 +1,125 @@
+{
+  "four": {
+    "n": 512,
+    "hits": 372,
+    "groups": 128,
+    "joint": 22,
+    "outcomes": "11110111011100110111111101110111011101111111011111110111011101110111011100100101111111110101011100110110011101110101011101110111111101110110111100111111011101110111011111110111011101110111011001000111011101110000010101100111010111100101011101110111111101110011101001110101010101110111011101111111011101000111011101110111011101110111011101111111011101110111011101100111111101010111011101111111011001110111010101110111011101100011011100110111111111110111011111110110111101110111011101110111111111111111011101110111",
+    "sample": [
+      {
+        "input": "rec_i_id = 3\nrec_q_id = 1\nrec_f_id = 4\nrec_b_id = 2\nrec_x_id = rec_i_id\nrec_m_id = rec_b_id\nrec_k_id = rec_x_id\nrec_w_id = rec_b_id\nrec_j_id = rec_w_id\nrec_o_id = rec_q_id\nrec_e_id = rec_f_id\nrec_y_id = rec_k_id\nrec_b_id = rec_j_id\nrec_i_id = rec_x_id\nrec_y_id = rec_e_id\nrec_f_id = rec_k_id\nrec_e_id = rec_x_id\nrec_j_id = rec_b_id\nrec_q_id = rec_o_id\nrec_w_id = rec_j_id\n",
+        "query": "print(rec_w_id)\n",
+        "expected": "2\n",
+        "output": "2\n"
+      },
+      {
+        "input": "rec_g_id = 0\nrec_r_id = 9\nrec_y_id = 8\nrec_h_id = 2\nrec_o_id = rec_g_id\nrec_v_id = rec_r_id\nrec_f_id = rec_v_id\nrec_j_id = rec_f_id\nrec_z_id = rec_y_id\nrec_b_id = rec_f_id\nrec_w_id = rec_z_id\nrec_d_id = rec_f_id\nrec_b_id = rec_z_id\nrec_h_id = rec_y_id\nrec_d_id = rec_g_id\nrec_w_id = rec_j_id\nrec_r_id = rec_h_id\nrec_v_id = rec_h_id\nrec_y_id = rec_z_id\nrec_j_id = rec_v_id\n",
+        "query": "print(rec_w_id)\n",
+        "expected": "9\n",
+        "output": "8\n"
+      }
+    ]
+  },
+  "sixteen": {
+    "n": 512,
+    "hits": 505,
+    "groups": 128,
+    "joint": 121,
+    "outcomes": "11110111111111111111111111111111111111111111110111011111111111111111111111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111110111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111101111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+    "sample": [
+      {
+        "input": "rec_i_id = 3\nrec_q_id = 1\nrec_f_id = 4\nrec_b_id = 2\nrec_x_id = rec_i_id\nrec_m_id = rec_b_id\nrec_k_id = rec_x_id\nrec_w_id = rec_b_id\nrec_j_id = rec_w_id\nrec_o_id = rec_q_id\nrec_e_id = rec_f_id\nrec_y_id = rec_k_id\nrec_b_id = rec_j_id\nrec_i_id = rec_x_id\nrec_y_id = rec_e_id\nrec_f_id = rec_k_id\nrec_e_id = rec_x_id\nrec_j_id = rec_b_id\nrec_q_id = rec_o_id\nrec_w_id = rec_j_id\n",
+        "query": "print(rec_w_id)\n",
+        "expected": "2\n",
+        "output": "2\n"
+      },
+      {
+        "input": "rec_g_id = 0\nrec_r_id = 9\nrec_y_id = 8\nrec_h_id = 2\nrec_o_id = rec_g_id\nrec_v_id = rec_r_id\nrec_f_id = rec_v_id\nrec_j_id = rec_f_id\nrec_z_id = rec_y_id\nrec_b_id = rec_f_id\nrec_w_id = rec_z_id\nrec_d_id = rec_f_id\nrec_b_id = rec_z_id\nrec_h_id = rec_y_id\nrec_d_id = rec_g_id\nrec_w_id = rec_j_id\nrec_r_id = rec_h_id\nrec_v_id = rec_h_id\nrec_y_id = rec_z_id\nrec_j_id = rec_v_id\n",
+        "query": "print(rec_w_id)\n",
+        "expected": "9\n",
+        "output": "8\n"
+      }
+    ]
+  },
+  "auto": {
+    "n": 512,
+    "hits": 508,
+    "groups": 128,
+    "joint": 124,
+    "outcomes": "11110111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111110111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111101111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+    "sample": [
+      {
+        "input": "rec_i_id = 3\nrec_q_id = 1\nrec_f_id = 4\nrec_b_id = 2\nrec_x_id = rec_i_id\nrec_m_id = rec_b_id\nrec_k_id = rec_x_id\nrec_w_id = rec_b_id\nrec_j_id = rec_w_id\nrec_o_id = rec_q_id\nrec_e_id = rec_f_id\nrec_y_id = rec_k_id\nrec_b_id = rec_j_id\nrec_i_id = rec_x_id\nrec_y_id = rec_e_id\nrec_f_id = rec_k_id\nrec_e_id = rec_x_id\nrec_j_id = rec_b_id\nrec_q_id = rec_o_id\nrec_w_id = rec_j_id\n",
+        "query": "print(rec_w_id)\n",
+        "expected": "2\n",
+        "output": "2\n"
+      },
+      {
+        "input": "rec_g_id = 0\nrec_r_id = 9\nrec_y_id = 8\nrec_h_id = 2\nrec_o_id = rec_g_id\nrec_v_id = rec_r_id\nrec_f_id = rec_v_id\nrec_j_id = rec_f_id\nrec_z_id = rec_y_id\nrec_b_id = rec_f_id\nrec_w_id = rec_z_id\nrec_d_id = rec_f_id\nrec_b_id = rec_z_id\nrec_h_id = rec_y_id\nrec_d_id = rec_g_id\nrec_w_id = rec_j_id\nrec_r_id = rec_h_id\nrec_v_id = rec_h_id\nrec_y_id = rec_z_id\nrec_j_id = rec_v_id\n",
+        "query": "print(rec_w_id)\n",
+        "expected": "9\n",
+        "output": "8\n"
+      }
+    ]
+  },
+  "by_depth": {
+    "0": {
+      "n": 42,
+      "steps": 2.4761904761904763,
+      "four": 42,
+      "sixteen": 42,
+      "auto": 42
+    },
+    "1": {
+      "n": 97,
+      "steps": 3.1443298969072164,
+      "four": 97,
+      "sixteen": 96,
+      "auto": 97
+    },
+    "2": {
+      "n": 118,
+      "steps": 3.3983050847457625,
+      "four": 118,
+      "sixteen": 116,
+      "auto": 118
+    },
+    "3": {
+      "n": 87,
+      "steps": 4.045977011494253,
+      "four": 87,
+      "sixteen": 87,
+      "auto": 87
+    },
+    "4": {
+      "n": 119,
+      "steps": 5.0,
+      "four": 20,
+      "sixteen": 117,
+      "auto": 117
+    },
+    "5": {
+      "n": 34,
+      "steps": 6.0,
+      "four": 6,
+      "sixteen": 33,
+      "auto": 33
+    },
+    "6": {
+      "n": 14,
+      "steps": 7.0,
+      "four": 2,
+      "sixteen": 13,
+      "auto": 13
+    },
+    "7": {
+      "n": 1,
+      "steps": 8.0,
+      "four": 0,
+      "sixteen": 1,
+      "auto": 1
+    }
+  },
+  "capped": 0,
+  "mean_steps": 4.037109375
+}

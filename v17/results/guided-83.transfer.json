@@ -1,0 +1,119 @@
+{
+  "four": {
+    "n": 512,
+    "hits": 345,
+    "groups": 128,
+    "joint": 1,
+    "outcomes": "01100111011100110111011001110111011101110111011101110111011101110111011100100101011101110101011100110110011101110101011101110111011101110110001100110111011101110111011101100111011101110111011001000111011101110000010101100111010101100101011101110111011101110011001001110101010101110111011101110111011101000111011101110111011101110111011101110111011101110111011101100111011101010111011101110111011001110111010101110111011101100011011100110111111101110111011101110110011101110111011101110111011101110111011101110111",
+    "sample": [
+      {
+        "input": "rec_i_id = 3\nrec_q_id = 1\nrec_f_id = 4\nrec_b_id = 2\nrec_x_id = rec_i_id\nrec_m_id = rec_b_id\nrec_k_id = rec_x_id\nrec_w_id = rec_b_id\nrec_j_id = rec_w_id\nrec_o_id = rec_q_id\nrec_e_id = rec_f_id\nrec_y_id = rec_k_id\nrec_b_id = rec_j_id\nrec_i_id = rec_x_id\nrec_y_id = rec_e_id\nrec_f_id = rec_k_id\nrec_e_id = rec_x_id\nrec_j_id = rec_b_id\nrec_q_id = rec_o_id\nrec_w_id = rec_j_id\n",
+        "query": "print(rec_w_id)\n",
+        "expected": "2\n",
+        "output": "d\n"
+      }
+    ]
+  },
+  "sixteen": {
+    "n": 512,
+    "hits": 510,
+    "groups": 128,
+    "joint": 126,
+    "outcomes": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+    "sample": [
+      {
+        "input": "rec_i_id = 3\nrec_q_id = 1\nrec_f_id = 4\nrec_b_id = 2\nrec_x_id = rec_i_id\nrec_m_id = rec_b_id\nrec_k_id = rec_x_id\nrec_w_id = rec_b_id\nrec_j_id = rec_w_id\nrec_o_id = rec_q_id\nrec_e_id = rec_f_id\nrec_y_id = rec_k_id\nrec_b_id = rec_j_id\nrec_i_id = rec_x_id\nrec_y_id = rec_e_id\nrec_f_id = rec_k_id\nrec_e_id = rec_x_id\nrec_j_id = rec_b_id\nrec_q_id = rec_o_id\nrec_w_id = rec_j_id\n",
+        "query": "print(rec_w_id)\n",
+        "expected": "2\n",
+        "output": "2\n"
+      },
+      {
+        "input": "rec_d_id = 9\nrec_m_id = 2\nrec_p_id = 4\nrec_b_id = 1\nrec_i_id = rec_d_id\nrec_n_id = rec_p_id\nrec_t_id = rec_i_id\nrec_u_id = rec_t_id\nrec_j_id = rec_i_id\nrec_y_id = rec_u_id\nrec_o_id = rec_y_id\nrec_r_id = rec_y_id\nrec_r_id = rec_o_id\nrec_u_id = rec_n_id\nrec_n_id = rec_t_id\nrec_i_id = rec_y_id\nrec_m_id = rec_n_id\nrec_y_id = rec_n_id\nrec_d_id = rec_p_id\nrec_o_id = rec_n_id\n",
+        "query": "print(rec_r_id)\n",
+        "expected": "9\n",
+        "output": "d\n"
+      }
+    ]
+  },
+  "auto": {
+    "n": 512,
+    "hits": 510,
+    "groups": 128,
+    "joint": 126,
+    "outcomes": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+    "sample": [
+      {
+        "input": "rec_i_id = 3\nrec_q_id = 1\nrec_f_id = 4\nrec_b_id = 2\nrec_x_id = rec_i_id\nrec_m_id = rec_b_id\nrec_k_id = rec_x_id\nrec_w_id = rec_b_id\nrec_j_id = rec_w_id\nrec_o_id = rec_q_id\nrec_e_id = rec_f_id\nrec_y_id = rec_k_id\nrec_b_id = rec_j_id\nrec_i_id = rec_x_id\nrec_y_id = rec_e_id\nrec_f_id = rec_k_id\nrec_e_id = rec_x_id\nrec_j_id = rec_b_id\nrec_q_id = rec_o_id\nrec_w_id = rec_j_id\n",
+        "query": "print(rec_w_id)\n",
+        "expected": "2\n",
+        "output": "2\n"
+      },
+      {
+        "input": "rec_d_id = 9\nrec_m_id = 2\nrec_p_id = 4\nrec_b_id = 1\nrec_i_id = rec_d_id\nrec_n_id = rec_p_id\nrec_t_id = rec_i_id\nrec_u_id = rec_t_id\nrec_j_id = rec_i_id\nrec_y_id = rec_u_id\nrec_o_id = rec_y_id\nrec_r_id = rec_y_id\nrec_r_id = rec_o_id\nrec_u_id = rec_n_id\nrec_n_id = rec_t_id\nrec_i_id = rec_y_id\nrec_m_id = rec_n_id\nrec_y_id = rec_n_id\nrec_d_id = rec_p_id\nrec_o_id = rec_n_id\n",
+        "query": "print(rec_r_id)\n",
+        "expected": "9\n",
+        "output": "d\n"
+      }
+    ]
+  },
+  "by_depth": {
+    "0": {
+      "n": 42,
+      "steps": 1.7619047619047619,
+      "four": 42,
+      "sixteen": 42,
+      "auto": 42
+    },
+    "1": {
+      "n": 97,
+      "steps": 2.3402061855670104,
+      "four": 97,
+      "sixteen": 97,
+      "auto": 97
+    },
+    "2": {
+      "n": 118,
+      "steps": 3.0338983050847457,
+      "four": 118,
+      "sixteen": 118,
+      "auto": 118
+    },
+    "3": {
+      "n": 87,
+      "steps": 4.0,
+      "four": 87,
+      "sixteen": 87,
+      "auto": 87
+    },
+    "4": {
+      "n": 119,
+      "steps": 5.0,
+      "four": 1,
+      "sixteen": 118,
+      "auto": 118
+    },
+    "5": {
+      "n": 34,
+      "steps": 6.0,
+      "four": 0,
+      "sixteen": 34,
+      "auto": 34
+    },
+    "6": {
+      "n": 14,
+      "steps": 7.0,
+      "four": 0,
+      "sixteen": 13,
+      "auto": 13
+    },
+    "7": {
+      "n": 1,
+      "steps": 8.0,
+      "four": 0,
+      "sixteen": 1,
+      "auto": 1
+    }
+  },
+  "capped": 0,
+  "mean_steps": 3.734375
+}

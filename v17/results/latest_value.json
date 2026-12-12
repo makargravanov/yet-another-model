@@ -1,0 +1,128 @@
+[
+  {
+    "input": "saved_count = 3\ncopy_item = saved_count\nsaved_count = 9\n",
+    "gates": [
+      {
+        "position": 11,
+        "gate": "key",
+        "p": 0.99632,
+        "span": "saved_count"
+      },
+      {
+        "position": 15,
+        "gate": "allocate",
+        "p": 0.99912,
+        "span": "3"
+      },
+      {
+        "position": 25,
+        "gate": "key",
+        "p": 0.99789,
+        "span": "copy_item"
+      },
+      {
+        "position": 39,
+        "gate": "allocate",
+        "p": 0.99802,
+        "span": "saved_count"
+      },
+      {
+        "position": 51,
+        "gate": "key",
+        "p": 0.99729,
+        "span": "saved_count"
+      },
+      {
+        "position": 55,
+        "gate": "allocate",
+        "p": 0.99916,
+        "span": "9"
+      }
+    ],
+    "cells": 3,
+    "edges": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.9089199900627136,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "input": "print(saved_count)\n",
+    "gates": [
+      {
+        "position": 17,
+        "gate": "query",
+        "p": 0.99889,
+        "span": "saved_count"
+      }
+    ],
+    "cells": 3,
+    "edges": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.9089199900627136,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "steps": 1,
+    "budget_exhausted": false
+  },
+  {
+    "address": [
+      0.08275,
+      0.0,
+      0.90897
+    ],
+    "route": [
+      0.00077,
+      0.99916,
+      7e-05
+    ]
+  },
+  {
+    "emitted": "9"
+  },
+  {
+    "steps": 1,
+    "budget_exhausted": false
+  },
+  {
+    "address": [
+      0.087,
+      0.0,
+      0.90382
+    ],
+    "route": [
+      0.00034,
+      3e-05,
+      0.99963
+    ]
+  },
+  {
+    "emitted": "\n"
+  }
+]
