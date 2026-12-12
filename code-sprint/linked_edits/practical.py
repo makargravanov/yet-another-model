@@ -70,7 +70,7 @@ def freeze_inputs(rows, mode):
         if PIN.exists():
             raise ValueError("Already frozen")
         PIN.write_text(json.dumps(info,indent=2)+"\n")
-    elif info!=json.loads(PIN.read_text()):
+    elif json.loads(json.dumps(info))!=json.loads(PIN.read_text()):
         raise ValueError("Freeze does not match the current evaluation")
     return info
 

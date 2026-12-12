@@ -35,3 +35,9 @@ with the prior 16-task practical audit. Do not select or train on either
 audit. Main practical result is source-legal ranking; greedy and explicit
 same-ID prompts are controls. Include uniform candidate expectations to
 put these small counts in context.
+
+The first scoring attempt was blocked by the freeze checker comparing an
+integer-key histogram to a JSON string-key histogram. The comparison now
+canonicalizes both as JSON. No predictions existed when this was corrected;
+only the checker fingerprint changed in the manifest. The task bytes,
+candidate sets, tests and model hashes are identical.
