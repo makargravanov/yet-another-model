@@ -65,6 +65,7 @@ python reports/paired.py benchmark/data/test.jsonl predictions-a.jsonl predictio
 - [Copy-or-edit action protocol](broad_mix/COPY_EDIT_PLAN.md)
 - [COPY action validation](broad_mix/COPY_EDIT.md)
 - [Separate request and code lanes](segment_stencil/README.md)
+- [Matched compact requests to edit existing code](broad_edit_action/RESULTS.md)
 - [Public I/O examples as a separate task](example_condition/PLAN.md)
 - [Reversible names and novel identifiers](natural_mix/ARG-SLOTS.md)
 - [Train-only learned-clock initialization controls](prior/clock_init/README.md)

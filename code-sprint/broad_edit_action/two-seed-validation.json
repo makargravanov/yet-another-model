@@ -1,0 +1,490 @@
+{
+  "stencil-17": {
+    "model": "stencil",
+    "params": 476874,
+    "width": 112,
+    "seed": 17,
+    "steps": 1800,
+    "train_cpu_sec": 97.1219,
+    "source_tokens": 3993345,
+    "target_tokens": 601076,
+    "fingerprints": {
+      "train": "9abf15f14602832ba0f28305e49132b82e80f641c3d75e7e7595b8532d7e0f43",
+      "val": "128658aac817909a9d2cdf29610b16db59ea73c4d5c8b1b67a46232f8168e5eb",
+      "vocab_train": "06010e4e627196f10fe60f5e21324b62d9858de8adc07ab99b621d62544e271c"
+    },
+    "dev": {
+      "val": {
+        "n": 136,
+        "passed": 136,
+        "pairs": 51,
+        "both_variants": 51,
+        "same_site_pairs": 11,
+        "same_site_both": 11,
+        "same_site_same_output": 0,
+        "compiled": 136,
+        "by_family": {
+          "number": {
+            "n": 66,
+            "passed": 66
+          },
+          "builtin": {
+            "n": 13,
+            "passed": 13
+          },
+          "equality": {
+            "n": 28,
+            "passed": 28
+          },
+          "boundary": {
+            "n": 22,
+            "passed": 22
+          },
+          "method": {
+            "n": 7,
+            "passed": 7
+          }
+        },
+        "decoded_tokens": 1904,
+        "greedy_cpu_sec": 0.34530993200000015,
+        "compiler_cpu_sec": 0.015985
+      },
+      "paraphrase": {
+        "n": 136,
+        "passed": 135,
+        "pairs": 51,
+        "both_variants": 50,
+        "same_site_pairs": 11,
+        "same_site_both": 10,
+        "same_site_same_output": 1,
+        "compiled": 136,
+        "by_family": {
+          "number": {
+            "n": 66,
+            "passed": 65
+          },
+          "builtin": {
+            "n": 13,
+            "passed": 13
+          },
+          "equality": {
+            "n": 28,
+            "passed": 28
+          },
+          "boundary": {
+            "n": 22,
+            "passed": 22
+          },
+          "method": {
+            "n": 7,
+            "passed": 7
+          }
+        },
+        "decoded_tokens": 1904,
+        "greedy_cpu_sec": 0.386863014,
+        "compiler_cpu_sec": 0.015644
+      },
+      "semantic": {
+        "n": 136,
+        "passed": 60,
+        "pairs": 51,
+        "both_variants": 9,
+        "same_site_pairs": 11,
+        "same_site_both": 0,
+        "same_site_same_output": 2,
+        "compiled": 73,
+        "by_family": {
+          "number": {
+            "n": 66,
+            "passed": 21
+          },
+          "builtin": {
+            "n": 13,
+            "passed": 8
+          },
+          "equality": {
+            "n": 28,
+            "passed": 19
+          },
+          "boundary": {
+            "n": 22,
+            "passed": 6
+          },
+          "method": {
+            "n": 7,
+            "passed": 6
+          }
+        },
+        "decoded_tokens": 1904,
+        "greedy_cpu_sec": 0.412980099,
+        "compiler_cpu_sec": 0.010551
+      }
+    }
+  },
+  "stencil-83": {
+    "model": "stencil",
+    "params": 476874,
+    "width": 112,
+    "seed": 83,
+    "steps": 1800,
+    "train_cpu_sec": 96.4318,
+    "source_tokens": 3992922,
+    "target_tokens": 601076,
+    "fingerprints": {
+      "train": "9abf15f14602832ba0f28305e49132b82e80f641c3d75e7e7595b8532d7e0f43",
+      "val": "128658aac817909a9d2cdf29610b16db59ea73c4d5c8b1b67a46232f8168e5eb",
+      "vocab_train": "06010e4e627196f10fe60f5e21324b62d9858de8adc07ab99b621d62544e271c"
+    },
+    "dev": {
+      "val": {
+        "n": 136,
+        "passed": 136,
+        "pairs": 51,
+        "both_variants": 51,
+        "same_site_pairs": 11,
+        "same_site_both": 11,
+        "same_site_same_output": 0,
+        "compiled": 136,
+        "by_family": {
+          "number": {
+            "n": 66,
+            "passed": 66
+          },
+          "builtin": {
+            "n": 13,
+            "passed": 13
+          },
+          "equality": {
+            "n": 28,
+            "passed": 28
+          },
+          "boundary": {
+            "n": 22,
+            "passed": 22
+          },
+          "method": {
+            "n": 7,
+            "passed": 7
+          }
+        },
+        "decoded_tokens": 1904,
+        "greedy_cpu_sec": 0.4209313149999998,
+        "compiler_cpu_sec": 0.015749
+      },
+      "paraphrase": {
+        "n": 136,
+        "passed": 136,
+        "pairs": 51,
+        "both_variants": 51,
+        "same_site_pairs": 11,
+        "same_site_both": 11,
+        "same_site_same_output": 0,
+        "compiled": 136,
+        "by_family": {
+          "number": {
+            "n": 66,
+            "passed": 66
+          },
+          "builtin": {
+            "n": 13,
+            "passed": 13
+          },
+          "equality": {
+            "n": 28,
+            "passed": 28
+          },
+          "boundary": {
+            "n": 22,
+            "passed": 22
+          },
+          "method": {
+            "n": 7,
+            "passed": 7
+          }
+        },
+        "decoded_tokens": 1904,
+        "greedy_cpu_sec": 0.41015799099999994,
+        "compiler_cpu_sec": 0.015788
+      },
+      "semantic": {
+        "n": 136,
+        "passed": 54,
+        "pairs": 51,
+        "both_variants": 2,
+        "same_site_pairs": 11,
+        "same_site_both": 0,
+        "same_site_same_output": 6,
+        "compiled": 74,
+        "by_family": {
+          "number": {
+            "n": 66,
+            "passed": 7
+          },
+          "builtin": {
+            "n": 13,
+            "passed": 12
+          },
+          "equality": {
+            "n": 28,
+            "passed": 14
+          },
+          "boundary": {
+            "n": 22,
+            "passed": 17
+          },
+          "method": {
+            "n": 7,
+            "passed": 4
+          }
+        },
+        "decoded_tokens": 1904,
+        "greedy_cpu_sec": 0.442607533,
+        "compiler_cpu_sec": 0.010435
+      }
+    }
+  },
+  "rotary-17": {
+    "model": "rotary",
+    "params": 476808,
+    "width": 112,
+    "seed": 17,
+    "steps": 1800,
+    "train_cpu_sec": 191.8109,
+    "source_tokens": 3993345,
+    "target_tokens": 601076,
+    "fingerprints": {
+      "train": "9abf15f14602832ba0f28305e49132b82e80f641c3d75e7e7595b8532d7e0f43",
+      "val": "128658aac817909a9d2cdf29610b16db59ea73c4d5c8b1b67a46232f8168e5eb",
+      "vocab_train": "06010e4e627196f10fe60f5e21324b62d9858de8adc07ab99b621d62544e271c"
+    },
+    "dev": {
+      "val": {
+        "n": 136,
+        "passed": 136,
+        "pairs": 51,
+        "both_variants": 51,
+        "same_site_pairs": 11,
+        "same_site_both": 11,
+        "same_site_same_output": 0,
+        "compiled": 136,
+        "by_family": {
+          "number": {
+            "n": 66,
+            "passed": 66
+          },
+          "builtin": {
+            "n": 13,
+            "passed": 13
+          },
+          "equality": {
+            "n": 28,
+            "passed": 28
+          },
+          "boundary": {
+            "n": 22,
+            "passed": 22
+          },
+          "method": {
+            "n": 7,
+            "passed": 7
+          }
+        },
+        "decoded_tokens": 1904,
+        "greedy_cpu_sec": 0.6933334710000001,
+        "compiler_cpu_sec": 0.015136
+      },
+      "paraphrase": {
+        "n": 136,
+        "passed": 103,
+        "pairs": 51,
+        "both_variants": 29,
+        "same_site_pairs": 11,
+        "same_site_both": 7,
+        "same_site_same_output": 0,
+        "compiled": 107,
+        "by_family": {
+          "number": {
+            "n": 66,
+            "passed": 54
+          },
+          "builtin": {
+            "n": 13,
+            "passed": 6
+          },
+          "equality": {
+            "n": 28,
+            "passed": 22
+          },
+          "boundary": {
+            "n": 22,
+            "passed": 16
+          },
+          "method": {
+            "n": 7,
+            "passed": 5
+          }
+        },
+        "decoded_tokens": 1904,
+        "greedy_cpu_sec": 0.6950048659999999,
+        "compiler_cpu_sec": 0.012726
+      },
+      "semantic": {
+        "n": 136,
+        "passed": 28,
+        "pairs": 51,
+        "both_variants": 1,
+        "same_site_pairs": 11,
+        "same_site_both": 0,
+        "same_site_same_output": 11,
+        "compiled": 54,
+        "by_family": {
+          "number": {
+            "n": 66,
+            "passed": 22
+          },
+          "builtin": {
+            "n": 13,
+            "passed": 3
+          },
+          "equality": {
+            "n": 28,
+            "passed": 1
+          },
+          "boundary": {
+            "n": 22,
+            "passed": 0
+          },
+          "method": {
+            "n": 7,
+            "passed": 2
+          }
+        },
+        "decoded_tokens": 1904,
+        "greedy_cpu_sec": 0.7484971069999999,
+        "compiler_cpu_sec": 0.008724
+      }
+    }
+  },
+  "rotary-83": {
+    "model": "rotary",
+    "params": 476808,
+    "width": 112,
+    "seed": 83,
+    "steps": 1800,
+    "train_cpu_sec": 198.4583,
+    "source_tokens": 3992922,
+    "target_tokens": 601076,
+    "fingerprints": {
+      "train": "9abf15f14602832ba0f28305e49132b82e80f641c3d75e7e7595b8532d7e0f43",
+      "val": "128658aac817909a9d2cdf29610b16db59ea73c4d5c8b1b67a46232f8168e5eb",
+      "vocab_train": "06010e4e627196f10fe60f5e21324b62d9858de8adc07ab99b621d62544e271c"
+    },
+    "dev": {
+      "val": {
+        "n": 136,
+        "passed": 136,
+        "pairs": 51,
+        "both_variants": 51,
+        "same_site_pairs": 11,
+        "same_site_both": 11,
+        "same_site_same_output": 0,
+        "compiled": 136,
+        "by_family": {
+          "number": {
+            "n": 66,
+            "passed": 66
+          },
+          "builtin": {
+            "n": 13,
+            "passed": 13
+          },
+          "equality": {
+            "n": 28,
+            "passed": 28
+          },
+          "boundary": {
+            "n": 22,
+            "passed": 22
+          },
+          "method": {
+            "n": 7,
+            "passed": 7
+          }
+        },
+        "decoded_tokens": 1904,
+        "greedy_cpu_sec": 0.6563424249999998,
+        "compiler_cpu_sec": 0.015515
+      },
+      "paraphrase": {
+        "n": 136,
+        "passed": 59,
+        "pairs": 51,
+        "both_variants": 8,
+        "same_site_pairs": 11,
+        "same_site_both": 3,
+        "same_site_same_output": 1,
+        "compiled": 63,
+        "by_family": {
+          "number": {
+            "n": 66,
+            "passed": 25
+          },
+          "builtin": {
+            "n": 13,
+            "passed": 6
+          },
+          "equality": {
+            "n": 28,
+            "passed": 22
+          },
+          "boundary": {
+            "n": 22,
+            "passed": 0
+          },
+          "method": {
+            "n": 7,
+            "passed": 6
+          }
+        },
+        "decoded_tokens": 1904,
+        "greedy_cpu_sec": 0.709972037,
+        "compiler_cpu_sec": 0.010076
+      },
+      "semantic": {
+        "n": 136,
+        "passed": 54,
+        "pairs": 51,
+        "both_variants": 6,
+        "same_site_pairs": 11,
+        "same_site_both": 0,
+        "same_site_same_output": 11,
+        "compiled": 86,
+        "by_family": {
+          "number": {
+            "n": 66,
+            "passed": 41
+          },
+          "builtin": {
+            "n": 13,
+            "passed": 7
+          },
+          "equality": {
+            "n": 28,
+            "passed": 4
+          },
+          "boundary": {
+            "n": 22,
+            "passed": 0
+          },
+          "method": {
+            "n": 7,
+            "passed": 2
+          }
+        },
+        "decoded_tokens": 1904,
+        "greedy_cpu_sec": 0.7311929579999998,
+        "compiler_cpu_sec": 0.011519
+      }
+    }
+  }
+}
