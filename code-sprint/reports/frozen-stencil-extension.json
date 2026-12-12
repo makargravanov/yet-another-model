@@ -1,0 +1,52 @@
+{
+  "stage": "Prospective Stage B extension only; no changes to frozen Stage B audited results",
+  "model": "stencil",
+  "selection": "Both pre-specified seeds at final step; never selected on test",
+  "evidence": "Stencil plan 13a692e; final weights verified identical to source-frozen replay, c3f1ec9 helpers",
+  "report": "architecture/stencil_replay.json",
+  "max_new_tokens": 192,
+  "models": [
+    {
+      "label": "mixed-stencil-17",
+      "checkpoint": "architecture/runs/stencil-combined-17/last.pt",
+      "tasks": "combined/cache/test.jsonl",
+      "checkpoint_sha256": "95f41446d96bf62d9eef4095bdb7303214487d8c4ca1df2ec2b73ce6dc58ff93",
+      "tasks_sha256": "ee350d163ae995eea1cf8708122e488873c71ce396b5b7d08989ac5f61c45e9a"
+    },
+    {
+      "label": "literal-public-stencil-17",
+      "checkpoint": "architecture/runs/stencil-combined-17/last.pt",
+      "tasks": "external/cache/humaneval-literal-slice.jsonl",
+      "checkpoint_sha256": "95f41446d96bf62d9eef4095bdb7303214487d8c4ca1df2ec2b73ce6dc58ff93",
+      "tasks_sha256": "ee55f1f14093740c3127501f33cac36de4185b8cda70f0f95747e3306942f061"
+    },
+    {
+      "label": "new-utilities-stencil-17",
+      "checkpoint": "architecture/runs/stencil-combined-17/last.pt",
+      "tasks": "benchmark/cache/human-style.jsonl",
+      "checkpoint_sha256": "95f41446d96bf62d9eef4095bdb7303214487d8c4ca1df2ec2b73ce6dc58ff93",
+      "tasks_sha256": "755a063e6911224aab6a98f340fc9dc5db51fa92a078fc80c051c1978dd00232"
+    },
+    {
+      "label": "mixed-stencil-83",
+      "checkpoint": "architecture/runs/stencil-combined-83/last.pt",
+      "tasks": "combined/cache/test.jsonl",
+      "checkpoint_sha256": "f2297670f2a6f0fb90d78ed96faa6f4187619eb53eb3e634e77d4157713ab64a",
+      "tasks_sha256": "ee350d163ae995eea1cf8708122e488873c71ce396b5b7d08989ac5f61c45e9a"
+    },
+    {
+      "label": "literal-public-stencil-83",
+      "checkpoint": "architecture/runs/stencil-combined-83/last.pt",
+      "tasks": "external/cache/humaneval-literal-slice.jsonl",
+      "checkpoint_sha256": "f2297670f2a6f0fb90d78ed96faa6f4187619eb53eb3e634e77d4157713ab64a",
+      "tasks_sha256": "ee55f1f14093740c3127501f33cac36de4185b8cda70f0f95747e3306942f061"
+    },
+    {
+      "label": "new-utilities-stencil-83",
+      "checkpoint": "architecture/runs/stencil-combined-83/last.pt",
+      "tasks": "benchmark/cache/human-style.jsonl",
+      "checkpoint_sha256": "f2297670f2a6f0fb90d78ed96faa6f4187619eb53eb3e634e77d4157713ab64a",
+      "tasks_sha256": "755a063e6911224aab6a98f340fc9dc5db51fa92a078fc80c051c1978dd00232"
+    }
+  ]
+}

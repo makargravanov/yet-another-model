@@ -1,0 +1,176 @@
+{
+  "split": "pipeline validation, not test",
+  "val_sha256": "a074414334dde5e61457fe810fe11f4bc18e5debe6894174a6956193b3c9b4ed",
+  "n": 384,
+  "rule": "Nearest saved training CPU time to smaller final time, may exceed it",
+  "comparisons": [
+    {
+      "target_sec": 64.3128,
+      "stencil": {
+        "run": "mechanism-stencil-17",
+        "step": 1200,
+        "cpu_sec": 64.3128,
+        "target_tokens": 1498458,
+        "gen_cpu_sec": 1.9913,
+        "passed": 192,
+        "exact": 192
+      },
+      "control": {
+        "run": "strong-rotary-17",
+        "step": 800,
+        "cpu_sec": 61.9978,
+        "target_tokens": 998490,
+        "gen_cpu_sec": 3.8092,
+        "passed": 144,
+        "exact": 143
+      }
+    },
+    {
+      "target_sec": 64.3128,
+      "stencil": {
+        "run": "mechanism-stencil-17",
+        "step": 1200,
+        "cpu_sec": 64.3128,
+        "target_tokens": 1498458,
+        "gen_cpu_sec": 1.9913,
+        "passed": 192,
+        "exact": 192
+      },
+      "control": {
+        "run": "mechanism-rclock-17",
+        "step": 800,
+        "cpu_sec": 66.1884,
+        "target_tokens": 998490,
+        "gen_cpu_sec": 3.716,
+        "passed": 185,
+        "exact": 184
+      }
+    },
+    {
+      "target_sec": 64.186,
+      "stencil": {
+        "run": "symbols-stencil-17",
+        "step": 1200,
+        "cpu_sec": 64.186,
+        "target_tokens": 1498458,
+        "gen_cpu_sec": 1.3029,
+        "passed": 283,
+        "exact": 283
+      },
+      "control": {
+        "run": "symbols-rotary-17",
+        "step": 800,
+        "cpu_sec": 60.7642,
+        "target_tokens": 998490,
+        "gen_cpu_sec": 3.3957,
+        "passed": 240,
+        "exact": 240
+      }
+    },
+    {
+      "target_sec": 64.186,
+      "stencil": {
+        "run": "symbols-stencil-17",
+        "step": 1200,
+        "cpu_sec": 64.186,
+        "target_tokens": 1498458,
+        "gen_cpu_sec": 1.3029,
+        "passed": 283,
+        "exact": 283
+      },
+      "control": {
+        "run": "symbols-rclock-17",
+        "step": 800,
+        "cpu_sec": 65.4139,
+        "target_tokens": 998490,
+        "gen_cpu_sec": 3.8367,
+        "passed": 283,
+        "exact": 283
+      }
+    },
+    {
+      "target_sec": 63.9701,
+      "stencil": {
+        "run": "mechanism-stencil-83",
+        "step": 1200,
+        "cpu_sec": 63.9701,
+        "target_tokens": 1498318,
+        "gen_cpu_sec": 1.3996,
+        "passed": 192,
+        "exact": 192
+      },
+      "control": {
+        "run": "strong-rotary-83",
+        "step": 800,
+        "cpu_sec": 65.9881,
+        "target_tokens": 999928,
+        "gen_cpu_sec": 4.3487,
+        "passed": 129,
+        "exact": 129
+      }
+    },
+    {
+      "target_sec": 63.9701,
+      "stencil": {
+        "run": "mechanism-stencil-83",
+        "step": 1200,
+        "cpu_sec": 63.9701,
+        "target_tokens": 1498318,
+        "gen_cpu_sec": 1.3996,
+        "passed": 192,
+        "exact": 192
+      },
+      "control": {
+        "run": "mechanism-rclock-83",
+        "step": 800,
+        "cpu_sec": 65.9586,
+        "target_tokens": 999928,
+        "gen_cpu_sec": 5.0066,
+        "passed": 185,
+        "exact": 184
+      }
+    },
+    {
+      "target_sec": 62.3481,
+      "stencil": {
+        "run": "symbols-stencil-83",
+        "step": 1200,
+        "cpu_sec": 62.3481,
+        "target_tokens": 1498318,
+        "gen_cpu_sec": 1.6098,
+        "passed": 283,
+        "exact": 283
+      },
+      "control": {
+        "run": "symbols-rotary-83",
+        "step": 800,
+        "cpu_sec": 61.7301,
+        "target_tokens": 999928,
+        "gen_cpu_sec": 2.8919,
+        "passed": 239,
+        "exact": 239
+      }
+    },
+    {
+      "target_sec": 62.3481,
+      "stencil": {
+        "run": "symbols-stencil-83",
+        "step": 1200,
+        "cpu_sec": 62.3481,
+        "target_tokens": 1498318,
+        "gen_cpu_sec": 1.6098,
+        "passed": 283,
+        "exact": 283
+      },
+      "control": {
+        "run": "symbols-rclock-83",
+        "step": 800,
+        "cpu_sec": 62.9973,
+        "target_tokens": 999928,
+        "gen_cpu_sec": 3.9716,
+        "passed": 271,
+        "exact": 271
+      }
+    }
+  ]
+}

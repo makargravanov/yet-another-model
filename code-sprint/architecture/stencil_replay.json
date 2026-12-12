@@ -1,0 +1,66 @@
+{
+  "protocol_sha256": "59d374cf1cc1287b038bff9f47fd46ec348c4f6ae2b0f252ed17e23a709b208d",
+  "frozen_tokenizer_commit": "c3f1ec9d774b1ad37f29c8c3908fde100805f288",
+  "comparison": "Default arg_slots 0 vs original numeric-only source. Seed 17 rescored, seed 83 retrained and rescored. Canonical times from frozen path.",
+  "changed_helpers": {
+    "lex.py": "aaa230d1fbba54a908ee769b70c8d7e9af2239a7b72c254d12c6addadd48e71b",
+    "common.py": "9200e9069c312f233fdb1c2b5cb0724e5485b3758803ee89a4aaf67fd470ef06",
+    "train.py": "b3f28f809ec586d328ee71ac591ab7beccea295fd6639f825ba2066877942b03",
+    "generate.py": "206c9712045c42cf26803c3e3df5ea4ae7859be9f18dfce00ed668f02efc8d32"
+  },
+  "token_hash_format": "SHA256 over prompt then code for each row, each sequence [length, BOS, ids..., EOS] as little-endian uint32",
+  "matching_encoded_splits": {
+    "vocab_size": 474,
+    "vocabulary": "891b0e1024a6eb19efff177ba461f8ff43fc3b82a484844d7bdd9ab8fac2e25a",
+    "train": {
+      "n": 12746,
+      "token_sha256": "c3f9df53d961a474ec329500561a1c12d4e51fa169b664bbb36ebd24d5a3d720"
+    },
+    "val": {
+      "n": 1146,
+      "token_sha256": "f75d8975e13992dbf1664891cda342514ef2cd00b12e38caf62b8c857c139b37"
+    }
+  },
+  "seed_checks": {
+    "17": {
+      "checkpoints": {
+        "600": {
+          "weights_equal": true,
+          "tensors": 48,
+          "predictions_sha256": "d35a59245fdb37f88d52832d3595bc0896158b942aaf46ed60bbd987b364a159"
+        },
+        "1200": {
+          "weights_equal": true,
+          "tensors": 48,
+          "predictions_sha256": "2d5b2d724aef7a8c86263a344aed5cee740b2d185fcde4640de29f424732c104"
+        },
+        "1800": {
+          "weights_equal": true,
+          "tensors": 48,
+          "predictions_sha256": "d786fb0ea6da71088991a91735c54ead618857e30eae5bb9ec2668ce28807336"
+        }
+      },
+      "verdict_sha256": "c9474549bcb145fd8598562bd0188e996f0c41ae0ca3a60ef050ec42c1627099"
+    },
+    "83": {
+      "checkpoints": {
+        "600": {
+          "weights_equal": true,
+          "tensors": 48,
+          "predictions_sha256": "4224fdb397f882a1d8925eb9376bc075dfdd5a44429a6470bba234fc34a79ad7"
+        },
+        "1200": {
+          "weights_equal": true,
+          "tensors": 48,
+          "predictions_sha256": "4b116c43fd4a5b6876223ffd1ce0f127e67e4a62d0b8df070922aa01293a0766"
+        },
+        "1800": {
+          "weights_equal": true,
+          "tensors": 48,
+          "predictions_sha256": "73799918b4483340c80dd4bf42b87f725836083ee88a41db8d88841837b15b28"
+        }
+      },
+      "verdict_sha256": "1688b6be3c04b63c171155353e7bd861a4d556d971cc0fdf2e68a5949c3c986c"
+    }
+  }
+}

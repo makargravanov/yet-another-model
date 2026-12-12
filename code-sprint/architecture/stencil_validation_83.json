@@ -1,0 +1,160 @@
+{
+  "split": "mixed validation, not held-out test",
+  "settings": {
+    "seed": 83,
+    "width": 128,
+    "batch": 24,
+    "steps": 1800,
+    "threads": 1,
+    "symbols": 8,
+    "lr": 0.002,
+    "dropout": 0.0,
+    "presteps": 0,
+    "init": "random",
+    "move_header": 0.0,
+    "byte_rate": 0.0,
+    "fingerprints": {
+      "train": "13501d4452794d2ede4b032ade3526c18628826a6ae4629c3112376589ae4d9d",
+      "val": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241"
+    }
+  },
+  "reference": {
+    "model": "dual",
+    "params": 533642,
+    "address_loss": 0.0,
+    "examples": 43134,
+    "target_tokens": 2236788,
+    "train_cpu_sec": 283.7075,
+    "gen_cpu_sec": 8.0155,
+    "generation_cap": 192,
+    "capped": 0,
+    "score": {
+      "n": 1146,
+      "passed": 758,
+      "exact": 758,
+      "syntax": 829,
+      "statuses": {
+        "syntax": 317,
+        "pass": 758,
+        "wrong": 66,
+        "runtime": 5
+      }
+    },
+    "by_task": {
+      "control_flow": {
+        "n": 384,
+        "passed": 192,
+        "exact": 192,
+        "syntax": 259,
+        "statuses": {
+          "pass": 192,
+          "syntax": 125,
+          "wrong": 62,
+          "runtime": 5
+        }
+      },
+      "repair": {
+        "n": 378,
+        "passed": 280,
+        "exact": 280,
+        "syntax": 282,
+        "statuses": {
+          "syntax": 96,
+          "pass": 280,
+          "wrong": 2
+        }
+      },
+      "synthesis": {
+        "n": 384,
+        "passed": 286,
+        "exact": 286,
+        "syntax": 288,
+        "statuses": {
+          "syntax": 96,
+          "pass": 286,
+          "wrong": 2
+        }
+      }
+    }
+  },
+  "candidates": {
+    "stencil-combined-83": {
+      "model": "stencil",
+      "params": 532966,
+      "address_loss": 0.0,
+      "examples": 43134,
+      "target_tokens": 2236788,
+      "train_cpu_sec": 185.4492,
+      "gen_cpu_sec": 6.1195,
+      "generation_cap": 192,
+      "capped": 0,
+      "score": {
+        "n": 1146,
+        "passed": 718,
+        "exact": 718,
+        "syntax": 750,
+        "statuses": {
+          "syntax": 396,
+          "pass": 718,
+          "wrong": 32
+        }
+      },
+      "by_task": {
+        "control_flow": {
+          "n": 384,
+          "passed": 170,
+          "exact": 170,
+          "syntax": 188,
+          "statuses": {
+            "pass": 170,
+            "syntax": 196,
+            "wrong": 18
+          }
+        },
+        "repair": {
+          "n": 378,
+          "passed": 260,
+          "exact": 260,
+          "syntax": 274,
+          "statuses": {
+            "syntax": 104,
+            "pass": 260,
+            "wrong": 14
+          }
+        },
+        "synthesis": {
+          "n": 384,
+          "passed": 288,
+          "exact": 288,
+          "syntax": 288,
+          "statuses": {
+            "syntax": 96,
+            "pass": 288
+          }
+        }
+      },
+      "vs_reference": {
+        "candidate_only": 4,
+        "reference_only": 44,
+        "both": 714,
+        "neither": 384,
+        "shortest_disagreements": [
+          {
+            "id": "synthesis/cb1ebbae9ba4cba2",
+            "prompt": "Write solve(x) for an integer: floor divide by 9, then subtract 2, then flip the sign, then add 5, then subtract 2, then add 7. Return the result.",
+            "candidate_passed": true,
+            "candidate": "def solve(x):\n    x = x // 9\n    x = x - 2\n    x = -x\n    x = x + 5\n    x = x - 2\n    x = x + 7\n    return x",
+            "reference": "def solve(x):\n    x = x // 9\n    x = x - 2\n    x = -x\n    x = x - 2\n    x = x + 7\n    return x"
+          },
+          {
+            "id": "control_flow/703d96ddf1495cb8",
+            "prompt": "Implement solve(xs) on a list of integers. Keep items v where v is odd and above 5. Sum v over them, or return 0 if none.",
+            "candidate_passed": false,
+            "candidate": "def solve(xs):\n    total = \ufffd\n    for v in xs:\n        if v % 2 == 1 and v > 5:\n            total += v\n    return total",
+            "reference": "def solve(xs):\n    total = 0\n    for v in xs:\n        if v % 2 == 1 and v > 5:\n            total += v\n    return total"
+          }
+        ]
+      }
+    }
+  }
+}

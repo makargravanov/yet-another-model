@@ -1,0 +1,167 @@
+{
+  "split": "mixed validation, not held-out test",
+  "settings": {
+    "seed": 17,
+    "width": 128,
+    "batch": 24,
+    "steps": 1800,
+    "threads": 1,
+    "symbols": 8,
+    "lr": 0.002,
+    "dropout": 0.0,
+    "presteps": 0,
+    "init": "random",
+    "move_header": 0.0,
+    "byte_rate": 0.0,
+    "fingerprints": {
+      "train": "13501d4452794d2ede4b032ade3526c18628826a6ae4629c3112376589ae4d9d",
+      "val": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241"
+    }
+  },
+  "reference": {
+    "model": "dual",
+    "params": 533642,
+    "address_loss": 0.0,
+    "examples": 43134,
+    "target_tokens": 2236649,
+    "train_cpu_sec": 270.8117,
+    "gen_cpu_sec": 8.5747,
+    "generation_cap": 192,
+    "capped": 8,
+    "score": {
+      "n": 1146,
+      "passed": 753,
+      "exact": 753,
+      "syntax": 836,
+      "statuses": {
+        "syntax": 310,
+        "pass": 753,
+        "wrong": 20,
+        "runtime": 63
+      }
+    },
+    "by_task": {
+      "control_flow": {
+        "n": 384,
+        "passed": 188,
+        "exact": 188,
+        "syntax": 266,
+        "statuses": {
+          "pass": 188,
+          "wrong": 15,
+          "syntax": 118,
+          "runtime": 63
+        }
+      },
+      "repair": {
+        "n": 378,
+        "passed": 279,
+        "exact": 279,
+        "syntax": 282,
+        "statuses": {
+          "syntax": 96,
+          "pass": 279,
+          "wrong": 3
+        }
+      },
+      "synthesis": {
+        "n": 384,
+        "passed": 286,
+        "exact": 286,
+        "syntax": 288,
+        "statuses": {
+          "syntax": 96,
+          "pass": 286,
+          "wrong": 2
+        }
+      }
+    }
+  },
+  "candidates": {
+    "stencil-combined-17": {
+      "model": "stencil",
+      "params": 532966,
+      "address_loss": 0.0,
+      "examples": 43134,
+      "target_tokens": 2236649,
+      "train_cpu_sec": 183.1343,
+      "gen_cpu_sec": 7.312,
+      "generation_cap": 192,
+      "capped": 1,
+      "score": {
+        "n": 1146,
+        "passed": 758,
+        "exact": 758,
+        "syntax": 951,
+        "statuses": {
+          "syntax": 195,
+          "pass": 758,
+          "wrong": 101,
+          "runtime": 38,
+          "rejected": 54
+        }
+      },
+      "by_task": {
+        "control_flow": {
+          "n": 384,
+          "passed": 192,
+          "exact": 192,
+          "syntax": 316,
+          "statuses": {
+            "pass": 192,
+            "rejected": 54,
+            "runtime": 27,
+            "syntax": 68,
+            "wrong": 43
+          }
+        },
+        "repair": {
+          "n": 378,
+          "passed": 278,
+          "exact": 278,
+          "syntax": 325,
+          "statuses": {
+            "syntax": 53,
+            "pass": 278,
+            "wrong": 43,
+            "runtime": 4
+          }
+        },
+        "synthesis": {
+          "n": 384,
+          "passed": 288,
+          "exact": 288,
+          "syntax": 310,
+          "statuses": {
+            "syntax": 74,
+            "pass": 288,
+            "wrong": 15,
+            "runtime": 7
+          }
+        }
+      },
+      "vs_reference": {
+        "candidate_only": 9,
+        "reference_only": 4,
+        "both": 749,
+        "neither": 384,
+        "shortest_disagreements": [
+          {
+            "id": "control_flow/bc361e2531d19402",
+            "prompt": "Write solve(xs) for an integer list. Find the first v where v modulo 6 equals 1. Return v for that item, or 7 if absent.",
+            "candidate_passed": true,
+            "candidate": "def solve(xs):\n    for v in xs:\n        if v % 6 == 1:\n            return v\n    return 7",
+            "reference": "def solve(xs):\n    for v in xs:\n        if v % 6 == 1:\n            return v % 6\n    return 7"
+          },
+          {
+            "id": "repair/repair/2c8d9049f05877fc",
+            "prompt": "Write solve(x) for a list of integers: drop the last 5 items, then add 9 to each item, then replace each item with its magnitude, then skip the first 1 elements, then reverse the list. Return it.\nThis implementation is wrong on some inputs. Fix it and return the full corrected function.\ndef solve(x):\n    x = x[:-6]\n    x = [v + 9 for v in x]\n    x = [abs(v) for v in x]\n    x = x[1:]\n    x = x[::-1]\n    return x\n",
+            "candidate_passed": false,
+            "candidate": "def solve(x):\n    x = x[:-5]\n    x = [v + 9 for v in x]\n    x = [abs(v) for v in x]\n    x = x[1:]\n    x = x[::-6]\n    return x",
+            "reference": "def solve(x):\n    x = x[:-5]\n    x = [v + 9 for v in x]\n    x = [abs(v) for v in x]\n    x = x[1:]\n    x = x[::-1]\n    return x"
+          }
+        ]
+      }
+    }
+  }
+}

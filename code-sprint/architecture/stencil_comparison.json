@@ -1,0 +1,353 @@
+{
+  "protocol_sha256": "59d374cf1cc1287b038bff9f47fd46ec348c4f6ae2b0f252ed17e23a709b208d",
+  "split": "mixed validation, not test",
+  "replicated_controls": false,
+  "seeds": {
+    "17": {
+      "control_sha256": "f6c159e3fbe964198e4422f8ed2665a354927525540c6dffa17b1e4a67553a54",
+      "candidate_sha256": "867c3901ae14465da7007c9ceff0bd43398b6ea339f2bbf4f79860a759d51c38",
+      "final": {
+        "stencil": {
+          "step": 1800,
+          "train_cpu_sec": 183.1343,
+          "no_repair": 480,
+          "passed": 758,
+          "params": 532966,
+          "by_task": {
+            "synthesis": 288,
+            "control_flow": 192,
+            "repair": 278
+          },
+          "wording": 0,
+          "exact": 758,
+          "syntax": 951,
+          "capped": 1,
+          "generated_tokens": 63994,
+          "gen_cpu_sec": 7.312
+        },
+        "rotary": {
+          "step": 1800,
+          "train_cpu_sec": 286.9772,
+          "no_repair": 408,
+          "passed": 643,
+          "params": 533044,
+          "by_task": {
+            "synthesis": 220,
+            "control_flow": 188,
+            "repair": 235
+          },
+          "wording": 0,
+          "exact": 639,
+          "syntax": 913,
+          "capped": 0,
+          "generated_tokens": 75645,
+          "gen_cpu_sec": 14.9731
+        },
+        "dual": {
+          "step": 1800,
+          "train_cpu_sec": 270.8117,
+          "no_repair": 474,
+          "passed": 753,
+          "params": 533642,
+          "by_task": {
+            "synthesis": 286,
+            "control_flow": 188,
+            "repair": 279
+          },
+          "wording": 0,
+          "exact": 753,
+          "syntax": 836,
+          "capped": 8,
+          "generated_tokens": 74410,
+          "gen_cpu_sec": 8.5747
+        },
+        "rclock": {
+          "step": 1800,
+          "train_cpu_sec": 294.1758,
+          "no_repair": 471,
+          "passed": 737,
+          "params": 533398,
+          "by_task": {
+            "synthesis": 282,
+            "control_flow": 189,
+            "repair": 266
+          },
+          "wording": 4,
+          "exact": 733,
+          "syntax": 1041,
+          "capped": 0,
+          "generated_tokens": 69018,
+          "gen_cpu_sec": 14.5977
+        }
+      },
+      "matched_cpu": {
+        "rotary": {
+          "target_sec": 183.1343,
+          "closest": {
+            "stencil": {
+              "step": 1800,
+              "train_cpu_sec": 183.1343,
+              "no_repair": 480,
+              "passed": 758
+            },
+            "control": {
+              "step": 1200,
+              "train_cpu_sec": 191.4465,
+              "no_repair": 389,
+              "passed": 603
+            }
+          },
+          "strict_cap": {
+            "stencil": {
+              "step": 1800,
+              "train_cpu_sec": 183.1343,
+              "no_repair": 480,
+              "passed": 758
+            },
+            "control": {
+              "step": 600,
+              "train_cpu_sec": 96.5616,
+              "no_repair": 249,
+              "passed": 409
+            }
+          }
+        },
+        "dual": {
+          "target_sec": 183.1343,
+          "closest": {
+            "stencil": {
+              "step": 1800,
+              "train_cpu_sec": 183.1343,
+              "no_repair": 480,
+              "passed": 758
+            },
+            "control": {
+              "step": 1200,
+              "train_cpu_sec": 182.0405,
+              "no_repair": 474,
+              "passed": 754
+            }
+          },
+          "strict_cap": {
+            "stencil": {
+              "step": 1800,
+              "train_cpu_sec": 183.1343,
+              "no_repair": 480,
+              "passed": 758
+            },
+            "control": {
+              "step": 1200,
+              "train_cpu_sec": 182.0405,
+              "no_repair": 474,
+              "passed": 754
+            }
+          }
+        },
+        "rclock": {
+          "target_sec": 183.1343,
+          "closest": {
+            "stencil": {
+              "step": 1800,
+              "train_cpu_sec": 183.1343,
+              "no_repair": 480,
+              "passed": 758
+            },
+            "control": {
+              "step": 1200,
+              "train_cpu_sec": 196.1026,
+              "no_repair": 449,
+              "passed": 717
+            }
+          },
+          "strict_cap": {
+            "stencil": {
+              "step": 1800,
+              "train_cpu_sec": 183.1343,
+              "no_repair": 480,
+              "passed": 758
+            },
+            "control": {
+              "step": 600,
+              "train_cpu_sec": 98.8957,
+              "no_repair": 364,
+              "passed": 597
+            }
+          }
+        }
+      }
+    },
+    "83": {
+      "control_sha256": "782de2d4557ccc94254dd7dd907c8c5d421d9334c102462bedaee8ed11877639",
+      "candidate_sha256": "6a0b0df0121dc79da0ab318ef0628e413920fddb490843b778ddb96e902641df",
+      "final": {
+        "stencil": {
+          "step": 1800,
+          "train_cpu_sec": 185.4492,
+          "no_repair": 458,
+          "passed": 718,
+          "params": 532966,
+          "by_task": {
+            "synthesis": 288,
+            "control_flow": 170,
+            "repair": 260
+          },
+          "wording": 0,
+          "exact": 718,
+          "syntax": 750,
+          "capped": 0,
+          "generated_tokens": 68094,
+          "gen_cpu_sec": 6.1195
+        },
+        "rotary": {
+          "step": 1800,
+          "train_cpu_sec": 300.8022,
+          "no_repair": 398,
+          "passed": 635,
+          "params": 533044,
+          "by_task": {
+            "synthesis": 243,
+            "control_flow": 155,
+            "repair": 237
+          },
+          "wording": 0,
+          "exact": 632,
+          "syntax": 941,
+          "capped": 0,
+          "generated_tokens": 68673,
+          "gen_cpu_sec": 13.5714
+        },
+        "dual": {
+          "step": 1800,
+          "train_cpu_sec": 283.7075,
+          "no_repair": 478,
+          "passed": 758,
+          "params": 533642,
+          "by_task": {
+            "synthesis": 286,
+            "control_flow": 192,
+            "repair": 280
+          },
+          "wording": 0,
+          "exact": 758,
+          "syntax": 829,
+          "capped": 0,
+          "generated_tokens": 67375,
+          "gen_cpu_sec": 8.0155
+        },
+        "rclock": {
+          "step": 1800,
+          "train_cpu_sec": 308.9842,
+          "no_repair": 473,
+          "passed": 727,
+          "params": 533398,
+          "by_task": {
+            "synthesis": 282,
+            "control_flow": 191,
+            "repair": 254
+          },
+          "wording": 0,
+          "exact": 727,
+          "syntax": 951,
+          "capped": 0,
+          "generated_tokens": 67571,
+          "gen_cpu_sec": 13.0618
+        }
+      },
+      "matched_cpu": {
+        "rotary": {
+          "target_sec": 185.4492,
+          "closest": {
+            "stencil": {
+              "step": 1800,
+              "train_cpu_sec": 185.4492,
+              "no_repair": 458,
+              "passed": 718
+            },
+            "control": {
+              "step": 1200,
+              "train_cpu_sec": 203.6106,
+              "no_repair": 377,
+              "passed": 598
+            }
+          },
+          "strict_cap": {
+            "stencil": {
+              "step": 1800,
+              "train_cpu_sec": 185.4492,
+              "no_repair": 458,
+              "passed": 718
+            },
+            "control": {
+              "step": 600,
+              "train_cpu_sec": 101.0184,
+              "no_repair": 262,
+              "passed": 430
+            }
+          }
+        },
+        "dual": {
+          "target_sec": 185.4492,
+          "closest": {
+            "stencil": {
+              "step": 1800,
+              "train_cpu_sec": 185.4492,
+              "no_repair": 458,
+              "passed": 718
+            },
+            "control": {
+              "step": 1200,
+              "train_cpu_sec": 187.7077,
+              "no_repair": 426,
+              "passed": 705
+            }
+          },
+          "strict_cap": {
+            "stencil": {
+              "step": 1800,
+              "train_cpu_sec": 185.4492,
+              "no_repair": 458,
+              "passed": 718
+            },
+            "control": {
+              "step": 600,
+              "train_cpu_sec": 93.6572,
+              "no_repair": 418,
+              "passed": 693
+            }
+          }
+        },
+        "rclock": {
+          "target_sec": 185.4492,
+          "closest": {
+            "stencil": {
+              "step": 1800,
+              "train_cpu_sec": 185.4492,
+              "no_repair": 458,
+              "passed": 718
+            },
+            "control": {
+              "step": 1200,
+              "train_cpu_sec": 209.0408,
+              "no_repair": 474,
+              "passed": 725
+            }
+          },
+          "strict_cap": {
+            "stencil": {
+              "step": 1800,
+              "train_cpu_sec": 185.4492,
+              "no_repair": 458,
+              "passed": 718
+            },
+            "control": {
+              "step": 600,
+              "train_cpu_sec": 107.6239,
+              "no_repair": 376,
+              "passed": 618
+            }
+          }
+        }
+      }
+    }
+  }
+}
