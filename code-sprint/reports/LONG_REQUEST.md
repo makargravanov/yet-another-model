@@ -53,3 +53,21 @@ If training a successor, test letting it learn separate request/code
 summaries or select regions, rather than expecting cheap local encoding
 to make it use all distant context correctly.
 [Mechanism data](clock-gap.json) · [CPU timing](CONTEXT_COST.md)
+
+## When the intervening context actually matters
+
+In six additional controlled programs, both lower/upper boundary edits
+are legal and distinguishable. Use the same English request about
+"a test involving alder" twice, but swap what "alder" means in the
+visible glossary. Getting both variants right requires reading that
+glossary. Put it immediately before the request or several hundred
+tokens away. This addresses a different question from ignoring noise.
+
+Both architectures and seeds score 6/12 individually and **0/6 pairs**
+even with the glossary nearby. A small explicit glossary substitution
+reaches 7 and 9 of 12 for Stencil (1 and 3 complete pairs), and 6 and
+7 for RoPE (0 and 1 complete pairs), without test feedback. A useful
+parser reduces the task; the networks still miss some references.
+This is a low-count diagnostic with a purposely simple relational
+requirement, not a held-out repo benchmark.
+[Source and contrasts](alias_gap.py) · [Results](alias-gap.json)

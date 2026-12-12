@@ -1,0 +1,106 @@
+{
+  "stencil-17": {
+    "checkpoint": "dbac9fcf79235e62bb6f9505a32b80c30740124a515831ab13caa67e0bdf7d98",
+    "outcomes": {
+      "near": {
+        "passed": 6,
+        "both": 0,
+        "n": 12,
+        "min_tokens": 202,
+        "max_tokens": 245
+      },
+      "long": {
+        "passed": 6,
+        "both": 0,
+        "n": 12,
+        "min_tokens": 917,
+        "max_tokens": 960
+      },
+      "long_expand": {
+        "passed": 7,
+        "both": 1,
+        "n": 12,
+        "min_tokens": 131,
+        "max_tokens": 175
+      }
+    }
+  },
+  "stencil-83": {
+    "checkpoint": "a2d31d6fb74bd7187ccd6096771dfa6bea335df245b2b75239f3ef4f946428cc",
+    "outcomes": {
+      "near": {
+        "passed": 6,
+        "both": 0,
+        "n": 12,
+        "min_tokens": 202,
+        "max_tokens": 245
+      },
+      "long": {
+        "passed": 6,
+        "both": 0,
+        "n": 12,
+        "min_tokens": 917,
+        "max_tokens": 960
+      },
+      "long_expand": {
+        "passed": 9,
+        "both": 3,
+        "n": 12,
+        "min_tokens": 131,
+        "max_tokens": 175
+      }
+    }
+  },
+  "rotary-17": {
+    "checkpoint": "2ee8fd3d8cadd26bf1716ebb107ded7f7198540259b9b225ea631ed7065e9b41",
+    "outcomes": {
+      "near": {
+        "passed": 6,
+        "both": 0,
+        "n": 12,
+        "min_tokens": 202,
+        "max_tokens": 245
+      },
+      "long": {
+        "passed": 6,
+        "both": 0,
+        "n": 12,
+        "min_tokens": 917,
+        "max_tokens": 960
+      },
+      "long_expand": {
+        "passed": 6,
+        "both": 0,
+        "n": 12,
+        "min_tokens": 131,
+        "max_tokens": 175
+      }
+    }
+  },
+  "rotary-83": {
+    "checkpoint": "b50e28170013900857f184ae9f33698fb08773ac6f7019702611331c7e02081e",
+    "outcomes": {
+      "near": {
+        "passed": 6,
+        "both": 0,
+        "n": 12,
+        "min_tokens": 202,
+        "max_tokens": 245
+      },
+      "long": {
+        "passed": 6,
+        "both": 0,
+        "n": 12,
+        "min_tokens": 917,
+        "max_tokens": 960
+      },
+      "long_expand": {
+        "passed": 7,
+        "both": 1,
+        "n": 12,
+        "min_tokens": 131,
+        "max_tokens": 175
+      }
+    }
+  }
+}

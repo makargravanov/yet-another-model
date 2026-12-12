@@ -1,0 +1,26 @@
+{
+  "test_template_source": "a6d80fab69795c504e1376553048c1f04ac62f33ca23333000b5c3aad307ec82",
+  "scorer_source": "a93b7b7fdcf6040658381cc09624f32e06b88c1db74db34cd0e36dd62a39e0fa",
+  "data_definition": "117981e9c416609e8f449f5f1ed5386bb693391d96838d0f5ba2be964ac16a60",
+  "oci_dev": "dcd0d2bf8b036bd49c065020f94454cbd2f598589e44e6dfd528a38683599592",
+  "n": 39,
+  "framing": [
+    "clean",
+    "markers_before",
+    "markers_after",
+    "before_3",
+    "before_6",
+    "after_3",
+    "after_6"
+  ],
+  "checkpoints": {
+    "stencil-17_plain": "dbac9fcf79235e62bb6f9505a32b80c30740124a515831ab13caa67e0bdf7d98",
+    "stencil-17_noise_aug": "34c97f746a5f4f0f65c12b05100ec63597ef2757c289d0d70a1fe8cae3849547",
+    "stencil-83_plain": "a2d31d6fb74bd7187ccd6096771dfa6bea335df245b2b75239f3ef4f946428cc",
+    "stencil-83_noise_aug": "8345f0ca581a36d44e2e6b7a0fccfbfe85d7e0588df014e8a7268560f7f4d222",
+    "rotary-17_plain": "2ee8fd3d8cadd26bf1716ebb107ded7f7198540259b9b225ea631ed7065e9b41",
+    "rotary-17_noise_aug": "6af85fbef36691c6070f354c109750875fe7c24f0b87906ea514d70b57c25f42",
+    "rotary-83_plain": "b50e28170013900857f184ae9f33698fb08773ac6f7019702611331c7e02081e",
+    "rotary-83_noise_aug": "63303562b08b368a225d34b4b141517b817b877bebf439baa7c81d2f96c857e1"
+  }
+}
