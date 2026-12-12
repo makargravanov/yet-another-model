@@ -1,0 +1,348 @@
+{
+  "fixtures_sha256": "823a409e685d4fad87b877f7232726f37bd1c305fdd8c36c091959b5425ca870",
+  "scorer_sha256": "db4e04ff0be8f4f47e4b22675ee426cf633eba87cb9141d458c5373d9f9872b3",
+  "candidate_inference_sha256": "bc5b506626c5b3660db8ad7fe3798d9b974399736b63b6416111f347a536ac3c",
+  "one_edit_train_sha256": "06010e4e627196f10fe60f5e21324b62d9858de8adc07ab99b621d62544e271c",
+  "cases": 16,
+  "families": 8,
+  "normalized_overlaps": [],
+  "checkpoints": {
+    "stencil-17-literal": "5c956dfa5d28209fbe901c043092a5551e13d0d5af236e3ff9887339002e58a7",
+    "stencil-17-mixed": "7185e58b382536247ae910500a8af294a571ccab17b09e98cc90ae70d0cf9bd1",
+    "stencil-83-literal": "366336232317f6c234f0f7172322bf21d2985573729752f6c613e2de57b3b5e5",
+    "stencil-83-mixed": "7a87db6f66e7b08d6ea4f651b388eaf7261ee579d45e71332f290af1a6cecb70",
+    "rotary-17-literal": "701149b3f8e2bf78eb5e0cda18687d0a672574f47133ceed1a3309e33371286c",
+    "rotary-17-mixed": "11c0cb980a6b3c749a240ed82336c63b37b5440a9661cd1dd0156ed7d5c9fd27",
+    "rotary-83-literal": "0b9a8b50c7481c6fde0efa422e772e17577b3de2c9c11526d4090ce1baae8d22",
+    "rotary-83-mixed": "6ff4a09b02b250735ca7b0a1a491bbdf63602176143dc2c01e1633ee3c29ac17"
+  },
+  "results": {
+    "stencil-17-literal": {
+      "explicit": {
+        "greedy": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.1177
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.0527
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 2,
+          "both": 0,
+          "statuses": {
+            "unsupported": 13,
+            "pass": 2,
+            "wrong": 1
+          },
+          "cpu_sec": 0.1207
+        },
+        "constrained": {
+          "passed": 5,
+          "both": 0,
+          "statuses": {
+            "wrong": 11,
+            "pass": 5
+          },
+          "cpu_sec": 0.0614
+        }
+      }
+    },
+    "stencil-17-mixed": {
+      "explicit": {
+        "greedy": {
+          "passed": 15,
+          "both": 7,
+          "statuses": {
+            "pass": 15,
+            "wrong": 1
+          },
+          "cpu_sec": 0.1169
+        },
+        "constrained": {
+          "passed": 15,
+          "both": 7,
+          "statuses": {
+            "pass": 15,
+            "wrong": 1
+          },
+          "cpu_sec": 0.0517
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 4,
+          "both": 0,
+          "statuses": {
+            "unsupported": 8,
+            "pass": 4,
+            "wrong": 4
+          },
+          "cpu_sec": 0.1235
+        },
+        "constrained": {
+          "passed": 5,
+          "both": 0,
+          "statuses": {
+            "wrong": 11,
+            "pass": 5
+          },
+          "cpu_sec": 0.0796
+        }
+      }
+    },
+    "stencil-83-literal": {
+      "explicit": {
+        "greedy": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.113
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.0697
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 1,
+          "both": 0,
+          "statuses": {
+            "unsupported": 14,
+            "pass": 1,
+            "wrong": 1
+          },
+          "cpu_sec": 0.1201
+        },
+        "constrained": {
+          "passed": 6,
+          "both": 0,
+          "statuses": {
+            "wrong": 10,
+            "pass": 6
+          },
+          "cpu_sec": 0.0591
+        }
+      }
+    },
+    "stencil-83-mixed": {
+      "explicit": {
+        "greedy": {
+          "passed": 15,
+          "both": 7,
+          "statuses": {
+            "pass": 15,
+            "unsupported": 1
+          },
+          "cpu_sec": 0.1197
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.0513
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 2,
+          "both": 0,
+          "statuses": {
+            "pass": 2,
+            "unsupported": 11,
+            "wrong": 3
+          },
+          "cpu_sec": 0.1217
+        },
+        "constrained": {
+          "passed": 7,
+          "both": 1,
+          "statuses": {
+            "pass": 7,
+            "wrong": 9
+          },
+          "cpu_sec": 0.058
+        }
+      }
+    },
+    "rotary-17-literal": {
+      "explicit": {
+        "greedy": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.1572
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.0698
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 0,
+          "both": 0,
+          "statuses": {
+            "unsupported": 16
+          },
+          "cpu_sec": 0.1921
+        },
+        "constrained": {
+          "passed": 8,
+          "both": 0,
+          "statuses": {
+            "pass": 8,
+            "wrong": 8
+          },
+          "cpu_sec": 0.088
+        }
+      }
+    },
+    "rotary-17-mixed": {
+      "explicit": {
+        "greedy": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.1528
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.069
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 1,
+          "both": 0,
+          "statuses": {
+            "unsupported": 12,
+            "wrong": 3,
+            "pass": 1
+          },
+          "cpu_sec": 0.1712
+        },
+        "constrained": {
+          "passed": 4,
+          "both": 0,
+          "statuses": {
+            "wrong": 12,
+            "pass": 4
+          },
+          "cpu_sec": 0.0895
+        }
+      }
+    },
+    "rotary-83-literal": {
+      "explicit": {
+        "greedy": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.1552
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.072
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 0,
+          "both": 0,
+          "statuses": {
+            "unsupported": 12,
+            "wrong": 4
+          },
+          "cpu_sec": 0.2151
+        },
+        "constrained": {
+          "passed": 5,
+          "both": 0,
+          "statuses": {
+            "wrong": 11,
+            "pass": 5
+          },
+          "cpu_sec": 0.0898
+        }
+      }
+    },
+    "rotary-83-mixed": {
+      "explicit": {
+        "greedy": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.1533
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.0723
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 0,
+          "both": 0,
+          "statuses": {
+            "wrong": 2,
+            "unsupported": 14
+          },
+          "cpu_sec": 0.1734
+        },
+        "constrained": {
+          "passed": 6,
+          "both": 0,
+          "statuses": {
+            "wrong": 10,
+            "pass": 6
+          },
+          "cpu_sec": 0.0914
+        }
+      }
+    }
+  }
+}

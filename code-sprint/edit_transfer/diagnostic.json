@@ -1,0 +1,12 @@
+{
+  "n": 16,
+  "candidate_count_histogram": {
+    "2": 4,
+    "3": 4,
+    "4": 6,
+    "5": 2
+  },
+  "more_than_one_passing_candidate": 1,
+  "uniform_expected_edits_passing": 5.433333,
+  "uniform_expected_families_passing_both": 0.989722
+}

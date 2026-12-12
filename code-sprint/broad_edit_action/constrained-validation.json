@@ -1,0 +1,890 @@
+{
+  "rotary-17": {
+    "seed": 17,
+    "arch": "rotary",
+    "inputs": {
+      "literal": "128658aac817909a9d2cdf29610b16db59ea73c4d5c8b1b67a46232f8168e5eb",
+      "paraphrase": "9ffd468769b3ff10bcea6115c80a19a1c1a9777a5bb0256feb7f21620f4f7d85",
+      "semantic": "bdd45bd3f9cfe31c54251e9c9a1d3957597388f8540020f76c6201e05c841d93",
+      "novel": "84f012530c52ecec1b33d67517d0414e327c53316f854d5ec486d567b4f2272c"
+    },
+    "variants": {
+      "original": {
+        "checkpoint_sha256": "701149b3f8e2bf78eb5e0cda18687d0a672574f47133ceed1a3309e33371286c",
+        "outcomes": {
+          "literal": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 1.2934
+            },
+            "constrained": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.625
+            }
+          },
+          "paraphrase": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 103,
+              "compiled": 107,
+              "both_numeric": 7,
+              "cpu_sec": 1.4897
+            },
+            "constrained": {
+              "passed": 131,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.6189
+            }
+          },
+          "semantic": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 28,
+              "compiled": 54,
+              "both_numeric": 0,
+              "cpu_sec": 1.3115
+            },
+            "constrained": {
+              "passed": 88,
+              "compiled": 136,
+              "both_numeric": 0,
+              "cpu_sec": 0.6494
+            }
+          },
+          "novel": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 26,
+              "compiled": 42,
+              "both_numeric": 0,
+              "cpu_sec": 1.2628
+            },
+            "constrained": {
+              "passed": 83,
+              "compiled": 136,
+              "both_numeric": 4,
+              "cpu_sec": 0.6045
+            }
+          }
+        }
+      },
+      "mixed": {
+        "checkpoint_sha256": "11c0cb980a6b3c749a240ed82336c63b37b5440a9661cd1dd0156ed7d5c9fd27",
+        "outcomes": {
+          "literal": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 135,
+              "compiled": 135,
+              "both_numeric": 10,
+              "cpu_sec": 1.2155
+            },
+            "constrained": {
+              "passed": 135,
+              "compiled": 136,
+              "both_numeric": 10,
+              "cpu_sec": 0.5654
+            }
+          },
+          "paraphrase": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 59,
+              "compiled": 69,
+              "both_numeric": 5,
+              "cpu_sec": 1.2502
+            },
+            "constrained": {
+              "passed": 124,
+              "compiled": 136,
+              "both_numeric": 9,
+              "cpu_sec": 0.6027
+            }
+          },
+          "semantic": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 1.2813
+            },
+            "constrained": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.62
+            }
+          },
+          "novel": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 68,
+              "compiled": 90,
+              "both_numeric": 4,
+              "cpu_sec": 1.2678
+            },
+            "constrained": {
+              "passed": 97,
+              "compiled": 136,
+              "both_numeric": 5,
+              "cpu_sec": 0.6616
+            }
+          }
+        }
+      }
+    }
+  },
+  "rotary-83": {
+    "seed": 83,
+    "arch": "rotary",
+    "inputs": {
+      "literal": "128658aac817909a9d2cdf29610b16db59ea73c4d5c8b1b67a46232f8168e5eb",
+      "paraphrase": "9ffd468769b3ff10bcea6115c80a19a1c1a9777a5bb0256feb7f21620f4f7d85",
+      "semantic": "bdd45bd3f9cfe31c54251e9c9a1d3957597388f8540020f76c6201e05c841d93",
+      "novel": "84f012530c52ecec1b33d67517d0414e327c53316f854d5ec486d567b4f2272c"
+    },
+    "variants": {
+      "original": {
+        "checkpoint_sha256": "0b9a8b50c7481c6fde0efa422e772e17577b3de2c9c11526d4090ce1baae8d22",
+        "outcomes": {
+          "literal": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 1.2351
+            },
+            "constrained": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.5787
+            }
+          },
+          "paraphrase": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 59,
+              "compiled": 63,
+              "both_numeric": 3,
+              "cpu_sec": 1.2256
+            },
+            "constrained": {
+              "passed": 127,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.5622
+            }
+          },
+          "semantic": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 54,
+              "compiled": 86,
+              "both_numeric": 0,
+              "cpu_sec": 1.3801
+            },
+            "constrained": {
+              "passed": 86,
+              "compiled": 136,
+              "both_numeric": 0,
+              "cpu_sec": 0.6524
+            }
+          },
+          "novel": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 14,
+              "compiled": 44,
+              "both_numeric": 0,
+              "cpu_sec": 1.321
+            },
+            "constrained": {
+              "passed": 68,
+              "compiled": 136,
+              "both_numeric": 4,
+              "cpu_sec": 0.6162
+            }
+          }
+        }
+      },
+      "mixed": {
+        "checkpoint_sha256": "6ff4a09b02b250735ca7b0a1a491bbdf63602176143dc2c01e1633ee3c29ac17",
+        "outcomes": {
+          "literal": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 135,
+              "compiled": 136,
+              "both_numeric": 10,
+              "cpu_sec": 1.2733
+            },
+            "constrained": {
+              "passed": 135,
+              "compiled": 136,
+              "both_numeric": 10,
+              "cpu_sec": 0.5858
+            }
+          },
+          "paraphrase": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 71,
+              "compiled": 79,
+              "both_numeric": 2,
+              "cpu_sec": 1.276
+            },
+            "constrained": {
+              "passed": 127,
+              "compiled": 136,
+              "both_numeric": 9,
+              "cpu_sec": 0.5839
+            }
+          },
+          "semantic": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 1.3072
+            },
+            "constrained": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.6223
+            }
+          },
+          "novel": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 24,
+              "compiled": 53,
+              "both_numeric": 0,
+              "cpu_sec": 1.3057
+            },
+            "constrained": {
+              "passed": 80,
+              "compiled": 136,
+              "both_numeric": 6,
+              "cpu_sec": 0.6142
+            }
+          }
+        }
+      }
+    }
+  },
+  "stencil-17": {
+    "seed": 17,
+    "arch": "stencil",
+    "inputs": {
+      "literal": "128658aac817909a9d2cdf29610b16db59ea73c4d5c8b1b67a46232f8168e5eb",
+      "paraphrase": "9ffd468769b3ff10bcea6115c80a19a1c1a9777a5bb0256feb7f21620f4f7d85",
+      "semantic": "bdd45bd3f9cfe31c54251e9c9a1d3957597388f8540020f76c6201e05c841d93",
+      "novel": "84f012530c52ecec1b33d67517d0414e327c53316f854d5ec486d567b4f2272c"
+    },
+    "variants": {
+      "original": {
+        "checkpoint_sha256": "5c956dfa5d28209fbe901c043092a5551e13d0d5af236e3ff9887339002e58a7",
+        "outcomes": {
+          "literal": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.9688
+            },
+            "constrained": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.456
+            }
+          },
+          "paraphrase": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 135,
+              "compiled": 136,
+              "both_numeric": 10,
+              "cpu_sec": 0.9763
+            },
+            "constrained": {
+              "passed": 135,
+              "compiled": 136,
+              "both_numeric": 10,
+              "cpu_sec": 0.4834
+            }
+          },
+          "semantic": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 60,
+              "compiled": 73,
+              "both_numeric": 0,
+              "cpu_sec": 0.9726
+            },
+            "constrained": {
+              "passed": 100,
+              "compiled": 136,
+              "both_numeric": 1,
+              "cpu_sec": 0.4884
+            }
+          },
+          "novel": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 60,
+              "compiled": 82,
+              "both_numeric": 6,
+              "cpu_sec": 1.0164
+            },
+            "constrained": {
+              "passed": 107,
+              "compiled": 136,
+              "both_numeric": 6,
+              "cpu_sec": 0.4978
+            }
+          }
+        }
+      },
+      "mixed": {
+        "checkpoint_sha256": "7185e58b382536247ae910500a8af294a571ccab17b09e98cc90ae70d0cf9bd1",
+        "outcomes": {
+          "literal": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 134,
+              "compiled": 135,
+              "both_numeric": 10,
+              "cpu_sec": 0.9685
+            },
+            "constrained": {
+              "passed": 135,
+              "compiled": 136,
+              "both_numeric": 10,
+              "cpu_sec": 0.4613
+            }
+          },
+          "paraphrase": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 133,
+              "compiled": 135,
+              "both_numeric": 10,
+              "cpu_sec": 0.9802
+            },
+            "constrained": {
+              "passed": 134,
+              "compiled": 136,
+              "both_numeric": 10,
+              "cpu_sec": 0.468
+            }
+          },
+          "semantic": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 135,
+              "compiled": 136,
+              "both_numeric": 10,
+              "cpu_sec": 0.9801
+            },
+            "constrained": {
+              "passed": 135,
+              "compiled": 136,
+              "both_numeric": 10,
+              "cpu_sec": 0.4758
+            }
+          },
+          "novel": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 81,
+              "compiled": 93,
+              "both_numeric": 7,
+              "cpu_sec": 0.9771
+            },
+            "constrained": {
+              "passed": 119,
+              "compiled": 136,
+              "both_numeric": 7,
+              "cpu_sec": 0.4708
+            }
+          }
+        }
+      }
+    }
+  },
+  "stencil-83": {
+    "seed": 83,
+    "arch": "stencil",
+    "inputs": {
+      "literal": "128658aac817909a9d2cdf29610b16db59ea73c4d5c8b1b67a46232f8168e5eb",
+      "paraphrase": "9ffd468769b3ff10bcea6115c80a19a1c1a9777a5bb0256feb7f21620f4f7d85",
+      "semantic": "bdd45bd3f9cfe31c54251e9c9a1d3957597388f8540020f76c6201e05c841d93",
+      "novel": "84f012530c52ecec1b33d67517d0414e327c53316f854d5ec486d567b4f2272c"
+    },
+    "variants": {
+      "original": {
+        "checkpoint_sha256": "366336232317f6c234f0f7172322bf21d2985573729752f6c613e2de57b3b5e5",
+        "outcomes": {
+          "literal": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.9379
+            },
+            "constrained": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.4322
+            }
+          },
+          "paraphrase": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.9305
+            },
+            "constrained": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.4484
+            }
+          },
+          "semantic": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 54,
+              "compiled": 74,
+              "both_numeric": 0,
+              "cpu_sec": 0.9917
+            },
+            "constrained": {
+              "passed": 88,
+              "compiled": 136,
+              "both_numeric": 0,
+              "cpu_sec": 0.4597
+            }
+          },
+          "novel": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 53,
+              "compiled": 78,
+              "both_numeric": 5,
+              "cpu_sec": 0.9894
+            },
+            "constrained": {
+              "passed": 105,
+              "compiled": 136,
+              "both_numeric": 7,
+              "cpu_sec": 0.4659
+            }
+          }
+        }
+      },
+      "mixed": {
+        "checkpoint_sha256": "7a87db6f66e7b08d6ea4f651b388eaf7261ee579d45e71332f290af1a6cecb70",
+        "outcomes": {
+          "literal": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.9449
+            },
+            "constrained": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.4382
+            }
+          },
+          "paraphrase": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 134,
+              "compiled": 134,
+              "both_numeric": 11,
+              "cpu_sec": 0.9472
+            },
+            "constrained": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.4369
+            }
+          },
+          "semantic": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.9851
+            },
+            "constrained": {
+              "passed": 136,
+              "compiled": 136,
+              "both_numeric": 11,
+              "cpu_sec": 0.4557
+            }
+          },
+          "novel": {
+            "n": 136,
+            "candidates": {
+              "1": 21,
+              "2": 30,
+              "3": 34,
+              "4": 19,
+              "5": 24,
+              "6": 6,
+              "7": 2
+            },
+            "numeric_pairs": 11,
+            "greedy": {
+              "passed": 79,
+              "compiled": 92,
+              "both_numeric": 6,
+              "cpu_sec": 0.9509
+            },
+            "constrained": {
+              "passed": 123,
+              "compiled": 136,
+              "both_numeric": 8,
+              "cpu_sec": 0.4452
+            }
+          }
+        }
+      }
+    }
+  }
+}

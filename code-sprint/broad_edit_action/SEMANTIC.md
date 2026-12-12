@@ -24,3 +24,21 @@ only a few approved token substitutions and a unique site.
 This was a separate, predeclared editing-development study;
 no new training or tuning on the closed synthesis tests.
 [Full counts and same-site contrasts](semantic-validation.json)
+
+## Replication with seed 83
+
+Same frozen corpus, second seed. For the different semantic phrasing,
+Stencil improves **53 → 79/136** and RoPE **14 → 24/136**; mixed models
+on the exposed template both get 136/136. Both same-site numeric
+variants succeed together in six of eleven pairs for mixed Stencil,
+and zero of eleven for mixed RoPE (five and zero without the mixture).
+Training CPU is 92.86 vs 187.90 seconds for the mixed models.
+Thus wording diversity helps both seeds on these source-shaped
+diagnostics, with different seed sensitivity for RoPE.
+
+`bash broad_edit_action/mix_run.sh stencil 83` and the matching
+`rotary` command use the same pinned training/evaluation prompts.
+`python -m broad_edit_action.semantic_report` verifies token
+exposure inside each pair and builds [two-seed counts](semantic-two-seed.json).
+See [a different practical audit](../edit_transfer/RESULTS.md) for what
+happens when the request does not simply refer to the old token.

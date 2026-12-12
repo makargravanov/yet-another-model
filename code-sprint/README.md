@@ -5,6 +5,8 @@ greedy unrestricted code that passes guarded functional tests, not exact text ma
 or token loss. Source and compact reports live here. Training datasets, downloaded
 corpora, checkpoints and logs are deliberately not committed.
 
+[Итоги спринта на русском](RESULTS.md) · [Закрытый тест](broad_mix/CLOSED.md)
+
 ## Comparison rules
 
 - Same input/target data, tokenizer, max budgets and seeds for each paired model
@@ -70,6 +72,8 @@ python reports/paired.py benchmark/data/test.jsonl predictions-a.jsonl predictio
 - [Matched compact requests to edit existing code](broad_edit_action/RESULTS.md)
 - [Two source edits and clause decomposition](compound_edits/RESULTS.md)
 - [Semantic instruction coverage for compact edits](broad_edit_action/SEMANTIC.md)
+- [Constrained scoring of legal edit actions](broad_edit_action/CONSTRAINED.md)
+- [Practical edit transfer audit](edit_transfer/RESULTS.md)
 - [Public I/O examples as a separate task](example_condition/PLAN.md)
 - [Results with visible examples](example_condition/RESULTS.md)
 - [Reversible names and novel identifiers](natural_mix/ARG-SLOTS.md)
