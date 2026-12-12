@@ -1,0 +1,24 @@
+{
+  "train": {
+    "n": 3029,
+    "sha256": "a7640f3309c2751ac4e77461c75275982e4e34b608511e1b65472cfcf8273c0d"
+  },
+  "rewritten_train": 1406,
+  "linked": {
+    "n": 130,
+    "sha256": "40379c478eefd7fbde87770af88d80b6909151571c3fd5d1bf211ca398ab10f5"
+  },
+  "alternate": {
+    "n": 130,
+    "sha256": "dcd0d2bf8b036bd49c065020f94454cbd2f598589e44e6dfd528a38683599592"
+  },
+  "literal": {
+    "n": 130,
+    "sha256": "621056d811cda041bde0acf10461c63a89dc4cddd67b87fc8c835bd9131fe3cc"
+  },
+  "novel_token": {
+    "n": 130,
+    "sha256": "b6436ceeed72800829d46110b77f8a6e6dee546f39842ae8f2c8267bc9a39a7f"
+  },
+  "sources": 83
+}

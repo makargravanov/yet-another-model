@@ -1,0 +1,17 @@
+{
+  "checkpoints": {
+    "stencil-python-17": "e865f3384ad987ed7ca6004b9f1e1407ae976055c1d7e63fb3c8f53de5c385a7",
+    "stencil-python-83": "df378959eb4257c9de40c48a17f4aaec3cc8711fb58575cb19a4525e4b69e17f",
+    "stencil-dsl-17": "7c0b4612a6be9faa4ba5e3592f9d0e14a445efc13eec6637d55dcf660b6a252b",
+    "stencil-dsl-83": "33291772ee741493c7b20cc71f2ef91146f1e8f4affa7fb7e5f723a79fee7148",
+    "rotary-python-17": "7316dfe0d4d85cae2b2d6ff9931aedfa87bd12c83e08c5ab8ae3cefaf29903a6",
+    "rotary-python-83": "6d135b68266165e9a29cde05c8f44668d1e21d9fef890016e6660bfa13aa2661",
+    "rotary-dsl-17": "c25f20a8e2748226e25338ad54866f7f9969d2fbb2abeafacd162320399053e2",
+    "rotary-dsl-83": "937a7bbc7db7ec063991d1bdccb014e9650d45b6973946cf5c3f15949df7f6d0"
+  },
+  "data": "17241d0fa566b79723a3743d2b18699a89e3c09933c074b6ae7d6e82e4048f37",
+  "scorer": "49864cd66d5f91a79f38cca9221098431b5243c637111c7a1fd69fdeb240cf3d",
+  "compiler": "83c78954815a7cd43276dcf494bb224f13d23918c803a1e3fef81399a95cd8f0",
+  "max_new_tokens": 192,
+  "batch": 48
+}
