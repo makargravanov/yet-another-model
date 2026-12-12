@@ -1,0 +1,214 @@
+{
+  "threads": 1,
+  "torch": "2.8.0+cpu",
+  "samples": 5,
+  "tape_source_sha256": "f580472780454e408d60132c74e59fedde169b70b160612cdc4d70314b849ca3",
+  "models": {
+    "stencil": {
+      "checkpoint": "856c5d4d7354ec5f806751a2f434612160abb026408dfd2dd5025da4bd4b377d",
+      "parameters": 603366
+    },
+    "rotary": {
+      "checkpoint": "8412b56c9ca4cf52a353ad7a1edcc7512c29a3525faf68f884fa8f28272fad12",
+      "parameters": 603392
+    },
+    "rclock": {
+      "checkpoint": "806ff7378a93668522c30a214d81d0122390f47c10ffb5038ca44071bb1b4067",
+      "parameters": 603746
+    }
+  },
+  "conditions": [
+    {
+      "source_tokens": 64,
+      "decode_tokens": 64,
+      "cohorts": {
+        "stencil": {
+          "encode_ms": 0.7443,
+          "decode_ms": 28.8028,
+          "encoder_state_bytes": 66368,
+          "decoder_state_bytes": 9220
+        },
+        "rotary": {
+          "encode_ms": 1.338,
+          "decode_ms": 35.0093,
+          "encoder_state_bytes": 135232,
+          "decoder_state_bytes": 90112
+        },
+        "rclock": {
+          "encode_ms": 1.304,
+          "decode_ms": 36.7981,
+          "encoder_state_bytes": 135488,
+          "decoder_state_bytes": 90116
+        }
+      }
+    },
+    {
+      "source_tokens": 64,
+      "decode_tokens": 256,
+      "cohorts": {
+        "stencil": {
+          "encode_ms": 0.755,
+          "decode_ms": 108.1153,
+          "encoder_state_bytes": 66368,
+          "decoder_state_bytes": 9220
+        },
+        "rotary": {
+          "encode_ms": 1.4078,
+          "decode_ms": 138.6266,
+          "encoder_state_bytes": 135232,
+          "decoder_state_bytes": 360448
+        },
+        "rclock": {
+          "encode_ms": 1.3655,
+          "decode_ms": 153.216,
+          "encoder_state_bytes": 135488,
+          "decoder_state_bytes": 360452
+        }
+      }
+    },
+    {
+      "source_tokens": 256,
+      "decode_tokens": 64,
+      "cohorts": {
+        "stencil": {
+          "encode_ms": 1.6536,
+          "decode_ms": 28.4647,
+          "encoder_state_bytes": 263936,
+          "decoder_state_bytes": 9220
+        },
+        "rotary": {
+          "encode_ms": 4.1456,
+          "decode_ms": 34.8717,
+          "encoder_state_bytes": 540928,
+          "decoder_state_bytes": 90112
+        },
+        "rclock": {
+          "encode_ms": 3.8052,
+          "decode_ms": 38.0588,
+          "encoder_state_bytes": 541952,
+          "decoder_state_bytes": 90116
+        }
+      }
+    },
+    {
+      "source_tokens": 256,
+      "decode_tokens": 256,
+      "cohorts": {
+        "stencil": {
+          "encode_ms": 1.8583,
+          "decode_ms": 112.033,
+          "encoder_state_bytes": 263936,
+          "decoder_state_bytes": 9220
+        },
+        "rotary": {
+          "encode_ms": 3.9046,
+          "decode_ms": 146.6455,
+          "encoder_state_bytes": 540928,
+          "decoder_state_bytes": 360448
+        },
+        "rclock": {
+          "encode_ms": 4.0987,
+          "decode_ms": 157.9451,
+          "encoder_state_bytes": 541952,
+          "decoder_state_bytes": 360452
+        }
+      }
+    },
+    {
+      "source_tokens": 1024,
+      "decode_tokens": 64,
+      "cohorts": {
+        "stencil": {
+          "encode_ms": 5.1112,
+          "decode_ms": 32.6817,
+          "encoder_state_bytes": 1054208,
+          "decoder_state_bytes": 9220
+        },
+        "rotary": {
+          "encode_ms": 25.9665,
+          "decode_ms": 40.2719,
+          "encoder_state_bytes": 2163712,
+          "decoder_state_bytes": 90112
+        },
+        "rclock": {
+          "encode_ms": 26.1002,
+          "decode_ms": 42.2667,
+          "encoder_state_bytes": 2167808,
+          "decoder_state_bytes": 90116
+        }
+      }
+    },
+    {
+      "source_tokens": 1024,
+      "decode_tokens": 256,
+      "cohorts": {
+        "stencil": {
+          "encode_ms": 5.205,
+          "decode_ms": 129.0633,
+          "encoder_state_bytes": 1054208,
+          "decoder_state_bytes": 9220
+        },
+        "rotary": {
+          "encode_ms": 25.7088,
+          "decode_ms": 153.0574,
+          "encoder_state_bytes": 2163712,
+          "decoder_state_bytes": 360448
+        },
+        "rclock": {
+          "encode_ms": 25.0953,
+          "decode_ms": 166.7476,
+          "encoder_state_bytes": 2167808,
+          "decoder_state_bytes": 360452
+        }
+      }
+    },
+    {
+      "source_tokens": 2048,
+      "decode_tokens": 64,
+      "cohorts": {
+        "stencil": {
+          "encode_ms": 10.2188,
+          "decode_ms": 36.8984,
+          "encoder_state_bytes": 2107904,
+          "decoder_state_bytes": 9220
+        },
+        "rotary": {
+          "encode_ms": 84.3642,
+          "decode_ms": 43.078,
+          "encoder_state_bytes": 4327424,
+          "decoder_state_bytes": 90112
+        },
+        "rclock": {
+          "encode_ms": 84.9564,
+          "decode_ms": 45.9716,
+          "encoder_state_bytes": 4335616,
+          "decoder_state_bytes": 90116
+        }
+      }
+    },
+    {
+      "source_tokens": 2048,
+      "decode_tokens": 256,
+      "cohorts": {
+        "stencil": {
+          "encode_ms": 10.337,
+          "decode_ms": 146.4384,
+          "encoder_state_bytes": 2107904,
+          "decoder_state_bytes": 9220
+        },
+        "rotary": {
+          "encode_ms": 84.8378,
+          "decode_ms": 177.1285,
+          "encoder_state_bytes": 4327424,
+          "decoder_state_bytes": 360448
+        },
+        "rclock": {
+          "encode_ms": 85.5909,
+          "decode_ms": 185.6242,
+          "encoder_state_bytes": 4335616,
+          "decoder_state_bytes": 360452
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "cases": 16,
+  "families": 8,
+  "normalized_matches": 0,
+  "inputs": {
+    "linked_edits/practical.py": "d52707c267ec6e1aaeab696cae4d94a85ffe9943f127e2e88913bbef0aca377a",
+    "linked_edits/practical_cases.py": "0ad05683d1a3b4faf551979ed64443bbbfe69e736be36f8f7945ed911a8b4332",
+    "edit_transfer/run.py": "db4e04ff0be8f4f47e4b22675ee426cf633eba87cb9141d458c5373d9f9872b3",
+    "edit_transfer/diagnose.py": "f92c7d6da75ef7f7379c7ce5d7633441055af6b223ab49ce110a090091a2dcce",
+    "broad_edit_action/constrained.py": "bc5b506626c5b3660db8ad7fe3798d9b974399736b63b6416111f347a536ac3c",
+    "broad_edit/cache/train.jsonl": "06010e4e627196f10fe60f5e21324b62d9858de8adc07ab99b621d62544e271c"
+  },
+  "uniform": {
+    "n": 16,
+    "candidate_count_histogram": {
+      "2": 6,
+      "3": 2,
+      "4": 8
+    },
+    "more_than_one_passing_candidate": 1,
+    "uniform_expected_edits_passing": 5.916667,
+    "uniform_expected_families_passing_both": 1.173611
+  },
+  "models": {
+    "stencil-17-literal": "5c956dfa5d28209fbe901c043092a5551e13d0d5af236e3ff9887339002e58a7",
+    "stencil-17-semantic": "7185e58b382536247ae910500a8af294a571ccab17b09e98cc90ae70d0cf9bd1",
+    "stencil-17-linked": "dbac9fcf79235e62bb6f9505a32b80c30740124a515831ab13caa67e0bdf7d98",
+    "stencil-83-literal": "366336232317f6c234f0f7172322bf21d2985573729752f6c613e2de57b3b5e5",
+    "stencil-83-semantic": "7a87db6f66e7b08d6ea4f651b388eaf7261ee579d45e71332f290af1a6cecb70",
+    "stencil-83-linked": "a2d31d6fb74bd7187ccd6096771dfa6bea335df245b2b75239f3ef4f946428cc",
+    "rotary-17-literal": "701149b3f8e2bf78eb5e0cda18687d0a672574f47133ceed1a3309e33371286c",
+    "rotary-17-semantic": "11c0cb980a6b3c749a240ed82336c63b37b5440a9661cd1dd0156ed7d5c9fd27",
+    "rotary-17-linked": "2ee8fd3d8cadd26bf1716ebb107ded7f7198540259b9b225ea631ed7065e9b41",
+    "rotary-83-literal": "0b9a8b50c7481c6fde0efa422e772e17577b3de2c9c11526d4090ce1baae8d22",
+    "rotary-83-semantic": "6ff4a09b02b250735ca7b0a1a491bbdf63602176143dc2c01e1633ee3c29ac17",
+    "rotary-83-linked": "b50e28170013900857f184ae9f33698fb08773ac6f7019702611331c7e02081e"
+  },
+  "outcomes": {
+    "stencil-17-literal": {
+      "explicit": {
+        "greedy": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.1107
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.0488
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 4,
+          "both": 0,
+          "statuses": {
+            "wrong": 2,
+            "pass": 4,
+            "unsupported": 10
+          },
+          "cpu_sec": 0.1154
+        },
+        "constrained": {
+          "passed": 8,
+          "both": 2,
+          "statuses": {
+            "wrong": 8,
+            "pass": 8
+          },
+          "cpu_sec": 0.0539
+        }
+      }
+    },
+    "stencil-17-semantic": {
+      "explicit": {
+        "greedy": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.1108
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.048
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 2,
+          "both": 0,
+          "statuses": {
+            "unsupported": 13,
+            "pass": 2,
+            "wrong": 1
+          },
+          "cpu_sec": 0.1137
+        },
+        "constrained": {
+          "passed": 9,
+          "both": 2,
+          "statuses": {
+            "wrong": 7,
+            "pass": 9
+          },
+          "cpu_sec": 0.0571
+        }
+      }
+    },
+    "stencil-17-linked": {
+      "explicit": {
+        "greedy": {
+          "passed": 14,
+          "both": 6,
+          "statuses": {
+            "pass": 14,
+            "unsupported": 2
+          },
+          "cpu_sec": 0.1081
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.048
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 4,
+          "both": 1,
+          "statuses": {
+            "pass": 4,
+            "unsupported": 11,
+            "wrong": 1
+          },
+          "cpu_sec": 0.1141
+        },
+        "constrained": {
+          "passed": 8,
+          "both": 2,
+          "statuses": {
+            "pass": 8,
+            "wrong": 8
+          },
+          "cpu_sec": 0.0539
+        }
+      }
+    },
+    "stencil-83-literal": {
+      "explicit": {
+        "greedy": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.1082
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.048
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 3,
+          "both": 0,
+          "statuses": {
+            "unsupported": 11,
+            "pass": 3,
+            "wrong": 2
+          },
+          "cpu_sec": 0.1139
+        },
+        "constrained": {
+          "passed": 8,
+          "both": 0,
+          "statuses": {
+            "wrong": 8,
+            "pass": 8
+          },
+          "cpu_sec": 0.054
+        }
+      }
+    },
+    "stencil-83-semantic": {
+      "explicit": {
+        "greedy": {
+          "passed": 15,
+          "both": 7,
+          "statuses": {
+            "pass": 15,
+            "wrong": 1
+          },
+          "cpu_sec": 0.1101
+        },
+        "constrained": {
+          "passed": 15,
+          "both": 7,
+          "statuses": {
+            "pass": 15,
+            "wrong": 1
+          },
+          "cpu_sec": 0.0493
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 3,
+          "both": 0,
+          "statuses": {
+            "pass": 3,
+            "unsupported": 12,
+            "wrong": 1
+          },
+          "cpu_sec": 0.1149
+        },
+        "constrained": {
+          "passed": 9,
+          "both": 2,
+          "statuses": {
+            "pass": 9,
+            "wrong": 7
+          },
+          "cpu_sec": 0.0546
+        }
+      }
+    },
+    "stencil-83-linked": {
+      "explicit": {
+        "greedy": {
+          "passed": 13,
+          "both": 5,
+          "statuses": {
+            "pass": 13,
+            "wrong": 1,
+            "unsupported": 2
+          },
+          "cpu_sec": 0.1082
+        },
+        "constrained": {
+          "passed": 15,
+          "both": 7,
+          "statuses": {
+            "pass": 15,
+            "wrong": 1
+          },
+          "cpu_sec": 0.0517
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 1,
+          "both": 0,
+          "statuses": {
+            "unsupported": 15,
+            "pass": 1
+          },
+          "cpu_sec": 0.1461
+        },
+        "constrained": {
+          "passed": 8,
+          "both": 2,
+          "statuses": {
+            "pass": 8,
+            "wrong": 8
+          },
+          "cpu_sec": 0.0575
+        }
+      }
+    },
+    "rotary-17-literal": {
+      "explicit": {
+        "greedy": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.1519
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.0704
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 2,
+          "both": 1,
+          "statuses": {
+            "unsupported": 14,
+            "pass": 2
+          },
+          "cpu_sec": 0.1668
+        },
+        "constrained": {
+          "passed": 9,
+          "both": 1,
+          "statuses": {
+            "wrong": 7,
+            "pass": 9
+          },
+          "cpu_sec": 0.0847
+        }
+      }
+    },
+    "rotary-17-semantic": {
+      "explicit": {
+        "greedy": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.1501
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.069
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 2,
+          "both": 0,
+          "statuses": {
+            "wrong": 3,
+            "unsupported": 11,
+            "pass": 2
+          },
+          "cpu_sec": 0.1668
+        },
+        "constrained": {
+          "passed": 5,
+          "both": 0,
+          "statuses": {
+            "wrong": 11,
+            "pass": 5
+          },
+          "cpu_sec": 0.0868
+        }
+      }
+    },
+    "rotary-17-linked": {
+      "explicit": {
+        "greedy": {
+          "passed": 15,
+          "both": 7,
+          "statuses": {
+            "pass": 15,
+            "unsupported": 1
+          },
+          "cpu_sec": 0.1468
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.0668
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 3,
+          "both": 0,
+          "statuses": {
+            "unsupported": 12,
+            "wrong": 1,
+            "pass": 3
+          },
+          "cpu_sec": 0.1623
+        },
+        "constrained": {
+          "passed": 10,
+          "both": 2,
+          "statuses": {
+            "pass": 10,
+            "wrong": 6
+          },
+          "cpu_sec": 0.0855
+        }
+      }
+    },
+    "rotary-83-literal": {
+      "explicit": {
+        "greedy": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.146
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.066
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 0,
+          "both": 0,
+          "statuses": {
+            "unsupported": 15,
+            "wrong": 1
+          },
+          "cpu_sec": 0.1691
+        },
+        "constrained": {
+          "passed": 5,
+          "both": 2,
+          "statuses": {
+            "pass": 5,
+            "wrong": 11
+          },
+          "cpu_sec": 0.0836
+        }
+      }
+    },
+    "rotary-83-semantic": {
+      "explicit": {
+        "greedy": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.1511
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.068
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 1,
+          "both": 0,
+          "statuses": {
+            "unsupported": 14,
+            "wrong": 1,
+            "pass": 1
+          },
+          "cpu_sec": 0.1672
+        },
+        "constrained": {
+          "passed": 7,
+          "both": 1,
+          "statuses": {
+            "pass": 7,
+            "wrong": 9
+          },
+          "cpu_sec": 0.0857
+        }
+      }
+    },
+    "rotary-83-linked": {
+      "explicit": {
+        "greedy": {
+          "passed": 14,
+          "both": 7,
+          "statuses": {
+            "pass": 14,
+            "unsupported": 2
+          },
+          "cpu_sec": 0.1522
+        },
+        "constrained": {
+          "passed": 16,
+          "both": 8,
+          "statuses": {
+            "pass": 16
+          },
+          "cpu_sec": 0.0715
+        }
+      },
+      "natural": {
+        "greedy": {
+          "passed": 2,
+          "both": 0,
+          "statuses": {
+            "unsupported": 11,
+            "wrong": 3,
+            "pass": 2
+          },
+          "cpu_sec": 0.1603
+        },
+        "constrained": {
+          "passed": 5,
+          "both": 0,
+          "statuses": {
+            "pass": 5,
+            "wrong": 11
+          },
+          "cpu_sec": 0.0865
+        }
+      }
+    }
+  }
+}
