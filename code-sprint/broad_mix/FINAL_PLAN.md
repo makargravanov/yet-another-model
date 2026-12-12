@@ -33,3 +33,11 @@ Optional optimizer robustness cohort uses a symmetric learning-rate grid
 predeclared in [TUNE_PLAN.md](TUNE_PLAN.md). If completed before sealing
 the tests, include the two development-selected endpoints in a separate
 tuned comparison rather than replacing the original untuned results.
+
+The separate learned retrieval-order control uses the already designated
+seed17 and k=10 (three independently trained development rerankers assessed
+stability but did not change this selection). Freeze its weight hash and
+same train-index and prompt-only hashes. Compare one lexical top hit to
+one reranked hit from those ten, both evaluated as returned code. Keep
+official-role test and independent practical tests distinct. Report no
+generator equivalent claim for picking a subroutine from a stored index.

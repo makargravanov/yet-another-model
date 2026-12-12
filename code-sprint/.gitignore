@@ -10,3 +10,7 @@ __pycache__/
 *.jsonl
 **/data/
 **/cache/
+**/runs/
+**/interrupted-*/
+*.jsonl.metrics.json
+*.tmp
