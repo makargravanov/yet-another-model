@@ -52,4 +52,5 @@ python reports/paired.py benchmark/data/test.jsonl predictions-a.jsonl predictio
 - [Stencil efficiency and held-out extension](reports/stencil-extension.md)
 - [Guard-compatible official MBPP partitions](benchmark/MBPP.md)
 - [First natural-data transfer comparison](natural_mix/MBPP-v1.md)
+- [Broader English coding validation and stress checks](broad_mix/PRIMARY-17.md)
 - [Reversible names and novel identifiers](natural_mix/ARG-SLOTS.md)
