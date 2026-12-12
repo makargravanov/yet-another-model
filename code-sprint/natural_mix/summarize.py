@@ -21,7 +21,7 @@ def summarize(run):
         raise ValueError(f"{run}: unfinished checkpoint")
     files=sorted(p for p in run.glob("*.json")
                  if p.name.endswith(".score.json") or p.name.endswith("-masked.json")
-                 or p.name.startswith("rename-"))
+                 or p.name in ("rename-synthetic.json","rename-mbpp.json"))
     return dict(model=cfg["model"], seed=cfg["seed"], width=cfg["width"],
                 fingerprint=cfg["fingerprints"], params=cfg["params"], train_n=cfg["train_n"],
                 steps=end["step"], train_cpu_sec=end["train_cpu_sec"],

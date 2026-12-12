@@ -1,0 +1,521 @@
+{
+  "mixed-stencil-17": {
+    "by_challenge": {
+      "composition": {
+        "exact_match": 0.989247311827957,
+        "n": 186,
+        "pass_at_1": 0.989247311827957,
+        "passed": 184,
+        "statuses": {
+          "pass": 184,
+          "wrong": 2
+        },
+        "supported_rate": 1.0,
+        "syntax_rate": 1.0
+      },
+      "depth": {
+        "exact_match": 0.921875,
+        "n": 192,
+        "pass_at_1": 0.9322916666666666,
+        "passed": 179,
+        "statuses": {
+          "pass": 179,
+          "syntax": 2,
+          "wrong": 11
+        },
+        "supported_rate": 0.9895833333333334,
+        "syntax_rate": 0.9895833333333334
+      },
+      "literal": {
+        "exact_match": 0.9945652173913043,
+        "n": 184,
+        "pass_at_1": 0.9945652173913043,
+        "passed": 183,
+        "statuses": {
+          "pass": 183,
+          "wrong": 1
+        },
+        "supported_rate": 1.0,
+        "syntax_rate": 1.0
+      },
+      "pairing": {
+        "exact_match": 1.0,
+        "n": 192,
+        "pass_at_1": 1.0,
+        "passed": 192,
+        "statuses": {
+          "pass": 192
+        },
+        "supported_rate": 1.0,
+        "syntax_rate": 1.0
+      },
+      "pairing+wording": {
+        "exact_match": 0.0,
+        "n": 192,
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "statuses": {
+          "runtime": 7,
+          "syntax": 154,
+          "wrong": 31
+        },
+        "supported_rate": 0.19791666666666666,
+        "syntax_rate": 0.19791666666666666
+      },
+      "wording": {
+        "exact_match": 0.0,
+        "n": 191,
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "statuses": {
+          "runtime": 10,
+          "syntax": 117,
+          "wrong": 64
+        },
+        "supported_rate": 0.387434554973822,
+        "syntax_rate": 0.387434554973822
+      }
+    },
+    "by_family": {
+      "filtered_sum": {
+        "exact_match": 0.5,
+        "n": 128,
+        "pass_at_1": 0.5,
+        "passed": 64,
+        "statuses": {
+          "pass": 64,
+          "syntax": 48,
+          "wrong": 16
+        },
+        "supported_rate": 0.625,
+        "syntax_rate": 0.625
+      },
+      "find": {
+        "exact_match": 0.5,
+        "n": 128,
+        "pass_at_1": 0.5,
+        "passed": 64,
+        "statuses": {
+          "pass": 64,
+          "syntax": 56,
+          "wrong": 8
+        },
+        "supported_rate": 0.5625,
+        "syntax_rate": 0.5625
+      },
+      "integer": {
+        "exact_match": 0.7395833333333334,
+        "n": 192,
+        "pass_at_1": 0.7395833333333334,
+        "passed": 142,
+        "statuses": {
+          "pass": 142,
+          "syntax": 39,
+          "wrong": 11
+        },
+        "supported_rate": 0.796875,
+        "syntax_rate": 0.796875
+      },
+      "list": {
+        "exact_match": 0.75,
+        "n": 192,
+        "pass_at_1": 0.75,
+        "passed": 144,
+        "statuses": {
+          "pass": 144,
+          "runtime": 4,
+          "syntax": 34,
+          "wrong": 10
+        },
+        "supported_rate": 0.8229166666666666,
+        "syntax_rate": 0.8229166666666666
+      },
+      "piecewise": {
+        "exact_match": 0.5,
+        "n": 128,
+        "pass_at_1": 0.5,
+        "passed": 64,
+        "statuses": {
+          "pass": 64,
+          "runtime": 7,
+          "syntax": 50,
+          "wrong": 7
+        },
+        "supported_rate": 0.609375,
+        "syntax_rate": 0.609375
+      },
+      "repair": {
+        "exact_match": 0.6991869918699187,
+        "n": 369,
+        "pass_at_1": 0.7046070460704607,
+        "passed": 260,
+        "statuses": {
+          "pass": 260,
+          "runtime": 6,
+          "syntax": 46,
+          "wrong": 57
+        },
+        "supported_rate": 0.8753387533875339,
+        "syntax_rate": 0.8753387533875339
+      }
+    },
+    "exact_match": 0.6473175021987687,
+    "n": 1137,
+    "pass_at_1": 0.6490765171503958,
+    "passed": 738,
+    "statuses": {
+      "pass": 738,
+      "runtime": 17,
+      "syntax": 273,
+      "wrong": 109
+    },
+    "supported_rate": 0.7598944591029023,
+    "syntax_rate": 0.7598944591029023
+  },
+  "literal-public-stencil-17": {
+    "by_challenge": {
+      "other": {
+        "exact_match": 0.0,
+        "n": 37,
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "statuses": {
+          "rejected": 5,
+          "runtime": 4,
+          "syntax": 24,
+          "unsupported": 1,
+          "wrong": 3
+        },
+        "supported_rate": 0.32432432432432434,
+        "syntax_rate": 0.35135135135135137
+      }
+    },
+    "by_family": {
+      "public_audit": {
+        "exact_match": 0.0,
+        "n": 37,
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "statuses": {
+          "rejected": 5,
+          "runtime": 4,
+          "syntax": 24,
+          "unsupported": 1,
+          "wrong": 3
+        },
+        "supported_rate": 0.32432432432432434,
+        "syntax_rate": 0.35135135135135137
+      }
+    },
+    "exact_match": 0.0,
+    "n": 37,
+    "pass_at_1": 0.0,
+    "passed": 0,
+    "statuses": {
+      "rejected": 5,
+      "runtime": 4,
+      "syntax": 24,
+      "unsupported": 1,
+      "wrong": 3
+    },
+    "supported_rate": 0.32432432432432434,
+    "syntax_rate": 0.35135135135135137
+  },
+  "new-utilities-stencil-17": {
+    "by_challenge": {
+      "other": {
+        "exact_match": 0.0,
+        "n": 24,
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "statuses": {
+          "syntax": 21,
+          "unsupported": 3
+        },
+        "supported_rate": 0.0,
+        "syntax_rate": 0.125
+      }
+    },
+    "by_family": {
+      "utility_audit": {
+        "exact_match": 0.0,
+        "n": 24,
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "statuses": {
+          "syntax": 21,
+          "unsupported": 3
+        },
+        "supported_rate": 0.0,
+        "syntax_rate": 0.125
+      }
+    },
+    "exact_match": 0.0,
+    "n": 24,
+    "pass_at_1": 0.0,
+    "passed": 0,
+    "statuses": {
+      "syntax": 21,
+      "unsupported": 3
+    },
+    "supported_rate": 0.0,
+    "syntax_rate": 0.125
+  },
+  "mixed-stencil-83": {
+    "by_challenge": {
+      "composition": {
+        "exact_match": 0.9838709677419355,
+        "n": 186,
+        "pass_at_1": 0.9838709677419355,
+        "passed": 183,
+        "statuses": {
+          "pass": 183,
+          "syntax": 1,
+          "wrong": 2
+        },
+        "supported_rate": 0.9946236559139785,
+        "syntax_rate": 0.9946236559139785
+      },
+      "depth": {
+        "exact_match": 0.8854166666666666,
+        "n": 192,
+        "pass_at_1": 0.890625,
+        "passed": 171,
+        "statuses": {
+          "pass": 171,
+          "syntax": 7,
+          "wrong": 14
+        },
+        "supported_rate": 0.9635416666666666,
+        "syntax_rate": 0.9635416666666666
+      },
+      "literal": {
+        "exact_match": 0.9782608695652174,
+        "n": 184,
+        "pass_at_1": 0.9782608695652174,
+        "passed": 180,
+        "statuses": {
+          "pass": 180,
+          "syntax": 3,
+          "wrong": 1
+        },
+        "supported_rate": 0.9836956521739131,
+        "syntax_rate": 0.9836956521739131
+      },
+      "pairing": {
+        "exact_match": 0.8958333333333334,
+        "n": 192,
+        "pass_at_1": 0.8958333333333334,
+        "passed": 172,
+        "statuses": {
+          "pass": 172,
+          "syntax": 9,
+          "wrong": 11
+        },
+        "supported_rate": 0.953125,
+        "syntax_rate": 0.953125
+      },
+      "pairing+wording": {
+        "exact_match": 0.0,
+        "n": 192,
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "statuses": {
+          "rejected": 9,
+          "syntax": 165,
+          "wrong": 18
+        },
+        "supported_rate": 0.140625,
+        "syntax_rate": 0.140625
+      },
+      "wording": {
+        "exact_match": 0.0,
+        "n": 191,
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "statuses": {
+          "syntax": 191
+        },
+        "supported_rate": 0.0,
+        "syntax_rate": 0.0
+      }
+    },
+    "by_family": {
+      "filtered_sum": {
+        "exact_match": 0.34375,
+        "n": 128,
+        "pass_at_1": 0.34375,
+        "passed": 44,
+        "statuses": {
+          "pass": 44,
+          "syntax": 73,
+          "wrong": 11
+        },
+        "supported_rate": 0.4296875,
+        "syntax_rate": 0.4296875
+      },
+      "find": {
+        "exact_match": 0.5,
+        "n": 128,
+        "pass_at_1": 0.5,
+        "passed": 64,
+        "statuses": {
+          "pass": 64,
+          "syntax": 46,
+          "wrong": 18
+        },
+        "supported_rate": 0.640625,
+        "syntax_rate": 0.640625
+      },
+      "integer": {
+        "exact_match": 0.7447916666666666,
+        "n": 192,
+        "pass_at_1": 0.7447916666666666,
+        "passed": 143,
+        "statuses": {
+          "pass": 143,
+          "syntax": 48,
+          "wrong": 1
+        },
+        "supported_rate": 0.75,
+        "syntax_rate": 0.75
+      },
+      "list": {
+        "exact_match": 0.75,
+        "n": 192,
+        "pass_at_1": 0.75,
+        "passed": 144,
+        "statuses": {
+          "pass": 144,
+          "syntax": 48
+        },
+        "supported_rate": 0.75,
+        "syntax_rate": 0.75
+      },
+      "piecewise": {
+        "exact_match": 0.5,
+        "n": 128,
+        "pass_at_1": 0.5,
+        "passed": 64,
+        "statuses": {
+          "pass": 64,
+          "rejected": 9,
+          "syntax": 55
+        },
+        "supported_rate": 0.5703125,
+        "syntax_rate": 0.5703125
+      },
+      "repair": {
+        "exact_match": 0.6666666666666666,
+        "n": 369,
+        "pass_at_1": 0.6693766937669376,
+        "passed": 247,
+        "statuses": {
+          "pass": 247,
+          "syntax": 106,
+          "wrong": 16
+        },
+        "supported_rate": 0.7127371273712737,
+        "syntax_rate": 0.7127371273712737
+      }
+    },
+    "exact_match": 0.6200527704485488,
+    "n": 1137,
+    "pass_at_1": 0.6209322779243623,
+    "passed": 706,
+    "statuses": {
+      "pass": 706,
+      "rejected": 9,
+      "syntax": 376,
+      "wrong": 46
+    },
+    "supported_rate": 0.6693051890941073,
+    "syntax_rate": 0.6693051890941073
+  },
+  "literal-public-stencil-83": {
+    "by_challenge": {
+      "other": {
+        "exact_match": 0.0,
+        "n": 37,
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "statuses": {
+          "rejected": 9,
+          "runtime": 5,
+          "syntax": 15,
+          "unsupported": 1,
+          "wrong": 7
+        },
+        "supported_rate": 0.5675675675675675,
+        "syntax_rate": 0.5945945945945946
+      }
+    },
+    "by_family": {
+      "public_audit": {
+        "exact_match": 0.0,
+        "n": 37,
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "statuses": {
+          "rejected": 9,
+          "runtime": 5,
+          "syntax": 15,
+          "unsupported": 1,
+          "wrong": 7
+        },
+        "supported_rate": 0.5675675675675675,
+        "syntax_rate": 0.5945945945945946
+      }
+    },
+    "exact_match": 0.0,
+    "n": 37,
+    "pass_at_1": 0.0,
+    "passed": 0,
+    "statuses": {
+      "rejected": 9,
+      "runtime": 5,
+      "syntax": 15,
+      "unsupported": 1,
+      "wrong": 7
+    },
+    "supported_rate": 0.5675675675675675,
+    "syntax_rate": 0.5945945945945946
+  },
+  "new-utilities-stencil-83": {
+    "by_challenge": {
+      "other": {
+        "exact_match": 0.0,
+        "n": 24,
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "statuses": {
+          "syntax": 24
+        },
+        "supported_rate": 0.0,
+        "syntax_rate": 0.0
+      }
+    },
+    "by_family": {
+      "utility_audit": {
+        "exact_match": 0.0,
+        "n": 24,
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "statuses": {
+          "syntax": 24
+        },
+        "supported_rate": 0.0,
+        "syntax_rate": 0.0
+      }
+    },
+    "exact_match": 0.0,
+    "n": 24,
+    "pass_at_1": 0.0,
+    "passed": 0,
+    "statuses": {
+      "syntax": 24
+    },
+    "supported_rate": 0.0,
+    "syntax_rate": 0.0
+  }
+}

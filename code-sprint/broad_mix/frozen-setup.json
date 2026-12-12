@@ -1,0 +1,66 @@
+{
+  "verified_partition": {
+    "seed": 27410371,
+    "cap": 2048,
+    "groups": 1233,
+    "broad_parent_sha256": "97adee43c55a013e1af5318e99c9271577c5297d462e02532f34e599dcf27a8e",
+    "dev": {
+      "n": 128,
+      "sha256": "ae12fbbb3fc30063f9ec77c0c67354024d6cdc53c25441db55a207774a22209f",
+      "families": {
+        "oci_comprehension": 21,
+        "oci_loop": 5,
+        "oci_branch": 38,
+        "oci_loop_branch": 32,
+        "oci_straight": 32
+      }
+    },
+    "train": {
+      "n": 1169,
+      "sha256": "f580472780454e408d60132c74e59fedde169b70b160612cdc4d70314b849ca3",
+      "families": {
+        "oci_comprehension": 211,
+        "oci_loop_branch": 295,
+        "oci_branch": 377,
+        "oci_straight": 182,
+        "oci_loop": 40,
+        "mbpp_direct": 64
+      }
+    }
+  },
+  "mixture": {
+    "control": {
+      "n": 12746,
+      "sha256": "13501d4452794d2ede4b032ade3526c18628826a6ae4629c3112376589ae4d9d",
+      "families": {
+        "synthesis": 4096,
+        "control_flow": 4608,
+        "repair": 4042
+      }
+    },
+    "mixed": {
+      "n": 12746,
+      "sha256": "b5f307dc76511e4da66a3176fcf2dee3833f16077e40b3713a76ababf947fdd8",
+      "families": {
+        "verified_natural": 8922,
+        "synthesis": 1233,
+        "control_flow": 1422,
+        "repair": 1169
+      }
+    },
+    "vocab": {
+      "n": 13915,
+      "sha256": "34bbbb6a1057cdbc368ea8ece760113970e682923aeecf61e4fe3349e27fe78e",
+      "families": {
+        "synthesis": 4096,
+        "control_flow": 4608,
+        "repair": 4042,
+        "verified_natural": 1169
+      }
+    },
+    "fraction": 0.7,
+    "distinct_natural": 1169,
+    "replacement_seed": 855701,
+    "rotation_seed": 912217
+  }
+}

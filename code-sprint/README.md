@@ -49,5 +49,7 @@ python reports/paired.py benchmark/data/test.jsonl predictions-a.jsonl predictio
 - [Stage B: matched mixed tasks and independent audit](reports/stage-b.md)
 - [Genuine local code editing](reports/repair-study.md)
 - [Routing across reordered instructions](reports/order.md)
+- [Stencil efficiency and held-out extension](reports/stencil-extension.md)
 - [Guard-compatible official MBPP partitions](benchmark/MBPP.md)
 - [First natural-data transfer comparison](natural_mix/MBPP-v1.md)
+- [Reversible names and novel identifiers](natural_mix/ARG-SLOTS.md)
