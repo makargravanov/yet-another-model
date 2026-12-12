@@ -54,6 +54,8 @@ python reports/paired.py benchmark/data/test.jsonl predictions-a.jsonl predictio
 - [First natural-data transfer comparison](natural_mix/MBPP-v1.md)
 - [Broader English coding validation and stress checks](broad_mix/PRIMARY-17.md)
 - [Scaling from 0.60M to 1.67M](broad_mix/SCALE.md)
+- [More distinct training tasks at fixed updates](broad_mix/CORPUS-1800.md)
+- [English tutorial continuation](broad_mix/TUTORIAL.md)
 - [Local-identifier canonicalization](broad_mix/ALPHA.md)
 - [Hybrid tokens](broad_mix/HYBRID.md)
 - [Non-neural retrieval baseline](broad_mix/RETRIEVAL.md)

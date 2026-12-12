@@ -1,0 +1,18 @@
+{
+  "pretrain": {
+    "wall_sec": 28.9608,
+    "event": "pretrain",
+    "step": 320,
+    "examples": 7680,
+    "target_tokens": 368400,
+    "lr": 0.0005,
+    "train_nll": 2.2011900186538695,
+    "train_wall_sec": 24.2271,
+    "train_cpu_sec": 24.2032,
+    "source_tokens": 383760
+  },
+  "paired_examples": {
+    "control": 43134,
+    "tutorial": 35476
+  }
+}

@@ -28,3 +28,8 @@ Record trials still missing at freeze. Each later evaluation uses one
 greedy output, same total cap, no held-out plus best-of sampling, no
 native execution. Judge functional correctness with the bounded interpreter.
 Development displays separately show provisional intra-source generalization.
+
+Optional optimizer robustness cohort uses a symmetric learning-rate grid
+predeclared in [TUNE_PLAN.md](TUNE_PLAN.md). If completed before sealing
+the tests, include the two development-selected endpoints in a separate
+tuned comparison rather than replacing the original untuned results.
