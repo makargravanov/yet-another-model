@@ -10,20 +10,27 @@ def span(n):
     return (n.lineno,n.col_offset),(n.end_lineno,n.end_col_offset)
 
 
-def contains(node, site):
-    return hasattr(node,"lineno") and span(node)[0] <= site.start <= site.end <= span(node)[1]
+def byte_pos(lines, pos):
+    row, col = pos
+    return row, len(lines[row-1][:col].encode("utf-8"))
+
+
+def contains(node, location):
+    start,end=location
+    return hasattr(node,"lineno") and span(node)[0] <= start <= end <= span(node)[1]
 
 
 def names(node):
     return tuple(dict.fromkeys(n.id for n in ast.walk(node) if isinstance(n, ast.Name)))
 
 
-def location(source, edit, by_token, parents, tree):
+def location(lines, edit, by_token, parents, tree):
     sites = by_token.get(edit.old, ())
     if len(sites) != 1:
         return None
     site = sites[0]
-    nodes = [n for n in ast.walk(tree) if contains(n, site)]
+    where = byte_pos(lines, site.start), byte_pos(lines, site.end)
+    nodes = [n for n in ast.walk(tree) if contains(n, where)]
     if edit.family in ("equality", "boundary"):
         choices = [n for n in nodes if isinstance(n, ast.Compare)
                    and any(type(op) is COMPARISONS[edit.old] for op in n.ops)]
@@ -115,9 +122,10 @@ def descriptions(source):
     tree = ast.parse(source)
     parents = {child:parent for parent in ast.walk(tree) for child in ast.iter_child_nodes(parent)}
     by_token = positions(source)
+    lines = source.splitlines()
     all_rules = defaultdict(list)
     for edit in rules():
-        tag = location(source, edit, by_token, parents, tree)
+        tag = location(lines, edit, by_token, parents, tree)
         if not tag:
             continue
         fixture = ast.parse(source)

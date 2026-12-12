@@ -5,7 +5,7 @@ greedy unrestricted code that passes guarded functional tests, not exact text ma
 or token loss. Source and compact reports live here. Training datasets, downloaded
 corpora, checkpoints and logs are deliberately not committed.
 
-[Итоги спринта на русском](RESULTS.md) · [Закрытый тест](broad_mix/CLOSED.md)
+[Итоги спринта на русском](RESULTS.md) · [Закрытый тест](broad_mix/CLOSED.md) · [Попробовать правку локально](DEMO.md)
 
 ## Comparison rules
 
