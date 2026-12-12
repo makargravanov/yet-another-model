@@ -40,7 +40,7 @@ def main():
     args=parser.parse_args()
     if args.mode=="prompts":
         tasks=sealed(args.tasks,args.task_sha)
-        if {r["split"] for r in tasks.values()} != {"test"}:
+        if {r["split"] for r in tasks.values()} not in ({"test"},{"external"}):
             raise ValueError("This runner is for the sealed test suites.")
         write_jsonl(args.out,prompt_only(tasks))
         print(digest(args.out))
@@ -60,7 +60,7 @@ def main():
         print(digest(args.out))
         return
     tasks=sealed(args.tasks,args.task_sha)
-    if {r["split"] for r in tasks.values()} != {"test"} or tasks.keys()!=prompts.keys():
+    if {r["split"] for r in tasks.values()} not in ({"test"},{"external"}) or tasks.keys()!=prompts.keys():
         raise ValueError("Inconsistent original test tasks")
     if any(tasks[u]["prompt"]!=r["prompt"] for u,r in prompts.items()):
         raise ValueError("Prompt-only inputs do not correspond to evaluator prompts")

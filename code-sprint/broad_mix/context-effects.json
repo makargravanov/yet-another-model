@@ -1,0 +1,76 @@
+{
+  "stencil": {
+    "broad": {
+      "counts": {
+        "copy/guided/unprompted_fails": 6,
+        "copy/guided_fails/unprompted_fails": 39,
+        "copy_fails/guided/unprompted_fails": 2,
+        "copy_fails/guided_fails/unprompted": 1,
+        "copy_fails/guided_fails/unprompted_fails": 80,
+        "copy_passed": 45,
+        "guided_only_with_bad_hint": 2,
+        "guided_passed": 8,
+        "guided_passed_same_ast_with_hint": 1,
+        "guided_passed_with_bad_hint": 2,
+        "guided_same_ast_with_hint": 1,
+        "hints_present": 128,
+        "n": 128,
+        "unprompted_passed": 1
+      },
+      "note": "Guided pass with failing snippet does not prove program editing; the network may ignore the hint and synthesize independently."
+    },
+    "mbpp": {
+      "counts": {
+        "copy/guided/unprompted_fails": 1,
+        "copy/guided_fails/unprompted_fails": 1,
+        "copy_fails/guided_fails/unprompted_fails": 14,
+        "copy_passed": 2,
+        "guided_only_with_bad_hint": 0,
+        "guided_passed": 1,
+        "guided_passed_same_ast_with_hint": 0,
+        "guided_passed_with_bad_hint": 0,
+        "guided_same_ast_with_hint": 0,
+        "hints_present": 16,
+        "n": 16,
+        "unprompted_passed": 0
+      },
+      "note": "Guided pass with failing snippet does not prove program editing; the network may ignore the hint and synthesize independently."
+    }
+  },
+  "rotary": {
+    "broad": {
+      "counts": {
+        "copy/guided/unprompted_fails": 7,
+        "copy/guided_fails/unprompted_fails": 38,
+        "copy_fails/guided/unprompted_fails": 1,
+        "copy_fails/guided_fails/unprompted_fails": 82,
+        "copy_passed": 45,
+        "guided_only_with_bad_hint": 1,
+        "guided_passed": 8,
+        "guided_passed_same_ast_with_hint": 1,
+        "guided_passed_with_bad_hint": 1,
+        "guided_same_ast_with_hint": 2,
+        "hints_present": 128,
+        "n": 128,
+        "unprompted_passed": 0
+      },
+      "note": "Guided pass with failing snippet does not prove program editing; the network may ignore the hint and synthesize independently."
+    },
+    "mbpp": {
+      "counts": {
+        "copy/guided_fails/unprompted_fails": 2,
+        "copy_fails/guided_fails/unprompted_fails": 14,
+        "copy_passed": 2,
+        "guided_only_with_bad_hint": 0,
+        "guided_passed": 0,
+        "guided_passed_same_ast_with_hint": 0,
+        "guided_passed_with_bad_hint": 0,
+        "guided_same_ast_with_hint": 0,
+        "hints_present": 16,
+        "n": 16,
+        "unprompted_passed": 0
+      },
+      "note": "Guided pass with failing snippet does not prove program editing; the network may ignore the hint and synthesize independently."
+    }
+  }
+}

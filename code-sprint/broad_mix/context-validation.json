@@ -1,0 +1,182 @@
+{
+  "stencil-retrieval-w128-17": {
+    "model": "stencil",
+    "seed": 17,
+    "width": 128,
+    "fingerprint": {
+      "train": "2c513e1f324d8a13e21230495a53a359ee55d4220a58dfbac8c7f6b5629382ce",
+      "val": "14a4bc849ffd9291053a26c14cc66b47f8eb3fb590261664f498ba365756a085",
+      "vocab_train": "8ef79733aa0d4544ef10be9d70b2be2ba87e6808340b78f169571e57cc8083f5"
+    },
+    "params": 603366,
+    "train_n": 12746,
+    "steps": 1800,
+    "train_cpu_sec": 420.5198,
+    "examples": 43134,
+    "source_tokens": 6442355,
+    "target_tokens": 2892346,
+    "arg_slots": 4,
+    "arg_control": false,
+    "val_nll": 1.0016783148575061,
+    "results": {
+      "broad-clean-val.score.json": {
+        "n": 128,
+        "passed": 1,
+        "pass_at_1": 0.0078125,
+        "syntax_rate": 0.2265625,
+        "supported_rate": 0.2109375,
+        "statuses": {
+          "pass": 1,
+          "rejected": 3,
+          "runtime": 9,
+          "syntax": 99,
+          "unsupported": 2,
+          "wrong": 14
+        }
+      },
+      "broad-retrieved-val.score.json": {
+        "n": 128,
+        "passed": 8,
+        "pass_at_1": 0.0625,
+        "syntax_rate": 0.3984375,
+        "supported_rate": 0.390625,
+        "statuses": {
+          "pass": 8,
+          "rejected": 3,
+          "runtime": 15,
+          "syntax": 77,
+          "unsupported": 1,
+          "wrong": 24
+        }
+      },
+      "mbpp-clean-val.score.json": {
+        "n": 16,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.1875,
+        "supported_rate": 0.1875,
+        "statuses": {
+          "runtime": 1,
+          "syntax": 13,
+          "wrong": 2
+        }
+      },
+      "mbpp-retrieved-val.score.json": {
+        "n": 16,
+        "passed": 1,
+        "pass_at_1": 0.0625,
+        "syntax_rate": 0.25,
+        "supported_rate": 0.25,
+        "statuses": {
+          "pass": 1,
+          "runtime": 2,
+          "syntax": 12,
+          "wrong": 1
+        }
+      },
+      "synthetic-val.score.json": {
+        "n": 1146,
+        "passed": 658,
+        "pass_at_1": 0.5741710296684118,
+        "syntax_rate": 0.6893542757417103,
+        "supported_rate": 0.6884816753926701,
+        "statuses": {
+          "pass": 658,
+          "runtime": 5,
+          "syntax": 356,
+          "unsupported": 1,
+          "wrong": 126
+        }
+      }
+    }
+  },
+  "rotary-retrieval-w128-17": {
+    "model": "rotary",
+    "seed": 17,
+    "width": 128,
+    "fingerprint": {
+      "train": "2c513e1f324d8a13e21230495a53a359ee55d4220a58dfbac8c7f6b5629382ce",
+      "val": "14a4bc849ffd9291053a26c14cc66b47f8eb3fb590261664f498ba365756a085",
+      "vocab_train": "8ef79733aa0d4544ef10be9d70b2be2ba87e6808340b78f169571e57cc8083f5"
+    },
+    "params": 603392,
+    "train_n": 12746,
+    "steps": 1800,
+    "train_cpu_sec": 669.8972,
+    "examples": 43134,
+    "source_tokens": 6442355,
+    "target_tokens": 2892346,
+    "arg_slots": 4,
+    "arg_control": false,
+    "val_nll": 0.816964297361206,
+    "results": {
+      "broad-clean-val.score.json": {
+        "n": 128,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.390625,
+        "supported_rate": 0.390625,
+        "statuses": {
+          "rejected": 5,
+          "runtime": 16,
+          "syntax": 78,
+          "wrong": 29
+        }
+      },
+      "broad-retrieved-val.score.json": {
+        "n": 128,
+        "passed": 8,
+        "pass_at_1": 0.0625,
+        "syntax_rate": 0.7890625,
+        "supported_rate": 0.7890625,
+        "statuses": {
+          "pass": 8,
+          "rejected": 5,
+          "runtime": 34,
+          "syntax": 27,
+          "wrong": 54
+        }
+      },
+      "mbpp-clean-val.score.json": {
+        "n": 16,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.375,
+        "supported_rate": 0.375,
+        "statuses": {
+          "runtime": 3,
+          "syntax": 10,
+          "wrong": 3
+        }
+      },
+      "mbpp-retrieved-val.score.json": {
+        "n": 16,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.75,
+        "supported_rate": 0.75,
+        "statuses": {
+          "rejected": 1,
+          "runtime": 3,
+          "syntax": 4,
+          "wrong": 8
+        }
+      },
+      "synthetic-val.score.json": {
+        "n": 1146,
+        "passed": 286,
+        "pass_at_1": 0.24956369982547993,
+        "syntax_rate": 0.693717277486911,
+        "supported_rate": 0.6902268760907504,
+        "statuses": {
+          "pass": 286,
+          "rejected": 2,
+          "runtime": 30,
+          "syntax": 351,
+          "unsupported": 4,
+          "wrong": 473
+        }
+      }
+    }
+  }
+}

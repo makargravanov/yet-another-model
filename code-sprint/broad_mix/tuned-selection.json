@@ -1,0 +1,61 @@
+{
+  "chosen": {
+    "stencil": "stencil-lr-0.001-w128-17",
+    "rotary": "rotary-corpus-expanded-w128-17"
+  },
+  "all_rates": {
+    "stencil": [
+      {
+        "label": "stencil-lr-0.001-w128-17",
+        "lr": 0.001,
+        "internal": 18,
+        "mbpp": 0,
+        "synthetic": 677,
+        "train_cpu_sec": 275.7966
+      },
+      {
+        "label": "stencil-corpus-expanded-w128-17",
+        "lr": 0.002,
+        "internal": 17,
+        "mbpp": 0,
+        "synthetic": 745,
+        "train_cpu_sec": 313.2508
+      },
+      {
+        "label": "stencil-lr-0.003-w128-17",
+        "lr": 0.003,
+        "internal": 14,
+        "mbpp": 0,
+        "synthetic": 681,
+        "train_cpu_sec": 312.8527
+      }
+    ],
+    "rotary": [
+      {
+        "label": "rotary-corpus-expanded-w128-17",
+        "lr": 0.002,
+        "internal": 17,
+        "mbpp": 1,
+        "synthetic": 300,
+        "train_cpu_sec": 434.4741
+      },
+      {
+        "label": "rotary-lr-0.001-w128-17",
+        "lr": 0.001,
+        "internal": 17,
+        "mbpp": 0,
+        "synthetic": 321,
+        "train_cpu_sec": 410.3656
+      },
+      {
+        "label": "rotary-lr-0.003-w128-17",
+        "lr": 0.003,
+        "internal": 14,
+        "mbpp": 0,
+        "synthetic": 392,
+        "train_cpu_sec": 451.6013
+      }
+    ]
+  },
+  "criterion": "internal dev functional, MBPP dev functional, lower CPU"
+}

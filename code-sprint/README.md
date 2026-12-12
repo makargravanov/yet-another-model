@@ -59,6 +59,7 @@ python reports/paired.py benchmark/data/test.jsonl predictions-a.jsonl predictio
 - [Local-identifier canonicalization](broad_mix/ALPHA.md)
 - [Hybrid tokens](broad_mix/HYBRID.md)
 - [Non-neural retrieval baseline](broad_mix/RETRIEVAL.md)
+- [Code-example context without a copy action](broad_mix/CONTEXT.md)
 - [Small learned code-candidate reranker](retrieval_rank/README.md)
 - [Copy-or-edit action protocol](broad_mix/COPY_EDIT_PLAN.md)
 - [Reversible names and novel identifiers](natural_mix/ARG-SLOTS.md)
