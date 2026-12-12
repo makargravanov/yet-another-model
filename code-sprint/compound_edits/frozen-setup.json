@@ -1,0 +1,23 @@
+{
+  "train": {
+    "n": 619,
+    "sha256": "4c3707a60f7910dd8f9fc716165de1c3de63ab5d8eb86943b9b4cbd92cd02cb4",
+    "probes": 6190
+  },
+  "literal": {
+    "n": 29,
+    "sha256": "de22a021714af14d59b68e4b3586ea656a387b73eb1a8bfcfc78e551265b435c",
+    "probes": 290
+  },
+  "reversed": {
+    "n": 29,
+    "sha256": "7a3ccb84075d0383e6603e627ef14edaa90fa1beb5d69cbf108f9fbdf1dc95c2",
+    "probes": 290
+  },
+  "semantic": {
+    "n": 29,
+    "sha256": "b77ad10c9091b2b0763acb313ee3af0e7f2c62b0d130687e2d82fe5f56390977",
+    "probes": 290
+  },
+  "excluded_dev_shape_matches": 0
+}

@@ -1,0 +1,29 @@
+{
+  "lookup": {
+    "checkpoint": "retrieval_rank/runs/rank.pt",
+    "checkpoint_sha256": "62aefa5a3d1a6b39750d33945a4b7f124a52c2a50fe3aa3eec3f1795d7f6b95d",
+    "train_sha256": "ba5f26861af6592075e8137a5d9ca25e18b8561ed68b5a972b9a6be6e1da18ed",
+    "top_k": 10,
+    "seed": 17
+  },
+  "suites": [
+    {
+      "label": "mbpp",
+      "tasks": "benchmark/cache/mbpp/test.jsonl",
+      "tasks_sha256": "a6b356fa2df07164b8d18ef5bd1184e4b6eddf4bf3eb94fedaea8ad8a0618b0d",
+      "prompts": "broad_mix/frozen-closed/mbpp-prompts.jsonl",
+      "input_sha256": "9a986ddbf6e822fc02379fd1c2e37f30811b538ab5d5472d975fc6cc76780db3",
+      "hinted": "broad_mix/frozen-closed/mbpp-hints.jsonl",
+      "hint_sha256": "e2a3b74af68dfb62a035cdb6915a3ae6e445c9aa5b1c5e28aa9c6c2b26b9f107"
+    },
+    {
+      "label": "fresh",
+      "tasks": "fresh_eval/cache/tasks.jsonl",
+      "tasks_sha256": "7dfe1a3650c5b05470ae19280f760878889ebf4b06716f6bc1260ebff29b1382",
+      "prompts": "fresh_eval/cache/prompts.jsonl",
+      "input_sha256": "795abb4f67a2cf67959f2cfb97c04b3c372610568dcc150a98e0731cfc14b937",
+      "hinted": "broad_mix/frozen-closed/fresh-hints.jsonl",
+      "hint_sha256": "99c113dfd53de444c38a3a550730ab5f53854fdbca42dcc479c56033b450071f"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "direct": {
+    "original-w128-17": [
+      "stencil-w128-17",
+      "rotary-w128-17",
+      "rclock-w128-17"
+    ],
+    "original-w128-83": [
+      "stencil-w128-83",
+      "rotary-w128-83",
+      "rclock-w128-83"
+    ],
+    "original-w224-17": [
+      "stencil-w224-17",
+      "rotary-w224-17",
+      "rclock-w224-17"
+    ],
+    "strict-control": [
+      "stencil-corpus-control-w128-17",
+      "rotary-corpus-control-w128-17"
+    ],
+    "strict-expanded": [
+      "stencil-corpus-expanded-w128-17",
+      "rotary-corpus-expanded-w128-17"
+    ],
+    "strict-coverage": [
+      "stencil-corpus-coverage-w128-17",
+      "rotary-corpus-coverage-w128-17"
+    ],
+    "development-tuned": [
+      "stencil-lr-0.001-w128-17",
+      "rotary-corpus-expanded-w128-17"
+    ]
+  },
+  "hinted": {
+    "retrieval-context": [
+      "stencil-retrieval-w128-17",
+      "rotary-retrieval-w128-17"
+    ]
+  },
+  "excluded_incomplete": {},
+  "benchmarks": {
+    "mbpp": {
+      "recipe_sha256": "50dd17f56c2d83db817b94b9f46e6eb6a8b6b24427471f26bfdace159c5caf69",
+      "models": 18,
+      "tasks_sha256": "a6b356fa2df07164b8d18ef5bd1184e4b6eddf4bf3eb94fedaea8ad8a0618b0d",
+      "input_sha256": "9a986ddbf6e822fc02379fd1c2e37f30811b538ab5d5472d975fc6cc76780db3",
+      "hint_sha256": "e2a3b74af68dfb62a035cdb6915a3ae6e445c9aa5b1c5e28aa9c6c2b26b9f107"
+    },
+    "fresh": {
+      "recipe_sha256": "98e73791466846778886604eec254f031c9c317308945f66eb9d79a063c0e292",
+      "models": 18,
+      "tasks_sha256": "7dfe1a3650c5b05470ae19280f760878889ebf4b06716f6bc1260ebff29b1382",
+      "input_sha256": "795abb4f67a2cf67959f2cfb97c04b3c372610568dcc150a98e0731cfc14b937",
+      "hint_sha256": "99c113dfd53de444c38a3a550730ab5f53854fdbca42dcc479c56033b450071f"
+    }
+  },
+  "rank_plan_sha256": "b7c878101567407f1c64fa9226f9cce7640747744b42c21eb7e2d93532c58c65"
+}
