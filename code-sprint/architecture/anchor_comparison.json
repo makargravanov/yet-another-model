@@ -1,0 +1,645 @@
+{
+  "split": "mixed validation, no repairs",
+  "n": 768,
+  "paired": "gained/lost by first named model",
+  "seeds": {
+    "17": {
+      "clean": {
+        "anchor_passes": {
+          "stencil": 480,
+          "tail": 475,
+          "rotary": 408,
+          "rclock": 470
+        },
+        "tail_vs_rclock": {
+          "gained": 9,
+          "lost": 4
+        },
+        "stencil_vs_rclock": {
+          "gained": 11,
+          "lost": 1
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 0,
+            "lost": 0
+          },
+          "tail": {
+            "gained": 0,
+            "lost": 0
+          },
+          "rotary": {
+            "gained": 0,
+            "lost": 0
+          },
+          "rclock": {
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "prefix32": {
+        "anchor_passes": {
+          "stencil": 465,
+          "tail": 477,
+          "rotary": 353,
+          "rclock": 461
+        },
+        "tail_vs_rclock": {
+          "gained": 16,
+          "lost": 0
+        },
+        "stencil_vs_rclock": {
+          "gained": 16,
+          "lost": 12
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 0,
+            "lost": 15
+          },
+          "tail": {
+            "gained": 2,
+            "lost": 0
+          },
+          "rotary": {
+            "gained": 2,
+            "lost": 57
+          },
+          "rclock": {
+            "gained": 2,
+            "lost": 11
+          }
+        },
+        "shortest_disagreements": [
+          {
+            "id": "control_flow/85c9c7a1c7d88157",
+            "original_prompt": "Write solve(x, y) for integers. If the sum of x and y is below 3, return x minus y. Otherwise return the smaller input.",
+            "rclock": "def solve(x, y):\n    if x + y < 3:\n        return 3 - x\n    else:\n        return min(x, y)",
+            "tail": "def solve(x, y):\n    if x + y < 3:\n        return x - y\n    else:\n        return min(x, y)",
+            "tail_passed": true
+          },
+          null
+        ]
+      },
+      "prefix16": {
+        "anchor_passes": {
+          "stencil": 480,
+          "tail": 477,
+          "rotary": 375,
+          "rclock": 468
+        },
+        "tail_vs_rclock": {
+          "gained": 13,
+          "lost": 4
+        },
+        "stencil_vs_rclock": {
+          "gained": 14,
+          "lost": 2
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 0,
+            "lost": 0
+          },
+          "tail": {
+            "gained": 2,
+            "lost": 0
+          },
+          "rotary": {
+            "gained": 2,
+            "lost": 35
+          },
+          "rclock": {
+            "gained": 4,
+            "lost": 6
+          }
+        }
+      },
+      "prefix128": {
+        "anchor_passes": {
+          "stencil": 405,
+          "tail": 461,
+          "rotary": 137,
+          "rclock": 449
+        },
+        "tail_vs_rclock": {
+          "gained": 25,
+          "lost": 13
+        },
+        "stencil_vs_rclock": {
+          "gained": 20,
+          "lost": 64
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 0,
+            "lost": 75
+          },
+          "tail": {
+            "gained": 2,
+            "lost": 16
+          },
+          "rotary": {
+            "gained": 3,
+            "lost": 274
+          },
+          "rclock": {
+            "gained": 3,
+            "lost": 24
+          }
+        }
+      },
+      "suffix32": {
+        "anchor_passes": {
+          "stencil": 457,
+          "tail": 453,
+          "rotary": 288,
+          "rclock": 444
+        },
+        "tail_vs_rclock": {
+          "gained": 26,
+          "lost": 17
+        },
+        "stencil_vs_rclock": {
+          "gained": 27,
+          "lost": 14
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 0,
+            "lost": 23
+          },
+          "tail": {
+            "gained": 2,
+            "lost": 24
+          },
+          "rotary": {
+            "gained": 4,
+            "lost": 124
+          },
+          "rclock": {
+            "gained": 3,
+            "lost": 29
+          }
+        }
+      },
+      "mid32": {
+        "anchor_passes": {
+          "stencil": 0,
+          "tail": 2,
+          "rotary": 0,
+          "rclock": 0
+        },
+        "tail_vs_rclock": {
+          "gained": 2,
+          "lost": 0
+        },
+        "stencil_vs_rclock": {
+          "gained": 0,
+          "lost": 0
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 0,
+            "lost": 480
+          },
+          "tail": {
+            "gained": 0,
+            "lost": 473
+          },
+          "rotary": {
+            "gained": 0,
+            "lost": 408
+          },
+          "rclock": {
+            "gained": 0,
+            "lost": 470
+          }
+        }
+      },
+      "unfamiliar": {
+        "anchor_passes": {
+          "stencil": 457,
+          "tail": 478,
+          "rotary": 196,
+          "rclock": 413
+        },
+        "tail_vs_rclock": {
+          "gained": 66,
+          "lost": 1
+        },
+        "stencil_vs_rclock": {
+          "gained": 61,
+          "lost": 17
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 0,
+            "lost": 23
+          },
+          "tail": {
+            "gained": 3,
+            "lost": 0
+          },
+          "rotary": {
+            "gained": 1,
+            "lost": 213
+          },
+          "rclock": {
+            "gained": 2,
+            "lost": 59
+          }
+        }
+      },
+      "fixed32": {
+        "anchor_passes": {
+          "stencil": 463,
+          "tail": 475,
+          "rotary": 329,
+          "rclock": 462
+        },
+        "tail_vs_rclock": {
+          "gained": 14,
+          "lost": 1
+        },
+        "stencil_vs_rclock": {
+          "gained": 17,
+          "lost": 16
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 0,
+            "lost": 17
+          },
+          "tail": {
+            "gained": 2,
+            "lost": 2
+          },
+          "rotary": {
+            "gained": 1,
+            "lost": 80
+          },
+          "rclock": {
+            "gained": 5,
+            "lost": 13
+          }
+        }
+      },
+      "familiar": {
+        "anchor_passes": {
+          "stencil": 96,
+          "tail": 96,
+          "rotary": 96,
+          "rclock": 96
+        },
+        "tail_vs_rclock": {
+          "gained": 0,
+          "lost": 0
+        },
+        "stencil_vs_rclock": {
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "order": {
+        "anchor_passes": {
+          "stencil": 0,
+          "tail": 0,
+          "rotary": 0,
+          "rclock": 0
+        },
+        "tail_vs_rclock": {
+          "gained": 0,
+          "lost": 0
+        },
+        "stencil_vs_rclock": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "83": {
+      "clean": {
+        "anchor_passes": {
+          "stencil": 458,
+          "tail": 475,
+          "rotary": 398,
+          "rclock": 473
+        },
+        "tail_vs_rclock": {
+          "gained": 7,
+          "lost": 5
+        },
+        "stencil_vs_rclock": {
+          "gained": 7,
+          "lost": 22
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 0,
+            "lost": 0
+          },
+          "tail": {
+            "gained": 0,
+            "lost": 0
+          },
+          "rotary": {
+            "gained": 0,
+            "lost": 0
+          },
+          "rclock": {
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "prefix32": {
+        "anchor_passes": {
+          "stencil": 448,
+          "tail": 478,
+          "rotary": 320,
+          "rclock": 440
+        },
+        "tail_vs_rclock": {
+          "gained": 41,
+          "lost": 3
+        },
+        "stencil_vs_rclock": {
+          "gained": 36,
+          "lost": 28
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 9,
+            "lost": 19
+          },
+          "tail": {
+            "gained": 5,
+            "lost": 2
+          },
+          "rotary": {
+            "gained": 6,
+            "lost": 84
+          },
+          "rclock": {
+            "gained": 4,
+            "lost": 37
+          }
+        },
+        "shortest_disagreements": [
+          {
+            "id": "synthesis/d799ce8a504d188e",
+            "original_prompt": "Write solve(x) for a list of integers: scale all numbers by 8, then keep the last 6 items. Return the total.",
+            "rclock": "def solve(x):\n    x = [v * 8 for v in x]\n    x = x[-6:]\n    return x",
+            "tail": "def solve(x):\n    x = [v * 8 for v in x]\n    x = x[-6:]\n    return sum(x)",
+            "tail_passed": true
+          },
+          {
+            "id": "synthesis/985c437e0a6c4c87",
+            "original_prompt": "Write solve(x) for a list of integers: keep items greater than 10, then reverse the order. Return the result.",
+            "rclock": "def solve(x):\n    x = [v for v in x if v > 10]\n    x = x[::-1]\n    return x",
+            "tail": "def solve(x):\n    x = [v for v in x if v > 10]\n    x = x[::-10]\n    return x",
+            "tail_passed": false
+          }
+        ]
+      },
+      "prefix16": {
+        "anchor_passes": {
+          "stencil": 458,
+          "tail": 477,
+          "rotary": 363,
+          "rclock": 459
+        },
+        "tail_vs_rclock": {
+          "gained": 21,
+          "lost": 3
+        },
+        "stencil_vs_rclock": {
+          "gained": 19,
+          "lost": 20
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 14,
+            "lost": 14
+          },
+          "tail": {
+            "gained": 5,
+            "lost": 3
+          },
+          "rotary": {
+            "gained": 8,
+            "lost": 43
+          },
+          "rclock": {
+            "gained": 4,
+            "lost": 18
+          }
+        }
+      },
+      "prefix128": {
+        "anchor_passes": {
+          "stencil": 424,
+          "tail": 457,
+          "rotary": 141,
+          "rclock": 357
+        },
+        "tail_vs_rclock": {
+          "gained": 114,
+          "lost": 14
+        },
+        "stencil_vs_rclock": {
+          "gained": 93,
+          "lost": 26
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 5,
+            "lost": 39
+          },
+          "tail": {
+            "gained": 4,
+            "lost": 22
+          },
+          "rotary": {
+            "gained": 4,
+            "lost": 261
+          },
+          "rclock": {
+            "gained": 2,
+            "lost": 118
+          }
+        }
+      },
+      "suffix32": {
+        "anchor_passes": {
+          "stencil": 414,
+          "tail": 453,
+          "rotary": 237,
+          "rclock": 448
+        },
+        "tail_vs_rclock": {
+          "gained": 17,
+          "lost": 12
+        },
+        "stencil_vs_rclock": {
+          "gained": 15,
+          "lost": 49
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 11,
+            "lost": 55
+          },
+          "tail": {
+            "gained": 5,
+            "lost": 27
+          },
+          "rotary": {
+            "gained": 15,
+            "lost": 176
+          },
+          "rclock": {
+            "gained": 3,
+            "lost": 28
+          }
+        }
+      },
+      "mid32": {
+        "anchor_passes": {
+          "stencil": 0,
+          "tail": 1,
+          "rotary": 1,
+          "rclock": 1
+        },
+        "tail_vs_rclock": {
+          "gained": 1,
+          "lost": 1
+        },
+        "stencil_vs_rclock": {
+          "gained": 0,
+          "lost": 1
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 0,
+            "lost": 458
+          },
+          "tail": {
+            "gained": 0,
+            "lost": 474
+          },
+          "rotary": {
+            "gained": 0,
+            "lost": 397
+          },
+          "rclock": {
+            "gained": 1,
+            "lost": 473
+          }
+        }
+      },
+      "unfamiliar": {
+        "anchor_passes": {
+          "stencil": 389,
+          "tail": 479,
+          "rotary": 326,
+          "rclock": 446
+        },
+        "tail_vs_rclock": {
+          "gained": 34,
+          "lost": 1
+        },
+        "stencil_vs_rclock": {
+          "gained": 29,
+          "lost": 86
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 5,
+            "lost": 74
+          },
+          "tail": {
+            "gained": 6,
+            "lost": 2
+          },
+          "rotary": {
+            "gained": 11,
+            "lost": 83
+          },
+          "rclock": {
+            "gained": 3,
+            "lost": 30
+          }
+        }
+      },
+      "fixed32": {
+        "anchor_passes": {
+          "stencil": 444,
+          "tail": 480,
+          "rotary": 359,
+          "rclock": 467
+        },
+        "tail_vs_rclock": {
+          "gained": 13,
+          "lost": 0
+        },
+        "stencil_vs_rclock": {
+          "gained": 13,
+          "lost": 36
+        },
+        "anchor_vs_own_clean": {
+          "stencil": {
+            "gained": 8,
+            "lost": 22
+          },
+          "tail": {
+            "gained": 5,
+            "lost": 0
+          },
+          "rotary": {
+            "gained": 8,
+            "lost": 47
+          },
+          "rclock": {
+            "gained": 3,
+            "lost": 9
+          }
+        }
+      },
+      "familiar": {
+        "anchor_passes": {
+          "stencil": 96,
+          "tail": 96,
+          "rotary": 96,
+          "rclock": 96
+        },
+        "tail_vs_rclock": {
+          "gained": 0,
+          "lost": 0
+        },
+        "stencil_vs_rclock": {
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "order": {
+        "anchor_passes": {
+          "stencil": 0,
+          "tail": 0,
+          "rotary": 0,
+          "rclock": 0
+        },
+        "tail_vs_rclock": {
+          "gained": 0,
+          "lost": 0
+        },
+        "stencil_vs_rclock": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    }
+  }
+}

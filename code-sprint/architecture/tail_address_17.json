@@ -1,0 +1,197 @@
+{
+  "seed": 17,
+  "status": "post hoc, known length, validation only",
+  "prefix": 32,
+  "stencil": {
+    "checkpoint_sha256": "95f41446d96bf62d9eef4095bdb7303214487d8c4ca1df2ec2b73ce6dc58ff93",
+    "compensated_prefix": {
+      "n": 768,
+      "passed": 462,
+      "exact": 462,
+      "syntax": 613,
+      "generated_tokens": 36804,
+      "capped": 0,
+      "cpu_sec": 3.7908,
+      "local_details_sha256": "f6e6abc8853bd619552e07d8d71573c071d536b03e38b01d4c77cd25a4620df7",
+      "synthesis": {
+        "n": 384,
+        "passed": 286,
+        "exact": 286,
+        "syntax": 289,
+        "wording": {
+          "n": 96,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 1
+        }
+      },
+      "control_flow": {
+        "n": 384,
+        "passed": 176,
+        "exact": 176,
+        "syntax": 324,
+        "wording": {
+          "n": 192,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 138
+        }
+      },
+      "vs_clean": {
+        "gained": 0,
+        "lost": 18,
+        "same_bytes": 561
+      },
+      "vs_prefix32": {
+        "gained": 462,
+        "lost": 0,
+        "same_bytes": 0
+      }
+    },
+    "displaced_clean": {
+      "n": 768,
+      "passed": 120,
+      "exact": 0,
+      "syntax": 431,
+      "generated_tokens": 54423,
+      "capped": 0,
+      "cpu_sec": 5.2451,
+      "local_details_sha256": "21a247caa463ed1e0ced0252e6e03cb762c95b6a35a219020317c5d678246f97",
+      "synthesis": {
+        "n": 384,
+        "passed": 120,
+        "exact": 0,
+        "syntax": 312,
+        "wording": {
+          "n": 96,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 75
+        }
+      },
+      "control_flow": {
+        "n": 384,
+        "passed": 0,
+        "exact": 0,
+        "syntax": 119,
+        "wording": {
+          "n": 192,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 65
+        }
+      },
+      "vs_clean": {
+        "gained": 0,
+        "lost": 360,
+        "same_bytes": 0
+      },
+      "vs_prefix32": {
+        "gained": 120,
+        "lost": 0,
+        "same_bytes": 1
+      }
+    },
+    "ticks": {
+      "mean": 25.472914775212605,
+      "minimum": 25.27528190612793,
+      "maximum": 25.786840438842773
+    }
+  },
+  "stencil_tail": {
+    "checkpoint_sha256": "1945ed511f8924b271c709dd82f2add667ecc7fa35ee5b3adca483fb869eede3",
+    "compensated_prefix": {
+      "n": 768,
+      "passed": 474,
+      "exact": 474,
+      "syntax": 605,
+      "generated_tokens": 45263,
+      "capped": 3,
+      "cpu_sec": 4.471,
+      "local_details_sha256": "253b99d6c9f138e87a7756d1c53559f22ae2188686e6d3b2ecd3b093bf99c6ca",
+      "synthesis": {
+        "n": 384,
+        "passed": 282,
+        "exact": 282,
+        "syntax": 348,
+        "wording": {
+          "n": 96,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 60
+        }
+      },
+      "control_flow": {
+        "n": 384,
+        "passed": 192,
+        "exact": 192,
+        "syntax": 257,
+        "wording": {
+          "n": 192,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 65
+        }
+      },
+      "vs_clean": {
+        "gained": 1,
+        "lost": 2,
+        "same_bytes": 553
+      },
+      "vs_prefix32": {
+        "gained": 474,
+        "lost": 0,
+        "same_bytes": 0
+      }
+    },
+    "displaced_clean": {
+      "n": 768,
+      "passed": 19,
+      "exact": 0,
+      "syntax": 521,
+      "generated_tokens": 57739,
+      "capped": 0,
+      "cpu_sec": 5.0057,
+      "local_details_sha256": "67c6e3318108c1896132f90419ec13df3ef7ee19c93e90443a9804e10fa4c011",
+      "synthesis": {
+        "n": 384,
+        "passed": 19,
+        "exact": 0,
+        "syntax": 345,
+        "wording": {
+          "n": 96,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 66
+        }
+      },
+      "control_flow": {
+        "n": 384,
+        "passed": 0,
+        "exact": 0,
+        "syntax": 176,
+        "wording": {
+          "n": 192,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 75
+        }
+      },
+      "vs_clean": {
+        "gained": 0,
+        "lost": 456,
+        "same_bytes": 1
+      },
+      "vs_prefix32": {
+        "gained": 19,
+        "lost": 0,
+        "same_bytes": 21
+      }
+    },
+    "ticks": {
+      "mean": 28.10670066376527,
+      "minimum": 27.85299301147461,
+      "maximum": 28.963340759277344
+    }
+  }
+}

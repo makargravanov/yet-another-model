@@ -1,0 +1,463 @@
+{
+  "seed": 83,
+  "settings": {
+    "width": 128,
+    "batch": 24,
+    "steps": 1800,
+    "threads": 1,
+    "symbols": 8,
+    "lr": 0.002,
+    "dropout": 0.0,
+    "presteps": 0,
+    "init": "random",
+    "move_header": 0,
+    "byte_rate": 0,
+    "fingerprints": {
+      "train": "13501d4452794d2ede4b032ade3526c18628826a6ae4629c3112376589ae4d9d",
+      "val": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241"
+    }
+  },
+  "batch": 48,
+  "cap": 192,
+  "shifts": {
+    "clean": 0,
+    "prefix32": 32,
+    "prefix16": 16,
+    "prefix128": 128,
+    "suffix32": -32
+  },
+  "plan_sha256": "3dcc6fe2ea767f6d707c24b5561fea7952fdfa6e5a7d1c3edcda25b4eafece78",
+  "stencil": {
+    "train_cpu_sec": 185.4492,
+    "examples": 43134,
+    "target_tokens": 2236788,
+    "source_tokens": 3724202,
+    "checkpoint_sha256": "43a1d9d56046165045cc7997c87904066bbd1c2b348c4029d956d84ca27fa200",
+    "variants": {
+      "clean": {
+        "n": 768,
+        "passed": 458,
+        "exact": 458,
+        "syntax": 476,
+        "generated_tokens": 43010,
+        "capped": 0,
+        "cpu_sec": 3.4692,
+        "local_details_sha256": "ac6af2add29706870bbea98727b5122f93a09542980705b5ad977de393f1c30d",
+        "synthesis": {
+          "n": 384,
+          "passed": 288,
+          "exact": 288,
+          "syntax": 288,
+          "wording": {
+            "n": 96,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0
+          }
+        },
+        "control_flow": {
+          "n": 384,
+          "passed": 170,
+          "exact": 170,
+          "syntax": 188,
+          "wording": {
+            "n": 192,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 6
+          }
+        },
+        "vs_clean": {
+          "gained": 0,
+          "lost": 0,
+          "same_bytes": 768
+        }
+      },
+      "prefix32": {
+        "n": 768,
+        "passed": 0,
+        "exact": 0,
+        "syntax": 436,
+        "generated_tokens": 16592,
+        "capped": 0,
+        "cpu_sec": 2.9272,
+        "local_details_sha256": "4870e6ddd9522434cb67a1c7f079f2a548727e21be746a73ce572a634cbc4f50",
+        "synthesis": {
+          "n": 384,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 293,
+          "wording": {
+            "n": 96,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 6
+          }
+        },
+        "control_flow": {
+          "n": 384,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 143,
+          "wording": {
+            "n": 192,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 52
+          }
+        },
+        "vs_clean": {
+          "gained": 0,
+          "lost": 458,
+          "same_bytes": 0
+        }
+      },
+      "prefix16": {
+        "n": 768,
+        "passed": 3,
+        "exact": 0,
+        "syntax": 363,
+        "generated_tokens": 27774,
+        "capped": 0,
+        "cpu_sec": 3.7364,
+        "local_details_sha256": "b611a2f7046259625db72e60de54b4ce447ebf782d3b70ab0499aa61a9b4e6bf",
+        "synthesis": {
+          "n": 384,
+          "passed": 3,
+          "exact": 0,
+          "syntax": 256,
+          "wording": {
+            "n": 96,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 5
+          }
+        },
+        "control_flow": {
+          "n": 384,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 107,
+          "wording": {
+            "n": 192,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 46
+          }
+        },
+        "vs_clean": {
+          "gained": 0,
+          "lost": 455,
+          "same_bytes": 1
+        }
+      },
+      "prefix128": {
+        "n": 768,
+        "passed": 0,
+        "exact": 0,
+        "syntax": 468,
+        "generated_tokens": 14151,
+        "capped": 0,
+        "cpu_sec": 2.4383,
+        "local_details_sha256": "f4ee646562a3f64d409b4b1fcae74e84c450ba4c1865b4fc548f99d7dc8f7935",
+        "synthesis": {
+          "n": 384,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 330,
+          "wording": {
+            "n": 96,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 42
+          }
+        },
+        "control_flow": {
+          "n": 384,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 138,
+          "wording": {
+            "n": 192,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 54
+          }
+        },
+        "vs_clean": {
+          "gained": 0,
+          "lost": 458,
+          "same_bytes": 0
+        }
+      },
+      "suffix32": {
+        "n": 768,
+        "passed": 410,
+        "exact": 395,
+        "syntax": 441,
+        "generated_tokens": 43937,
+        "capped": 0,
+        "cpu_sec": 3.7238,
+        "local_details_sha256": "dc673155e4c87683856fb7f341d2e65b0ca51a27f7590ace95316d656ffb4a70",
+        "synthesis": {
+          "n": 384,
+          "passed": 275,
+          "exact": 275,
+          "syntax": 288,
+          "wording": {
+            "n": 96,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0
+          }
+        },
+        "control_flow": {
+          "n": 384,
+          "passed": 135,
+          "exact": 120,
+          "syntax": 153,
+          "wording": {
+            "n": 192,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 3
+          }
+        },
+        "vs_clean": {
+          "gained": 1,
+          "lost": 49,
+          "same_bytes": 493
+        }
+      }
+    }
+  },
+  "stencil_tail": {
+    "train_cpu_sec": 183.8793,
+    "examples": 43134,
+    "target_tokens": 2236788,
+    "source_tokens": 3724202,
+    "checkpoint_sha256": "ccf29964544c936421dd8e162aa3e1fa31289abcf68980319cff5d79ee703365",
+    "variants": {
+      "clean": {
+        "n": 768,
+        "passed": 475,
+        "exact": 475,
+        "syntax": 629,
+        "generated_tokens": 43956,
+        "capped": 0,
+        "cpu_sec": 3.0636,
+        "local_details_sha256": "110b8192428b1a6cdef0cc56d892629c754b1f5fba361b0e2e6b0a0ee256dde4",
+        "synthesis": {
+          "n": 384,
+          "passed": 283,
+          "exact": 283,
+          "syntax": 358,
+          "wording": {
+            "n": 96,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 70
+          }
+        },
+        "control_flow": {
+          "n": 384,
+          "passed": 192,
+          "exact": 192,
+          "syntax": 271,
+          "wording": {
+            "n": 192,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 79
+          }
+        },
+        "vs_clean": {
+          "gained": 0,
+          "lost": 0,
+          "same_bytes": 768
+        },
+        "vs_stencil": {
+          "gained": 22,
+          "lost": 5,
+          "same_bytes": 453
+        }
+      },
+      "prefix32": {
+        "n": 768,
+        "passed": 0,
+        "exact": 0,
+        "syntax": 335,
+        "generated_tokens": 24540,
+        "capped": 0,
+        "cpu_sec": 4.204,
+        "local_details_sha256": "014f1b16294da18a2423e9d49c4cb077b8ffb9003cefdc2454c781ae95f83ef3",
+        "synthesis": {
+          "n": 384,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 153,
+          "wording": {
+            "n": 96,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 67
+          }
+        },
+        "control_flow": {
+          "n": 384,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 182,
+          "wording": {
+            "n": 192,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 111
+          }
+        },
+        "vs_clean": {
+          "gained": 0,
+          "lost": 475,
+          "same_bytes": 0
+        },
+        "vs_stencil": {
+          "gained": 0,
+          "lost": 0,
+          "same_bytes": 0
+        }
+      },
+      "prefix16": {
+        "n": 768,
+        "passed": 17,
+        "exact": 0,
+        "syntax": 614,
+        "generated_tokens": 45879,
+        "capped": 0,
+        "cpu_sec": 4.5283,
+        "local_details_sha256": "5d7c47316dec668593c68a42db96dfd86066a6f7b101f373fa627d5e523ed120",
+        "synthesis": {
+          "n": 384,
+          "passed": 17,
+          "exact": 0,
+          "syntax": 351,
+          "wording": {
+            "n": 96,
+            "passed": 1,
+            "exact": 0,
+            "syntax": 75
+          }
+        },
+        "control_flow": {
+          "n": 384,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 263,
+          "wording": {
+            "n": 192,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 126
+          }
+        },
+        "vs_clean": {
+          "gained": 1,
+          "lost": 459,
+          "same_bytes": 0
+        },
+        "vs_stencil": {
+          "gained": 14,
+          "lost": 0,
+          "same_bytes": 66
+        }
+      },
+      "prefix128": {
+        "n": 768,
+        "passed": 0,
+        "exact": 0,
+        "syntax": 475,
+        "generated_tokens": 13979,
+        "capped": 0,
+        "cpu_sec": 3.2471,
+        "local_details_sha256": "6500fb762cacb66ff2e519cddcb43e3153533750f5a73d6986dcaa4d1c41697f",
+        "synthesis": {
+          "n": 384,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 371,
+          "wording": {
+            "n": 96,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 94
+          }
+        },
+        "control_flow": {
+          "n": 384,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 104,
+          "wording": {
+            "n": 192,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 64
+          }
+        },
+        "vs_clean": {
+          "gained": 0,
+          "lost": 475,
+          "same_bytes": 0
+        },
+        "vs_stencil": {
+          "gained": 0,
+          "lost": 0,
+          "same_bytes": 0
+        }
+      },
+      "suffix32": {
+        "n": 768,
+        "passed": 470,
+        "exact": 470,
+        "syntax": 628,
+        "generated_tokens": 43503,
+        "capped": 0,
+        "cpu_sec": 3.7509,
+        "local_details_sha256": "ecc6154c068e55471cb523778b1e16a24f279daf83bdca2586b78048d223fd14",
+        "synthesis": {
+          "n": 384,
+          "passed": 281,
+          "exact": 281,
+          "syntax": 356,
+          "wording": {
+            "n": 96,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 68
+          }
+        },
+        "control_flow": {
+          "n": 384,
+          "passed": 189,
+          "exact": 189,
+          "syntax": 272,
+          "wording": {
+            "n": 192,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 83
+          }
+        },
+        "vs_clean": {
+          "gained": 0,
+          "lost": 5,
+          "same_bytes": 606
+        },
+        "vs_stencil": {
+          "gained": 69,
+          "lost": 9,
+          "same_bytes": 391
+        }
+      }
+    }
+  }
+}

@@ -2,8 +2,9 @@
 
 Run these commands from the directory containing `architecture/` and
 `benchmark/`. Requires Python and PyTorch (tested with Python 3.12 and
-PyTorch 2.8 CPU). The input is an English prompt, not unit tests, operation
-labels, a skeleton or a partially written function. At inference we generate
+PyTorch 2.8 CPU). Synthesis input is an English prompt, not unit tests, operation
+labels, a skeleton or a partially written function. Mixed runs also train
+on repair prompts containing a complete, faulty implementation. At inference we generate
 one full solution greedily, without inspecting its behavior, repairing it or
 forcing any Python tokens. Only output PAD and BOS are suppressed.
 
@@ -136,3 +137,45 @@ executing model code. Passing finite probes is not proof of program equivalence.
   can increase source length and computation.
 - `--init lexical|shuffled` calls the optional sibling lexical-initialization
   experiment. Default `random` has no such dependency.
+
+## Architecture diagnostics
+
+- `--address-loss 0.1` is optional and **off by default**. During task
+  training only, add 0.1 times the mean squared log-ratio of the source and
+  target terminal positions. Terminal indices use unpadded training lengths
+  **only after** predicting the logits. Neither inference nor the read scores
+  receive an oracle length. This is a separate supervision experiment.
+- `python architecture/coordinates.py --val DATA --out REPORT RUN ...` measures
+  terminal positions on teacher-forced validation examples and the two mean
+  gates where available. This diagnoses alignment; it does not measure free
+  generation, and an observed mismatch alone is not a causal explanation.
+- `python architecture/timing.py` times random, fixed-length token streams
+  shared across architectures. It reports the prompt tape separately from
+  decoder cache bytes. Timings use CPU medians, not a graphics accelerator.
+- For mixed training, `bash combined/run.sh MODEL 17 128 1800 RUN --symbols 8`
+  is the common entry point, with optional `--address-loss 0.1`.
+  `python architecture/mixed_report.py --val combined/cache/val.jsonl
+  --reference ROTARY_RUN --out REPORT RUN ...` verifies matching budgets,
+  compares validation predictions by ID, and retains short disagreements.
+
+See [pipeline validation notes](OBSERVATIONS.md) and [mixed validation
+notes](MIXED.md) for scores, examples, the seed selection rule and the
+stronger controls. Run both test modules with:
+
+```sh
+python -B -m unittest architecture.test_architecture architecture.test_diagnostics
+```
+
+## Local reader and alignment follow-ups
+
+- [STENCIL.md](STENCIL.md): local layers instead of recurrence, fixed
+  mixed validation, replay and CPU timing.
+- [TAIL.md](TAIL.md): an isolated logarithmic second read and a known-length
+  diagnostic for source coordinate displacement.
+- [ANCHOR.md](ANCHOR.md): infer the clock origin from a visible signature
+  and give RoPE controls the same side information. Helps *before* a task,
+  not in the middle or with reordered instructions.
+
+These follow-ups reuse validation rows, not a new held-out evaluation.
+Run all local architecture tests with
+`python -B -m unittest discover -s architecture -t .`.
