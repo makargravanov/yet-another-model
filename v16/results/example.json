@@ -1,0 +1,35 @@
+[
+  {
+    "event": "input",
+    "text": "n = 8\nk = 9\nx = n\ny = k\nb = y\nz = x\na = z\nv = b\n"
+  },
+  {
+    "event": "tick",
+    "delta": 3.286626,
+    "changed_slots": 13
+  },
+  {
+    "event": "tick",
+    "delta": 2.669515,
+    "changed_slots": 13
+  },
+  {
+    "event": "tick",
+    "delta": 2.194477,
+    "changed_slots": 13
+  },
+  {
+    "event": "input",
+    "text": "print(a)\n"
+  },
+  {
+    "event": "tick",
+    "delta": 1.916374,
+    "changed_slots": 19
+  },
+  {
+    "event": "output",
+    "text": "8\n",
+    "steps_between_characters": 4
+  }
+]

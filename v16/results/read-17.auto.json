@@ -1,0 +1,276 @@
+{
+  "ask_0": {
+    "n": 256,
+    "hits": 256,
+    "mean_steps_first": 10.0,
+    "histogram_first": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      256
+    ],
+    "capped_first": 256,
+    "mean_before": 0.0
+  },
+  "ask_1": {
+    "n": 256,
+    "hits": 256,
+    "mean_steps_first": 10.0,
+    "histogram_first": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      256
+    ],
+    "capped_first": 256,
+    "mean_before": 0.0
+  },
+  "ask_2": {
+    "n": 256,
+    "hits": 256,
+    "mean_steps_first": 10.0,
+    "histogram_first": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      256
+    ],
+    "capped_first": 256,
+    "mean_before": 0.0
+  },
+  "ask_3": {
+    "n": 256,
+    "hits": 241,
+    "mean_steps_first": 10.0,
+    "histogram_first": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      256
+    ],
+    "capped_first": 256,
+    "mean_before": 0.0
+  },
+  "extra_4": {
+    "n": 256,
+    "hits": 215,
+    "mean_steps_first": 10.0,
+    "histogram_first": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      256
+    ],
+    "capped_first": 256,
+    "mean_before": 0.0
+  },
+  "extra_6": {
+    "n": 256,
+    "hits": 135,
+    "mean_steps_first": 10.0,
+    "histogram_first": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      256
+    ],
+    "capped_first": 256,
+    "mean_before": 0.0
+  },
+  "extra_8": {
+    "n": 256,
+    "hits": 117,
+    "mean_steps_first": 10.0,
+    "histogram_first": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      256
+    ],
+    "capped_first": 256,
+    "mean_before": 0.0
+  },
+  "fresh": {
+    "n": 256,
+    "hits": 76,
+    "mean_steps_first": 10.0,
+    "histogram_first": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      256
+    ],
+    "capped_first": 256,
+    "mean_before": 0.0
+  },
+  "copy_and_reassign": {
+    "n": 256,
+    "hits": 128,
+    "mean_steps_first": 10.0,
+    "histogram_first": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      256
+    ],
+    "capped_first": 256,
+    "mean_before": 0.0
+  },
+  "delayed_overwrite": {
+    "1": {
+      "hits": 128,
+      "n": 256,
+      "joint": 0,
+      "groups": 128,
+      "outcomes": "1010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010",
+      "sample": [
+        {
+          "input": "y = 3\nk = y\n",
+          "query": "y = 9\nprint(y)\n",
+          "expected": "9\n",
+          "output": "9\n"
+        },
+        {
+          "input": "y = 3\nk = y\n",
+          "query": "y = 9\nprint(k)\n",
+          "expected": "3\n",
+          "output": "y\n"
+        }
+      ]
+    },
+    "2": {
+      "hits": 128,
+      "n": 256,
+      "joint": 0,
+      "groups": 128,
+      "outcomes": "1010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010",
+      "sample": [
+        {
+          "input": "y = 3\nk = y\n",
+          "query": "y = 9\nprint(y)\n",
+          "expected": "9\n",
+          "output": "9\n"
+        },
+        {
+          "input": "y = 3\nk = y\n",
+          "query": "y = 9\nprint(k)\n",
+          "expected": "3\n",
+          "output": "9\n"
+        }
+      ]
+    },
+    "4": {
+      "hits": 128,
+      "n": 256,
+      "joint": 0,
+      "groups": 128,
+      "outcomes": "1010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010",
+      "sample": [
+        {
+          "input": "y = 3\nk = y\n",
+          "query": "y = 9\nprint(y)\n",
+          "expected": "9\n",
+          "output": "9\n"
+        },
+        {
+          "input": "y = 3\nk = y\n",
+          "query": "y = 9\nprint(k)\n",
+          "expected": "3\n",
+          "output": "9\n"
+        }
+      ]
+    }
+  },
+  "auto_delayed": {
+    "n": 256,
+    "hits": 128,
+    "mean_steps_first": 10.0,
+    "histogram_first": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      256
+    ],
+    "capped_first": 256,
+    "mean_before": 10.0
+  },
+  "auto_early": {
+    "n": 256,
+    "hits": 241,
+    "mean_steps_first": 10.0,
+    "histogram_first": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      256
+    ],
+    "capped_first": 256,
+    "mean_before": 10.0
+  }
+}

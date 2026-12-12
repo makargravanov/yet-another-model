@@ -1,0 +1,30 @@
+[
+  {
+    "event": "input",
+    "text": "n = 8\nk = 9\nx = n\ny = k\nb = y\nz = x\na = z\nv = b\n"
+  },
+  {
+    "event": "settle",
+    "steps": 3,
+    "capped": false
+  },
+  {
+    "event": "input",
+    "text": "print(a)\n"
+  },
+  {
+    "event": "settle",
+    "steps": 2,
+    "capped": false
+  },
+  {
+    "event": "settle",
+    "steps": 2,
+    "capped": false
+  },
+  {
+    "event": "output",
+    "text": "8\n",
+    "steps_between_characters": null
+  }
+]
