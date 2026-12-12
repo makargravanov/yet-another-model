@@ -50,3 +50,4 @@ python reports/paired.py benchmark/data/test.jsonl predictions-a.jsonl predictio
 - [Genuine local code editing](reports/repair-study.md)
 - [Routing across reordered instructions](reports/order.md)
 - [Guard-compatible official MBPP partitions](benchmark/MBPP.md)
+- [First natural-data transfer comparison](natural_mix/MBPP-v1.md)
