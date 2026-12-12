@@ -1,0 +1,404 @@
+{
+  "train_sha256": "b5f307dc76511e4da66a3176fcf2dee3833f16077e40b3713a76ababf947fdd8",
+  "val_sha256": "ae12fbbb3fc30063f9ec77c0c67354024d6cdc53c25441db55a207774a22209f",
+  "probes_sha256": "d6f146bca64bd03c3eeee40c0063cde6cdae3796c36a63e346e099c3c932350c",
+  "n_probes": 2617,
+  "n_dev": 128,
+  "references_with_train_shape": 0,
+  "models": {
+    "rclock-w128-17": {
+      "predictions_sha256": "5ddc7c4d3b051aae3adb0f2cf3b8b776a8c11658d77b5f0269de80b3c949524b",
+      "passed": {
+        "n": 12,
+        "train_code": 4,
+        "train_shape": 9,
+        "train_prompt": 0,
+        "outside_shape": 3,
+        "exact_reference": 1
+      },
+      "distinct_passed_code": 12,
+      "passed_extra": {
+        "n": 11,
+        "train_code": 4,
+        "train_shape": 8,
+        "train_prompt": 0,
+        "outside_shape": 3,
+        "exact_reference": 1
+      },
+      "ids": {
+        "oci/a12ed7f311b86e77488bbd657c033391": {
+          "train_code": false,
+          "train_shape": false,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 15,
+          "survived": true
+        },
+        "oci/7f39c267af78de04f22fae7a13095381": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 7,
+          "survived": true
+        },
+        "oci/5735be7325c86f4b659765756ca5daed": {
+          "train_code": false,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 24,
+          "survived": true
+        },
+        "oci/039791ce0ba4400826a5036615223375": {
+          "train_code": false,
+          "train_shape": false,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 20,
+          "survived": true
+        },
+        "oci/7809cd6c30c7c9ebe7c99d34a4e025a1": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 20,
+          "survived": true
+        },
+        "oci/fa4079bd14ec760acbdfbea1326e5c4d": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 19,
+          "survived": true
+        },
+        "oci/2a0b26ee999aaf9032d0504c5a1ca0e2": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 24,
+          "survived": true
+        },
+        "oci/643548980ad2bae97430d39e72c2cf93": {
+          "train_code": false,
+          "train_shape": false,
+          "train_prompt": false,
+          "exact_reference": true,
+          "probe_count": 24,
+          "survived": true
+        },
+        "oci/57898e3998f53df38288975ccda701b9": {
+          "train_code": false,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 24,
+          "survived": true
+        },
+        "oci/3d7806d45fb1ca99fd6f7a4304e9f4e5": {
+          "train_code": false,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 20,
+          "survived": true
+        },
+        "oci/364d1f75b2a8b853d5532eeae30dc1ea": {
+          "train_code": false,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 24,
+          "survived": true
+        },
+        "oci/3613e8f77df4c77f65a749beeabf816d": {
+          "train_code": false,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 20,
+          "survived": false
+        }
+      }
+    },
+    "lexical": {
+      "predictions_sha256": "dfba2140c90a17a6dd5acdd803486d309743f5f710083ab44c324c01308569bd",
+      "passed": {
+        "n": 16,
+        "train_code": 9,
+        "train_shape": 13,
+        "train_prompt": 0,
+        "outside_shape": 3,
+        "exact_reference": 2
+      },
+      "distinct_passed_code": 15,
+      "passed_extra": {
+        "n": 13,
+        "train_code": 8,
+        "train_shape": 10,
+        "train_prompt": 0,
+        "outside_shape": 3,
+        "exact_reference": 2
+      },
+      "ids": {
+        "oci/7f39c267af78de04f22fae7a13095381": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 7,
+          "survived": true
+        },
+        "oci/039791ce0ba4400826a5036615223375": {
+          "train_code": false,
+          "train_shape": false,
+          "train_prompt": false,
+          "exact_reference": true,
+          "probe_count": 20,
+          "survived": true
+        },
+        "oci/a825f0aefc5d188a72dba7dcd276bb95": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 22,
+          "survived": true
+        },
+        "oci/08bb51b67e66f7e76310f1d656db3068": {
+          "train_code": false,
+          "train_shape": false,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 19,
+          "survived": true
+        },
+        "oci/7809cd6c30c7c9ebe7c99d34a4e025a1": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 20,
+          "survived": true
+        },
+        "oci/cb3d2a97121ed5c838b07a0ed90d68a4": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 21,
+          "survived": true
+        },
+        "oci/fa4079bd14ec760acbdfbea1326e5c4d": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 19,
+          "survived": false
+        },
+        "oci/341c37336246694ff552b86f7ae850de": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 24,
+          "survived": true
+        },
+        "oci/30fa072c8d836412415773b28f3952cd": {
+          "train_code": false,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 24,
+          "survived": false
+        },
+        "oci/095a383aff9f92debc4de784e3d02ed7": {
+          "train_code": false,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 24,
+          "survived": true
+        },
+        "oci/ab914be44e4c8db10fb6e96d1c77694c": {
+          "train_code": false,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 23,
+          "survived": true
+        },
+        "oci/086cfd55fc5e456d4753460fca4b0bf2": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 12,
+          "survived": true
+        },
+        "oci/643548980ad2bae97430d39e72c2cf93": {
+          "train_code": false,
+          "train_shape": false,
+          "train_prompt": false,
+          "exact_reference": true,
+          "probe_count": 24,
+          "survived": true
+        },
+        "oci/19a7ecd718369240360e8c0044cb4b56": {
+          "train_code": false,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 7,
+          "survived": false
+        },
+        "oci/3613e8f77df4c77f65a749beeabf816d": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 20,
+          "survived": true
+        },
+        "oci/c669bbf25afb25cc79bf64ccfc17bb48": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 23,
+          "survived": true
+        }
+      }
+    },
+    "shuffled": {
+      "predictions_sha256": "80e507b230b49834277c5ce8e69f2265c8311f7a44a344adc017355507f7bea8",
+      "passed": {
+        "n": 13,
+        "train_code": 8,
+        "train_shape": 11,
+        "train_prompt": 0,
+        "outside_shape": 2,
+        "exact_reference": 1
+      },
+      "distinct_passed_code": 12,
+      "passed_extra": {
+        "n": 12,
+        "train_code": 8,
+        "train_shape": 10,
+        "train_prompt": 0,
+        "outside_shape": 2,
+        "exact_reference": 1
+      },
+      "ids": {
+        "oci/a825f0aefc5d188a72dba7dcd276bb95": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 22,
+          "survived": true
+        },
+        "oci/7809cd6c30c7c9ebe7c99d34a4e025a1": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 20,
+          "survived": true
+        },
+        "oci/fa4079bd14ec760acbdfbea1326e5c4d": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 19,
+          "survived": true
+        },
+        "oci/2a0b26ee999aaf9032d0504c5a1ca0e2": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 24,
+          "survived": true
+        },
+        "oci/341c37336246694ff552b86f7ae850de": {
+          "train_code": false,
+          "train_shape": false,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 24,
+          "survived": true
+        },
+        "oci/812f79316d41739cbc24ebb527f571d1": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 21,
+          "survived": true
+        },
+        "oci/30fa072c8d836412415773b28f3952cd": {
+          "train_code": false,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 24,
+          "survived": false
+        },
+        "oci/095a383aff9f92debc4de784e3d02ed7": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 24,
+          "survived": true
+        },
+        "oci/ab914be44e4c8db10fb6e96d1c77694c": {
+          "train_code": false,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 23,
+          "survived": true
+        },
+        "oci/086cfd55fc5e456d4753460fca4b0bf2": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 12,
+          "survived": true
+        },
+        "oci/643548980ad2bae97430d39e72c2cf93": {
+          "train_code": false,
+          "train_shape": false,
+          "train_prompt": false,
+          "exact_reference": true,
+          "probe_count": 24,
+          "survived": true
+        },
+        "oci/e136b2e2463abcd777a2a0c1476bdc8f": {
+          "train_code": true,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 22,
+          "survived": true
+        },
+        "oci/364d1f75b2a8b853d5532eeae30dc1ea": {
+          "train_code": false,
+          "train_shape": true,
+          "train_prompt": false,
+          "exact_reference": false,
+          "probe_count": 24,
+          "survived": true
+        }
+      }
+    }
+  }
+}

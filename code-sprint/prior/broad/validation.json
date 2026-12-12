@@ -1,0 +1,508 @@
+{
+  "runs": {
+    "random": {
+      "init": null,
+      "train_cpu_s": 390.656,
+      "broad_val_nll": 1.2980040246516942,
+      "checkpoint": "806ff7378a93668522c30a214d81d0122390f47c10ffb5038ca44071bb1b4067",
+      "broad-val": {
+        "all": {
+          "n": 128,
+          "passed": 12,
+          "exact": 1,
+          "valid": 81,
+          "supported": 80,
+          "case_only": 11,
+          "statuses": {
+            "pass": 12,
+            "rejected": 2,
+            "runtime": 16,
+            "syntax": 47,
+            "unsupported": 1,
+            "wrong": 50
+          }
+        },
+        "touched": {
+          "n": 94,
+          "passed": 9,
+          "exact": 1,
+          "valid": 59,
+          "supported": 58,
+          "case_only": 8,
+          "statuses": {
+            "pass": 9,
+            "rejected": 1,
+            "runtime": 12,
+            "syntax": 35,
+            "unsupported": 1,
+            "wrong": 36
+          }
+        },
+        "untouched": {
+          "n": 34,
+          "passed": 3,
+          "exact": 0,
+          "valid": 22,
+          "supported": 22,
+          "case_only": 3,
+          "statuses": {
+            "pass": 3,
+            "rejected": 1,
+            "runtime": 4,
+            "syntax": 12,
+            "wrong": 14
+          }
+        },
+        "generation": {
+          "capped": 0,
+          "generated_tokens": 6977,
+          "wall_sec": 2.2445146239997484,
+          "cpu_sec": 2.2083933489999996,
+          "examples": 128,
+          "step": 1800,
+          "threads": 1,
+          "batch": 48,
+          "max_new_tokens": 192,
+          "input_sha256": "ae12fbbb3fc30063f9ec77c0c67354024d6cdc53c25441db55a207774a22209f",
+          "checkpoint_sha256": "806ff7378a93668522c30a214d81d0122390f47c10ffb5038ca44071bb1b4067"
+        },
+        "predictions": "5ddc7c4d3b051aae3adb0f2cf3b8b776a8c11658d77b5f0269de80b3c949524b"
+      },
+      "mbpp-val": {
+        "all": {
+          "n": 16,
+          "passed": 0,
+          "exact": 0,
+          "valid": 10,
+          "supported": 10,
+          "case_only": 0,
+          "statuses": {
+            "runtime": 4,
+            "syntax": 6,
+            "wrong": 6
+          }
+        },
+        "touched": {
+          "n": 10,
+          "passed": 0,
+          "exact": 0,
+          "valid": 6,
+          "supported": 6,
+          "case_only": 0,
+          "statuses": {
+            "runtime": 1,
+            "syntax": 4,
+            "wrong": 5
+          }
+        },
+        "untouched": {
+          "n": 6,
+          "passed": 0,
+          "exact": 0,
+          "valid": 4,
+          "supported": 4,
+          "case_only": 0,
+          "statuses": {
+            "runtime": 3,
+            "syntax": 2,
+            "wrong": 1
+          }
+        },
+        "generation": {
+          "capped": 1,
+          "generated_tokens": 1119,
+          "wall_sec": 0.2828709189998335,
+          "cpu_sec": 0.282813391,
+          "examples": 16,
+          "step": 1800,
+          "threads": 1,
+          "batch": 48,
+          "max_new_tokens": 192,
+          "input_sha256": "8b50923854874caa033af8719807ff623c2e0f908010f89611f104356f9acb04",
+          "checkpoint_sha256": "806ff7378a93668522c30a214d81d0122390f47c10ffb5038ca44071bb1b4067"
+        },
+        "predictions": "f3c4f8f1d62247caacbb3c8cb6dcfcb130aaca85b9e1add3c78ff1f3a8978805"
+      }
+    },
+    "lexical": {
+      "init": {
+        "mode": "lexical",
+        "strength": 0.8,
+        "changed": 134,
+        "targets": 155,
+        "links": 230,
+        "cpu_seconds": 1.2693778629999999
+      },
+      "train_cpu_s": 423.6954,
+      "broad_val_nll": 1.312863097049863,
+      "checkpoint": "b71c1b39f6bc934796098a93139ab2e0584a5b4a9b485cd60882ad126012f8a6",
+      "broad-val": {
+        "all": {
+          "n": 128,
+          "passed": 16,
+          "exact": 2,
+          "valid": 86,
+          "supported": 85,
+          "case_only": 14,
+          "statuses": {
+            "pass": 16,
+            "rejected": 7,
+            "runtime": 26,
+            "syntax": 42,
+            "unsupported": 1,
+            "wrong": 36
+          }
+        },
+        "touched": {
+          "n": 94,
+          "passed": 11,
+          "exact": 1,
+          "valid": 60,
+          "supported": 59,
+          "case_only": 10,
+          "statuses": {
+            "pass": 11,
+            "rejected": 4,
+            "runtime": 18,
+            "syntax": 34,
+            "unsupported": 1,
+            "wrong": 26
+          }
+        },
+        "untouched": {
+          "n": 34,
+          "passed": 5,
+          "exact": 1,
+          "valid": 26,
+          "supported": 26,
+          "case_only": 4,
+          "statuses": {
+            "pass": 5,
+            "rejected": 3,
+            "runtime": 8,
+            "syntax": 8,
+            "wrong": 10
+          }
+        },
+        "generation": {
+          "capped": 1,
+          "generated_tokens": 7235,
+          "wall_sec": 2.9437594179998996,
+          "cpu_sec": 2.588330378,
+          "examples": 128,
+          "step": 1800,
+          "threads": 1,
+          "batch": 48,
+          "max_new_tokens": 192,
+          "input_sha256": "ae12fbbb3fc30063f9ec77c0c67354024d6cdc53c25441db55a207774a22209f",
+          "checkpoint_sha256": "b71c1b39f6bc934796098a93139ab2e0584a5b4a9b485cd60882ad126012f8a6"
+        },
+        "predictions": "dfba2140c90a17a6dd5acdd803486d309743f5f710083ab44c324c01308569bd"
+      },
+      "mbpp-val": {
+        "all": {
+          "n": 16,
+          "passed": 0,
+          "exact": 0,
+          "valid": 12,
+          "supported": 12,
+          "case_only": 0,
+          "statuses": {
+            "runtime": 4,
+            "syntax": 4,
+            "wrong": 8
+          }
+        },
+        "touched": {
+          "n": 10,
+          "passed": 0,
+          "exact": 0,
+          "valid": 6,
+          "supported": 6,
+          "case_only": 0,
+          "statuses": {
+            "runtime": 2,
+            "syntax": 4,
+            "wrong": 4
+          }
+        },
+        "untouched": {
+          "n": 6,
+          "passed": 0,
+          "exact": 0,
+          "valid": 6,
+          "supported": 6,
+          "case_only": 0,
+          "statuses": {
+            "runtime": 2,
+            "wrong": 4
+          }
+        },
+        "generation": {
+          "capped": 0,
+          "generated_tokens": 910,
+          "wall_sec": 0.1610368789997665,
+          "cpu_sec": 0.15026040399999996,
+          "examples": 16,
+          "step": 1800,
+          "threads": 1,
+          "batch": 48,
+          "max_new_tokens": 192,
+          "input_sha256": "8b50923854874caa033af8719807ff623c2e0f908010f89611f104356f9acb04",
+          "checkpoint_sha256": "b71c1b39f6bc934796098a93139ab2e0584a5b4a9b485cd60882ad126012f8a6"
+        },
+        "predictions": "377c596badd02a3ee8269ba7532211178222e21798a5cdeb077fb2cfb7012ca7"
+      }
+    },
+    "shuffled": {
+      "init": {
+        "mode": "shuffled",
+        "strength": 0.8,
+        "changed": 134,
+        "targets": 155,
+        "links": 230,
+        "cpu_seconds": 1.4947925839999998
+      },
+      "train_cpu_s": 422.3361,
+      "broad_val_nll": 1.3125560943559138,
+      "checkpoint": "329073887c9b02f78a8b1651632ca8b810641227743dd6751857fd9725243fdd",
+      "broad-val": {
+        "all": {
+          "n": 128,
+          "passed": 13,
+          "exact": 1,
+          "valid": 93,
+          "supported": 93,
+          "case_only": 12,
+          "statuses": {
+            "pass": 13,
+            "rejected": 4,
+            "runtime": 25,
+            "syntax": 35,
+            "wrong": 51
+          }
+        },
+        "touched": {
+          "n": 94,
+          "passed": 9,
+          "exact": 1,
+          "valid": 66,
+          "supported": 66,
+          "case_only": 8,
+          "statuses": {
+            "pass": 9,
+            "rejected": 4,
+            "runtime": 16,
+            "syntax": 28,
+            "wrong": 37
+          }
+        },
+        "untouched": {
+          "n": 34,
+          "passed": 4,
+          "exact": 0,
+          "valid": 27,
+          "supported": 27,
+          "case_only": 4,
+          "statuses": {
+            "pass": 4,
+            "runtime": 9,
+            "syntax": 7,
+            "wrong": 14
+          }
+        },
+        "generation": {
+          "capped": 1,
+          "generated_tokens": 7501,
+          "wall_sec": 2.1808183559996905,
+          "cpu_sec": 2.180812798,
+          "examples": 128,
+          "step": 1800,
+          "threads": 1,
+          "batch": 48,
+          "max_new_tokens": 192,
+          "input_sha256": "ae12fbbb3fc30063f9ec77c0c67354024d6cdc53c25441db55a207774a22209f",
+          "checkpoint_sha256": "329073887c9b02f78a8b1651632ca8b810641227743dd6751857fd9725243fdd"
+        },
+        "predictions": "80e507b230b49834277c5ce8e69f2265c8311f7a44a344adc017355507f7bea8"
+      },
+      "mbpp-val": {
+        "all": {
+          "n": 16,
+          "passed": 0,
+          "exact": 0,
+          "valid": 11,
+          "supported": 11,
+          "case_only": 0,
+          "statuses": {
+            "rejected": 1,
+            "runtime": 6,
+            "syntax": 5,
+            "wrong": 4
+          }
+        },
+        "touched": {
+          "n": 10,
+          "passed": 0,
+          "exact": 0,
+          "valid": 8,
+          "supported": 8,
+          "case_only": 0,
+          "statuses": {
+            "runtime": 5,
+            "syntax": 2,
+            "wrong": 3
+          }
+        },
+        "untouched": {
+          "n": 6,
+          "passed": 0,
+          "exact": 0,
+          "valid": 3,
+          "supported": 3,
+          "case_only": 0,
+          "statuses": {
+            "rejected": 1,
+            "runtime": 1,
+            "syntax": 3,
+            "wrong": 1
+          }
+        },
+        "generation": {
+          "capped": 0,
+          "generated_tokens": 1073,
+          "wall_sec": 0.2648460549999072,
+          "cpu_sec": 0.264848752,
+          "examples": 16,
+          "step": 1800,
+          "threads": 1,
+          "batch": 48,
+          "max_new_tokens": 192,
+          "input_sha256": "8b50923854874caa033af8719807ff623c2e0f908010f89611f104356f9acb04",
+          "checkpoint_sha256": "329073887c9b02f78a8b1651632ca8b810641227743dd6751857fd9725243fdd"
+        },
+        "predictions": "750f81853b21b9cfb24cf9bfb914d343fe885aa4d348be3ee36bc3b1e5693352"
+      }
+    }
+  },
+  "paired": {
+    "broad-val": {
+      "lexical_vs_random": {
+        "wins": [
+          "oci/086cfd55fc5e456d4753460fca4b0bf2",
+          "oci/08bb51b67e66f7e76310f1d656db3068",
+          "oci/095a383aff9f92debc4de784e3d02ed7",
+          "oci/19a7ecd718369240360e8c0044cb4b56",
+          "oci/30fa072c8d836412415773b28f3952cd",
+          "oci/341c37336246694ff552b86f7ae850de",
+          "oci/a825f0aefc5d188a72dba7dcd276bb95",
+          "oci/ab914be44e4c8db10fb6e96d1c77694c",
+          "oci/c669bbf25afb25cc79bf64ccfc17bb48",
+          "oci/cb3d2a97121ed5c838b07a0ed90d68a4"
+        ],
+        "losses": [
+          "oci/2a0b26ee999aaf9032d0504c5a1ca0e2",
+          "oci/364d1f75b2a8b853d5532eeae30dc1ea",
+          "oci/3d7806d45fb1ca99fd6f7a4304e9f4e5",
+          "oci/5735be7325c86f4b659765756ca5daed",
+          "oci/57898e3998f53df38288975ccda701b9",
+          "oci/a12ed7f311b86e77488bbd657c033391"
+        ],
+        "both": [
+          "oci/039791ce0ba4400826a5036615223375",
+          "oci/3613e8f77df4c77f65a749beeabf816d",
+          "oci/643548980ad2bae97430d39e72c2cf93",
+          "oci/7809cd6c30c7c9ebe7c99d34a4e025a1",
+          "oci/7f39c267af78de04f22fae7a13095381",
+          "oci/fa4079bd14ec760acbdfbea1326e5c4d"
+        ]
+      },
+      "lexical_vs_shuffled": {
+        "wins": [
+          "oci/039791ce0ba4400826a5036615223375",
+          "oci/08bb51b67e66f7e76310f1d656db3068",
+          "oci/19a7ecd718369240360e8c0044cb4b56",
+          "oci/3613e8f77df4c77f65a749beeabf816d",
+          "oci/7f39c267af78de04f22fae7a13095381",
+          "oci/c669bbf25afb25cc79bf64ccfc17bb48",
+          "oci/cb3d2a97121ed5c838b07a0ed90d68a4"
+        ],
+        "losses": [
+          "oci/2a0b26ee999aaf9032d0504c5a1ca0e2",
+          "oci/364d1f75b2a8b853d5532eeae30dc1ea",
+          "oci/812f79316d41739cbc24ebb527f571d1",
+          "oci/e136b2e2463abcd777a2a0c1476bdc8f"
+        ],
+        "both": [
+          "oci/086cfd55fc5e456d4753460fca4b0bf2",
+          "oci/095a383aff9f92debc4de784e3d02ed7",
+          "oci/30fa072c8d836412415773b28f3952cd",
+          "oci/341c37336246694ff552b86f7ae850de",
+          "oci/643548980ad2bae97430d39e72c2cf93",
+          "oci/7809cd6c30c7c9ebe7c99d34a4e025a1",
+          "oci/a825f0aefc5d188a72dba7dcd276bb95",
+          "oci/ab914be44e4c8db10fb6e96d1c77694c",
+          "oci/fa4079bd14ec760acbdfbea1326e5c4d"
+        ]
+      }
+    },
+    "mbpp-val": {
+      "lexical_vs_random": {
+        "wins": [],
+        "losses": [],
+        "both": []
+      },
+      "lexical_vs_shuffled": {
+        "wins": [],
+        "losses": [],
+        "both": []
+      }
+    }
+  },
+  "shared": {
+    "train": "broad_mix/cache/mixture/mixed.jsonl",
+    "vocab_train": "broad_mix/cache/mixture/vocab.jsonl",
+    "val": "broad_mix/cache/broad-val.jsonl",
+    "model": "rclock",
+    "width": 128,
+    "steps": 1800,
+    "pretrain": null,
+    "presteps": 0,
+    "seed": 17,
+    "threads": 1,
+    "batch": 24,
+    "lr": 0.002,
+    "dropout": 0.0,
+    "address_loss": 0.0,
+    "move_header": 0.0,
+    "byte_rate": 0.0,
+    "symbols": 8,
+    "arg_slots": 4,
+    "arg_control": false,
+    "max_tokens": 1024,
+    "val_every": 300,
+    "log_every": 50,
+    "snapshots": [],
+    "params": 603746,
+    "embedding": [
+      1024,
+      88
+    ],
+    "train_n": 12746,
+    "val_n": 128,
+    "torch": "2.8.0+cpu",
+    "fingerprints": {
+      "train": "b5f307dc76511e4da66a3176fcf2dee3833f16077e40b3713a76ababf947fdd8",
+      "val": "ae12fbbb3fc30063f9ec77c0c67354024d6cdc53c25441db55a207774a22209f",
+      "vocab_train": "34bbbb6a1057cdbc368ea8ece760113970e682923aeecf61e4fe3349e27fe78e"
+    },
+    "tokenizer": "lexical"
+  },
+  "budget": {
+    "step": 1800,
+    "examples": 43134,
+    "source_tokens": 2772198,
+    "target_tokens": 2660324
+  },
+  "vocabulary": "167eff5f876447e66a550e7edd2befed7d7e60c8301f345906371513743df1ad"
+}
