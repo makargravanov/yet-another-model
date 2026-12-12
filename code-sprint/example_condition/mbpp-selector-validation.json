@@ -1,0 +1,136 @@
+{
+  "models": {
+    "lexical": {
+      "n": 16,
+      "passed": 2,
+      "pass_at_1": 0.125,
+      "exact_match": 0.0,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "statuses": {
+        "runtime": 1,
+        "pass": 2,
+        "wrong": 13
+      },
+      "by_family": {
+        "mbpp_direct": {
+          "n": 16,
+          "passed": 2,
+          "pass_at_1": 0.125,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "runtime": 1,
+            "pass": 2,
+            "wrong": 13
+          }
+        }
+      },
+      "by_challenge": {
+        "other": {
+          "n": 16,
+          "passed": 2,
+          "pass_at_1": 0.125,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "runtime": 1,
+            "pass": 2,
+            "wrong": 13
+          }
+        }
+      }
+    },
+    "rank": {
+      "n": 16,
+      "passed": 2,
+      "pass_at_1": 0.125,
+      "exact_match": 0.0,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "statuses": {
+        "runtime": 3,
+        "pass": 2,
+        "wrong": 11
+      },
+      "by_family": {
+        "mbpp_direct": {
+          "n": 16,
+          "passed": 2,
+          "pass_at_1": 0.125,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "runtime": 3,
+            "pass": 2,
+            "wrong": 11
+          }
+        }
+      },
+      "by_challenge": {
+        "other": {
+          "n": 16,
+          "passed": 2,
+          "pass_at_1": 0.125,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "runtime": 3,
+            "pass": 2,
+            "wrong": 11
+          }
+        }
+      }
+    },
+    "rank_and_public": {
+      "n": 16,
+      "passed": 3,
+      "pass_at_1": 0.1875,
+      "exact_match": 0.0,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "statuses": {
+        "runtime": 3,
+        "pass": 3,
+        "wrong": 10
+      },
+      "by_family": {
+        "mbpp_direct": {
+          "n": 16,
+          "passed": 3,
+          "pass_at_1": 0.1875,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "runtime": 3,
+            "pass": 3,
+            "wrong": 10
+          }
+        }
+      },
+      "by_challenge": {
+        "other": {
+          "n": 16,
+          "passed": 3,
+          "pass_at_1": 0.1875,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "runtime": 3,
+            "pass": 3,
+            "wrong": 10
+          }
+        }
+      }
+    }
+  },
+  "query_cpu_s": 0.1775,
+  "n_with_candidate_passing_public": 5,
+  "note": "One unchanged training function. The gate uses visible examples only and falls back to original ranking."
+}

@@ -41,3 +41,11 @@ same train-index and prompt-only hashes. Compare one lexical top hit to
 one reranked hit from those ten, both evaluated as returned code. Keep
 official-role test and independent practical tests distinct. Report no
 generator equivalent claim for picking a subroutine from a stored index.
+
+The producer is `python -B -m broad_mix.seal_final --out DIR --tuned
+broad_mix/tuned-selection.json`. It creates prompt-only/context files locally
+and four compact JSON manifests. Publish **only** the manifests and record
+the verified repo head before running `broad_mix/eval_closed.sh DIR RESULTS`.
+The runner rechecks digests and can reuse finished eval folds. The independent
+contrast summary counts neither/one/both for each of the four paired
+requirements; this is descriptive, not selection evidence.

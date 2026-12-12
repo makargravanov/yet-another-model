@@ -1,0 +1,612 @@
+{
+  "threads": 1,
+  "batch": 48,
+  "max_new_tokens": 192,
+  "params": 603366,
+  "seed": 17,
+  "freeze_sha256": "006b3310b07b9e76eaa2e050259a5b797331aed5a0878a22147e85280d7b2ee9",
+  "training": {
+    "marked": {
+      "event": "train",
+      "step": 1800,
+      "examples": 43134,
+      "target_tokens": 2892300,
+      "lr": 0.0005,
+      "train_nll": 0.15385086309164764,
+      "train_wall_sec": 375.7192,
+      "train_cpu_sec": 375.3867,
+      "source_tokens": 4993943,
+      "val_nll": 1.0413041912141394,
+      "val_token_acc": 0.7765634486945963,
+      "checkpoint_sha256": "8c99c346034a2378a1c631f371ffe483baf4d565a06eb965c34f1be972e75378"
+    },
+    "segmented": {
+      "event": "train",
+      "step": 1800,
+      "examples": 43134,
+      "target_tokens": 2892300,
+      "lr": 0.0005,
+      "train_nll": 0.1346810184791684,
+      "train_wall_sec": 380.0736,
+      "train_cpu_sec": 379.9592,
+      "source_tokens": 4993943,
+      "val_nll": 1.0279600716679473,
+      "val_token_acc": 0.7865209471766849,
+      "checkpoint_sha256": "acd0a83d65cbd9bb625a67bb17c93f7744bcc7a24b288ca24c94c1dfa35996ff"
+    }
+  },
+  "development": {
+    "broad": {
+      "copy": {
+        "n": 128,
+        "passed": 45,
+        "pass_at_1": 0.3515625,
+        "exact_match": 0.0,
+        "syntax_rate": 1.0,
+        "supported_rate": 1.0,
+        "statuses": {
+          "wrong": 65,
+          "pass": 45,
+          "runtime": 10,
+          "rejected": 8
+        }
+      },
+      "predictions": {
+        "marked_clean": {
+          "capped": 0,
+          "generated_tokens": 5420,
+          "cpu_seconds": 0.9466,
+          "peak_cache": {
+            "batch": 48,
+            "padded_source": 140,
+            "source_bytes": 6939456,
+            "history_bytes": 442560,
+            "total_bytes": 7382016
+          },
+          "predictions_sha256": "41576e77d833a3ffb3d25411b88207b580880fb5912ed9e04af335fc1ad472c0",
+          "n": 128,
+          "passed": 2,
+          "pass_at_1": 0.015625,
+          "exact_match": 0.0,
+          "syntax_rate": 0.421875,
+          "supported_rate": 0.421875,
+          "statuses": {
+            "pass": 2,
+            "syntax": 74,
+            "wrong": 33,
+            "rejected": 4,
+            "runtime": 15
+          },
+          "same_ast_as_hint": 0,
+          "verbatim_hint": 0,
+          "passes_same_ast": 0
+        },
+        "segmented_clean": {
+          "capped": 1,
+          "generated_tokens": 6825,
+          "cpu_seconds": 1.4356,
+          "peak_cache": {
+            "batch": 48,
+            "padded_source": 140,
+            "source_bytes": 6939456,
+            "history_bytes": 442560,
+            "total_bytes": 7382016
+          },
+          "identical_clean_replay": 128,
+          "predictions_sha256": "5fcf8c4eba3b7bd943725b444f7ceaeddd3388804ef45d285bc5210378b21b1f",
+          "n": 128,
+          "passed": 5,
+          "pass_at_1": 0.0390625,
+          "exact_match": 0.0078125,
+          "syntax_rate": 0.40625,
+          "supported_rate": 0.3671875,
+          "statuses": {
+            "wrong": 21,
+            "syntax": 76,
+            "rejected": 3,
+            "runtime": 18,
+            "unsupported": 5,
+            "pass": 5
+          },
+          "same_ast_as_hint": 0,
+          "verbatim_hint": 0,
+          "passes_same_ast": 0
+        },
+        "marked_hinted": {
+          "capped": 1,
+          "generated_tokens": 8050,
+          "cpu_seconds": 2.4288,
+          "peak_cache": {
+            "batch": 48,
+            "padded_source": 220,
+            "source_bytes": 10890816,
+            "history_bytes": 442560,
+            "total_bytes": 11333376
+          },
+          "predictions_sha256": "3285d8fa0f9cfdeb788b035a18de0fd11e8fff17ee48cb22d4c3717074ec89fb",
+          "n": 128,
+          "passed": 11,
+          "pass_at_1": 0.0859375,
+          "exact_match": 0.0078125,
+          "syntax_rate": 0.5,
+          "supported_rate": 0.4921875,
+          "statuses": {
+            "runtime": 21,
+            "wrong": 29,
+            "syntax": 64,
+            "pass": 11,
+            "rejected": 2,
+            "unsupported": 1
+          },
+          "same_ast_as_hint": 0,
+          "verbatim_hint": 0,
+          "passes_same_ast": 0
+        },
+        "segmented_hinted": {
+          "capped": 10,
+          "generated_tokens": 8835,
+          "cpu_seconds": 3.0083,
+          "peak_cache": {
+            "batch": 48,
+            "padded_source": 220,
+            "source_bytes": 10901376,
+            "history_bytes": 442560,
+            "total_bytes": 11343936
+          },
+          "predictions_sha256": "4f6b3c67d3945509a0631fb5a5d2d8c3883d8d3181af4fcecd7cf8d01ea3ea26",
+          "n": 128,
+          "passed": 9,
+          "pass_at_1": 0.0703125,
+          "exact_match": 0.0,
+          "syntax_rate": 0.609375,
+          "supported_rate": 0.59375,
+          "statuses": {
+            "wrong": 33,
+            "runtime": 31,
+            "syntax": 50,
+            "pass": 9,
+            "unsupported": 2,
+            "rejected": 3
+          },
+          "same_ast_as_hint": 2,
+          "verbatim_hint": 2,
+          "passes_same_ast": 1
+        }
+      },
+      "all": {
+        "hinted": {
+          "n": 128,
+          "before": 11,
+          "after": 9,
+          "gained": 7,
+          "lost": 9,
+          "both": 2,
+          "neither": 110
+        },
+        "clean": {
+          "n": 128,
+          "before": 2,
+          "after": 5,
+          "gained": 5,
+          "lost": 2,
+          "both": 0,
+          "neither": 121
+        },
+        "marked_add_hint": {
+          "n": 128,
+          "before": 2,
+          "after": 11,
+          "gained": 10,
+          "lost": 1,
+          "both": 1,
+          "neither": 116
+        },
+        "segmented_add_hint": {
+          "n": 128,
+          "before": 5,
+          "after": 9,
+          "gained": 8,
+          "lost": 4,
+          "both": 1,
+          "neither": 115
+        }
+      },
+      "public_retrieval_replayed": 128,
+      "hint_passes": {
+        "hinted": {
+          "n": 45,
+          "before": 6,
+          "after": 6,
+          "gained": 4,
+          "lost": 4,
+          "both": 2,
+          "neither": 35
+        },
+        "clean": {
+          "n": 45,
+          "before": 1,
+          "after": 5,
+          "gained": 5,
+          "lost": 1,
+          "both": 0,
+          "neither": 39
+        },
+        "marked_add_hint": {
+          "n": 45,
+          "before": 1,
+          "after": 6,
+          "gained": 5,
+          "lost": 0,
+          "both": 1,
+          "neither": 39
+        },
+        "segmented_add_hint": {
+          "n": 45,
+          "before": 5,
+          "after": 6,
+          "gained": 5,
+          "lost": 4,
+          "both": 1,
+          "neither": 35
+        }
+      },
+      "hint_fails_guard": {
+        "hinted": {
+          "n": 83,
+          "before": 5,
+          "after": 3,
+          "gained": 3,
+          "lost": 5,
+          "both": 0,
+          "neither": 75
+        },
+        "clean": {
+          "n": 83,
+          "before": 1,
+          "after": 0,
+          "gained": 0,
+          "lost": 1,
+          "both": 0,
+          "neither": 82
+        },
+        "marked_add_hint": {
+          "n": 83,
+          "before": 1,
+          "after": 5,
+          "gained": 5,
+          "lost": 1,
+          "both": 0,
+          "neither": 77
+        },
+        "segmented_add_hint": {
+          "n": 83,
+          "before": 0,
+          "after": 3,
+          "gained": 3,
+          "lost": 0,
+          "both": 0,
+          "neither": 80
+        }
+      },
+      "hint_wrong_answer_or_runtime": {
+        "hinted": {
+          "n": 75,
+          "before": 5,
+          "after": 2,
+          "gained": 2,
+          "lost": 5,
+          "both": 0,
+          "neither": 68
+        },
+        "clean": {
+          "n": 75,
+          "before": 1,
+          "after": 0,
+          "gained": 0,
+          "lost": 1,
+          "both": 0,
+          "neither": 74
+        },
+        "marked_add_hint": {
+          "n": 75,
+          "before": 1,
+          "after": 5,
+          "gained": 5,
+          "lost": 1,
+          "both": 0,
+          "neither": 69
+        },
+        "segmented_add_hint": {
+          "n": 75,
+          "before": 0,
+          "after": 2,
+          "gained": 2,
+          "lost": 0,
+          "both": 0,
+          "neither": 73
+        }
+      },
+      "details_sha256": "d91c4d2d15bcfac3f1f14d829d19048066a2931a036d99cec32a20ee20e063cf"
+    },
+    "mbpp": {
+      "copy": {
+        "n": 16,
+        "passed": 2,
+        "pass_at_1": 0.125,
+        "exact_match": 0.0,
+        "syntax_rate": 1.0,
+        "supported_rate": 1.0,
+        "statuses": {
+          "runtime": 1,
+          "pass": 2,
+          "wrong": 13
+        }
+      },
+      "predictions": {
+        "marked_clean": {
+          "capped": 0,
+          "generated_tokens": 801,
+          "cpu_seconds": 0.09,
+          "peak_cache": {
+            "batch": 16,
+            "padded_source": 71,
+            "source_bytes": 1177136,
+            "history_bytes": 147520,
+            "total_bytes": 1324656
+          },
+          "predictions_sha256": "665e6a7d40a702ee1f0b1e7a35fdacda2c0e50a8a252048c580a6d64e628b066",
+          "n": 16,
+          "passed": 0,
+          "pass_at_1": 0.0,
+          "exact_match": 0.0,
+          "syntax_rate": 0.125,
+          "supported_rate": 0.125,
+          "statuses": {
+            "syntax": 14,
+            "wrong": 1,
+            "rejected": 1
+          },
+          "same_ast_as_hint": 0,
+          "verbatim_hint": 0,
+          "passes_same_ast": 0
+        },
+        "segmented_clean": {
+          "capped": 0,
+          "generated_tokens": 908,
+          "cpu_seconds": 0.0813,
+          "peak_cache": {
+            "batch": 16,
+            "padded_source": 71,
+            "source_bytes": 1177136,
+            "history_bytes": 147520,
+            "total_bytes": 1324656
+          },
+          "identical_clean_replay": 16,
+          "predictions_sha256": "e30584221f7ebd057e6f0c621a00796f953e4a89817ddc0e953b7a179a7f82cc",
+          "n": 16,
+          "passed": 0,
+          "pass_at_1": 0.0,
+          "exact_match": 0.0,
+          "syntax_rate": 0.1875,
+          "supported_rate": 0.125,
+          "statuses": {
+            "syntax": 13,
+            "runtime": 2,
+            "unsupported": 1
+          },
+          "same_ast_as_hint": 0,
+          "verbatim_hint": 0,
+          "passes_same_ast": 0
+        },
+        "marked_hinted": {
+          "capped": 0,
+          "generated_tokens": 1251,
+          "cpu_seconds": 0.3491,
+          "peak_cache": {
+            "batch": 16,
+            "padded_source": 281,
+            "source_bytes": 4634576,
+            "history_bytes": 147520,
+            "total_bytes": 4782096
+          },
+          "predictions_sha256": "f858ae69348fd71e8ff353475159d5def1b6c22e47ec6d0e2bfae33859fedbbe",
+          "n": 16,
+          "passed": 0,
+          "pass_at_1": 0.0,
+          "exact_match": 0.0,
+          "syntax_rate": 0.4375,
+          "supported_rate": 0.4375,
+          "statuses": {
+            "runtime": 2,
+            "syntax": 9,
+            "wrong": 5
+          },
+          "same_ast_as_hint": 0,
+          "verbatim_hint": 0,
+          "passes_same_ast": 0
+        },
+        "segmented_hinted": {
+          "capped": 3,
+          "generated_tokens": 1262,
+          "cpu_seconds": 0.3033,
+          "peak_cache": {
+            "batch": 16,
+            "padded_source": 281,
+            "source_bytes": 4639072,
+            "history_bytes": 147520,
+            "total_bytes": 4786592
+          },
+          "predictions_sha256": "fb460740a60805ad6184985bec808ac99edcbd32753d9b5fd9b74c2e24c1e353",
+          "n": 16,
+          "passed": 0,
+          "pass_at_1": 0.0,
+          "exact_match": 0.0,
+          "syntax_rate": 0.4375,
+          "supported_rate": 0.4375,
+          "statuses": {
+            "syntax": 9,
+            "wrong": 2,
+            "runtime": 5
+          },
+          "same_ast_as_hint": 0,
+          "verbatim_hint": 0,
+          "passes_same_ast": 0
+        }
+      },
+      "all": {
+        "hinted": {
+          "n": 16,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 16
+        },
+        "clean": {
+          "n": 16,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 16
+        },
+        "marked_add_hint": {
+          "n": 16,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 16
+        },
+        "segmented_add_hint": {
+          "n": 16,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 16
+        }
+      },
+      "public_retrieval_replayed": 16,
+      "hint_passes": {
+        "hinted": {
+          "n": 2,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 2
+        },
+        "clean": {
+          "n": 2,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 2
+        },
+        "marked_add_hint": {
+          "n": 2,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 2
+        },
+        "segmented_add_hint": {
+          "n": 2,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 2
+        }
+      },
+      "hint_fails_guard": {
+        "hinted": {
+          "n": 14,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 14
+        },
+        "clean": {
+          "n": 14,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 14
+        },
+        "marked_add_hint": {
+          "n": 14,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 14
+        },
+        "segmented_add_hint": {
+          "n": 14,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 14
+        }
+      },
+      "hint_wrong_answer_or_runtime": {
+        "hinted": {
+          "n": 14,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 14
+        },
+        "clean": {
+          "n": 14,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 14
+        },
+        "marked_add_hint": {
+          "n": 14,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 14
+        },
+        "segmented_add_hint": {
+          "n": 14,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 14
+        }
+      },
+      "details_sha256": "ed0dd75ad7417d9d289663dc2a8edb5537eca94ecbda9a935fcc198619064908"
+    }
+  }
+}

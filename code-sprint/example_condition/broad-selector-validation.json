@@ -1,0 +1,298 @@
+{
+  "models": {
+    "lexical": {
+      "n": 128,
+      "passed": 46,
+      "pass_at_1": 0.359375,
+      "exact_match": 0.0,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "statuses": {
+        "wrong": 64,
+        "pass": 46,
+        "runtime": 10,
+        "rejected": 8
+      },
+      "by_family": {
+        "oci_comprehension": {
+          "n": 21,
+          "passed": 4,
+          "pass_at_1": 0.19047619047619047,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "wrong": 15,
+            "runtime": 2,
+            "pass": 4
+          }
+        },
+        "oci_loop": {
+          "n": 5,
+          "passed": 3,
+          "pass_at_1": 0.6,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "wrong": 2,
+            "pass": 3
+          }
+        },
+        "oci_branch": {
+          "n": 38,
+          "passed": 9,
+          "pass_at_1": 0.23684210526315788,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "pass": 9,
+            "wrong": 22,
+            "runtime": 3,
+            "rejected": 4
+          }
+        },
+        "oci_loop_branch": {
+          "n": 32,
+          "passed": 18,
+          "pass_at_1": 0.5625,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "pass": 18,
+            "wrong": 10,
+            "runtime": 4
+          }
+        },
+        "oci_straight": {
+          "n": 32,
+          "passed": 12,
+          "pass_at_1": 0.375,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "pass": 12,
+            "rejected": 4,
+            "wrong": 15,
+            "runtime": 1
+          }
+        }
+      },
+      "by_challenge": {
+        "other": {
+          "n": 128,
+          "passed": 46,
+          "pass_at_1": 0.359375,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "wrong": 64,
+            "pass": 46,
+            "runtime": 10,
+            "rejected": 8
+          }
+        }
+      }
+    },
+    "rank": {
+      "n": 128,
+      "passed": 54,
+      "pass_at_1": 0.421875,
+      "exact_match": 0.0,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "statuses": {
+        "wrong": 59,
+        "pass": 54,
+        "runtime": 7,
+        "rejected": 8
+      },
+      "by_family": {
+        "oci_comprehension": {
+          "n": 21,
+          "passed": 5,
+          "pass_at_1": 0.23809523809523808,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "wrong": 15,
+            "pass": 5,
+            "runtime": 1
+          }
+        },
+        "oci_loop": {
+          "n": 5,
+          "passed": 3,
+          "pass_at_1": 0.6,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "wrong": 2,
+            "pass": 3
+          }
+        },
+        "oci_branch": {
+          "n": 38,
+          "passed": 10,
+          "pass_at_1": 0.2631578947368421,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "pass": 10,
+            "wrong": 21,
+            "runtime": 3,
+            "rejected": 4
+          }
+        },
+        "oci_loop_branch": {
+          "n": 32,
+          "passed": 20,
+          "pass_at_1": 0.625,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "pass": 20,
+            "wrong": 9,
+            "runtime": 3
+          }
+        },
+        "oci_straight": {
+          "n": 32,
+          "passed": 16,
+          "pass_at_1": 0.5,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "pass": 16,
+            "rejected": 4,
+            "wrong": 12
+          }
+        }
+      },
+      "by_challenge": {
+        "other": {
+          "n": 128,
+          "passed": 54,
+          "pass_at_1": 0.421875,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "wrong": 59,
+            "pass": 54,
+            "runtime": 7,
+            "rejected": 8
+          }
+        }
+      }
+    },
+    "rank_and_public": {
+      "n": 128,
+      "passed": 62,
+      "pass_at_1": 0.484375,
+      "exact_match": 0.0,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "statuses": {
+        "pass": 62,
+        "wrong": 55,
+        "runtime": 5,
+        "rejected": 6
+      },
+      "by_family": {
+        "oci_comprehension": {
+          "n": 21,
+          "passed": 7,
+          "pass_at_1": 0.3333333333333333,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "pass": 7,
+            "wrong": 14
+          }
+        },
+        "oci_loop": {
+          "n": 5,
+          "passed": 4,
+          "pass_at_1": 0.8,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "wrong": 1,
+            "pass": 4
+          }
+        },
+        "oci_branch": {
+          "n": 38,
+          "passed": 12,
+          "pass_at_1": 0.3157894736842105,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "pass": 12,
+            "wrong": 21,
+            "runtime": 2,
+            "rejected": 3
+          }
+        },
+        "oci_loop_branch": {
+          "n": 32,
+          "passed": 21,
+          "pass_at_1": 0.65625,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "pass": 21,
+            "wrong": 8,
+            "runtime": 3
+          }
+        },
+        "oci_straight": {
+          "n": 32,
+          "passed": 18,
+          "pass_at_1": 0.5625,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "pass": 18,
+            "wrong": 11,
+            "rejected": 3
+          }
+        }
+      },
+      "by_challenge": {
+        "other": {
+          "n": 128,
+          "passed": 62,
+          "pass_at_1": 0.484375,
+          "exact_match": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "pass": 62,
+            "wrong": 55,
+            "runtime": 5,
+            "rejected": 6
+          }
+        }
+      }
+    }
+  },
+  "query_cpu_s": 1.6659,
+  "n_with_candidate_passing_public": 87,
+  "note": "One unchanged training function. The gate uses visible examples only and falls back to original ranking."
+}

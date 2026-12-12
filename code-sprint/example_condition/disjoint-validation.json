@@ -1,0 +1,28 @@
+{
+  "broad": {
+    "with_examples": {
+      "n": 128,
+      "sha256": "23c2c59869dc06096eaebd6bf4bdc0f1b0eba93d3474c0ed83c0ddf6a00bcc0f",
+      "hidden_probes": 1023
+    },
+    "clean": {
+      "n": 128,
+      "sha256": "74851734c50be813e0d500702af5e8f31ab1e308ff4f6c74e8cd1f7600d7578f",
+      "hidden_probes": 1023
+    },
+    "removed_duplicate_hidden": 1
+  },
+  "mbpp": {
+    "with_examples": {
+      "n": 16,
+      "sha256": "2537d56a4314ad784e8c372d026bb4c97b4df80b8eb0b2aa14be09e1c6802a8f",
+      "hidden_probes": 32
+    },
+    "clean": {
+      "n": 16,
+      "sha256": "db48043cd4edb1f9edd6e6540c93c8cf2f625fc86e736fd8bac2bfa51587cbd7",
+      "hidden_probes": 32
+    },
+    "removed_duplicate_hidden": 0
+  }
+}

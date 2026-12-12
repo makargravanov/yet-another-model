@@ -1,0 +1,28 @@
+{
+  "seed": 17,
+  "params": 603366,
+  "identical_initial_values": true,
+  "engine_sha256": "9033c3d2a323403b8db39b93d2e604bbbdc310ab0b178f257b53a6163d3f4f3a",
+  "core_sha256": "7ddb4197e87f2c05ad69724f67ea91071f263dd5e993ba8ebe47b6954da31f3b",
+  "plan_sha256": "a783a3b75da9f0b503ad096fcc0e79fc992eba7a3e2af0a0547288864f79ec31",
+  "files": {
+    "benchmark/cache/oci_extended/broad-filtered.jsonl": "ba5f26861af6592075e8137a5d9ca25e18b8561ed68b5a972b9a6be6e1da18ed",
+    "broad_mix/cache/retrieval/train.jsonl": "6036216f0a63e3e17b002d2268eba4a9de399aa691a534eed6d0d0f7c13711f5",
+    "broad_mix/cache/retrieval/mixture/mixed.jsonl": "2c513e1f324d8a13e21230495a53a359ee55d4220a58dfbac8c7f6b5629382ce",
+    "broad_mix/cache/extended-pair/expanded/mixed.jsonl": "57838215e7e2b3a19cee2cb0fb3e3adb42d068aa8c056c974c8741c293e49c22",
+    "broad_mix/cache/extended-pair/expanded/vocab.jsonl": "8ef79733aa0d4544ef10be9d70b2be2ba87e6808340b78f169571e57cc8083f5",
+    "broad_mix/retrieval_prepare.py": "72a053c2783f9da2598b836b317abe406399ba5ceb34c67042a4d1b9322c3206",
+    "broad_mix/cache/broad-val.jsonl": "ae12fbbb3fc30063f9ec77c0c67354024d6cdc53c25441db55a207774a22209f",
+    "broad_mix/cache/retrieval/broad-val.jsonl": "14a4bc849ffd9291053a26c14cc66b47f8eb3fb590261664f498ba365756a085",
+    "benchmark/cache/mbpp/val.jsonl": "8b50923854874caa033af8719807ff623c2e0f908010f89611f104356f9acb04",
+    "broad_mix/cache/retrieval/mbpp-val.jsonl": "285b459aa11d9c48d35bab4007fafc21fcf9921fc6eb8244d68066f48a960cfe"
+  },
+  "training_rows": 12746,
+  "hint_count": 8922,
+  "old_source_tokens": 1904633,
+  "paired_source_tokens": 1476377,
+  "unchanged_target_tokens": 854854,
+  "same_targets_verified": true,
+  "lexical_items": 1024,
+  "marker_id": 33
+}
