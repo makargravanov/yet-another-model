@@ -46,7 +46,7 @@ def score(data):
         for label,j in (("tfidf",0),("rerank",selected)):
             predictions[label][uid]=dict(id=uid,code=selector.examples[scores[j]["id"]]["code"])
     tasks=sealed(Path(data["tasks"]),data["tasks_sha256"])
-    if (tasks.keys()!=prompts.keys() or {r["split"] for r in tasks.values()}!={"test"}
+    if (tasks.keys()!=prompts.keys() or {r["split"] for r in tasks.values()} not in ({"test"},{"external"})
             or any(r["prompt"]!=tasks[u]["prompt"] for u,r in prompts.items())):
         raise ValueError("Prompt data and guard tasks don't agree.")
     metric={}
