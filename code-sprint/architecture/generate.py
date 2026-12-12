@@ -11,7 +11,7 @@ from torch.nn.utils.rnn import pad_sequence
 if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from architecture.common import encode_prompt, fingerprint, rows
+from architecture.common import encode_source, fingerprint, rows
 from architecture.lex import PAD, BOS, EOS, Vocabulary
 from architecture.models import build
 
@@ -19,7 +19,8 @@ from architecture.models import build
 def load(path):
     checkpoint = torch.load(path, map_location="cpu", weights_only=True)
     config = checkpoint["config"]
-    vocab = Vocabulary(checkpoint["tokens"], config.get("symbols", 0))
+    vocab = Vocabulary(checkpoint["tokens"], config.get("symbols", 0), config.get("arg_slots", 0),
+                       config.get("arg_control", False))
     model = build(config["model"], len(vocab.tokens), config["width"])
     model.load_state_dict(checkpoint["state_dict"])
     return model.eval(), vocab, checkpoint["meta"]
@@ -47,7 +48,7 @@ def generate(model, vocab, inputs, batch_size=48, max_new_tokens=192):
     for start in range(0, len(inputs), batch_size):
         batch = inputs[start:start + batch_size]
         bindings = [vocab.bindings(row["prompt"]) for row in batch]
-        x = pad_sequence([encode_prompt(vocab, row["prompt"], bind) for row, bind in zip(batch, bindings)],
+        x = pad_sequence([encode_source(vocab, row["prompt"], bind) for row, bind in zip(batch, bindings)],
                          batch_first=True, padding_value=PAD)
         if x.size(1) > 2048:
             raise ValueError("A prompt exceeds the paired 2048-token context")

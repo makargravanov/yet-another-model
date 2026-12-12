@@ -22,9 +22,13 @@ def encode_prompt(vocab, text, bindings=None):
     return torch.tensor([BOS, *vocab.encode(text, bindings), EOS], dtype=torch.long)
 
 
+def encode_source(vocab, text, bindings=None):
+    return torch.tensor([BOS, *vocab.encode_source(text, bindings), EOS], dtype=torch.long)
+
+
 def encode_pair(vocab, row):
     bindings = vocab.bindings(row["prompt"])
-    return encode_prompt(vocab, row["prompt"], bindings), encode_prompt(vocab, row["code"], bindings)
+    return encode_source(vocab, row["prompt"], bindings), encode_prompt(vocab, row["code"], bindings)
 
 
 def batch(pairs):

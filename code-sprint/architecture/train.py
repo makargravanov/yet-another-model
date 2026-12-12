@@ -45,11 +45,17 @@ def arguments():
     p.add_argument("--byte-rate", type=float, default=0.0,
                    help="Train-only probability of decomposing a prompt word into UTF-8 bytes")
     p.add_argument("--symbols", type=int, default=0, help="Local reversible numeral slots (0=off)")
+    p.add_argument("--arg-slots", type=int, default=0,
+                   help="Reversible positional slots for explicit argument names")
+    p.add_argument("--arg-control", action="store_true",
+                   help="Reserve argument slots but never bind them (matched parameters)")
     p.add_argument("--max-tokens", type=int, default=1024)
     p.add_argument("--val-every", type=int, default=250)
     p.add_argument("--log-every", type=int, default=50)
     p.add_argument("--snapshots", type=int, nargs="*", default=[])
     args = p.parse_args()
+    if args.arg_control and not args.arg_slots:
+        p.error("--arg-control requires --arg-slots")
     if args.address_loss < 0 or (args.address_loss and args.model not in (
             "clock", "paced", "dual", "stencil", "rclock")):
         p.error("--address-loss must be nonnegative and requires learned clock rates")
@@ -141,7 +147,8 @@ def main(args):
     if not lex_rows or any(row.get("split", "train") != "train" for row in lex_rows):
         raise ValueError("Vocabulary data must be a non-empty train split")
     texts = [row[k] for row in lex_rows for k in ("prompt", "code")]
-    vocab = Vocabulary.fit(texts + [row["text"] for row in corpus], args.max_tokens, symbols=args.symbols)
+    vocab = Vocabulary.fit(texts + [row["text"] for row in corpus], args.max_tokens, symbols=args.symbols, arg_slots=args.arg_slots,
+                           arg_control=args.arg_control)
     model = build(args.model, len(vocab.tokens), args.width, args.dropout)
     if parameter_count(model) > 10_000_000:
         raise ValueError("Model exceeds the experiment's 10M limit")
