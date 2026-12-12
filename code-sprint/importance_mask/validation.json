@@ -1,0 +1,796 @@
+{
+  "test_template_source": "a6d80fab69795c504e1376553048c1f04ac62f33ca23333000b5c3aad307ec82",
+  "scorer_source": "a93b7b7fdcf6040658381cc09624f32e06b88c1db74db34cd0e36dd62a39e0fa",
+  "data_definition": "117981e9c416609e8f449f5f1ed5386bb693391d96838d0f5ba2be964ac16a60",
+  "oci_dev": "dcd0d2bf8b036bd49c065020f94454cbd2f598589e44e6dfd528a38683599592",
+  "n": 39,
+  "framing": [
+    "clean",
+    "markers_before",
+    "markers_after",
+    "before_3",
+    "before_6",
+    "after_3",
+    "after_6"
+  ],
+  "checkpoints": {
+    "stencil-17_plain": "dbac9fcf79235e62bb6f9505a32b80c30740124a515831ab13caa67e0bdf7d98",
+    "stencil-17_noise_aug": "34c97f746a5f4f0f65c12b05100ec63597ef2757c289d0d70a1fe8cae3849547",
+    "stencil-83_plain": "a2d31d6fb74bd7187ccd6096771dfa6bea335df245b2b75239f3ef4f946428cc",
+    "stencil-83_noise_aug": "8345f0ca581a36d44e2e6b7a0fccfbfe85d7e0588df014e8a7268560f7f4d222",
+    "rotary-17_plain": "2ee8fd3d8cadd26bf1716ebb107ded7f7198540259b9b225ea631ed7065e9b41",
+    "rotary-17_noise_aug": "6af85fbef36691c6070f354c109750875fe7c24f0b87906ea514d70b57c25f42",
+    "rotary-83_plain": "b50e28170013900857f184ae9f33698fb08773ac6f7019702611331c7e02081e",
+    "rotary-83_noise_aug": "63303562b08b368a225d34b4b141517b817b877bebf439baa7c81d2f96c857e1"
+  },
+  "models": {
+    "stencil-17": {
+      "plain": {
+        "train_cpu_sec": 102.2654,
+        "source_tokens": 4778402,
+        "cases": {
+          "clean": {
+            "passed": 37,
+            "n": 39,
+            "statuses": {
+              "pass": 37,
+              "wrong": 2
+            },
+            "cpu_sec": 0.1348,
+            "min_tokens": 82,
+            "max_tokens": 227,
+            "avg_tokens": 139.31
+          },
+          "markers_before": {
+            "passed": 36,
+            "n": 39,
+            "statuses": {
+              "pass": 36,
+              "wrong": 3
+            },
+            "cpu_sec": 0.1325,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "markers_after": {
+            "passed": 37,
+            "n": 39,
+            "statuses": {
+              "pass": 37,
+              "wrong": 2
+            },
+            "cpu_sec": 0.1301,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "before_3": {
+            "passed": 29,
+            "n": 39,
+            "statuses": {
+              "pass": 29,
+              "runtime": 1,
+              "wrong": 9
+            },
+            "cpu_sec": 0.2499,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "before_6": {
+            "passed": 27,
+            "n": 39,
+            "statuses": {
+              "pass": 27,
+              "runtime": 1,
+              "wrong": 11
+            },
+            "cpu_sec": 0.4167,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          },
+          "after_3": {
+            "passed": 29,
+            "n": 39,
+            "statuses": {
+              "pass": 29,
+              "runtime": 1,
+              "wrong": 9
+            },
+            "cpu_sec": 0.2463,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "after_6": {
+            "passed": 27,
+            "n": 39,
+            "statuses": {
+              "pass": 27,
+              "runtime": 1,
+              "wrong": 11
+            },
+            "cpu_sec": 0.3645,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          }
+        }
+      },
+      "noise_aug": {
+        "train_cpu_sec": 172.7274,
+        "source_tokens": 8234109,
+        "cases": {
+          "clean": {
+            "passed": 37,
+            "n": 39,
+            "statuses": {
+              "pass": 37,
+              "wrong": 1,
+              "runtime": 1
+            },
+            "cpu_sec": 0.1249,
+            "min_tokens": 82,
+            "max_tokens": 227,
+            "avg_tokens": 139.31
+          },
+          "markers_before": {
+            "passed": 36,
+            "n": 39,
+            "statuses": {
+              "pass": 36,
+              "wrong": 2,
+              "runtime": 1
+            },
+            "cpu_sec": 0.1304,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "markers_after": {
+            "passed": 36,
+            "n": 39,
+            "statuses": {
+              "pass": 36,
+              "wrong": 2,
+              "runtime": 1
+            },
+            "cpu_sec": 0.1276,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "before_3": {
+            "passed": 23,
+            "n": 39,
+            "statuses": {
+              "pass": 23,
+              "wrong": 16
+            },
+            "cpu_sec": 0.2433,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "before_6": {
+            "passed": 22,
+            "n": 39,
+            "statuses": {
+              "pass": 22,
+              "wrong": 17
+            },
+            "cpu_sec": 0.3655,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          },
+          "after_3": {
+            "passed": 23,
+            "n": 39,
+            "statuses": {
+              "pass": 23,
+              "wrong": 16
+            },
+            "cpu_sec": 0.2764,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "after_6": {
+            "passed": 22,
+            "n": 39,
+            "statuses": {
+              "pass": 22,
+              "wrong": 17
+            },
+            "cpu_sec": 0.3709,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          }
+        }
+      }
+    },
+    "stencil-83": {
+      "plain": {
+        "train_cpu_sec": 99.7966,
+        "source_tokens": 4777361,
+        "cases": {
+          "clean": {
+            "passed": 35,
+            "n": 39,
+            "statuses": {
+              "pass": 35,
+              "wrong": 3,
+              "runtime": 1
+            },
+            "cpu_sec": 0.1251,
+            "min_tokens": 82,
+            "max_tokens": 227,
+            "avg_tokens": 139.31
+          },
+          "markers_before": {
+            "passed": 34,
+            "n": 39,
+            "statuses": {
+              "pass": 34,
+              "wrong": 4,
+              "runtime": 1
+            },
+            "cpu_sec": 0.1281,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "markers_after": {
+            "passed": 36,
+            "n": 39,
+            "statuses": {
+              "pass": 36,
+              "runtime": 1,
+              "wrong": 2
+            },
+            "cpu_sec": 0.131,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "before_3": {
+            "passed": 23,
+            "n": 39,
+            "statuses": {
+              "pass": 23,
+              "wrong": 15,
+              "runtime": 1
+            },
+            "cpu_sec": 0.2477,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "before_6": {
+            "passed": 23,
+            "n": 39,
+            "statuses": {
+              "pass": 23,
+              "wrong": 15,
+              "runtime": 1
+            },
+            "cpu_sec": 0.3626,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          },
+          "after_3": {
+            "passed": 25,
+            "n": 39,
+            "statuses": {
+              "pass": 25,
+              "wrong": 13,
+              "runtime": 1
+            },
+            "cpu_sec": 0.2465,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "after_6": {
+            "passed": 23,
+            "n": 39,
+            "statuses": {
+              "pass": 23,
+              "wrong": 15,
+              "runtime": 1
+            },
+            "cpu_sec": 0.3813,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          }
+        }
+      },
+      "noise_aug": {
+        "train_cpu_sec": 174.0243,
+        "source_tokens": 8239807,
+        "cases": {
+          "clean": {
+            "passed": 37,
+            "n": 39,
+            "statuses": {
+              "pass": 37,
+              "wrong": 1,
+              "runtime": 1
+            },
+            "cpu_sec": 0.125,
+            "min_tokens": 82,
+            "max_tokens": 227,
+            "avg_tokens": 139.31
+          },
+          "markers_before": {
+            "passed": 37,
+            "n": 39,
+            "statuses": {
+              "pass": 37,
+              "wrong": 1,
+              "runtime": 1
+            },
+            "cpu_sec": 0.131,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "markers_after": {
+            "passed": 37,
+            "n": 39,
+            "statuses": {
+              "pass": 37,
+              "wrong": 1,
+              "runtime": 1
+            },
+            "cpu_sec": 0.1312,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "before_3": {
+            "passed": 26,
+            "n": 39,
+            "statuses": {
+              "pass": 26,
+              "wrong": 12,
+              "runtime": 1
+            },
+            "cpu_sec": 0.2486,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "before_6": {
+            "passed": 23,
+            "n": 39,
+            "statuses": {
+              "pass": 23,
+              "wrong": 16
+            },
+            "cpu_sec": 0.3511,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          },
+          "after_3": {
+            "passed": 26,
+            "n": 39,
+            "statuses": {
+              "pass": 26,
+              "wrong": 12,
+              "runtime": 1
+            },
+            "cpu_sec": 0.2395,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "after_6": {
+            "passed": 23,
+            "n": 39,
+            "statuses": {
+              "pass": 23,
+              "wrong": 16
+            },
+            "cpu_sec": 0.3898,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          }
+        }
+      }
+    },
+    "rotary-17": {
+      "plain": {
+        "train_cpu_sec": 204.2229,
+        "source_tokens": 4778402,
+        "cases": {
+          "clean": {
+            "passed": 32,
+            "n": 39,
+            "statuses": {
+              "pass": 32,
+              "wrong": 7
+            },
+            "cpu_sec": 0.187,
+            "min_tokens": 82,
+            "max_tokens": 227,
+            "avg_tokens": 139.31
+          },
+          "markers_before": {
+            "passed": 31,
+            "n": 39,
+            "statuses": {
+              "pass": 31,
+              "wrong": 8
+            },
+            "cpu_sec": 0.1958,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "markers_after": {
+            "passed": 31,
+            "n": 39,
+            "statuses": {
+              "pass": 31,
+              "wrong": 8
+            },
+            "cpu_sec": 0.1883,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "before_3": {
+            "passed": 23,
+            "n": 39,
+            "statuses": {
+              "wrong": 16,
+              "pass": 23
+            },
+            "cpu_sec": 0.7671,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "before_6": {
+            "passed": 22,
+            "n": 39,
+            "statuses": {
+              "wrong": 17,
+              "pass": 22
+            },
+            "cpu_sec": 1.8215,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          },
+          "after_3": {
+            "passed": 25,
+            "n": 39,
+            "statuses": {
+              "pass": 25,
+              "wrong": 14
+            },
+            "cpu_sec": 0.7499,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "after_6": {
+            "passed": 22,
+            "n": 39,
+            "statuses": {
+              "wrong": 16,
+              "pass": 22,
+              "runtime": 1
+            },
+            "cpu_sec": 1.7816,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          }
+        }
+      },
+      "noise_aug": {
+        "train_cpu_sec": 520.9873,
+        "source_tokens": 8234109,
+        "cases": {
+          "clean": {
+            "passed": 29,
+            "n": 39,
+            "statuses": {
+              "pass": 29,
+              "wrong": 9,
+              "runtime": 1
+            },
+            "cpu_sec": 0.1787,
+            "min_tokens": 82,
+            "max_tokens": 227,
+            "avg_tokens": 139.31
+          },
+          "markers_before": {
+            "passed": 28,
+            "n": 39,
+            "statuses": {
+              "pass": 28,
+              "wrong": 10,
+              "runtime": 1
+            },
+            "cpu_sec": 0.1973,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "markers_after": {
+            "passed": 29,
+            "n": 39,
+            "statuses": {
+              "pass": 29,
+              "wrong": 9,
+              "runtime": 1
+            },
+            "cpu_sec": 0.2012,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "before_3": {
+            "passed": 17,
+            "n": 39,
+            "statuses": {
+              "pass": 17,
+              "wrong": 20,
+              "runtime": 2
+            },
+            "cpu_sec": 0.7292,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "before_6": {
+            "passed": 16,
+            "n": 39,
+            "statuses": {
+              "wrong": 21,
+              "pass": 16,
+              "runtime": 2
+            },
+            "cpu_sec": 1.7144,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          },
+          "after_3": {
+            "passed": 18,
+            "n": 39,
+            "statuses": {
+              "wrong": 19,
+              "pass": 18,
+              "runtime": 2
+            },
+            "cpu_sec": 0.7305,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "after_6": {
+            "passed": 16,
+            "n": 39,
+            "statuses": {
+              "wrong": 21,
+              "pass": 16,
+              "runtime": 2
+            },
+            "cpu_sec": 1.7376,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          }
+        }
+      }
+    },
+    "rotary-83": {
+      "plain": {
+        "train_cpu_sec": 203.2618,
+        "source_tokens": 4777361,
+        "cases": {
+          "clean": {
+            "passed": 33,
+            "n": 39,
+            "statuses": {
+              "pass": 33,
+              "runtime": 1,
+              "wrong": 5
+            },
+            "cpu_sec": 0.1728,
+            "min_tokens": 82,
+            "max_tokens": 227,
+            "avg_tokens": 139.31
+          },
+          "markers_before": {
+            "passed": 33,
+            "n": 39,
+            "statuses": {
+              "pass": 33,
+              "wrong": 6
+            },
+            "cpu_sec": 0.1855,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "markers_after": {
+            "passed": 30,
+            "n": 39,
+            "statuses": {
+              "pass": 30,
+              "wrong": 8,
+              "runtime": 1
+            },
+            "cpu_sec": 0.1864,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "before_3": {
+            "passed": 25,
+            "n": 39,
+            "statuses": {
+              "pass": 25,
+              "wrong": 13,
+              "runtime": 1
+            },
+            "cpu_sec": 0.734,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "before_6": {
+            "passed": 27,
+            "n": 39,
+            "statuses": {
+              "pass": 27,
+              "wrong": 11,
+              "runtime": 1
+            },
+            "cpu_sec": 1.7365,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          },
+          "after_3": {
+            "passed": 25,
+            "n": 39,
+            "statuses": {
+              "pass": 25,
+              "wrong": 13,
+              "runtime": 1
+            },
+            "cpu_sec": 0.7419,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "after_6": {
+            "passed": 26,
+            "n": 39,
+            "statuses": {
+              "pass": 26,
+              "wrong": 12,
+              "runtime": 1
+            },
+            "cpu_sec": 1.7507,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          }
+        }
+      },
+      "noise_aug": {
+        "train_cpu_sec": 515.4832,
+        "source_tokens": 8239807,
+        "cases": {
+          "clean": {
+            "passed": 26,
+            "n": 39,
+            "statuses": {
+              "pass": 26,
+              "wrong": 12,
+              "runtime": 1
+            },
+            "cpu_sec": 0.1747,
+            "min_tokens": 82,
+            "max_tokens": 227,
+            "avg_tokens": 139.31
+          },
+          "markers_before": {
+            "passed": 25,
+            "n": 39,
+            "statuses": {
+              "pass": 25,
+              "wrong": 13,
+              "runtime": 1
+            },
+            "cpu_sec": 0.2067,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "markers_after": {
+            "passed": 26,
+            "n": 39,
+            "statuses": {
+              "pass": 26,
+              "wrong": 12,
+              "runtime": 1
+            },
+            "cpu_sec": 0.1949,
+            "min_tokens": 111,
+            "max_tokens": 256,
+            "avg_tokens": 168.31
+          },
+          "before_3": {
+            "passed": 21,
+            "n": 39,
+            "statuses": {
+              "pass": 21,
+              "wrong": 17,
+              "runtime": 1
+            },
+            "cpu_sec": 0.7235,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "before_6": {
+            "passed": 22,
+            "n": 39,
+            "statuses": {
+              "pass": 22,
+              "wrong": 16,
+              "runtime": 1
+            },
+            "cpu_sec": 1.7605,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          },
+          "after_3": {
+            "passed": 21,
+            "n": 39,
+            "statuses": {
+              "pass": 21,
+              "wrong": 17,
+              "runtime": 1
+            },
+            "cpu_sec": 0.7523,
+            "min_tokens": 773,
+            "max_tokens": 918,
+            "avg_tokens": 830.31
+          },
+          "after_6": {
+            "passed": 20,
+            "n": 39,
+            "statuses": {
+              "wrong": 17,
+              "pass": 20,
+              "runtime": 2
+            },
+            "cpu_sec": 1.7666,
+            "min_tokens": 1436,
+            "max_tokens": 1581,
+            "avg_tokens": 1493.31
+          }
+        }
+      }
+    }
+  }
+}

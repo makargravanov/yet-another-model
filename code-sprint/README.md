@@ -54,6 +54,7 @@ python reports/paired.py benchmark/data/test.jsonl predictions-a.jsonl predictio
 - [Stencil efficiency and held-out extension](reports/stencil-extension.md)
 - [Long-input CPU and cache costs](reports/CONTEXT_COST.md)
 - [Long-request distractor stress and context-summary audit](reports/LONG_REQUEST.md)
+- [Training with unrelated context: no robustness gain](importance_mask/RESULTS.md)
 - [Direct Python versus a typed operation language](pipeline_dsl/RESULTS.md)
 - [Guard-compatible official MBPP partitions](benchmark/MBPP.md)
 - [First natural-data transfer comparison](natural_mix/MBPP-v1.md)
