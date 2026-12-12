@@ -38,3 +38,10 @@ left functional counts unchanged for these three model/loadout pairs.
 
 [Counts and fingerprints](primary-17-validation.json) ·
 [Differential check](first-stress.json) · [Locked setup](frozen-setup.json)
+
+At an approximately matched CPU budget, the latest saved checkpoints under
+267.84 seconds give Stencil 17/128 (step 1800, 267.84 s), RoPE+clock 13/128
+(step 1200, 263.41 s) and RoPE 15/128 (step 1200, 253.04 s). All three give
+0/16 on MBPP dev at those checkpoints. This compares observed steps with
+the same planned schedule, not interpolated or equal-time-tuned runs.
+[CPU-matched numbers](near-cpu-summary.json).

@@ -1,0 +1,60 @@
+{
+  "cpu_ceiling": 267.8382,
+  "note": "Latest available step at or below minimum final CPU; same schedule, not interpolated.",
+  "models": {
+    "stencil-w128-17": {
+      "step": 1800,
+      "train_cpu_sec": 267.8382,
+      "final_cpu_sec": 267.8382,
+      "params": 603366,
+      "result": {
+        "internal": {
+          "passed": 17,
+          "n": 128,
+          "syntax_rate": 0.6484375
+        },
+        "mbpp": {
+          "passed": 0,
+          "n": 16,
+          "syntax_rate": 0.4375
+        }
+      }
+    },
+    "rclock-w128-17": {
+      "step": 1200,
+      "train_cpu_sec": 263.4054,
+      "final_cpu_sec": 390.656,
+      "params": 603746,
+      "result": {
+        "internal": {
+          "passed": 13,
+          "n": 128,
+          "syntax_rate": 0.8203125
+        },
+        "mbpp": {
+          "passed": 0,
+          "n": 16,
+          "syntax_rate": 0.9375
+        }
+      }
+    },
+    "rotary-w128-17": {
+      "step": 1200,
+      "train_cpu_sec": 253.0407,
+      "final_cpu_sec": 373.7721,
+      "params": 603392,
+      "result": {
+        "internal": {
+          "passed": 15,
+          "n": 128,
+          "syntax_rate": 0.8359375
+        },
+        "mbpp": {
+          "passed": 0,
+          "n": 16,
+          "syntax_rate": 0.875
+        }
+      }
+    }
+  }
+}

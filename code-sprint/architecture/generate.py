@@ -19,8 +19,13 @@ from architecture.models import build
 def load(path):
     checkpoint = torch.load(path, map_location="cpu", weights_only=True)
     config = checkpoint["config"]
-    vocab = Vocabulary(checkpoint["tokens"], config.get("symbols", 0), config.get("arg_slots", 0),
-                       config.get("arg_control", False))
+    vocab_args = (checkpoint["tokens"], config.get("symbols", 0), config.get("arg_slots", 0),
+                  config.get("arg_control", False))
+    if config.get("tokenizer","lexical") == "hybrid":
+        from architecture.hybrid import HybridVocabulary
+        vocab = HybridVocabulary(*vocab_args, merges=checkpoint["merges"])
+    else:
+        vocab = Vocabulary(*vocab_args)
     model = build(config["model"], len(vocab.tokens), config["width"])
     model.load_state_dict(checkpoint["state_dict"])
     return model.eval(), vocab, checkpoint["meta"]

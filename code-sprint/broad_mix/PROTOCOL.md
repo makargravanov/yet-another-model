@@ -64,3 +64,15 @@ uses development metrics only. Preserve all three results, even if worse.
 This is scaling at fixed exposure, not at equal compute across widths.
 If the gate fails, spend time on data/conditioning rather than blindly
 increasing parameter count.
+
+## Tokenizer variant
+
+A lossless hybrid reserves up to 128 vocabulary rows for byte-derived
+pieces of identifiers missing as whole tokens. Train-only, deterministic
+frequency-weighted adjacent merges within each such lexeme; keep
+UTF-8 fallback and public numeric/argument bindings. No new parameter
+rows: lexical and hybrid both have 1,024 entries. The baseline uses
+whole lexical units plus bytes. Stencil width128, same seed17 and 1,800
+steps under identical source rows and targets; token counts and resulting
+batch bucket channels can differ. The quality metric remains actual
+execution in the guard, not shorter text. See [static token counts](token-counts.json).

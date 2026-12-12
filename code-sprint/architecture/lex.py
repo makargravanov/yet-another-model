@@ -94,8 +94,11 @@ class Vocabulary:
             elif bindings and len(part) > 1 and part.isascii() and part.isdigit():
                 result.extend(self.encode(part))
             else:
-                result.extend(BYTE_START + val for val in part.encode("utf-8"))
+                result.extend(self.literal_units(part))
         return result
+
+    def literal_units(self, part):
+        return [BYTE_START + val for val in part.encode("utf-8")]
 
     def decode(self, ids, bindings=None):
         lookup = {slot: val for val, slot in (bindings or {}).items()}

@@ -49,6 +49,7 @@ def arguments():
                    help="Reversible positional slots for explicit argument names")
     p.add_argument("--arg-control", action="store_true",
                    help="Reserve argument slots but never bind them (matched parameters)")
+    p.add_argument("--tokenizer", choices=["lexical", "hybrid"], default="lexical")
     p.add_argument("--max-tokens", type=int, default=1024)
     p.add_argument("--val-every", type=int, default=250)
     p.add_argument("--log-every", type=int, default=50)
@@ -147,7 +148,11 @@ def main(args):
     if not lex_rows or any(row.get("split", "train") != "train" for row in lex_rows):
         raise ValueError("Vocabulary data must be a non-empty train split")
     texts = [row[k] for row in lex_rows for k in ("prompt", "code")]
-    vocab = Vocabulary.fit(texts + [row["text"] for row in corpus], args.max_tokens, symbols=args.symbols, arg_slots=args.arg_slots,
+    vocab_cls = Vocabulary
+    if args.tokenizer == "hybrid":
+        from architecture.hybrid import HybridVocabulary
+        vocab_cls = HybridVocabulary
+    vocab = vocab_cls.fit(texts + [row["text"] for row in corpus], args.max_tokens, symbols=args.symbols, arg_slots=args.arg_slots,
                            arg_control=args.arg_control)
     model = build(args.model, len(vocab.tokens), args.width, args.dropout)
     if parameter_count(model) > 10_000_000:
@@ -168,6 +173,8 @@ def main(args):
         state = {"config": config, "tokens": vocab.tokens,
                  "state_dict": model.state_dict(), "meta": meta}
         path = run / f"{name}.pt"
+        if args.tokenizer == "hybrid":
+            state["merges"] = vocab.merges
         tmp = path.with_suffix(".tmp")
         torch.save(state, tmp)
         os.replace(tmp, path)

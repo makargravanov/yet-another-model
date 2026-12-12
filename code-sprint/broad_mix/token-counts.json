@@ -1,0 +1,37 @@
+{
+  "lexical": {
+    "vocab_size": 1024,
+    "fit_cpu_s": 0.2289,
+    "train": {
+      "source": 819283,
+      "target": 799373,
+      "n": 12746
+    },
+    "dev": {
+      "source": 7028,
+      "target": 8380,
+      "n": 128
+    },
+    "merges": 0
+  },
+  "hybrid": {
+    "vocab_size": 1024,
+    "fit_cpu_s": 0.7504,
+    "train": {
+      "source": 799618,
+      "target": 766033,
+      "n": 12746
+    },
+    "dev": {
+      "source": 6779,
+      "target": 7710,
+      "n": 128
+    },
+    "merges": 152
+  },
+  "checksums": {
+    "fit": "34bbbb6a1057cdbc368ea8ece760113970e682923aeecf61e4fe3349e27fe78e",
+    "train": "b5f307dc76511e4da66a3176fcf2dee3833f16077e40b3713a76ababf947fdd8",
+    "dev": "ae12fbbb3fc30063f9ec77c0c67354024d6cdc53c25441db55a207774a22209f"
+  }
+}
