@@ -1,0 +1,2312 @@
+{
+  "seeds": [
+    17,
+    83
+  ],
+  "stages": {
+    "mixed": {
+      "v13": {
+        "accuracy": {
+          "code_renamed": {
+            "by_seed": [
+              224,
+              241
+            ],
+            "per_seed": 256,
+            "percent": 90.82,
+            "all_in_group_percent": 82.031
+          },
+          "story_renamed": {
+            "by_seed": [
+              204,
+              172
+            ],
+            "per_seed": 256,
+            "percent": 73.438,
+            "all_in_group_percent": 52.734
+          },
+          "story_rephrase": {
+            "by_seed": [
+              254,
+              254
+            ],
+            "per_seed": 256,
+            "percent": 99.219,
+            "all_in_group_percent": 98.438
+          },
+          "copy_and_reassign": {
+            "by_seed": [
+              138,
+              139
+            ],
+            "per_seed": 256,
+            "percent": 54.102,
+            "all_in_group_percent": 14.453
+          },
+          "spaces_0": {
+            "by_seed": [
+              61,
+              35
+            ],
+            "per_seed": 256,
+            "percent": 18.75,
+            "all_in_group_percent": 2.734
+          },
+          "spaces_1": {
+            "by_seed": [
+              256,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "spaces_2": {
+            "by_seed": [
+              58,
+              44
+            ],
+            "per_seed": 256,
+            "percent": 19.922,
+            "all_in_group_percent": 0.781
+          },
+          "spaces_4": {
+            "by_seed": [
+              61,
+              35
+            ],
+            "per_seed": 256,
+            "percent": 18.75,
+            "all_in_group_percent": 1.562
+          },
+          "spaces_8": {
+            "by_seed": [
+              60,
+              29
+            ],
+            "per_seed": 256,
+            "percent": 17.383,
+            "all_in_group_percent": 1.172
+          },
+          "spaces_16": {
+            "by_seed": [
+              54,
+              29
+            ],
+            "per_seed": 256,
+            "percent": 16.211,
+            "all_in_group_percent": 1.172
+          },
+          "asymmetric": {
+            "by_seed": [
+              156,
+              93
+            ],
+            "per_seed": 256,
+            "percent": 48.633,
+            "all_in_group_percent": 23.047
+          },
+          "uneven": {
+            "by_seed": [
+              46,
+              32
+            ],
+            "per_seed": 256,
+            "percent": 15.234,
+            "all_in_group_percent": 2.344
+          },
+          "tabs": {
+            "by_seed": [
+              144,
+              150
+            ],
+            "per_seed": 256,
+            "percent": 57.422,
+            "all_in_group_percent": 29.297
+          },
+          "common_prefix": {
+            "by_seed": [
+              70,
+              130
+            ],
+            "per_seed": 256,
+            "percent": 39.062,
+            "all_in_group_percent": 15.234
+          },
+          "common_suffix": {
+            "by_seed": [
+              46,
+              85
+            ],
+            "per_seed": 256,
+            "percent": 25.586,
+            "all_in_group_percent": 0.391
+          },
+          "overwrite": {
+            "by_seed": [
+              247,
+              255
+            ],
+            "per_seed": 256,
+            "percent": 98.047,
+            "all_in_group_percent": 96.094
+          },
+          "story_2": {
+            "by_seed": [
+              254,
+              254
+            ],
+            "per_seed": 256,
+            "percent": 99.219,
+            "all_in_group_percent": 98.438
+          },
+          "story_3": {
+            "by_seed": [
+              365,
+              370
+            ],
+            "per_seed": 384,
+            "percent": 95.703,
+            "all_in_group_percent": 87.5
+          },
+          "code_3": {
+            "by_seed": [
+              384,
+              384
+            ],
+            "per_seed": 384,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "write_known": {
+            "by_seed": [
+              55,
+              33
+            ],
+            "per_seed": 397,
+            "percent": 11.083,
+            "all_in_group_percent": 11.083
+          },
+          "write_novel": {
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 65,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          }
+        },
+        "bpc": 2.498786,
+        "pairs": [
+          {
+            "operations": [
+              "удвой",
+              "прибавь три"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          },
+          {
+            "operations": [
+              "прибавь три",
+              "вычти два"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          },
+          {
+            "operations": [
+              "вычти два",
+              "возьми модуль"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          },
+          {
+            "operations": [
+              "возьми модуль",
+              "смени знак"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          },
+          {
+            "operations": [
+              "смени знак",
+              "возведи в квадрат"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          },
+          {
+            "operations": [
+              "возведи в квадрат",
+              "удвой"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          }
+        ],
+        "all_pairs": {
+          "by_seed": [
+            0,
+            0
+          ],
+          "per_seed": 384,
+          "percent": 0.0,
+          "all_in_group_percent": 0.0
+        }
+      },
+      "v14": {
+        "accuracy": {
+          "code_renamed": {
+            "by_seed": [
+              197,
+              168
+            ],
+            "per_seed": 256,
+            "percent": 71.289,
+            "all_in_group_percent": 47.266
+          },
+          "story_renamed": {
+            "by_seed": [
+              199,
+              219
+            ],
+            "per_seed": 256,
+            "percent": 81.641,
+            "all_in_group_percent": 65.625
+          },
+          "story_rephrase": {
+            "by_seed": [
+              244,
+              252
+            ],
+            "per_seed": 256,
+            "percent": 96.875,
+            "all_in_group_percent": 93.75
+          },
+          "copy_and_reassign": {
+            "by_seed": [
+              161,
+              144
+            ],
+            "per_seed": 256,
+            "percent": 59.57,
+            "all_in_group_percent": 26.953
+          },
+          "spaces_0": {
+            "by_seed": [
+              148,
+              112
+            ],
+            "per_seed": 256,
+            "percent": 50.781,
+            "all_in_group_percent": 20.312
+          },
+          "spaces_1": {
+            "by_seed": [
+              255,
+              223
+            ],
+            "per_seed": 256,
+            "percent": 93.359,
+            "all_in_group_percent": 88.672
+          },
+          "spaces_2": {
+            "by_seed": [
+              201,
+              174
+            ],
+            "per_seed": 256,
+            "percent": 73.242,
+            "all_in_group_percent": 46.484
+          },
+          "spaces_4": {
+            "by_seed": [
+              137,
+              131
+            ],
+            "per_seed": 256,
+            "percent": 52.344,
+            "all_in_group_percent": 16.797
+          },
+          "spaces_8": {
+            "by_seed": [
+              111,
+              121
+            ],
+            "per_seed": 256,
+            "percent": 45.312,
+            "all_in_group_percent": 9.375
+          },
+          "spaces_16": {
+            "by_seed": [
+              100,
+              118
+            ],
+            "per_seed": 256,
+            "percent": 42.578,
+            "all_in_group_percent": 7.812
+          },
+          "asymmetric": {
+            "by_seed": [
+              166,
+              131
+            ],
+            "per_seed": 256,
+            "percent": 58.008,
+            "all_in_group_percent": 16.016
+          },
+          "uneven": {
+            "by_seed": [
+              94,
+              110
+            ],
+            "per_seed": 256,
+            "percent": 39.844,
+            "all_in_group_percent": 2.734
+          },
+          "tabs": {
+            "by_seed": [
+              111,
+              91
+            ],
+            "per_seed": 256,
+            "percent": 39.453,
+            "all_in_group_percent": 7.422
+          },
+          "common_prefix": {
+            "by_seed": [
+              117,
+              85
+            ],
+            "per_seed": 256,
+            "percent": 39.453,
+            "all_in_group_percent": 6.641
+          },
+          "common_suffix": {
+            "by_seed": [
+              106,
+              97
+            ],
+            "per_seed": 256,
+            "percent": 39.648,
+            "all_in_group_percent": 3.516
+          },
+          "overwrite": {
+            "by_seed": [
+              199,
+              136
+            ],
+            "per_seed": 256,
+            "percent": 65.43,
+            "all_in_group_percent": 40.234
+          },
+          "story_2": {
+            "by_seed": [
+              252,
+              253
+            ],
+            "per_seed": 256,
+            "percent": 98.633,
+            "all_in_group_percent": 97.266
+          },
+          "story_3": {
+            "by_seed": [
+              360,
+              370
+            ],
+            "per_seed": 384,
+            "percent": 95.052,
+            "all_in_group_percent": 85.938
+          },
+          "code_3": {
+            "by_seed": [
+              326,
+              222
+            ],
+            "per_seed": 384,
+            "percent": 71.354,
+            "all_in_group_percent": 32.812
+          },
+          "write_known": {
+            "by_seed": [
+              358,
+              383
+            ],
+            "per_seed": 397,
+            "percent": 93.325,
+            "all_in_group_percent": 93.325
+          },
+          "write_novel": {
+            "by_seed": [
+              21,
+              16
+            ],
+            "per_seed": 65,
+            "percent": 28.462,
+            "all_in_group_percent": 28.462
+          }
+        },
+        "bpc": 2.51865,
+        "pairs": [
+          {
+            "operations": [
+              "удвой",
+              "прибавь три"
+            ],
+            "by_seed": [
+              33,
+              4
+            ],
+            "per_seed": 64,
+            "percent": 28.906,
+            "all_in_group_percent": 28.906
+          },
+          {
+            "operations": [
+              "прибавь три",
+              "вычти два"
+            ],
+            "by_seed": [
+              0,
+              2
+            ],
+            "per_seed": 64,
+            "percent": 1.562,
+            "all_in_group_percent": 1.562
+          },
+          {
+            "operations": [
+              "вычти два",
+              "возьми модуль"
+            ],
+            "by_seed": [
+              29,
+              42
+            ],
+            "per_seed": 64,
+            "percent": 55.469,
+            "all_in_group_percent": 55.469
+          },
+          {
+            "operations": [
+              "возьми модуль",
+              "смени знак"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          },
+          {
+            "operations": [
+              "смени знак",
+              "возведи в квадрат"
+            ],
+            "by_seed": [
+              59,
+              64
+            ],
+            "per_seed": 64,
+            "percent": 96.094,
+            "all_in_group_percent": 96.094
+          },
+          {
+            "operations": [
+              "возведи в квадрат",
+              "удвой"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          }
+        ],
+        "all_pairs": {
+          "by_seed": [
+            121,
+            112
+          ],
+          "per_seed": 384,
+          "percent": 30.339,
+          "all_in_group_percent": 30.339
+        }
+      }
+    },
+    "fixed": {
+      "v13": {
+        "accuracy": {
+          "code_renamed": {
+            "by_seed": [
+              239,
+              249
+            ],
+            "per_seed": 256,
+            "percent": 95.312,
+            "all_in_group_percent": 90.625
+          },
+          "story_renamed": {
+            "by_seed": [
+              203,
+              160
+            ],
+            "per_seed": 256,
+            "percent": 70.898,
+            "all_in_group_percent": 49.609
+          },
+          "story_rephrase": {
+            "by_seed": [
+              253,
+              254
+            ],
+            "per_seed": 256,
+            "percent": 99.023,
+            "all_in_group_percent": 98.047
+          },
+          "copy_and_reassign": {
+            "by_seed": [
+              131,
+              134
+            ],
+            "per_seed": 256,
+            "percent": 51.758,
+            "all_in_group_percent": 10.547
+          },
+          "spaces_0": {
+            "by_seed": [
+              59,
+              38
+            ],
+            "per_seed": 256,
+            "percent": 18.945,
+            "all_in_group_percent": 2.734
+          },
+          "spaces_1": {
+            "by_seed": [
+              256,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "spaces_2": {
+            "by_seed": [
+              44,
+              61
+            ],
+            "per_seed": 256,
+            "percent": 20.508,
+            "all_in_group_percent": 0.781
+          },
+          "spaces_4": {
+            "by_seed": [
+              40,
+              39
+            ],
+            "per_seed": 256,
+            "percent": 15.43,
+            "all_in_group_percent": 0.0
+          },
+          "spaces_8": {
+            "by_seed": [
+              39,
+              33
+            ],
+            "per_seed": 256,
+            "percent": 14.062,
+            "all_in_group_percent": 0.0
+          },
+          "spaces_16": {
+            "by_seed": [
+              38,
+              31
+            ],
+            "per_seed": 256,
+            "percent": 13.477,
+            "all_in_group_percent": 0.0
+          },
+          "asymmetric": {
+            "by_seed": [
+              160,
+              104
+            ],
+            "per_seed": 256,
+            "percent": 51.562,
+            "all_in_group_percent": 27.344
+          },
+          "uneven": {
+            "by_seed": [
+              38,
+              25
+            ],
+            "per_seed": 256,
+            "percent": 12.305,
+            "all_in_group_percent": 0.391
+          },
+          "tabs": {
+            "by_seed": [
+              152,
+              174
+            ],
+            "per_seed": 256,
+            "percent": 63.672,
+            "all_in_group_percent": 38.281
+          },
+          "common_prefix": {
+            "by_seed": [
+              112,
+              162
+            ],
+            "per_seed": 256,
+            "percent": 53.516,
+            "all_in_group_percent": 26.953
+          },
+          "common_suffix": {
+            "by_seed": [
+              64,
+              86
+            ],
+            "per_seed": 256,
+            "percent": 29.297,
+            "all_in_group_percent": 0.781
+          },
+          "overwrite": {
+            "by_seed": [
+              256,
+              255
+            ],
+            "per_seed": 256,
+            "percent": 99.805,
+            "all_in_group_percent": 99.609
+          },
+          "story_2": {
+            "by_seed": [
+              253,
+              255
+            ],
+            "per_seed": 256,
+            "percent": 99.219,
+            "all_in_group_percent": 98.438
+          },
+          "story_3": {
+            "by_seed": [
+              366,
+              372
+            ],
+            "per_seed": 384,
+            "percent": 96.094,
+            "all_in_group_percent": 88.281
+          },
+          "code_3": {
+            "by_seed": [
+              384,
+              384
+            ],
+            "per_seed": 384,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "write_known": {
+            "by_seed": [
+              58,
+              21
+            ],
+            "per_seed": 397,
+            "percent": 9.95,
+            "all_in_group_percent": 9.95
+          },
+          "write_novel": {
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 65,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          }
+        }
+      },
+      "v14": {
+        "accuracy": {
+          "code_renamed": {
+            "by_seed": [
+              229,
+              212
+            ],
+            "per_seed": 256,
+            "percent": 86.133,
+            "all_in_group_percent": 73.047
+          },
+          "story_renamed": {
+            "by_seed": [
+              194,
+              201
+            ],
+            "per_seed": 256,
+            "percent": 77.148,
+            "all_in_group_percent": 58.594
+          },
+          "story_rephrase": {
+            "by_seed": [
+              242,
+              249
+            ],
+            "per_seed": 256,
+            "percent": 95.898,
+            "all_in_group_percent": 91.797
+          },
+          "copy_and_reassign": {
+            "by_seed": [
+              150,
+              143
+            ],
+            "per_seed": 256,
+            "percent": 57.227,
+            "all_in_group_percent": 17.188
+          },
+          "spaces_0": {
+            "by_seed": [
+              157,
+              173
+            ],
+            "per_seed": 256,
+            "percent": 64.453,
+            "all_in_group_percent": 37.891
+          },
+          "spaces_1": {
+            "by_seed": [
+              256,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "spaces_2": {
+            "by_seed": [
+              254,
+              251
+            ],
+            "per_seed": 256,
+            "percent": 98.633,
+            "all_in_group_percent": 97.266
+          },
+          "spaces_4": {
+            "by_seed": [
+              206,
+              180
+            ],
+            "per_seed": 256,
+            "percent": 75.391,
+            "all_in_group_percent": 55.078
+          },
+          "spaces_8": {
+            "by_seed": [
+              142,
+              127
+            ],
+            "per_seed": 256,
+            "percent": 52.539,
+            "all_in_group_percent": 21.875
+          },
+          "spaces_16": {
+            "by_seed": [
+              113,
+              114
+            ],
+            "per_seed": 256,
+            "percent": 44.336,
+            "all_in_group_percent": 14.453
+          },
+          "asymmetric": {
+            "by_seed": [
+              236,
+              194
+            ],
+            "per_seed": 256,
+            "percent": 83.984,
+            "all_in_group_percent": 67.969
+          },
+          "uneven": {
+            "by_seed": [
+              166,
+              126
+            ],
+            "per_seed": 256,
+            "percent": 57.031,
+            "all_in_group_percent": 26.172
+          },
+          "tabs": {
+            "by_seed": [
+              114,
+              97
+            ],
+            "per_seed": 256,
+            "percent": 41.211,
+            "all_in_group_percent": 9.375
+          },
+          "common_prefix": {
+            "by_seed": [
+              154,
+              67
+            ],
+            "per_seed": 256,
+            "percent": 43.164,
+            "all_in_group_percent": 17.188
+          },
+          "common_suffix": {
+            "by_seed": [
+              69,
+              91
+            ],
+            "per_seed": 256,
+            "percent": 31.25,
+            "all_in_group_percent": 1.953
+          },
+          "overwrite": {
+            "by_seed": [
+              247,
+              248
+            ],
+            "per_seed": 256,
+            "percent": 96.68,
+            "all_in_group_percent": 93.359
+          },
+          "story_2": {
+            "by_seed": [
+              247,
+              249
+            ],
+            "per_seed": 256,
+            "percent": 96.875,
+            "all_in_group_percent": 93.75
+          },
+          "story_3": {
+            "by_seed": [
+              355,
+              360
+            ],
+            "per_seed": 384,
+            "percent": 93.099,
+            "all_in_group_percent": 79.688
+          },
+          "code_3": {
+            "by_seed": [
+              380,
+              382
+            ],
+            "per_seed": 384,
+            "percent": 99.219,
+            "all_in_group_percent": 97.656
+          },
+          "write_known": {
+            "by_seed": [
+              126,
+              129
+            ],
+            "per_seed": 397,
+            "percent": 32.116,
+            "all_in_group_percent": 32.116
+          },
+          "write_novel": {
+            "by_seed": [
+              0,
+              10
+            ],
+            "per_seed": 65,
+            "percent": 7.692,
+            "all_in_group_percent": 7.692
+          }
+        }
+      }
+    },
+    "varied": {
+      "v13": {
+        "accuracy": {
+          "code_renamed": {
+            "by_seed": [
+              253,
+              253
+            ],
+            "per_seed": 256,
+            "percent": 98.828,
+            "all_in_group_percent": 97.656
+          },
+          "story_renamed": {
+            "by_seed": [
+              197,
+              153
+            ],
+            "per_seed": 256,
+            "percent": 68.359,
+            "all_in_group_percent": 46.875
+          },
+          "story_rephrase": {
+            "by_seed": [
+              255,
+              255
+            ],
+            "per_seed": 256,
+            "percent": 99.609,
+            "all_in_group_percent": 99.219
+          },
+          "copy_and_reassign": {
+            "by_seed": [
+              135,
+              125
+            ],
+            "per_seed": 256,
+            "percent": 50.781,
+            "all_in_group_percent": 9.766
+          },
+          "spaces_0": {
+            "by_seed": [
+              256,
+              255
+            ],
+            "per_seed": 256,
+            "percent": 99.805,
+            "all_in_group_percent": 99.609
+          },
+          "spaces_1": {
+            "by_seed": [
+              256,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "spaces_2": {
+            "by_seed": [
+              43,
+              49
+            ],
+            "per_seed": 256,
+            "percent": 17.969,
+            "all_in_group_percent": 2.344
+          },
+          "spaces_4": {
+            "by_seed": [
+              50,
+              54
+            ],
+            "per_seed": 256,
+            "percent": 20.312,
+            "all_in_group_percent": 1.953
+          },
+          "spaces_8": {
+            "by_seed": [
+              46,
+              53
+            ],
+            "per_seed": 256,
+            "percent": 19.336,
+            "all_in_group_percent": 1.172
+          },
+          "spaces_16": {
+            "by_seed": [
+              43,
+              48
+            ],
+            "per_seed": 256,
+            "percent": 17.773,
+            "all_in_group_percent": 1.172
+          },
+          "asymmetric": {
+            "by_seed": [
+              256,
+              244
+            ],
+            "per_seed": 256,
+            "percent": 97.656,
+            "all_in_group_percent": 95.312
+          },
+          "uneven": {
+            "by_seed": [
+              50,
+              52
+            ],
+            "per_seed": 256,
+            "percent": 19.922,
+            "all_in_group_percent": 2.344
+          },
+          "tabs": {
+            "by_seed": [
+              151,
+              107
+            ],
+            "per_seed": 256,
+            "percent": 50.391,
+            "all_in_group_percent": 23.828
+          },
+          "common_prefix": {
+            "by_seed": [
+              127,
+              179
+            ],
+            "per_seed": 256,
+            "percent": 59.766,
+            "all_in_group_percent": 33.984
+          },
+          "common_suffix": {
+            "by_seed": [
+              49,
+              99
+            ],
+            "per_seed": 256,
+            "percent": 28.906,
+            "all_in_group_percent": 0.391
+          },
+          "overwrite": {
+            "by_seed": [
+              245,
+              254
+            ],
+            "per_seed": 256,
+            "percent": 97.461,
+            "all_in_group_percent": 94.922
+          },
+          "story_2": {
+            "by_seed": [
+              254,
+              255
+            ],
+            "per_seed": 256,
+            "percent": 99.414,
+            "all_in_group_percent": 98.828
+          },
+          "story_3": {
+            "by_seed": [
+              365,
+              370
+            ],
+            "per_seed": 384,
+            "percent": 95.703,
+            "all_in_group_percent": 87.5
+          },
+          "code_3": {
+            "by_seed": [
+              384,
+              384
+            ],
+            "per_seed": 384,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "write_known": {
+            "by_seed": [
+              58,
+              17
+            ],
+            "per_seed": 397,
+            "percent": 9.446,
+            "all_in_group_percent": 9.446
+          },
+          "write_novel": {
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 65,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          }
+        }
+      },
+      "v14": {
+        "accuracy": {
+          "code_renamed": {
+            "by_seed": [
+              226,
+              202
+            ],
+            "per_seed": 256,
+            "percent": 83.594,
+            "all_in_group_percent": 67.969
+          },
+          "story_renamed": {
+            "by_seed": [
+              189,
+              193
+            ],
+            "per_seed": 256,
+            "percent": 74.609,
+            "all_in_group_percent": 54.688
+          },
+          "story_rephrase": {
+            "by_seed": [
+              232,
+              239
+            ],
+            "per_seed": 256,
+            "percent": 91.992,
+            "all_in_group_percent": 83.984
+          },
+          "copy_and_reassign": {
+            "by_seed": [
+              143,
+              149
+            ],
+            "per_seed": 256,
+            "percent": 57.031,
+            "all_in_group_percent": 16.406
+          },
+          "spaces_0": {
+            "by_seed": [
+              256,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "spaces_1": {
+            "by_seed": [
+              256,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "spaces_2": {
+            "by_seed": [
+              256,
+              252
+            ],
+            "per_seed": 256,
+            "percent": 99.219,
+            "all_in_group_percent": 98.438
+          },
+          "spaces_4": {
+            "by_seed": [
+              238,
+              200
+            ],
+            "per_seed": 256,
+            "percent": 85.547,
+            "all_in_group_percent": 73.047
+          },
+          "spaces_8": {
+            "by_seed": [
+              169,
+              138
+            ],
+            "per_seed": 256,
+            "percent": 59.961,
+            "all_in_group_percent": 32.031
+          },
+          "spaces_16": {
+            "by_seed": [
+              123,
+              113
+            ],
+            "per_seed": 256,
+            "percent": 46.094,
+            "all_in_group_percent": 19.141
+          },
+          "asymmetric": {
+            "by_seed": [
+              256,
+              253
+            ],
+            "per_seed": 256,
+            "percent": 99.414,
+            "all_in_group_percent": 98.828
+          },
+          "uneven": {
+            "by_seed": [
+              234,
+              175
+            ],
+            "per_seed": 256,
+            "percent": 79.883,
+            "all_in_group_percent": 62.5
+          },
+          "tabs": {
+            "by_seed": [
+              132,
+              126
+            ],
+            "per_seed": 256,
+            "percent": 50.391,
+            "all_in_group_percent": 19.922
+          },
+          "common_prefix": {
+            "by_seed": [
+              131,
+              106
+            ],
+            "per_seed": 256,
+            "percent": 46.289,
+            "all_in_group_percent": 16.406
+          },
+          "common_suffix": {
+            "by_seed": [
+              66,
+              104
+            ],
+            "per_seed": 256,
+            "percent": 33.203,
+            "all_in_group_percent": 1.953
+          },
+          "overwrite": {
+            "by_seed": [
+              255,
+              247
+            ],
+            "per_seed": 256,
+            "percent": 98.047,
+            "all_in_group_percent": 96.094
+          },
+          "story_2": {
+            "by_seed": [
+              250,
+              246
+            ],
+            "per_seed": 256,
+            "percent": 96.875,
+            "all_in_group_percent": 93.75
+          },
+          "story_3": {
+            "by_seed": [
+              351,
+              360
+            ],
+            "per_seed": 384,
+            "percent": 92.578,
+            "all_in_group_percent": 79.688
+          },
+          "code_3": {
+            "by_seed": [
+              381,
+              381
+            ],
+            "per_seed": 384,
+            "percent": 99.219,
+            "all_in_group_percent": 97.656
+          },
+          "write_known": {
+            "by_seed": [
+              35,
+              37
+            ],
+            "per_seed": 397,
+            "percent": 9.068,
+            "all_in_group_percent": 9.068
+          },
+          "write_novel": {
+            "by_seed": [
+              0,
+              4
+            ],
+            "per_seed": 65,
+            "percent": 3.077,
+            "all_in_group_percent": 3.077
+          }
+        }
+      }
+    },
+    "balanced": {
+      "v13": {
+        "accuracy": {
+          "code_renamed": {
+            "by_seed": [
+              254,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 99.609,
+            "all_in_group_percent": 99.219
+          },
+          "story_renamed": {
+            "by_seed": [
+              193,
+              164
+            ],
+            "per_seed": 256,
+            "percent": 69.727,
+            "all_in_group_percent": 48.438
+          },
+          "story_rephrase": {
+            "by_seed": [
+              255,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 99.805,
+            "all_in_group_percent": 99.609
+          },
+          "copy_and_reassign": {
+            "by_seed": [
+              145,
+              144
+            ],
+            "per_seed": 256,
+            "percent": 56.445,
+            "all_in_group_percent": 15.625
+          },
+          "spaces_0": {
+            "by_seed": [
+              255,
+              253
+            ],
+            "per_seed": 256,
+            "percent": 99.219,
+            "all_in_group_percent": 98.438
+          },
+          "spaces_1": {
+            "by_seed": [
+              256,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "spaces_2": {
+            "by_seed": [
+              151,
+              158
+            ],
+            "per_seed": 256,
+            "percent": 60.352,
+            "all_in_group_percent": 22.656
+          },
+          "spaces_4": {
+            "by_seed": [
+              138,
+              135
+            ],
+            "per_seed": 256,
+            "percent": 53.32,
+            "all_in_group_percent": 9.375
+          },
+          "spaces_8": {
+            "by_seed": [
+              131,
+              127
+            ],
+            "per_seed": 256,
+            "percent": 50.391,
+            "all_in_group_percent": 5.469
+          },
+          "spaces_16": {
+            "by_seed": [
+              131,
+              116
+            ],
+            "per_seed": 256,
+            "percent": 48.242,
+            "all_in_group_percent": 4.297
+          },
+          "asymmetric": {
+            "by_seed": [
+              256,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "uneven": {
+            "by_seed": [
+              123,
+              109
+            ],
+            "per_seed": 256,
+            "percent": 45.312,
+            "all_in_group_percent": 1.562
+          },
+          "tabs": {
+            "by_seed": [
+              178,
+              141
+            ],
+            "per_seed": 256,
+            "percent": 62.305,
+            "all_in_group_percent": 35.156
+          },
+          "common_prefix": {
+            "by_seed": [
+              152,
+              140
+            ],
+            "per_seed": 256,
+            "percent": 57.031,
+            "all_in_group_percent": 27.734
+          },
+          "common_suffix": {
+            "by_seed": [
+              82,
+              97
+            ],
+            "per_seed": 256,
+            "percent": 34.961,
+            "all_in_group_percent": 0.781
+          },
+          "overwrite": {
+            "by_seed": [
+              250,
+              253
+            ],
+            "per_seed": 256,
+            "percent": 98.242,
+            "all_in_group_percent": 96.484
+          },
+          "story_2": {
+            "by_seed": [
+              254,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 99.609,
+            "all_in_group_percent": 99.219
+          },
+          "story_3": {
+            "by_seed": [
+              366,
+              373
+            ],
+            "per_seed": 384,
+            "percent": 96.224,
+            "all_in_group_percent": 89.062
+          },
+          "code_3": {
+            "by_seed": [
+              384,
+              384
+            ],
+            "per_seed": 384,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "write_known": {
+            "by_seed": [
+              68,
+              29
+            ],
+            "per_seed": 397,
+            "percent": 12.217,
+            "all_in_group_percent": 12.217
+          },
+          "write_novel": {
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 65,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          }
+        },
+        "bpc": 2.500682,
+        "pairs": [
+          {
+            "operations": [
+              "удвой",
+              "прибавь три"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          },
+          {
+            "operations": [
+              "прибавь три",
+              "вычти два"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          },
+          {
+            "operations": [
+              "вычти два",
+              "возьми модуль"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          },
+          {
+            "operations": [
+              "возьми модуль",
+              "смени знак"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          },
+          {
+            "operations": [
+              "смени знак",
+              "возведи в квадрат"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          },
+          {
+            "operations": [
+              "возведи в квадрат",
+              "удвой"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          }
+        ],
+        "all_pairs": {
+          "by_seed": [
+            0,
+            0
+          ],
+          "per_seed": 384,
+          "percent": 0.0,
+          "all_in_group_percent": 0.0
+        }
+      },
+      "v14": {
+        "accuracy": {
+          "code_renamed": {
+            "by_seed": [
+              231,
+              217
+            ],
+            "per_seed": 256,
+            "percent": 87.5,
+            "all_in_group_percent": 75.781
+          },
+          "story_renamed": {
+            "by_seed": [
+              209,
+              220
+            ],
+            "per_seed": 256,
+            "percent": 83.789,
+            "all_in_group_percent": 71.094
+          },
+          "story_rephrase": {
+            "by_seed": [
+              249,
+              253
+            ],
+            "per_seed": 256,
+            "percent": 98.047,
+            "all_in_group_percent": 96.094
+          },
+          "copy_and_reassign": {
+            "by_seed": [
+              152,
+              150
+            ],
+            "per_seed": 256,
+            "percent": 58.984,
+            "all_in_group_percent": 21.094
+          },
+          "spaces_0": {
+            "by_seed": [
+              256,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "spaces_1": {
+            "by_seed": [
+              256,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "spaces_2": {
+            "by_seed": [
+              256,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "spaces_4": {
+            "by_seed": [
+              256,
+              249
+            ],
+            "per_seed": 256,
+            "percent": 98.633,
+            "all_in_group_percent": 97.266
+          },
+          "spaces_8": {
+            "by_seed": [
+              227,
+              205
+            ],
+            "per_seed": 256,
+            "percent": 84.375,
+            "all_in_group_percent": 70.703
+          },
+          "spaces_16": {
+            "by_seed": [
+              162,
+              163
+            ],
+            "per_seed": 256,
+            "percent": 63.477,
+            "all_in_group_percent": 37.891
+          },
+          "asymmetric": {
+            "by_seed": [
+              256,
+              256
+            ],
+            "per_seed": 256,
+            "percent": 100.0,
+            "all_in_group_percent": 100.0
+          },
+          "uneven": {
+            "by_seed": [
+              256,
+              249
+            ],
+            "per_seed": 256,
+            "percent": 98.633,
+            "all_in_group_percent": 97.266
+          },
+          "tabs": {
+            "by_seed": [
+              130,
+              88
+            ],
+            "per_seed": 256,
+            "percent": 42.578,
+            "all_in_group_percent": 12.109
+          },
+          "common_prefix": {
+            "by_seed": [
+              156,
+              78
+            ],
+            "per_seed": 256,
+            "percent": 45.703,
+            "all_in_group_percent": 19.141
+          },
+          "common_suffix": {
+            "by_seed": [
+              70,
+              95
+            ],
+            "per_seed": 256,
+            "percent": 32.227,
+            "all_in_group_percent": 1.953
+          },
+          "overwrite": {
+            "by_seed": [
+              246,
+              248
+            ],
+            "per_seed": 256,
+            "percent": 96.484,
+            "all_in_group_percent": 92.969
+          },
+          "story_2": {
+            "by_seed": [
+              255,
+              255
+            ],
+            "per_seed": 256,
+            "percent": 99.609,
+            "all_in_group_percent": 99.219
+          },
+          "story_3": {
+            "by_seed": [
+              373,
+              381
+            ],
+            "per_seed": 384,
+            "percent": 98.177,
+            "all_in_group_percent": 94.531
+          },
+          "code_3": {
+            "by_seed": [
+              380,
+              377
+            ],
+            "per_seed": 384,
+            "percent": 98.568,
+            "all_in_group_percent": 95.703
+          },
+          "write_known": {
+            "by_seed": [
+              392,
+              396
+            ],
+            "per_seed": 397,
+            "percent": 99.244,
+            "all_in_group_percent": 99.244
+          },
+          "write_novel": {
+            "by_seed": [
+              32,
+              20
+            ],
+            "per_seed": 65,
+            "percent": 40.0,
+            "all_in_group_percent": 40.0
+          }
+        },
+        "bpc": 2.520017,
+        "pairs": [
+          {
+            "operations": [
+              "удвой",
+              "прибавь три"
+            ],
+            "by_seed": [
+              64,
+              5
+            ],
+            "per_seed": 64,
+            "percent": 53.906,
+            "all_in_group_percent": 53.906
+          },
+          {
+            "operations": [
+              "прибавь три",
+              "вычти два"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          },
+          {
+            "operations": [
+              "вычти два",
+              "возьми модуль"
+            ],
+            "by_seed": [
+              53,
+              59
+            ],
+            "per_seed": 64,
+            "percent": 87.5,
+            "all_in_group_percent": 87.5
+          },
+          {
+            "operations": [
+              "возьми модуль",
+              "смени знак"
+            ],
+            "by_seed": [
+              5,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 3.906,
+            "all_in_group_percent": 3.906
+          },
+          {
+            "operations": [
+              "смени знак",
+              "возведи в квадрат"
+            ],
+            "by_seed": [
+              61,
+              64
+            ],
+            "per_seed": 64,
+            "percent": 97.656,
+            "all_in_group_percent": 97.656
+          },
+          {
+            "operations": [
+              "возведи в квадрат",
+              "удвой"
+            ],
+            "by_seed": [
+              0,
+              0
+            ],
+            "per_seed": 64,
+            "percent": 0.0,
+            "all_in_group_percent": 0.0
+          }
+        ],
+        "all_pairs": {
+          "by_seed": [
+            183,
+            128
+          ],
+          "per_seed": 384,
+          "percent": 40.495,
+          "all_in_group_percent": 40.495
+        }
+      }
+    }
+  },
+  "interventions": {
+    "full": {
+      "spaces_1": {
+        "by_seed": [
+          256,
+          256
+        ],
+        "per_seed": 256,
+        "percent": 100.0,
+        "all_in_group_percent": 100.0
+      },
+      "spaces_4": {
+        "by_seed": [
+          256,
+          249
+        ],
+        "per_seed": 256,
+        "percent": 98.633,
+        "all_in_group_percent": 97.266
+      },
+      "spaces_8": {
+        "by_seed": [
+          227,
+          205
+        ],
+        "per_seed": 256,
+        "percent": 84.375,
+        "all_in_group_percent": 70.703
+      },
+      "spaces_16": {
+        "by_seed": [
+          162,
+          163
+        ],
+        "per_seed": 256,
+        "percent": 63.477,
+        "all_in_group_percent": 37.891
+      },
+      "story_2": {
+        "by_seed": [
+          255,
+          255
+        ],
+        "per_seed": 256,
+        "percent": 99.609,
+        "all_in_group_percent": 99.219
+      },
+      "write_known": {
+        "by_seed": [
+          392,
+          396
+        ],
+        "per_seed": 397,
+        "percent": 99.244,
+        "all_in_group_percent": 99.244
+      },
+      "write_novel": {
+        "by_seed": [
+          32,
+          20
+        ],
+        "per_seed": 65,
+        "percent": 40.0,
+        "all_in_group_percent": 40.0
+      }
+    },
+    "always_switch": {
+      "spaces_1": {
+        "by_seed": [
+          132,
+          157
+        ],
+        "per_seed": 256,
+        "percent": 56.445,
+        "all_in_group_percent": 28.516
+      },
+      "spaces_4": {
+        "by_seed": [
+          104,
+          121
+        ],
+        "per_seed": 256,
+        "percent": 43.945,
+        "all_in_group_percent": 18.359
+      },
+      "spaces_8": {
+        "by_seed": [
+          104,
+          113
+        ],
+        "per_seed": 256,
+        "percent": 42.383,
+        "all_in_group_percent": 15.625
+      },
+      "spaces_16": {
+        "by_seed": [
+          103,
+          109
+        ],
+        "per_seed": 256,
+        "percent": 41.406,
+        "all_in_group_percent": 14.453
+      },
+      "story_2": {
+        "by_seed": [
+          136,
+          119
+        ],
+        "per_seed": 256,
+        "percent": 49.805,
+        "all_in_group_percent": 14.844
+      },
+      "write_known": {
+        "by_seed": [
+          29,
+          10
+        ],
+        "per_seed": 397,
+        "percent": 4.912,
+        "all_in_group_percent": 4.912
+      },
+      "write_novel": {
+        "by_seed": [
+          1,
+          0
+        ],
+        "per_seed": 65,
+        "percent": 0.769,
+        "all_in_group_percent": 0.769
+      }
+    },
+    "half_switch": {
+      "spaces_1": {
+        "by_seed": [
+          194,
+          246
+        ],
+        "per_seed": 256,
+        "percent": 85.938,
+        "all_in_group_percent": 75.781
+      },
+      "spaces_4": {
+        "by_seed": [
+          118,
+          155
+        ],
+        "per_seed": 256,
+        "percent": 53.32,
+        "all_in_group_percent": 28.125
+      },
+      "spaces_8": {
+        "by_seed": [
+          98,
+          135
+        ],
+        "per_seed": 256,
+        "percent": 45.508,
+        "all_in_group_percent": 18.359
+      },
+      "spaces_16": {
+        "by_seed": [
+          96,
+          135
+        ],
+        "per_seed": 256,
+        "percent": 45.117,
+        "all_in_group_percent": 14.844
+      },
+      "story_2": {
+        "by_seed": [
+          226,
+          202
+        ],
+        "per_seed": 256,
+        "percent": 83.594,
+        "all_in_group_percent": 67.188
+      },
+      "write_known": {
+        "by_seed": [
+          179,
+          195
+        ],
+        "per_seed": 397,
+        "percent": 47.103,
+        "all_in_group_percent": 47.103
+      },
+      "write_novel": {
+        "by_seed": [
+          12,
+          15
+        ],
+        "per_seed": 65,
+        "percent": 20.769,
+        "all_in_group_percent": 20.769
+      }
+    },
+    "half_write": {
+      "spaces_1": {
+        "by_seed": [
+          256,
+          256
+        ],
+        "per_seed": 256,
+        "percent": 100.0,
+        "all_in_group_percent": 100.0
+      },
+      "spaces_4": {
+        "by_seed": [
+          252,
+          227
+        ],
+        "per_seed": 256,
+        "percent": 93.555,
+        "all_in_group_percent": 87.109
+      },
+      "spaces_8": {
+        "by_seed": [
+          194,
+          170
+        ],
+        "per_seed": 256,
+        "percent": 71.094,
+        "all_in_group_percent": 46.484
+      },
+      "spaces_16": {
+        "by_seed": [
+          130,
+          131
+        ],
+        "per_seed": 256,
+        "percent": 50.977,
+        "all_in_group_percent": 21.094
+      },
+      "story_2": {
+        "by_seed": [
+          254,
+          254
+        ],
+        "per_seed": 256,
+        "percent": 99.219,
+        "all_in_group_percent": 98.438
+      },
+      "write_known": {
+        "by_seed": [
+          327,
+          390
+        ],
+        "per_seed": 397,
+        "percent": 90.302,
+        "all_in_group_percent": 90.302
+      },
+      "write_novel": {
+        "by_seed": [
+          26,
+          20
+        ],
+        "per_seed": 65,
+        "percent": 35.385,
+        "all_in_group_percent": 35.385
+      }
+    },
+    "always_read": {
+      "spaces_1": {
+        "by_seed": [
+          256,
+          256
+        ],
+        "per_seed": 256,
+        "percent": 100.0,
+        "all_in_group_percent": 100.0
+      },
+      "spaces_4": {
+        "by_seed": [
+          256,
+          249
+        ],
+        "per_seed": 256,
+        "percent": 98.633,
+        "all_in_group_percent": 97.266
+      },
+      "spaces_8": {
+        "by_seed": [
+          228,
+          204
+        ],
+        "per_seed": 256,
+        "percent": 84.375,
+        "all_in_group_percent": 70.703
+      },
+      "spaces_16": {
+        "by_seed": [
+          163,
+          165
+        ],
+        "per_seed": 256,
+        "percent": 64.062,
+        "all_in_group_percent": 38.281
+      },
+      "story_2": {
+        "by_seed": [
+          253,
+          255
+        ],
+        "per_seed": 256,
+        "percent": 99.219,
+        "all_in_group_percent": 98.438
+      },
+      "write_known": {
+        "by_seed": [
+          393,
+          396
+        ],
+        "per_seed": 397,
+        "percent": 99.37,
+        "all_in_group_percent": 99.37
+      },
+      "write_novel": {
+        "by_seed": [
+          33,
+          19
+        ],
+        "per_seed": 65,
+        "percent": 40.0,
+        "all_in_group_percent": 40.0
+      }
+    },
+    "no_read": {
+      "spaces_1": {
+        "by_seed": [
+          94,
+          93
+        ],
+        "per_seed": 256,
+        "percent": 36.523,
+        "all_in_group_percent": 4.297
+      },
+      "spaces_4": {
+        "by_seed": [
+          88,
+          99
+        ],
+        "per_seed": 256,
+        "percent": 36.523,
+        "all_in_group_percent": 1.562
+      },
+      "spaces_8": {
+        "by_seed": [
+          83,
+          98
+        ],
+        "per_seed": 256,
+        "percent": 35.352,
+        "all_in_group_percent": 1.172
+      },
+      "spaces_16": {
+        "by_seed": [
+          76,
+          99
+        ],
+        "per_seed": 256,
+        "percent": 34.18,
+        "all_in_group_percent": 1.953
+      },
+      "story_2": {
+        "by_seed": [
+          27,
+          30
+        ],
+        "per_seed": 256,
+        "percent": 11.133,
+        "all_in_group_percent": 0.0
+      },
+      "write_known": {
+        "by_seed": [
+          0,
+          0
+        ],
+        "per_seed": 397,
+        "percent": 0.0,
+        "all_in_group_percent": 0.0
+      },
+      "write_novel": {
+        "by_seed": [
+          0,
+          0
+        ],
+        "per_seed": 65,
+        "percent": 0.0,
+        "all_in_group_percent": 0.0
+      }
+    }
+  }
+}

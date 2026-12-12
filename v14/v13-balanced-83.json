@@ -1,0 +1,48 @@
+{
+  "seed": 83,
+  "kind": "graph",
+  "base": "v13/mixed-graph-83.pt",
+  "steps": 600,
+  "history": [
+    {
+      "step": 150,
+      "cpu": 8.31,
+      "loss": {
+        "code": 0.53752,
+        "story": 0.01183,
+        "literature": 1.52094,
+        "write": 0.10636
+      }
+    },
+    {
+      "step": 300,
+      "cpu": 16.6,
+      "loss": {
+        "code": 0.25261,
+        "story": 0.00835,
+        "literature": 1.51934,
+        "write": 0.10439
+      }
+    },
+    {
+      "step": 450,
+      "cpu": 24.95,
+      "loss": {
+        "code": 0.14243,
+        "story": 0.00829,
+        "literature": 1.51566,
+        "write": 0.10008
+      }
+    },
+    {
+      "step": 600,
+      "cpu": 33.86,
+      "loss": {
+        "code": 0.09763,
+        "story": 0.00718,
+        "literature": 1.50944,
+        "write": 0.0964
+      }
+    }
+  ]
+}

@@ -6,7 +6,7 @@ import sys
 import torch
 
 from learn import load
-from networks import GraphLM, PlainGRU, Stream
+from networks import Stream
 
 
 class Session:
@@ -14,7 +14,8 @@ class Session:
         self.model = model
         self.alpha = alpha
         self.links = links
-        self.state = Stream() if isinstance(model, (GraphLM, PlainGRU)) else []
+        self.recurrent = hasattr(model, "step")
+        self.state = getattr(model, "initial_state", Stream)() if self.recurrent else []
         self.logits = None
 
     @torch.inference_mode()
@@ -23,7 +24,7 @@ class Session:
             self.consume(token)
 
     def consume(self, token):
-        if isinstance(self.model, (GraphLM, PlainGRU)):
+        if self.recurrent:
             self.logits = self.model.step(token, self.state, links=self.links)
         else:
             self.state.append(token)
@@ -36,7 +37,7 @@ class Session:
         out = []
         for _ in range(n):
             if self.logits is None:
-                if isinstance(self.model, (GraphLM, PlainGRU)) or not self.state:
+                if self.recurrent or not self.state:
                     raise ValueError("Provide some initial text")
                 self.logits = self.model(torch.tensor([self.state]))[0, -1]
             if not temp:

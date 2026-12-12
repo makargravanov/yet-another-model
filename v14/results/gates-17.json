@@ -1,0 +1,266 @@
+{
+  "full": {
+    "spaces_1": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128
+    },
+    "spaces_4": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128
+    },
+    "spaces_8": {
+      "correct": 227,
+      "total": 256,
+      "all_correct": 101,
+      "groups": 128
+    },
+    "spaces_16": {
+      "correct": 162,
+      "total": 256,
+      "all_correct": 47,
+      "groups": 128
+    },
+    "story_2": {
+      "correct": 255,
+      "total": 256,
+      "all_correct": 127,
+      "groups": 128
+    },
+    "write_known": {
+      "correct": 392,
+      "total": 397,
+      "all_correct": 392,
+      "groups": 397
+    },
+    "write_novel": {
+      "correct": 32,
+      "total": 65,
+      "all_correct": 32,
+      "groups": 65
+    }
+  },
+  "always_switch": {
+    "spaces_1": {
+      "correct": 132,
+      "total": 256,
+      "all_correct": 28,
+      "groups": 128
+    },
+    "spaces_4": {
+      "correct": 104,
+      "total": 256,
+      "all_correct": 22,
+      "groups": 128
+    },
+    "spaces_8": {
+      "correct": 104,
+      "total": 256,
+      "all_correct": 21,
+      "groups": 128
+    },
+    "spaces_16": {
+      "correct": 103,
+      "total": 256,
+      "all_correct": 19,
+      "groups": 128
+    },
+    "story_2": {
+      "correct": 136,
+      "total": 256,
+      "all_correct": 24,
+      "groups": 128
+    },
+    "write_known": {
+      "correct": 29,
+      "total": 397,
+      "all_correct": 29,
+      "groups": 397
+    },
+    "write_novel": {
+      "correct": 1,
+      "total": 65,
+      "all_correct": 1,
+      "groups": 65
+    }
+  },
+  "half_switch": {
+    "spaces_1": {
+      "correct": 194,
+      "total": 256,
+      "all_correct": 76,
+      "groups": 128
+    },
+    "spaces_4": {
+      "correct": 118,
+      "total": 256,
+      "all_correct": 28,
+      "groups": 128
+    },
+    "spaces_8": {
+      "correct": 98,
+      "total": 256,
+      "all_correct": 17,
+      "groups": 128
+    },
+    "spaces_16": {
+      "correct": 96,
+      "total": 256,
+      "all_correct": 13,
+      "groups": 128
+    },
+    "story_2": {
+      "correct": 226,
+      "total": 256,
+      "all_correct": 98,
+      "groups": 128
+    },
+    "write_known": {
+      "correct": 179,
+      "total": 397,
+      "all_correct": 179,
+      "groups": 397
+    },
+    "write_novel": {
+      "correct": 12,
+      "total": 65,
+      "all_correct": 12,
+      "groups": 65
+    }
+  },
+  "half_write": {
+    "spaces_1": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128
+    },
+    "spaces_4": {
+      "correct": 252,
+      "total": 256,
+      "all_correct": 124,
+      "groups": 128
+    },
+    "spaces_8": {
+      "correct": 194,
+      "total": 256,
+      "all_correct": 67,
+      "groups": 128
+    },
+    "spaces_16": {
+      "correct": 130,
+      "total": 256,
+      "all_correct": 25,
+      "groups": 128
+    },
+    "story_2": {
+      "correct": 254,
+      "total": 256,
+      "all_correct": 126,
+      "groups": 128
+    },
+    "write_known": {
+      "correct": 327,
+      "total": 397,
+      "all_correct": 327,
+      "groups": 397
+    },
+    "write_novel": {
+      "correct": 26,
+      "total": 65,
+      "all_correct": 26,
+      "groups": 65
+    }
+  },
+  "always_read": {
+    "spaces_1": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128
+    },
+    "spaces_4": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128
+    },
+    "spaces_8": {
+      "correct": 228,
+      "total": 256,
+      "all_correct": 102,
+      "groups": 128
+    },
+    "spaces_16": {
+      "correct": 163,
+      "total": 256,
+      "all_correct": 47,
+      "groups": 128
+    },
+    "story_2": {
+      "correct": 253,
+      "total": 256,
+      "all_correct": 125,
+      "groups": 128
+    },
+    "write_known": {
+      "correct": 393,
+      "total": 397,
+      "all_correct": 393,
+      "groups": 397
+    },
+    "write_novel": {
+      "correct": 33,
+      "total": 65,
+      "all_correct": 33,
+      "groups": 65
+    }
+  },
+  "no_read": {
+    "spaces_1": {
+      "correct": 94,
+      "total": 256,
+      "all_correct": 9,
+      "groups": 128
+    },
+    "spaces_4": {
+      "correct": 88,
+      "total": 256,
+      "all_correct": 2,
+      "groups": 128
+    },
+    "spaces_8": {
+      "correct": 83,
+      "total": 256,
+      "all_correct": 2,
+      "groups": 128
+    },
+    "spaces_16": {
+      "correct": 76,
+      "total": 256,
+      "all_correct": 3,
+      "groups": 128
+    },
+    "story_2": {
+      "correct": 27,
+      "total": 256,
+      "all_correct": 0,
+      "groups": 128
+    },
+    "write_known": {
+      "correct": 0,
+      "total": 397,
+      "all_correct": 0,
+      "groups": 397
+    },
+    "write_novel": {
+      "correct": 0,
+      "total": 65,
+      "all_correct": 0,
+      "groups": 65
+    }
+  }
+}

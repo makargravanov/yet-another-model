@@ -1,0 +1,48 @@
+{
+  "seed": 17,
+  "kind": "delta",
+  "base": "v14/mixed-17.pt",
+  "steps": 600,
+  "history": [
+    {
+      "step": 150,
+      "cpu": 13.09,
+      "loss": {
+        "code": 0.14462,
+        "story": 0.02295,
+        "literature": 1.53994,
+        "write": 0.03699
+      }
+    },
+    {
+      "step": 300,
+      "cpu": 25.34,
+      "loss": {
+        "code": 0.01682,
+        "story": 0.01736,
+        "literature": 1.54736,
+        "write": 0.0237
+      }
+    },
+    {
+      "step": 450,
+      "cpu": 36.95,
+      "loss": {
+        "code": 0.00569,
+        "story": 0.01245,
+        "literature": 1.52645,
+        "write": 0.01654
+      }
+    },
+    {
+      "step": 600,
+      "cpu": 47.92,
+      "loss": {
+        "code": 0.00379,
+        "story": 0.00952,
+        "literature": 1.53235,
+        "write": 0.01333
+      }
+    }
+  ]
+}

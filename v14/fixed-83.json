@@ -1,0 +1,24 @@
+{
+  "kind": "delta",
+  "params": 276290,
+  "seed": 83,
+  "base": "mixed-83.pt",
+  "steps": 200,
+  "stage": "fixed",
+  "history": [
+    {
+      "step": 150,
+      "cpu": 5.45,
+      "loss": {
+        "code": 0.04185
+      }
+    },
+    {
+      "step": 200,
+      "cpu": 7.25,
+      "loss": {
+        "code": 0.00174
+      }
+    }
+  ]
+}

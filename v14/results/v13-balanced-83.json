@@ -1,0 +1,358 @@
+{
+  "weights": "v14/v13-balanced-83.pt",
+  "full": {
+    "code_renamed": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "d = 3\nc = 9\n",
+          "append": "print(d)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "story_renamed": {
+      "correct": 164,
+      "total": 256,
+      "all_correct": 54,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Яны гусь. У Маши кит.\n",
+          "append": "Кто у Яны? ",
+          "expected": "гусь.\n",
+          "greedy": "сказал"
+        }
+      ]
+    },
+    "story_rephrase": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Ани гусь. У Лены кит.\n",
+          "append": "Кто есть у Ани? ",
+          "expected": "гусь.\n",
+          "greedy": "гусь.\n"
+        }
+      ]
+    },
+    "copy_and_reassign": {
+      "correct": 144,
+      "total": 256,
+      "all_correct": 19,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y = 3\nk = y\ny = 9\n",
+          "append": "print(y)\n",
+          "expected": "9\n",
+          "greedy": "9\n"
+        },
+        {
+          "input": "y = 3\nk = y\ny = 9\n",
+          "append": "print(k)\n",
+          "expected": "3\n",
+          "greedy": "9\n"
+        }
+      ]
+    },
+    "spaces_0": {
+      "correct": 253,
+      "total": 256,
+      "all_correct": 125,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y=3\nx=9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        },
+        {
+          "input": "z=4\nx=7\n",
+          "append": "print(z)\n",
+          "expected": "4\n",
+          "greedy": "7\n"
+        }
+      ]
+    },
+    "spaces_1": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y = 3\nx = 9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "spaces_2": {
+      "correct": 158,
+      "total": 256,
+      "all_correct": 31,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y  =  3\nx  =  9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "9\n"
+        }
+      ]
+    },
+    "spaces_4": {
+      "correct": 135,
+      "total": 256,
+      "all_correct": 12,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y    =    3\nx    =    9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "9\n"
+        }
+      ]
+    },
+    "spaces_8": {
+      "correct": 127,
+      "total": 256,
+      "all_correct": 10,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y        =        3\nx        =        9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "9\n"
+        }
+      ]
+    },
+    "spaces_16": {
+      "correct": 116,
+      "total": 256,
+      "all_correct": 6,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y                =                3\nx                =                9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "9\n"
+        }
+      ]
+    },
+    "asymmetric": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y= 3\nx =9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "uneven": {
+      "correct": 109,
+      "total": 256,
+      "all_correct": 4,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y     =3\nx=         9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "9\n"
+        }
+      ]
+    },
+    "tabs": {
+      "correct": 141,
+      "total": 256,
+      "all_correct": 30,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y\t=\t3\nx\t=\t9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        },
+        {
+          "input": "a\t=\t2\nz\t=\t5\n",
+          "append": "print(a)\n",
+          "expected": "2\n",
+          "greedy": "5\n"
+        }
+      ]
+    },
+    "common_prefix": {
+      "correct": 140,
+      "total": 256,
+      "all_correct": 36,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "item_y = 3\nitem_x = 9\n",
+          "append": "print(item_y)\n",
+          "expected": "3\n",
+          "greedy": "— "
+        }
+      ]
+    },
+    "common_suffix": {
+      "correct": 97,
+      "total": 256,
+      "all_correct": 1,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y_item = 3\nx_item = 9\n",
+          "append": "print(y_item)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        },
+        {
+          "input": "y_item = 3\nx_item = 9\n",
+          "append": "print(x_item)\n",
+          "expected": "9\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "overwrite": {
+      "correct": 253,
+      "total": 256,
+      "all_correct": 125,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y = 3\nx = 9\ny = 4\n",
+          "append": "print(y)\n",
+          "expected": "4\n",
+          "greedy": "4\n"
+        },
+        {
+          "input": "y = 7\nz = 2\ny = 8\n",
+          "append": "print(y)\n",
+          "expected": "8\n",
+          "greedy": "7\n"
+        }
+      ]
+    },
+    "story_2": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Ани гусь. У Лены кит.\n",
+          "append": "Кто у Ани? ",
+          "expected": "гусь.\n",
+          "greedy": "гусь.\n"
+        }
+      ]
+    },
+    "story_3": {
+      "correct": 373,
+      "total": 384,
+      "all_correct": 117,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Миши ёж. У Оли кит. У Димы тигр.\n",
+          "append": "Кто у Миши? ",
+          "expected": "ёж.\n",
+          "greedy": "сказ"
+        }
+      ]
+    },
+    "code_3": {
+      "correct": 384,
+      "total": 384,
+      "all_correct": 128,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "v = 4\nx = 5\ny = 9\n",
+          "append": "print(v)\n",
+          "expected": "4\n",
+          "greedy": "4\n"
+        }
+      ]
+    },
+    "write_known": {
+      "correct": 29,
+      "total": 397,
+      "all_correct": 29,
+      "groups": 397,
+      "samples": [
+        {
+          "input": "calc(x): вычти два, вычти два.\n",
+          "append": "",
+          "expected": "def calc(x):\n    return ((x - 2) - 2)\n",
+          "greedy": "def calc(x):\n    return ((x - 2) ** 2)"
+        }
+      ]
+    },
+    "write_novel": {
+      "correct": 0,
+      "total": 65,
+      "all_correct": 0,
+      "groups": 65,
+      "samples": [
+        {
+          "input": "calc(x): прибавь три, вычти два.\n",
+          "append": "",
+          "expected": "def calc(x):\n    return ((x + 3) - 2)\n",
+          "greedy": "def calc(x):\n    return ((x + 3) * 2)\n"
+        }
+      ]
+    }
+  },
+  "books": {
+    "Смерть Ивана Ильича": {
+      "symbols": 108458,
+      "bpc": 2.225401,
+      "accuracy": 0.527845,
+      "unknown": 0
+    },
+    "Хаджи-Мурат": {
+      "symbols": 223604,
+      "bpc": 2.632893,
+      "accuracy": 0.473162,
+      "unknown": 0
+    },
+    "all": {
+      "symbols": 332062,
+      "bpc": 2.499798,
+      "accuracy": 0.491023
+    }
+  },
+  "samples": [
+    {
+      "prompt": "В этот вечер он долго сидел у окна и думал о том, что ",
+      "continuation": "ты ужасно сделала и присутствие за него должны под одействуя ничему что он не не могли ответой всторила к трех и прибавила малой, сами раз приезжается, обязановалась очень одного крыльцо последний от него наставала по всех доме. — Как и всё это начал"
+    },
+    {
+      "prompt": "— Что же вы, — сказал он, — ",
+      "continuation": "и подхвал ты, но купце и с ним, — сказал он.\n— Пойдем он.\n— Ну...\n— Ну, и даже проговорить смотрел, никогда он видел познакома всей разумеется, нет заслугивался, за скучным поломеников». Проводит за этот принял даваемым толстым, и материна не подошел"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "correct": 0,
+    "total": 64,
+    "all_correct": 0,
+    "groups": 64,
+    "samples": [
+      {
+        "input": "calc(x): удвой, прибавь три.\n",
+        "append": "",
+        "expected": "def calc(x):\n    return ((x * 2) + 3)\n",
+        "greedy": "def calc(x):\n    return ((x * 2) * 2)\n"
+      }
+    ],
+    "operations": [
+      "удвой",
+      "прибавь три"
+    ]
+  },
+  {
+    "correct": 0,
+    "total": 64,
+    "all_correct": 0,
+    "groups": 64,
+    "samples": [
+      {
+        "input": "calc(x): прибавь три, вычти два.\n",
+        "append": "",
+        "expected": "def calc(x):\n    return ((x + 3) - 2)\n",
+        "greedy": "def calc(x):\n    return ((x + 3) * 2)\n"
+      }
+    ],
+    "operations": [
+      "прибавь три",
+      "вычти два"
+    ]
+  },
+  {
+    "correct": 0,
+    "total": 64,
+    "all_correct": 0,
+    "groups": 64,
+    "samples": [
+      {
+        "input": "calc(x): вычти два, возьми модуль.\n",
+        "append": "",
+        "expected": "def calc(x):\n    return abs((x - 2))\n",
+        "greedy": "def calc(x):\n    return ((x - 2) ** 2"
+      }
+    ],
+    "operations": [
+      "вычти два",
+      "возьми модуль"
+    ]
+  },
+  {
+    "correct": 0,
+    "total": 64,
+    "all_correct": 0,
+    "groups": 64,
+    "samples": [
+      {
+        "input": "calc(x): возьми модуль, смени знак.\n",
+        "append": "",
+        "expected": "def calc(x):\n    return (-abs(x))\n",
+        "greedy": "def calc(x):\n    return ((x - 2) *"
+      }
+    ],
+    "operations": [
+      "возьми модуль",
+      "смени знак"
+    ]
+  },
+  {
+    "correct": 0,
+    "total": 64,
+    "all_correct": 0,
+    "groups": 64,
+    "samples": [
+      {
+        "input": "calc(x): смени знак, возведи в квадрат.\n",
+        "append": "",
+        "expected": "def calc(x):\n    return ((-x) ** 2)\n",
+        "greedy": "def calc(x):\n    return ((x ** 2) **"
+      }
+    ],
+    "operations": [
+      "смени знак",
+      "возведи в квадрат"
+    ]
+  },
+  {
+    "correct": 0,
+    "total": 64,
+    "all_correct": 0,
+    "groups": 64,
+    "samples": [
+      {
+        "input": "calc(x): возведи в квадрат, удвой.\n",
+        "append": "",
+        "expected": "def calc(x):\n    return ((x ** 2) * 2)\n",
+        "greedy": "def calc(x):\n    return ((x - 2) ** 2)\n"
+      }
+    ],
+    "operations": [
+      "возведи в квадрат",
+      "удвой"
+    ]
+  }
+]

@@ -1,0 +1,110 @@
+{
+  "kind": "delta",
+  "params": 276290,
+  "seed": 83,
+  "base": "v13/graph-83.pt",
+  "steps": 1500,
+  "stage": "mixed",
+  "history": [
+    {
+      "step": 150,
+      "cpu": 11.87,
+      "loss": {
+        "story": 1.0581,
+        "literature": 1.59778,
+        "code": 1.57004,
+        "write": 1.65763
+      }
+    },
+    {
+      "step": 300,
+      "cpu": 23.94,
+      "loss": {
+        "story": 0.40142,
+        "literature": 1.56746,
+        "code": 0.91969,
+        "write": 0.36842
+      }
+    },
+    {
+      "step": 450,
+      "cpu": 36.55,
+      "loss": {
+        "story": 0.2972,
+        "literature": 1.55816,
+        "code": 0.69719,
+        "write": 0.2454
+      }
+    },
+    {
+      "step": 600,
+      "cpu": 48.68,
+      "loss": {
+        "story": 0.23149,
+        "literature": 1.55931,
+        "code": 0.57257,
+        "write": 0.20322
+      }
+    },
+    {
+      "step": 750,
+      "cpu": 61.57,
+      "loss": {
+        "story": 0.15365,
+        "literature": 1.55185,
+        "code": 0.47141,
+        "write": 0.15442
+      }
+    },
+    {
+      "step": 900,
+      "cpu": 74.27,
+      "loss": {
+        "story": 0.07471,
+        "literature": 1.55368,
+        "code": 0.44051,
+        "write": 0.11096
+      }
+    },
+    {
+      "step": 1050,
+      "cpu": 87.27,
+      "loss": {
+        "story": 0.03104,
+        "literature": 1.54061,
+        "code": 0.41539,
+        "write": 0.07027
+      }
+    },
+    {
+      "step": 1200,
+      "cpu": 100.92,
+      "loss": {
+        "story": 0.01703,
+        "literature": 1.53438,
+        "code": 0.40331,
+        "write": 0.04593
+      }
+    },
+    {
+      "step": 1350,
+      "cpu": 113.5,
+      "loss": {
+        "story": 0.01369,
+        "literature": 1.50794,
+        "code": 0.35519,
+        "write": 0.03344
+      }
+    },
+    {
+      "step": 1500,
+      "cpu": 126.18,
+      "loss": {
+        "story": 0.0126,
+        "literature": 1.52734,
+        "code": 0.25925,
+        "write": 0.02746
+      }
+    }
+  ]
+}

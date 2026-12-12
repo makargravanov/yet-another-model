@@ -1,0 +1,478 @@
+{
+  "weights": "v14/v14-balanced-83.pt",
+  "full": {
+    "code_renamed": {
+      "correct": 217,
+      "total": 256,
+      "all_correct": 91,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "d = 3\nc = 9\n",
+          "append": "print(d)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        },
+        {
+          "input": "l = 7\nc = 4\n",
+          "append": "print(l)\n",
+          "expected": "7\n",
+          "greedy": "4\n"
+        }
+      ]
+    },
+    "story_renamed": {
+      "correct": 220,
+      "total": 256,
+      "all_correct": 96,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Яны гусь. У Маши кит.\n",
+          "append": "Кто у Яны? ",
+          "expected": "гусь.\n",
+          "greedy": "гусь.\n"
+        },
+        {
+          "input": "У Дани лев. У Даши бык.\n",
+          "append": "Кто у Дани? ",
+          "expected": "лев.\n",
+          "greedy": "бык.\n"
+        }
+      ]
+    },
+    "story_rephrase": {
+      "correct": 253,
+      "total": 256,
+      "all_correct": 125,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Ани гусь. У Лены кит.\n",
+          "append": "Кто есть у Ани? ",
+          "expected": "гусь.\n",
+          "greedy": "гусь.\n"
+        },
+        {
+          "input": "У Миши ёж. У Ани лев.\n",
+          "append": "Кто есть у Ани? ",
+          "expected": "лев.\n",
+          "greedy": "ёж.\n—"
+        }
+      ]
+    },
+    "copy_and_reassign": {
+      "correct": 150,
+      "total": 256,
+      "all_correct": 30,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y = 3\nk = y\ny = 9\n",
+          "append": "print(y)\n",
+          "expected": "9\n",
+          "greedy": "9\n"
+        },
+        {
+          "input": "y = 3\nk = y\ny = 9\n",
+          "append": "print(k)\n",
+          "expected": "3\n",
+          "greedy": "9\n"
+        }
+      ]
+    },
+    "spaces_0": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y=3\nx=9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "spaces_1": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y = 3\nx = 9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "spaces_2": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y  =  3\nx  =  9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "spaces_4": {
+      "correct": 249,
+      "total": 256,
+      "all_correct": 121,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y    =    3\nx    =    9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        },
+        {
+          "input": "z    =    6\nk    =    5\n",
+          "append": "print(k)\n",
+          "expected": "5\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "spaces_8": {
+      "correct": 205,
+      "total": 256,
+      "all_correct": 80,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y        =        3\nx        =        9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "2\n"
+        }
+      ]
+    },
+    "spaces_16": {
+      "correct": 163,
+      "total": 256,
+      "all_correct": 50,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y                =                3\nx                =                9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "2\n"
+        }
+      ]
+    },
+    "asymmetric": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y= 3\nx =9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "uneven": {
+      "correct": 249,
+      "total": 256,
+      "all_correct": 121,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y     =3\nx=         9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        },
+        {
+          "input": "z     =6\nk=         5\n",
+          "append": "print(k)\n",
+          "expected": "5\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "tabs": {
+      "correct": 88,
+      "total": 256,
+      "all_correct": 6,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y\t=\t3\nx\t=\t9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "0\n"
+        }
+      ]
+    },
+    "common_prefix": {
+      "correct": 78,
+      "total": 256,
+      "all_correct": 11,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "item_y = 3\nitem_x = 9\n",
+          "append": "print(item_y)\n",
+          "expected": "3\n",
+          "greedy": "1\n"
+        }
+      ]
+    },
+    "common_suffix": {
+      "correct": 95,
+      "total": 256,
+      "all_correct": 3,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y_item = 3\nx_item = 9\n",
+          "append": "print(y_item)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        },
+        {
+          "input": "y_item = 3\nx_item = 9\n",
+          "append": "print(x_item)\n",
+          "expected": "9\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "overwrite": {
+      "correct": 248,
+      "total": 256,
+      "all_correct": 120,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y = 3\nx = 9\ny = 4\n",
+          "append": "print(y)\n",
+          "expected": "4\n",
+          "greedy": "4\n"
+        },
+        {
+          "input": "a = 1\nx = 4\na = 2\n",
+          "append": "print(x)\n",
+          "expected": "4\n",
+          "greedy": "1\n"
+        }
+      ]
+    },
+    "story_2": {
+      "correct": 255,
+      "total": 256,
+      "all_correct": 127,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Ани гусь. У Лены кит.\n",
+          "append": "Кто у Ани? ",
+          "expected": "гусь.\n",
+          "greedy": "гусь.\n"
+        },
+        {
+          "input": "У Саши кит. У Лены кот.\n",
+          "append": "Кто у Лены? ",
+          "expected": "кот.\n",
+          "greedy": "кит.\n"
+        }
+      ]
+    },
+    "story_3": {
+      "correct": 381,
+      "total": 384,
+      "all_correct": 125,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Миши ёж. У Оли кит. У Димы тигр.\n",
+          "append": "Кто у Миши? ",
+          "expected": "ёж.\n",
+          "greedy": "ёж.\n"
+        },
+        {
+          "input": "У Веры кот. У Оли кит. У Саши бык.\n",
+          "append": "Кто у Веры? ",
+          "expected": "кот.\n",
+          "greedy": "кит.\n"
+        }
+      ]
+    },
+    "code_3": {
+      "correct": 377,
+      "total": 384,
+      "all_correct": 121,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "v = 4\nx = 5\ny = 9\n",
+          "append": "print(v)\n",
+          "expected": "4\n",
+          "greedy": "4\n"
+        },
+        {
+          "input": "v = 4\nx = 5\ny = 9\n",
+          "append": "print(x)\n",
+          "expected": "5\n",
+          "greedy": "9\n"
+        }
+      ]
+    },
+    "write_known": {
+      "correct": 396,
+      "total": 397,
+      "all_correct": 396,
+      "groups": 397,
+      "samples": [
+        {
+          "input": "calc(x): вычти два, вычти два.\n",
+          "append": "",
+          "expected": "def calc(x):\n    return ((x - 2) - 2)\n",
+          "greedy": "def calc(x):\n    return ((x - 2) - 2)\n"
+        },
+        {
+          "input": "apply(k): смени знак, смени знак.\n",
+          "append": "",
+          "expected": "def apply(k):\n    return (-(-k))\n",
+          "greedy": "def apply(k):\n    return (-(k ** "
+        }
+      ]
+    },
+    "write_novel": {
+      "correct": 20,
+      "total": 65,
+      "all_correct": 20,
+      "groups": 65,
+      "samples": [
+        {
+          "input": "calc(x): прибавь три, вычти два.\n",
+          "append": "",
+          "expected": "def calc(x):\n    return ((x + 3) - 2)\n",
+          "greedy": "def calc(x):\n    return ((x ** 2) + 3)"
+        }
+      ]
+    }
+  },
+  "no_read": {
+    "spaces_1": {
+      "correct": 93,
+      "total": 256,
+      "all_correct": 2,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y = 3\nx = 9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "0\n"
+        }
+      ]
+    },
+    "spaces_4": {
+      "correct": 99,
+      "total": 256,
+      "all_correct": 2,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y    =    3\nx    =    9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "9\n"
+        }
+      ]
+    },
+    "story_2": {
+      "correct": 30,
+      "total": 256,
+      "all_correct": 0,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Ани гусь. У Лены кит.\n",
+          "append": "Кто у Ани? ",
+          "expected": "гусь.\n",
+          "greedy": "гусь.\n"
+        },
+        {
+          "input": "У Ани гусь. У Лены кит.\n",
+          "append": "Кто у Лены? ",
+          "expected": "кит.\n",
+          "greedy": "гусь."
+        }
+      ]
+    },
+    "code_3": {
+      "correct": 88,
+      "total": 384,
+      "all_correct": 0,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "v = 4\nx = 5\ny = 9\n",
+          "append": "print(v)\n",
+          "expected": "4\n",
+          "greedy": "0\n"
+        }
+      ]
+    },
+    "write_known": {
+      "correct": 0,
+      "total": 397,
+      "all_correct": 0,
+      "groups": 397,
+      "samples": [
+        {
+          "input": "calc(x): вычти два, вычти два.\n",
+          "append": "",
+          "expected": "def calc(x):\n    return ((x - 2) - 2)\n",
+          "greedy": "def work(v):\n    return ((v - 2)\n\n\n2)\n"
+        }
+      ]
+    }
+  },
+  "books": {
+    "Смерть Ивана Ильича": {
+      "symbols": 108458,
+      "bpc": 2.242742,
+      "accuracy": 0.523899,
+      "unknown": 0
+    },
+    "Хаджи-Мурат": {
+      "symbols": 223604,
+      "bpc": 2.64945,
+      "accuracy": 0.468668,
+      "unknown": 0
+    },
+    "all": {
+      "symbols": 332062,
+      "bpc": 2.516611,
+      "accuracy": 0.486707
+    }
+  },
+  "samples": [
+    {
+      "prompt": "В этот вечер он долго сидел у окна и думал о том, что ",
+      "continuation": "это было стоял, опасны, так до смотрела на нее угланить салым,строго просил слова. Да, в голову состоянии пальца. Я другая тем, как он могу себя бело, потому, — то, но скорое осно, потому потому что же разговор несмотря на то, что мать теперь они быт"
+    },
+    {
+      "prompt": "— Что же вы, — сказал он, — ",
+      "continuation": "как ожидал к очень ответелось и расскажи не когда бы перебовался из колоковой белых должен и неудышивая в окончами княз, можно слова некоторые он взлила на как с этом какой-то тудшинский крыльцова была были непринесь и не перелипкатывала его разрушал"
+    }
+  ]
+}

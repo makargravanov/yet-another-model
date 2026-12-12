@@ -1,0 +1,2816 @@
+[
+  {
+    "correct": 5,
+    "total": 64,
+    "all_correct": 5,
+    "groups": 64,
+    "samples": [
+      {
+        "input": "calc(x): удвой, прибавь три.\n",
+        "append": "",
+        "expected": "def calc(x):\n    return ((x * 2) + 3)\n",
+        "greedy": "def calc(x):\n    return ((x + 3) * 2)\n"
+      }
+    ],
+    "operations": [
+      "удвой",
+      "прибавь три"
+    ],
+    "outputs": [
+      {
+        "input": "calc(x): удвой, прибавь три.\n",
+        "expected": "def calc(x):\n    return ((x * 2) + 3)\n",
+        "generated": "def calc(x):\n    return ((x + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(y): удвой, прибавь три.\n",
+        "expected": "def calc(y):\n    return ((y * 2) + 3)\n",
+        "generated": "def calc(y):\n    return ((y + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(z): удвой, прибавь три.\n",
+        "expected": "def calc(z):\n    return ((z * 2) + 3)\n",
+        "generated": "def calc(z):\n    return ((z + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "calc(a): удвой, прибавь три.\n",
+        "expected": "def calc(a):\n    return ((a * 2) + 3)\n",
+        "generated": "def calc(a):\n    return ((a + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(b): удвой, прибавь три.\n",
+        "expected": "def calc(b):\n    return ((b * 2) + 3)\n",
+        "generated": "def calc(b):\n    return ((b + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "calc(n): удвой, прибавь три.\n",
+        "expected": "def calc(n):\n    return ((n * 2) + 3)\n",
+        "generated": "def calc(n):\n    return ((n + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(k): удвой, прибавь три.\n",
+        "expected": "def calc(k):\n    return ((k * 2) + 3)\n",
+        "generated": "def calc(k):\n    return ((k + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(v): удвой, прибавь три.\n",
+        "expected": "def calc(v):\n    return ((v * 2) + 3)\n",
+        "generated": "def calc(v):\n    return ((v + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(x): удвой, прибавь три.\n",
+        "expected": "def solve(x):\n    return ((x * 2) + 3)\n",
+        "generated": "def solve(x):\n    return ((x + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(y): удвой, прибавь три.\n",
+        "expected": "def solve(y):\n    return ((y * 2) + 3)\n",
+        "generated": "def solve(y):\n    return ((y + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(z): удвой, прибавь три.\n",
+        "expected": "def solve(z):\n    return ((z * 2) + 3)\n",
+        "generated": "def solve(z):\n    return ((z + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(a): удвой, прибавь три.\n",
+        "expected": "def solve(a):\n    return ((a * 2) + 3)\n",
+        "generated": "def solve(a):\n    return ((a + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(b): удвой, прибавь три.\n",
+        "expected": "def solve(b):\n    return ((b * 2) + 3)\n",
+        "generated": "def solve(b):\n    return ((b + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(n): удвой, прибавь три.\n",
+        "expected": "def solve(n):\n    return ((n * 2) + 3)\n",
+        "generated": "def solve(n):\n    return ((n + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(k): удвой, прибавь три.\n",
+        "expected": "def solve(k):\n    return ((k * 2) + 3)\n",
+        "generated": "def solve(k):\n    return ((k + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "solve(v): удвой, прибавь три.\n",
+        "expected": "def solve(v):\n    return ((v * 2) + 3)\n",
+        "generated": "def solve(v):\n    return ((v + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(x): удвой, прибавь три.\n",
+        "expected": "def change(x):\n    return ((x * 2) + 3)\n",
+        "generated": "def change(x):\n    return ((x + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(y): удвой, прибавь три.\n",
+        "expected": "def change(y):\n    return ((y * 2) + 3)\n",
+        "generated": "def change(y):\n    return ((y + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(z): удвой, прибавь три.\n",
+        "expected": "def change(z):\n    return ((z * 2) + 3)\n",
+        "generated": "def change(z):\n    return ((z + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(a): удвой, прибавь три.\n",
+        "expected": "def change(a):\n    return ((a * 2) + 3)\n",
+        "generated": "def change(a):\n    return ((a + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(b): удвой, прибавь три.\n",
+        "expected": "def change(b):\n    return ((b * 2) + 3)\n",
+        "generated": "def change(b):\n    return ((b * 2) + 3)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(n): удвой, прибавь три.\n",
+        "expected": "def change(n):\n    return ((n * 2) + 3)\n",
+        "generated": "def change(n):\n    return ((n + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "change(k): удвой, прибавь три.\n",
+        "expected": "def change(k):\n    return ((k * 2) + 3)\n",
+        "generated": "def change(k):\n    return ((k + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(v): удвой, прибавь три.\n",
+        "expected": "def change(v):\n    return ((v * 2) + 3)\n",
+        "generated": "def change(v):\n    return ((v + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(x): удвой, прибавь три.\n",
+        "expected": "def apply(x):\n    return ((x * 2) + 3)\n",
+        "generated": "def apply(x):\n    return ((x + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(y): удвой, прибавь три.\n",
+        "expected": "def apply(y):\n    return ((y * 2) + 3)\n",
+        "generated": "def apply(y):\n    return ((y + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "apply(z): удвой, прибавь три.\n",
+        "expected": "def apply(z):\n    return ((z * 2) + 3)\n",
+        "generated": "def apply(z):\n    return ((z + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(a): удвой, прибавь три.\n",
+        "expected": "def apply(a):\n    return ((a * 2) + 3)\n",
+        "generated": "def apply(a):\n    return ((a + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(b): удвой, прибавь три.\n",
+        "expected": "def apply(b):\n    return ((b * 2) + 3)\n",
+        "generated": "def apply(b):\n    return ((b + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "apply(n): удвой, прибавь три.\n",
+        "expected": "def apply(n):\n    return ((n * 2) + 3)\n",
+        "generated": "def apply(n):\n    return ((n + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "apply(k): удвой, прибавь три.\n",
+        "expected": "def apply(k):\n    return ((k * 2) + 3)\n",
+        "generated": "def apply(k):\n    return ((k + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(v): удвой, прибавь три.\n",
+        "expected": "def apply(v):\n    return ((v * 2) + 3)\n",
+        "generated": "def apply(v):\n    return ((v + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(x): удвой, прибавь три.\n",
+        "expected": "def update(x):\n    return ((x * 2) + 3)\n",
+        "generated": "def update(x):\n    return ((x + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(y): удвой, прибавь три.\n",
+        "expected": "def update(y):\n    return ((y * 2) + 3)\n",
+        "generated": "def update(y):\n    return ((y + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(z): удвой, прибавь три.\n",
+        "expected": "def update(z):\n    return ((z * 2) + 3)\n",
+        "generated": "def update(z):\n    return ((z + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(a): удвой, прибавь три.\n",
+        "expected": "def update(a):\n    return ((a * 2) + 3)\n",
+        "generated": "def update(a):\n    return ((a + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(b): удвой, прибавь три.\n",
+        "expected": "def update(b):\n    return ((b * 2) + 3)\n",
+        "generated": "def update(b):\n    return ((b + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(n): удвой, прибавь три.\n",
+        "expected": "def update(n):\n    return ((n * 2) + 3)\n",
+        "generated": "def update(n):\n    return ((n + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(k): удвой, прибавь три.\n",
+        "expected": "def update(k):\n    return ((k * 2) + 3)\n",
+        "generated": "def update(k):\n    return ((k + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(v): удвой, прибавь три.\n",
+        "expected": "def update(v):\n    return ((v * 2) + 3)\n",
+        "generated": "def update(v):\n    return ((v + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(x): удвой, прибавь три.\n",
+        "expected": "def count(x):\n    return ((x * 2) + 3)\n",
+        "generated": "def count(x):\n    return ((x + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(y): удвой, прибавь три.\n",
+        "expected": "def count(y):\n    return ((y * 2) + 3)\n",
+        "generated": "def count(y):\n    return ((y + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(z): удвой, прибавь три.\n",
+        "expected": "def count(z):\n    return ((z * 2) + 3)\n",
+        "generated": "def count(z):\n    return ((z + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(a): удвой, прибавь три.\n",
+        "expected": "def count(a):\n    return ((a * 2) + 3)\n",
+        "generated": "def count(a):\n    return ((a + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(b): удвой, прибавь три.\n",
+        "expected": "def count(b):\n    return ((b * 2) + 3)\n",
+        "generated": "def count(b):\n    return ((b * 2) + 3)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(n): удвой, прибавь три.\n",
+        "expected": "def count(n):\n    return ((n * 2) + 3)\n",
+        "generated": "def count(n):\n    return ((n + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(k): удвой, прибавь три.\n",
+        "expected": "def count(k):\n    return ((k * 2) + 3)\n",
+        "generated": "def count(k):\n    return ((k + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(v): удвой, прибавь три.\n",
+        "expected": "def count(v):\n    return ((v * 2) + 3)\n",
+        "generated": "def count(v):\n    return ((v * 2) + 3)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(x): удвой, прибавь три.\n",
+        "expected": "def f(x):\n    return ((x * 2) + 3)\n",
+        "generated": "def f(x):\n    return ((x + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "f(y): удвой, прибавь три.\n",
+        "expected": "def f(y):\n    return ((y * 2) + 3)\n",
+        "generated": "def f(y):\n    return ((y + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(z): удвой, прибавь три.\n",
+        "expected": "def f(z):\n    return ((z * 2) + 3)\n",
+        "generated": "def f(z):\n    return ((z + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(a): удвой, прибавь три.\n",
+        "expected": "def f(a):\n    return ((a * 2) + 3)\n",
+        "generated": "def f(a):\n    return ((a + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(b): удвой, прибавь три.\n",
+        "expected": "def f(b):\n    return ((b * 2) + 3)\n",
+        "generated": "def f(b):\n    return ((b * 2) + 3)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(n): удвой, прибавь три.\n",
+        "expected": "def f(n):\n    return ((n * 2) + 3)\n",
+        "generated": "def f(n):\n    return ((n + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "f(k): удвой, прибавь три.\n",
+        "expected": "def f(k):\n    return ((k * 2) + 3)\n",
+        "generated": "def f(k):\n    return ((k + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(v): удвой, прибавь три.\n",
+        "expected": "def f(v):\n    return ((v * 2) + 3)\n",
+        "generated": "def f(v):\n    return ((v * 2) + 3)\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "work(x): удвой, прибавь три.\n",
+        "expected": "def work(x):\n    return ((x * 2) + 3)\n",
+        "generated": "def work(x):\n    return ((x + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "work(y): удвой, прибавь три.\n",
+        "expected": "def work(y):\n    return ((y * 2) + 3)\n",
+        "generated": "def work(y):\n    return ((y + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(z): удвой, прибавь три.\n",
+        "expected": "def work(z):\n    return ((z * 2) + 3)\n",
+        "generated": "def work(z):\n    return ((z + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(a): удвой, прибавь три.\n",
+        "expected": "def work(a):\n    return ((a * 2) + 3)\n",
+        "generated": "def work(a):\n    return ((a + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "work(b): удвой, прибавь три.\n",
+        "expected": "def work(b):\n    return ((b * 2) + 3)\n",
+        "generated": "def work(b):\n    return ((b + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(n): удвой, прибавь три.\n",
+        "expected": "def work(n):\n    return ((n * 2) + 3)\n",
+        "generated": "def work(n):\n    return ((n + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(k): удвой, прибавь три.\n",
+        "expected": "def work(k):\n    return ((k * 2) + 3)\n",
+        "generated": "def work(k):\n    return ((k + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(v): удвой, прибавь три.\n",
+        "expected": "def work(v):\n    return ((v * 2) + 3)\n",
+        "generated": "def work(v):\n    return ((v + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      }
+    ]
+  },
+  {
+    "correct": 0,
+    "total": 64,
+    "all_correct": 0,
+    "groups": 64,
+    "samples": [
+      {
+        "input": "calc(x): прибавь три, вычти два.\n",
+        "append": "",
+        "expected": "def calc(x):\n    return ((x + 3) - 2)\n",
+        "greedy": "def calc(x):\n    return ((x ** 2) + 3)"
+      }
+    ],
+    "operations": [
+      "прибавь три",
+      "вычти два"
+    ],
+    "outputs": [
+      {
+        "input": "calc(x): прибавь три, вычти два.\n",
+        "expected": "def calc(x):\n    return ((x + 3) - 2)\n",
+        "generated": "def calc(x):\n    return ((x ** 2) + 3)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "calc(y): прибавь три, вычти два.\n",
+        "expected": "def calc(y):\n    return ((y + 3) - 2)\n",
+        "generated": "def calc(y):\n    return ((y ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "calc(z): прибавь три, вычти два.\n",
+        "expected": "def calc(z):\n    return ((z + 3) - 2)\n",
+        "generated": "def calc(z):\n    return ((z + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(a): прибавь три, вычти два.\n",
+        "expected": "def calc(a):\n    return ((a + 3) - 2)\n",
+        "generated": "def calc(a):\n    return ((a + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "calc(b): прибавь три, вычти два.\n",
+        "expected": "def calc(b):\n    return ((b + 3) - 2)\n",
+        "generated": "def calc(b):\n    return ((b ** 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(n): прибавь три, вычти два.\n",
+        "expected": "def calc(n):\n    return ((n + 3) - 2)\n",
+        "generated": "def calc(n):\n    return ((n ** 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "calc(k): прибавь три, вычти два.\n",
+        "expected": "def calc(k):\n    return ((k + 3) - 2)\n",
+        "generated": "def calc(k):\n    return ((k ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(v): прибавь три, вычти два.\n",
+        "expected": "def calc(v):\n    return ((v + 3) - 2)\n",
+        "generated": "def calc(v):\n    return ((v + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(x): прибавь три, вычти два.\n",
+        "expected": "def solve(x):\n    return ((x + 3) - 2)\n",
+        "generated": "def solve(x):\n    return ((x ** 2) + 3)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(y): прибавь три, вычти два.\n",
+        "expected": "def solve(y):\n    return ((y + 3) - 2)\n",
+        "generated": "def solve(y):\n    return ((y ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(z): прибавь три, вычти два.\n",
+        "expected": "def solve(z):\n    return ((z + 3) - 2)\n",
+        "generated": "def solve(z):\n    return ((z ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "solve(a): прибавь три, вычти два.\n",
+        "expected": "def solve(a):\n    return ((a + 3) - 2)\n",
+        "generated": "def solve(a):\n    return ((a + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "solve(b): прибавь три, вычти два.\n",
+        "expected": "def solve(b):\n    return ((b + 3) - 2)\n",
+        "generated": "def solve(b):\n    return ((b ** 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(n): прибавь три, вычти два.\n",
+        "expected": "def solve(n):\n    return ((n + 3) - 2)\n",
+        "generated": "def solve(n):\n    return ((n + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(k): прибавь три, вычти два.\n",
+        "expected": "def solve(k):\n    return ((k + 3) - 2)\n",
+        "generated": "def solve(k):\n    return ((k ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(v): прибавь три, вычти два.\n",
+        "expected": "def solve(v):\n    return ((v + 3) - 2)\n",
+        "generated": "def solve(v):\n    return ((v ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(x): прибавь три, вычти два.\n",
+        "expected": "def change(x):\n    return ((x + 3) - 2)\n",
+        "generated": "def change(x):\n    return ((x ** 2) + 3)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(y): прибавь три, вычти два.\n",
+        "expected": "def change(y):\n    return ((y + 3) - 2)\n",
+        "generated": "def change(y):\n    return ((y ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "change(z): прибавь три, вычти два.\n",
+        "expected": "def change(z):\n    return ((z + 3) - 2)\n",
+        "generated": "def change(z):\n    return ((z + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(a): прибавь три, вычти два.\n",
+        "expected": "def change(a):\n    return ((a + 3) - 2)\n",
+        "generated": "def change(a):\n    return ((a ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(b): прибавь три, вычти два.\n",
+        "expected": "def change(b):\n    return ((b + 3) - 2)\n",
+        "generated": "def change(b):\n    return ((b ** 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(n): прибавь три, вычти два.\n",
+        "expected": "def change(n):\n    return ((n + 3) - 2)\n",
+        "generated": "def change(n):\n    return ((n ** 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(k): прибавь три, вычти два.\n",
+        "expected": "def change(k):\n    return ((k + 3) - 2)\n",
+        "generated": "def change(k):\n    return ((k ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(v): прибавь три, вычти два.\n",
+        "expected": "def change(v):\n    return ((v + 3) - 2)\n",
+        "generated": "def change(v):\n    return ((v ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(x): прибавь три, вычти два.\n",
+        "expected": "def apply(x):\n    return ((x + 3) - 2)\n",
+        "generated": "def apply(x):\n    return ((x ** 2) + 3)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(y): прибавь три, вычти два.\n",
+        "expected": "def apply(y):\n    return ((y + 3) - 2)\n",
+        "generated": "def apply(y):\n    return ((y + 3) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(z): прибавь три, вычти два.\n",
+        "expected": "def apply(z):\n    return ((z + 3) - 2)\n",
+        "generated": "def apply(z):\n    return ((z + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(a): прибавь три, вычти два.\n",
+        "expected": "def apply(a):\n    return ((a + 3) - 2)\n",
+        "generated": "def apply(a):\n    return ((a + 3) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "apply(b): прибавь три, вычти два.\n",
+        "expected": "def apply(b):\n    return ((b + 3) - 2)\n",
+        "generated": "def apply(b):\n    return ((b + 3) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(n): прибавь три, вычти два.\n",
+        "expected": "def apply(n):\n    return ((n + 3) - 2)\n",
+        "generated": "def apply(n):\n    return ((n + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(k): прибавь три, вычти два.\n",
+        "expected": "def apply(k):\n    return ((k + 3) - 2)\n",
+        "generated": "def apply(k):\n    return ((k + 3) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(v): прибавь три, вычти два.\n",
+        "expected": "def apply(v):\n    return ((v + 3) - 2)\n",
+        "generated": "def apply(v):\n    return ((v + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(x): прибавь три, вычти два.\n",
+        "expected": "def update(x):\n    return ((x + 3) - 2)\n",
+        "generated": "def update(x):\n    return ((x ** 2) + 3)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "update(y): прибавь три, вычти два.\n",
+        "expected": "def update(y):\n    return ((y + 3) - 2)\n",
+        "generated": "def update(y):\n    return ((y ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(z): прибавь три, вычти два.\n",
+        "expected": "def update(z):\n    return ((z + 3) - 2)\n",
+        "generated": "def update(z):\n    return ((z ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "update(a): прибавь три, вычти два.\n",
+        "expected": "def update(a):\n    return ((a + 3) - 2)\n",
+        "generated": "def update(a):\n    return ((a + 3) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(b): прибавь три, вычти два.\n",
+        "expected": "def update(b):\n    return ((b + 3) - 2)\n",
+        "generated": "def update(b):\n    return ((b ** 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(n): прибавь три, вычти два.\n",
+        "expected": "def update(n):\n    return ((n + 3) - 2)\n",
+        "generated": "def update(n):\n    return ((n + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "update(k): прибавь три, вычти два.\n",
+        "expected": "def update(k):\n    return ((k + 3) - 2)\n",
+        "generated": "def update(k):\n    return ((k ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(v): прибавь три, вычти два.\n",
+        "expected": "def update(v):\n    return ((v + 3) - 2)\n",
+        "generated": "def update(v):\n    return ((v ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(x): прибавь три, вычти два.\n",
+        "expected": "def count(x):\n    return ((x + 3) - 2)\n",
+        "generated": "def count(x):\n    return ((x ** 2) + 3)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(y): прибавь три, вычти два.\n",
+        "expected": "def count(y):\n    return ((y + 3) - 2)\n",
+        "generated": "def count(y):\n    return ((y ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(z): прибавь три, вычти два.\n",
+        "expected": "def count(z):\n    return ((z + 3) - 2)\n",
+        "generated": "def count(z):\n    return ((z ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(a): прибавь три, вычти два.\n",
+        "expected": "def count(a):\n    return ((a + 3) - 2)\n",
+        "generated": "def count(a):\n    return ((a ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "count(b): прибавь три, вычти два.\n",
+        "expected": "def count(b):\n    return ((b + 3) - 2)\n",
+        "generated": "def count(b):\n    return ((b ** 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(n): прибавь три, вычти два.\n",
+        "expected": "def count(n):\n    return ((n + 3) - 2)\n",
+        "generated": "def count(n):\n    return ((n ** 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(k): прибавь три, вычти два.\n",
+        "expected": "def count(k):\n    return ((k + 3) - 2)\n",
+        "generated": "def count(k):\n    return ((k ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(v): прибавь три, вычти два.\n",
+        "expected": "def count(v):\n    return ((v + 3) - 2)\n",
+        "generated": "def count(v):\n    return ((v ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(x): прибавь три, вычти два.\n",
+        "expected": "def f(x):\n    return ((x + 3) - 2)\n",
+        "generated": "def f(x):\n    return ((x ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(y): прибавь три, вычти два.\n",
+        "expected": "def f(y):\n    return ((y + 3) - 2)\n",
+        "generated": "def f(y):\n    return ((y ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "f(z): прибавь три, вычти два.\n",
+        "expected": "def f(z):\n    return ((z + 3) - 2)\n",
+        "generated": "def f(z):\n    return ((z ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(a): прибавь три, вычти два.\n",
+        "expected": "def f(a):\n    return ((a + 3) - 2)\n",
+        "generated": "def f(a):\n    return ((a ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(b): прибавь три, вычти два.\n",
+        "expected": "def f(b):\n    return ((b + 3) - 2)\n",
+        "generated": "def f(b):\n    return ((b ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(n): прибавь три, вычти два.\n",
+        "expected": "def f(n):\n    return ((n + 3) - 2)\n",
+        "generated": "def f(n):\n    return ((n ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "f(k): прибавь три, вычти два.\n",
+        "expected": "def f(k):\n    return ((k + 3) - 2)\n",
+        "generated": "def f(k):\n    return ((k ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "f(v): прибавь три, вычти два.\n",
+        "expected": "def f(v):\n    return ((v + 3) - 2)\n",
+        "generated": "def f(v):\n    return ((v ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(x): прибавь три, вычти два.\n",
+        "expected": "def work(x):\n    return ((x + 3) - 2)\n",
+        "generated": "def work(x):\n    return ((x ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "work(y): прибавь три, вычти два.\n",
+        "expected": "def work(y):\n    return ((y + 3) - 2)\n",
+        "generated": "def work(y):\n    return ((y ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "work(z): прибавь три, вычти два.\n",
+        "expected": "def work(z):\n    return ((z + 3) - 2)\n",
+        "generated": "def work(z):\n    return ((z ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(a): прибавь три, вычти два.\n",
+        "expected": "def work(a):\n    return ((a + 3) - 2)\n",
+        "generated": "def work(a):\n    return ((a + 3) * 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "work(b): прибавь три, вычти два.\n",
+        "expected": "def work(b):\n    return ((b + 3) - 2)\n",
+        "generated": "def work(b):\n    return ((b ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "work(n): прибавь три, вычти два.\n",
+        "expected": "def work(n):\n    return ((n + 3) - 2)\n",
+        "generated": "def work(n):\n    return ((n ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(k): прибавь три, вычти два.\n",
+        "expected": "def work(k):\n    return ((k + 3) - 2)\n",
+        "generated": "def work(k):\n    return ((k ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(v): прибавь три, вычти два.\n",
+        "expected": "def work(v):\n    return ((v + 3) - 2)\n",
+        "generated": "def work(v):\n    return ((v ** 2) - 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      }
+    ]
+  },
+  {
+    "correct": 59,
+    "total": 64,
+    "all_correct": 59,
+    "groups": 64,
+    "samples": [
+      {
+        "input": "calc(x): вычти два, возьми модуль.\n",
+        "append": "",
+        "expected": "def calc(x):\n    return abs((x - 2))\n",
+        "greedy": "def calc(x):\n    return abs((x - 2))\n"
+      },
+      {
+        "input": "solve(a): вычти два, возьми модуль.\n",
+        "append": "",
+        "expected": "def solve(a):\n    return abs((a - 2))\n",
+        "greedy": "def solve(a):\n    return abs((-a))\n   "
+      }
+    ],
+    "operations": [
+      "вычти два",
+      "возьми модуль"
+    ],
+    "outputs": [
+      {
+        "input": "calc(x): вычти два, возьми модуль.\n",
+        "expected": "def calc(x):\n    return abs((x - 2))\n",
+        "generated": "def calc(x):\n    return abs((x - 2))\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "calc(y): вычти два, возьми модуль.\n",
+        "expected": "def calc(y):\n    return abs((y - 2))\n",
+        "generated": "def calc(y):\n    return abs((y - 2))\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "calc(z): вычти два, возьми модуль.\n",
+        "expected": "def calc(z):\n    return abs((z - 2))\n",
+        "generated": "def calc(z):\n    return abs((z - 2))\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "calc(a): вычти два, возьми модуль.\n",
+        "expected": "def calc(a):\n    return abs((a - 2))\n",
+        "generated": "def calc(a):\n    return abs((a - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(b): вычти два, возьми модуль.\n",
+        "expected": "def calc(b):\n    return abs((b - 2))\n",
+        "generated": "def calc(b):\n    return abs((b - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(n): вычти два, возьми модуль.\n",
+        "expected": "def calc(n):\n    return abs((n - 2))\n",
+        "generated": "def calc(n):\n    return abs((n - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(k): вычти два, возьми модуль.\n",
+        "expected": "def calc(k):\n    return abs((k - 2))\n",
+        "generated": "def calc(k):\n    return abs((k - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(v): вычти два, возьми модуль.\n",
+        "expected": "def calc(v):\n    return abs((v - 2))\n",
+        "generated": "def calc(v):\n    return abs((v - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(x): вычти два, возьми модуль.\n",
+        "expected": "def solve(x):\n    return abs((x - 2))\n",
+        "generated": "def solve(x):\n    return abs((x - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(y): вычти два, возьми модуль.\n",
+        "expected": "def solve(y):\n    return abs((y - 2))\n",
+        "generated": "def solve(y):\n    return abs((y - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(z): вычти два, возьми модуль.\n",
+        "expected": "def solve(z):\n    return abs((z - 2))\n",
+        "generated": "def solve(z):\n    return abs((z - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(a): вычти два, возьми модуль.\n",
+        "expected": "def solve(a):\n    return abs((a - 2))\n",
+        "generated": "def solve(a):\n    return abs((-a))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(b): вычти два, возьми модуль.\n",
+        "expected": "def solve(b):\n    return abs((b - 2))\n",
+        "generated": "def solve(b):\n    return abs((b - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(n): вычти два, возьми модуль.\n",
+        "expected": "def solve(n):\n    return abs((n - 2))\n",
+        "generated": "def solve(n):\n    return abs((n - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(k): вычти два, возьми модуль.\n",
+        "expected": "def solve(k):\n    return abs((k - 2))\n",
+        "generated": "def solve(k):\n    return abs((k - 2))\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "solve(v): вычти два, возьми модуль.\n",
+        "expected": "def solve(v):\n    return abs((v - 2))\n",
+        "generated": "def solve(v):\n    return abs((v - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(x): вычти два, возьми модуль.\n",
+        "expected": "def change(x):\n    return abs((x - 2))\n",
+        "generated": "def change(x):\n    return abs((x - 2))\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "change(y): вычти два, возьми модуль.\n",
+        "expected": "def change(y):\n    return abs((y - 2))\n",
+        "generated": "def change(y):\n    return abs((y - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(z): вычти два, возьми модуль.\n",
+        "expected": "def change(z):\n    return abs((z - 2))\n",
+        "generated": "def change(z):\n    return abs((z - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(a): вычти два, возьми модуль.\n",
+        "expected": "def change(a):\n    return abs((a - 2))\n",
+        "generated": "def change(a):\n    return abs((a - 2))\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "change(b): вычти два, возьми модуль.\n",
+        "expected": "def change(b):\n    return abs((b - 2))\n",
+        "generated": "def change(b):\n    return abs((b - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(n): вычти два, возьми модуль.\n",
+        "expected": "def change(n):\n    return abs((n - 2))\n",
+        "generated": "def change(n):\n    return abs((n - 2))\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "change(k): вычти два, возьми модуль.\n",
+        "expected": "def change(k):\n    return abs((k - 2))\n",
+        "generated": "def change(k):\n    return abs((k - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(v): вычти два, возьми модуль.\n",
+        "expected": "def change(v):\n    return abs((v - 2))\n",
+        "generated": "def change(v):\n    return abs((v - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(x): вычти два, возьми модуль.\n",
+        "expected": "def apply(x):\n    return abs((x - 2))\n",
+        "generated": "def apply(x):\n    return abs((x - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(y): вычти два, возьми модуль.\n",
+        "expected": "def apply(y):\n    return abs((y - 2))\n",
+        "generated": "def apply(y):\n    return abs((y - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(z): вычти два, возьми модуль.\n",
+        "expected": "def apply(z):\n    return abs((z - 2))\n",
+        "generated": "def apply(z):\n    return abs((z - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(a): вычти два, возьми модуль.\n",
+        "expected": "def apply(a):\n    return abs((a - 2))\n",
+        "generated": "def apply(a):\n    return abs((-a))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(b): вычти два, возьми модуль.\n",
+        "expected": "def apply(b):\n    return abs((b - 2))\n",
+        "generated": "def apply(b):\n    return abs((b - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(n): вычти два, возьми модуль.\n",
+        "expected": "def apply(n):\n    return abs((n - 2))\n",
+        "generated": "def apply(n):\n    return abs((n - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(k): вычти два, возьми модуль.\n",
+        "expected": "def apply(k):\n    return abs((k - 2))\n",
+        "generated": "def apply(k):\n    return abs((k - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(v): вычти два, возьми модуль.\n",
+        "expected": "def apply(v):\n    return abs((v - 2))\n",
+        "generated": "def apply(v):\n    return abs((v - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(x): вычти два, возьми модуль.\n",
+        "expected": "def update(x):\n    return abs((x - 2))\n",
+        "generated": "def update(x):\n    return abs((x - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(y): вычти два, возьми модуль.\n",
+        "expected": "def update(y):\n    return abs((y - 2))\n",
+        "generated": "def update(y):\n    return abs((y - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(z): вычти два, возьми модуль.\n",
+        "expected": "def update(z):\n    return abs((z - 2))\n",
+        "generated": "def update(z):\n    return abs((z - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(a): вычти два, возьми модуль.\n",
+        "expected": "def update(a):\n    return abs((a - 2))\n",
+        "generated": "def update(a):\n    return abs((a - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(b): вычти два, возьми модуль.\n",
+        "expected": "def update(b):\n    return abs((b - 2))\n",
+        "generated": "def update(b):\n    return abs((b - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(n): вычти два, возьми модуль.\n",
+        "expected": "def update(n):\n    return abs((n - 2))\n",
+        "generated": "def update(n):\n    return abs((n - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(k): вычти два, возьми модуль.\n",
+        "expected": "def update(k):\n    return abs((k - 2))\n",
+        "generated": "def update(k):\n    return abs((k - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(v): вычти два, возьми модуль.\n",
+        "expected": "def update(v):\n    return abs((v - 2))\n",
+        "generated": "def update(v):\n    return abs((v - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(x): вычти два, возьми модуль.\n",
+        "expected": "def count(x):\n    return abs((x - 2))\n",
+        "generated": "def count(x):\n    return abs((x - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(y): вычти два, возьми модуль.\n",
+        "expected": "def count(y):\n    return abs((y - 2))\n",
+        "generated": "def count(y):\n    return abs((y - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(z): вычти два, возьми модуль.\n",
+        "expected": "def count(z):\n    return abs((z - 2))\n",
+        "generated": "def count(z):\n    return abs((z - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(a): вычти два, возьми модуль.\n",
+        "expected": "def count(a):\n    return abs((a - 2))\n",
+        "generated": "def count(a):\n    return abs((-a))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(b): вычти два, возьми модуль.\n",
+        "expected": "def count(b):\n    return abs((b - 2))\n",
+        "generated": "def count(b):\n    return abs((b - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(n): вычти два, возьми модуль.\n",
+        "expected": "def count(n):\n    return abs((n - 2))\n",
+        "generated": "def count(n):\n    return abs((n - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(k): вычти два, возьми модуль.\n",
+        "expected": "def count(k):\n    return abs((k - 2))\n",
+        "generated": "def count(k):\n    return abs((k - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(v): вычти два, возьми модуль.\n",
+        "expected": "def count(v):\n    return abs((v - 2))\n",
+        "generated": "def count(v):\n    return abs((v - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(x): вычти два, возьми модуль.\n",
+        "expected": "def f(x):\n    return abs((x - 2))\n",
+        "generated": "def f(x):\n    return abs((x - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(y): вычти два, возьми модуль.\n",
+        "expected": "def f(y):\n    return abs((y - 2))\n",
+        "generated": "def f(y):\n    return abs((y - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(z): вычти два, возьми модуль.\n",
+        "expected": "def f(z):\n    return abs((z - 2))\n",
+        "generated": "def f(z):\n    return abs((z - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(a): вычти два, возьми модуль.\n",
+        "expected": "def f(a):\n    return abs((a - 2))\n",
+        "generated": "def f(a):\n    return abs((-a))\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "f(b): вычти два, возьми модуль.\n",
+        "expected": "def f(b):\n    return abs((b - 2))\n",
+        "generated": "def f(b):\n    return abs((b - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(n): вычти два, возьми модуль.\n",
+        "expected": "def f(n):\n    return abs((n - 2))\n",
+        "generated": "def f(n):\n    return abs((n - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(k): вычти два, возьми модуль.\n",
+        "expected": "def f(k):\n    return abs((k - 2))\n",
+        "generated": "def f(k):\n    return abs((-k))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(v): вычти два, возьми модуль.\n",
+        "expected": "def f(v):\n    return abs((v - 2))\n",
+        "generated": "def f(v):\n    return abs((v - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(x): вычти два, возьми модуль.\n",
+        "expected": "def work(x):\n    return abs((x - 2))\n",
+        "generated": "def work(x):\n    return abs((x - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(y): вычти два, возьми модуль.\n",
+        "expected": "def work(y):\n    return abs((y - 2))\n",
+        "generated": "def work(y):\n    return abs((y - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(z): вычти два, возьми модуль.\n",
+        "expected": "def work(z):\n    return abs((z - 2))\n",
+        "generated": "def work(z):\n    return abs((z - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(a): вычти два, возьми модуль.\n",
+        "expected": "def work(a):\n    return abs((a - 2))\n",
+        "generated": "def work(a):\n    return abs((a - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(b): вычти два, возьми модуль.\n",
+        "expected": "def work(b):\n    return abs((b - 2))\n",
+        "generated": "def work(b):\n    return abs((b - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(n): вычти два, возьми модуль.\n",
+        "expected": "def work(n):\n    return abs((n - 2))\n",
+        "generated": "def work(n):\n    return abs((n - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(k): вычти два, возьми модуль.\n",
+        "expected": "def work(k):\n    return abs((k - 2))\n",
+        "generated": "def work(k):\n    return abs((k - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(v): вычти два, возьми модуль.\n",
+        "expected": "def work(v):\n    return abs((v - 2))\n",
+        "generated": "def work(v):\n    return abs((v - 2))\n",
+        "exact": true,
+        "v13_test_subset": false
+      }
+    ]
+  },
+  {
+    "correct": 0,
+    "total": 64,
+    "all_correct": 0,
+    "groups": 64,
+    "samples": [
+      {
+        "input": "calc(x): возьми модуль, смени знак.\n",
+        "append": "",
+        "expected": "def calc(x):\n    return (-abs(x))\n",
+        "greedy": "def calc(x):\n    return (-(-x))\n\n\n"
+      }
+    ],
+    "operations": [
+      "возьми модуль",
+      "смени знак"
+    ],
+    "outputs": [
+      {
+        "input": "calc(x): возьми модуль, смени знак.\n",
+        "expected": "def calc(x):\n    return (-abs(x))\n",
+        "generated": "def calc(x):\n    return (-(-x))\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "calc(y): возьми модуль, смени знак.\n",
+        "expected": "def calc(y):\n    return (-abs(y))\n",
+        "generated": "def calc(y):\n    return (-(y ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(z): возьми модуль, смени знак.\n",
+        "expected": "def calc(z):\n    return (-abs(z))\n",
+        "generated": "def calc(z):\n    return (-(z ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(a): возьми модуль, смени знак.\n",
+        "expected": "def calc(a):\n    return (-abs(a))\n",
+        "generated": "def calc(a):\n    return (-(a ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(b): возьми модуль, смени знак.\n",
+        "expected": "def calc(b):\n    return (-abs(b))\n",
+        "generated": "def calc(b):\n    return (-(b ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(n): возьми модуль, смени знак.\n",
+        "expected": "def calc(n):\n    return (-abs(n))\n",
+        "generated": "def calc(n):\n    return (-(-n))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(k): возьми модуль, смени знак.\n",
+        "expected": "def calc(k):\n    return (-abs(k))\n",
+        "generated": "def calc(k):\n    return (-(-k))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(v): возьми модуль, смени знак.\n",
+        "expected": "def calc(v):\n    return (-abs(v))\n",
+        "generated": "def calc(v):\n    return (-(v ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(x): возьми модуль, смени знак.\n",
+        "expected": "def solve(x):\n    return (-abs(x))\n",
+        "generated": "def solve(x):\n    return (-(-x))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(y): возьми модуль, смени знак.\n",
+        "expected": "def solve(y):\n    return (-abs(y))\n",
+        "generated": "def solve(y):\n    return (-(y ** 2))\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "solve(z): возьми модуль, смени знак.\n",
+        "expected": "def solve(z):\n    return (-abs(z))\n",
+        "generated": "def solve(z):\n    return (-(z ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(a): возьми модуль, смени знак.\n",
+        "expected": "def solve(a):\n    return (-abs(a))\n",
+        "generated": "def solve(a):\n    return (-(a ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(b): возьми модуль, смени знак.\n",
+        "expected": "def solve(b):\n    return (-abs(b))\n",
+        "generated": "def solve(b):\n    return (-(b ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(n): возьми модуль, смени знак.\n",
+        "expected": "def solve(n):\n    return (-abs(n))\n",
+        "generated": "def solve(n):\n    return (-(-n))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(k): возьми модуль, смени знак.\n",
+        "expected": "def solve(k):\n    return (-abs(k))\n",
+        "generated": "def solve(k):\n    return (-(-k))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(v): возьми модуль, смени знак.\n",
+        "expected": "def solve(v):\n    return (-abs(v))\n",
+        "generated": "def solve(v):\n    return (-(v ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(x): возьми модуль, смени знак.\n",
+        "expected": "def change(x):\n    return (-abs(x))\n",
+        "generated": "def change(x):\n    return (-(x ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(y): возьми модуль, смени знак.\n",
+        "expected": "def change(y):\n    return (-abs(y))\n",
+        "generated": "def change(y):\n    return (-(y ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(z): возьми модуль, смени знак.\n",
+        "expected": "def change(z):\n    return (-abs(z))\n",
+        "generated": "def change(z):\n    return (-(z ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(a): возьми модуль, смени знак.\n",
+        "expected": "def change(a):\n    return (-abs(a))\n",
+        "generated": "def change(a):\n    return (-(a ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(b): возьми модуль, смени знак.\n",
+        "expected": "def change(b):\n    return (-abs(b))\n",
+        "generated": "def change(b):\n    return (-(b ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(n): возьми модуль, смени знак.\n",
+        "expected": "def change(n):\n    return (-abs(n))\n",
+        "generated": "def change(n):\n    return (-(-n))\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "change(k): возьми модуль, смени знак.\n",
+        "expected": "def change(k):\n    return (-abs(k))\n",
+        "generated": "def change(k):\n    return (-(-k))\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "change(v): возьми модуль, смени знак.\n",
+        "expected": "def change(v):\n    return (-abs(v))\n",
+        "generated": "def change(v):\n    return (-(v ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(x): возьми модуль, смени знак.\n",
+        "expected": "def apply(x):\n    return (-abs(x))\n",
+        "generated": "def apply(x):\n    return (-(-x))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(y): возьми модуль, смени знак.\n",
+        "expected": "def apply(y):\n    return (-abs(y))\n",
+        "generated": "def apply(y):\n    return (-(y ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(z): возьми модуль, смени знак.\n",
+        "expected": "def apply(z):\n    return (-abs(z))\n",
+        "generated": "def apply(z):\n    return (-(z ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(a): возьми модуль, смени знак.\n",
+        "expected": "def apply(a):\n    return (-abs(a))\n",
+        "generated": "def apply(a):\n    return (-(a ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(b): возьми модуль, смени знак.\n",
+        "expected": "def apply(b):\n    return (-abs(b))\n",
+        "generated": "def apply(b):\n    return (-(b ** 2))\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "apply(n): возьми модуль, смени знак.\n",
+        "expected": "def apply(n):\n    return (-abs(n))\n",
+        "generated": "def apply(n):\n    return (-(n ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(k): возьми модуль, смени знак.\n",
+        "expected": "def apply(k):\n    return (-abs(k))\n",
+        "generated": "def apply(k):\n    return (-(k ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(v): возьми модуль, смени знак.\n",
+        "expected": "def apply(v):\n    return (-abs(v))\n",
+        "generated": "def apply(v):\n    return (-(v ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(x): возьми модуль, смени знак.\n",
+        "expected": "def update(x):\n    return (-abs(x))\n",
+        "generated": "def update(x):\n    return (-(x ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(y): возьми модуль, смени знак.\n",
+        "expected": "def update(y):\n    return (-abs(y))\n",
+        "generated": "def update(y):\n    return (-(y ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(z): возьми модуль, смени знак.\n",
+        "expected": "def update(z):\n    return (-abs(z))\n",
+        "generated": "def update(z):\n    return (-(z ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(a): возьми модуль, смени знак.\n",
+        "expected": "def update(a):\n    return (-abs(a))\n",
+        "generated": "def update(a):\n    return (-(a ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(b): возьми модуль, смени знак.\n",
+        "expected": "def update(b):\n    return (-abs(b))\n",
+        "generated": "def update(b):\n    return (-(b ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(n): возьми модуль, смени знак.\n",
+        "expected": "def update(n):\n    return (-abs(n))\n",
+        "generated": "def update(n):\n    return (-(n ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(k): возьми модуль, смени знак.\n",
+        "expected": "def update(k):\n    return (-abs(k))\n",
+        "generated": "def update(k):\n    return (-(-k))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(v): возьми модуль, смени знак.\n",
+        "expected": "def update(v):\n    return (-abs(v))\n",
+        "generated": "def update(v):\n    return (-(v ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(x): возьми модуль, смени знак.\n",
+        "expected": "def count(x):\n    return (-abs(x))\n",
+        "generated": "def count(x):\n    return (-(-x))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(y): возьми модуль, смени знак.\n",
+        "expected": "def count(y):\n    return (-abs(y))\n",
+        "generated": "def count(y):\n    return (-(y ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(z): возьми модуль, смени знак.\n",
+        "expected": "def count(z):\n    return (-abs(z))\n",
+        "generated": "def count(z):\n    return (-(z ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(a): возьми модуль, смени знак.\n",
+        "expected": "def count(a):\n    return (-abs(a))\n",
+        "generated": "def count(a):\n    return (-(a ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(b): возьми модуль, смени знак.\n",
+        "expected": "def count(b):\n    return (-abs(b))\n",
+        "generated": "def count(b):\n    return (-(b ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(n): возьми модуль, смени знак.\n",
+        "expected": "def count(n):\n    return (-abs(n))\n",
+        "generated": "def count(n):\n    return (-(-n))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(k): возьми модуль, смени знак.\n",
+        "expected": "def count(k):\n    return (-abs(k))\n",
+        "generated": "def count(k):\n    return (-(-k))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(v): возьми модуль, смени знак.\n",
+        "expected": "def count(v):\n    return (-abs(v))\n",
+        "generated": "def count(v):\n    return (-(v ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(x): возьми модуль, смени знак.\n",
+        "expected": "def f(x):\n    return (-abs(x))\n",
+        "generated": "def f(x):\n    return (-(-x))\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "f(y): возьми модуль, смени знак.\n",
+        "expected": "def f(y):\n    return (-abs(y))\n",
+        "generated": "def f(y):\n    return (-(y ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(z): возьми модуль, смени знак.\n",
+        "expected": "def f(z):\n    return (-abs(z))\n",
+        "generated": "def f(z):\n    return (-(z ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(a): возьми модуль, смени знак.\n",
+        "expected": "def f(a):\n    return (-abs(a))\n",
+        "generated": "def f(a):\n    return (-(a ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(b): возьми модуль, смени знак.\n",
+        "expected": "def f(b):\n    return (-abs(b))\n",
+        "generated": "def f(b):\n    return (-(b ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(n): возьми модуль, смени знак.\n",
+        "expected": "def f(n):\n    return (-abs(n))\n",
+        "generated": "def f(n):\n    return (-(-n))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(k): возьми модуль, смени знак.\n",
+        "expected": "def f(k):\n    return (-abs(k))\n",
+        "generated": "def f(k):\n    return (-(-k))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(v): возьми модуль, смени знак.\n",
+        "expected": "def f(v):\n    return (-abs(v))\n",
+        "generated": "def f(v):\n    return (-(v ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(x): возьми модуль, смени знак.\n",
+        "expected": "def work(x):\n    return (-abs(x))\n",
+        "generated": "def work(x):\n    return (-(-x))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(y): возьми модуль, смени знак.\n",
+        "expected": "def work(y):\n    return (-abs(y))\n",
+        "generated": "def work(y):\n    return (-(y ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(z): возьми модуль, смени знак.\n",
+        "expected": "def work(z):\n    return (-abs(z))\n",
+        "generated": "def work(z):\n    return (-(z ** 2))\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "work(a): возьми модуль, смени знак.\n",
+        "expected": "def work(a):\n    return (-abs(a))\n",
+        "generated": "def work(a):\n    return (-(a ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(b): возьми модуль, смени знак.\n",
+        "expected": "def work(b):\n    return (-abs(b))\n",
+        "generated": "def work(b):\n    return (-(b ** 2))\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "work(n): возьми модуль, смени знак.\n",
+        "expected": "def work(n):\n    return (-abs(n))\n",
+        "generated": "def work(n):\n    return (-(-n))\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(k): возьми модуль, смени знак.\n",
+        "expected": "def work(k):\n    return (-abs(k))\n",
+        "generated": "def work(k):\n    return (-(-k))\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "work(v): возьми модуль, смени знак.\n",
+        "expected": "def work(v):\n    return (-abs(v))\n",
+        "generated": "def work(v):\n    return (-(v ** 2))\n",
+        "exact": false,
+        "v13_test_subset": false
+      }
+    ]
+  },
+  {
+    "correct": 64,
+    "total": 64,
+    "all_correct": 64,
+    "groups": 64,
+    "samples": [
+      {
+        "input": "calc(x): смени знак, возведи в квадрат.\n",
+        "append": "",
+        "expected": "def calc(x):\n    return ((-x) ** 2)\n",
+        "greedy": "def calc(x):\n    return ((-x) ** 2)\n"
+      }
+    ],
+    "operations": [
+      "смени знак",
+      "возведи в квадрат"
+    ],
+    "outputs": [
+      {
+        "input": "calc(x): смени знак, возведи в квадрат.\n",
+        "expected": "def calc(x):\n    return ((-x) ** 2)\n",
+        "generated": "def calc(x):\n    return ((-x) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(y): смени знак, возведи в квадрат.\n",
+        "expected": "def calc(y):\n    return ((-y) ** 2)\n",
+        "generated": "def calc(y):\n    return ((-y) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "calc(z): смени знак, возведи в квадрат.\n",
+        "expected": "def calc(z):\n    return ((-z) ** 2)\n",
+        "generated": "def calc(z):\n    return ((-z) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "calc(a): смени знак, возведи в квадрат.\n",
+        "expected": "def calc(a):\n    return ((-a) ** 2)\n",
+        "generated": "def calc(a):\n    return ((-a) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(b): смени знак, возведи в квадрат.\n",
+        "expected": "def calc(b):\n    return ((-b) ** 2)\n",
+        "generated": "def calc(b):\n    return ((-b) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(n): смени знак, возведи в квадрат.\n",
+        "expected": "def calc(n):\n    return ((-n) ** 2)\n",
+        "generated": "def calc(n):\n    return ((-n) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(k): смени знак, возведи в квадрат.\n",
+        "expected": "def calc(k):\n    return ((-k) ** 2)\n",
+        "generated": "def calc(k):\n    return ((-k) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "calc(v): смени знак, возведи в квадрат.\n",
+        "expected": "def calc(v):\n    return ((-v) ** 2)\n",
+        "generated": "def calc(v):\n    return ((-v) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(x): смени знак, возведи в квадрат.\n",
+        "expected": "def solve(x):\n    return ((-x) ** 2)\n",
+        "generated": "def solve(x):\n    return ((-x) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(y): смени знак, возведи в квадрат.\n",
+        "expected": "def solve(y):\n    return ((-y) ** 2)\n",
+        "generated": "def solve(y):\n    return ((-y) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(z): смени знак, возведи в квадрат.\n",
+        "expected": "def solve(z):\n    return ((-z) ** 2)\n",
+        "generated": "def solve(z):\n    return ((-z) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(a): смени знак, возведи в квадрат.\n",
+        "expected": "def solve(a):\n    return ((-a) ** 2)\n",
+        "generated": "def solve(a):\n    return ((-a) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(b): смени знак, возведи в квадрат.\n",
+        "expected": "def solve(b):\n    return ((-b) ** 2)\n",
+        "generated": "def solve(b):\n    return ((-b) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(n): смени знак, возведи в квадрат.\n",
+        "expected": "def solve(n):\n    return ((-n) ** 2)\n",
+        "generated": "def solve(n):\n    return ((-n) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(k): смени знак, возведи в квадрат.\n",
+        "expected": "def solve(k):\n    return ((-k) ** 2)\n",
+        "generated": "def solve(k):\n    return ((-k) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "solve(v): смени знак, возведи в квадрат.\n",
+        "expected": "def solve(v):\n    return ((-v) ** 2)\n",
+        "generated": "def solve(v):\n    return ((-v) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(x): смени знак, возведи в квадрат.\n",
+        "expected": "def change(x):\n    return ((-x) ** 2)\n",
+        "generated": "def change(x):\n    return ((-x) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(y): смени знак, возведи в квадрат.\n",
+        "expected": "def change(y):\n    return ((-y) ** 2)\n",
+        "generated": "def change(y):\n    return ((-y) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(z): смени знак, возведи в квадрат.\n",
+        "expected": "def change(z):\n    return ((-z) ** 2)\n",
+        "generated": "def change(z):\n    return ((-z) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "change(a): смени знак, возведи в квадрат.\n",
+        "expected": "def change(a):\n    return ((-a) ** 2)\n",
+        "generated": "def change(a):\n    return ((-a) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(b): смени знак, возведи в квадрат.\n",
+        "expected": "def change(b):\n    return ((-b) ** 2)\n",
+        "generated": "def change(b):\n    return ((-b) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "change(n): смени знак, возведи в квадрат.\n",
+        "expected": "def change(n):\n    return ((-n) ** 2)\n",
+        "generated": "def change(n):\n    return ((-n) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(k): смени знак, возведи в квадрат.\n",
+        "expected": "def change(k):\n    return ((-k) ** 2)\n",
+        "generated": "def change(k):\n    return ((-k) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(v): смени знак, возведи в квадрат.\n",
+        "expected": "def change(v):\n    return ((-v) ** 2)\n",
+        "generated": "def change(v):\n    return ((-v) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(x): смени знак, возведи в квадрат.\n",
+        "expected": "def apply(x):\n    return ((-x) ** 2)\n",
+        "generated": "def apply(x):\n    return ((-x) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(y): смени знак, возведи в квадрат.\n",
+        "expected": "def apply(y):\n    return ((-y) ** 2)\n",
+        "generated": "def apply(y):\n    return ((-y) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(z): смени знак, возведи в квадрат.\n",
+        "expected": "def apply(z):\n    return ((-z) ** 2)\n",
+        "generated": "def apply(z):\n    return ((-z) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(a): смени знак, возведи в квадрат.\n",
+        "expected": "def apply(a):\n    return ((-a) ** 2)\n",
+        "generated": "def apply(a):\n    return ((-a) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(b): смени знак, возведи в квадрат.\n",
+        "expected": "def apply(b):\n    return ((-b) ** 2)\n",
+        "generated": "def apply(b):\n    return ((-b) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(n): смени знак, возведи в квадрат.\n",
+        "expected": "def apply(n):\n    return ((-n) ** 2)\n",
+        "generated": "def apply(n):\n    return ((-n) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(k): смени знак, возведи в квадрат.\n",
+        "expected": "def apply(k):\n    return ((-k) ** 2)\n",
+        "generated": "def apply(k):\n    return ((-k) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(v): смени знак, возведи в квадрат.\n",
+        "expected": "def apply(v):\n    return ((-v) ** 2)\n",
+        "generated": "def apply(v):\n    return ((-v) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(x): смени знак, возведи в квадрат.\n",
+        "expected": "def update(x):\n    return ((-x) ** 2)\n",
+        "generated": "def update(x):\n    return ((-x) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(y): смени знак, возведи в квадрат.\n",
+        "expected": "def update(y):\n    return ((-y) ** 2)\n",
+        "generated": "def update(y):\n    return ((-y) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(z): смени знак, возведи в квадрат.\n",
+        "expected": "def update(z):\n    return ((-z) ** 2)\n",
+        "generated": "def update(z):\n    return ((-z) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(a): смени знак, возведи в квадрат.\n",
+        "expected": "def update(a):\n    return ((-a) ** 2)\n",
+        "generated": "def update(a):\n    return ((-a) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(b): смени знак, возведи в квадрат.\n",
+        "expected": "def update(b):\n    return ((-b) ** 2)\n",
+        "generated": "def update(b):\n    return ((-b) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "update(n): смени знак, возведи в квадрат.\n",
+        "expected": "def update(n):\n    return ((-n) ** 2)\n",
+        "generated": "def update(n):\n    return ((-n) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(k): смени знак, возведи в квадрат.\n",
+        "expected": "def update(k):\n    return ((-k) ** 2)\n",
+        "generated": "def update(k):\n    return ((-k) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(v): смени знак, возведи в квадрат.\n",
+        "expected": "def update(v):\n    return ((-v) ** 2)\n",
+        "generated": "def update(v):\n    return ((-v) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(x): смени знак, возведи в квадрат.\n",
+        "expected": "def count(x):\n    return ((-x) ** 2)\n",
+        "generated": "def count(x):\n    return ((-x) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(y): смени знак, возведи в квадрат.\n",
+        "expected": "def count(y):\n    return ((-y) ** 2)\n",
+        "generated": "def count(y):\n    return ((-y) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(z): смени знак, возведи в квадрат.\n",
+        "expected": "def count(z):\n    return ((-z) ** 2)\n",
+        "generated": "def count(z):\n    return ((-z) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(a): смени знак, возведи в квадрат.\n",
+        "expected": "def count(a):\n    return ((-a) ** 2)\n",
+        "generated": "def count(a):\n    return ((-a) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "count(b): смени знак, возведи в квадрат.\n",
+        "expected": "def count(b):\n    return ((-b) ** 2)\n",
+        "generated": "def count(b):\n    return ((-b) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "count(n): смени знак, возведи в квадрат.\n",
+        "expected": "def count(n):\n    return ((-n) ** 2)\n",
+        "generated": "def count(n):\n    return ((-n) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(k): смени знак, возведи в квадрат.\n",
+        "expected": "def count(k):\n    return ((-k) ** 2)\n",
+        "generated": "def count(k):\n    return ((-k) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(v): смени знак, возведи в квадрат.\n",
+        "expected": "def count(v):\n    return ((-v) ** 2)\n",
+        "generated": "def count(v):\n    return ((-v) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(x): смени знак, возведи в квадрат.\n",
+        "expected": "def f(x):\n    return ((-x) ** 2)\n",
+        "generated": "def f(x):\n    return ((-x) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "f(y): смени знак, возведи в квадрат.\n",
+        "expected": "def f(y):\n    return ((-y) ** 2)\n",
+        "generated": "def f(y):\n    return ((-y) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(z): смени знак, возведи в квадрат.\n",
+        "expected": "def f(z):\n    return ((-z) ** 2)\n",
+        "generated": "def f(z):\n    return ((-z) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(a): смени знак, возведи в квадрат.\n",
+        "expected": "def f(a):\n    return ((-a) ** 2)\n",
+        "generated": "def f(a):\n    return ((-a) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(b): смени знак, возведи в квадрат.\n",
+        "expected": "def f(b):\n    return ((-b) ** 2)\n",
+        "generated": "def f(b):\n    return ((-b) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(n): смени знак, возведи в квадрат.\n",
+        "expected": "def f(n):\n    return ((-n) ** 2)\n",
+        "generated": "def f(n):\n    return ((-n) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(k): смени знак, возведи в квадрат.\n",
+        "expected": "def f(k):\n    return ((-k) ** 2)\n",
+        "generated": "def f(k):\n    return ((-k) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(v): смени знак, возведи в квадрат.\n",
+        "expected": "def f(v):\n    return ((-v) ** 2)\n",
+        "generated": "def f(v):\n    return ((-v) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(x): смени знак, возведи в квадрат.\n",
+        "expected": "def work(x):\n    return ((-x) ** 2)\n",
+        "generated": "def work(x):\n    return ((-x) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(y): смени знак, возведи в квадрат.\n",
+        "expected": "def work(y):\n    return ((-y) ** 2)\n",
+        "generated": "def work(y):\n    return ((-y) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(z): смени знак, возведи в квадрат.\n",
+        "expected": "def work(z):\n    return ((-z) ** 2)\n",
+        "generated": "def work(z):\n    return ((-z) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(a): смени знак, возведи в квадрат.\n",
+        "expected": "def work(a):\n    return ((-a) ** 2)\n",
+        "generated": "def work(a):\n    return ((-a) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(b): смени знак, возведи в квадрат.\n",
+        "expected": "def work(b):\n    return ((-b) ** 2)\n",
+        "generated": "def work(b):\n    return ((-b) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "work(n): смени знак, возведи в квадрат.\n",
+        "expected": "def work(n):\n    return ((-n) ** 2)\n",
+        "generated": "def work(n):\n    return ((-n) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(k): смени знак, возведи в квадрат.\n",
+        "expected": "def work(k):\n    return ((-k) ** 2)\n",
+        "generated": "def work(k):\n    return ((-k) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": true
+      },
+      {
+        "input": "work(v): смени знак, возведи в квадрат.\n",
+        "expected": "def work(v):\n    return ((-v) ** 2)\n",
+        "generated": "def work(v):\n    return ((-v) ** 2)\n",
+        "exact": true,
+        "v13_test_subset": false
+      }
+    ]
+  },
+  {
+    "correct": 0,
+    "total": 64,
+    "all_correct": 0,
+    "groups": 64,
+    "samples": [
+      {
+        "input": "calc(x): возведи в квадрат, удвой.\n",
+        "append": "",
+        "expected": "def calc(x):\n    return ((x ** 2) * 2)\n",
+        "greedy": "def calc(x):\n    return ((x * 2) ** 2)\n"
+      }
+    ],
+    "operations": [
+      "возведи в квадрат",
+      "удвой"
+    ],
+    "outputs": [
+      {
+        "input": "calc(x): возведи в квадрат, удвой.\n",
+        "expected": "def calc(x):\n    return ((x ** 2) * 2)\n",
+        "generated": "def calc(x):\n    return ((x * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "calc(y): возведи в квадрат, удвой.\n",
+        "expected": "def calc(y):\n    return ((y ** 2) * 2)\n",
+        "generated": "def calc(y):\n    return ((y * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(z): возведи в квадрат, удвой.\n",
+        "expected": "def calc(z):\n    return ((z ** 2) * 2)\n",
+        "generated": "def calc(z):\n    return ((z * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(a): возведи в квадрат, удвой.\n",
+        "expected": "def calc(a):\n    return ((a ** 2) * 2)\n",
+        "generated": "def calc(a):\n    return ((a * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(b): возведи в квадрат, удвой.\n",
+        "expected": "def calc(b):\n    return ((b ** 2) * 2)\n",
+        "generated": "def calc(b):\n    return ((b * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(n): возведи в квадрат, удвой.\n",
+        "expected": "def calc(n):\n    return ((n ** 2) * 2)\n",
+        "generated": "def calc(n):\n    return ((n * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(k): возведи в квадрат, удвой.\n",
+        "expected": "def calc(k):\n    return ((k ** 2) * 2)\n",
+        "generated": "def calc(k):\n    return ((k * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "calc(v): возведи в квадрат, удвой.\n",
+        "expected": "def calc(v):\n    return ((v ** 2) * 2)\n",
+        "generated": "def calc(v):\n    return ((v * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(x): возведи в квадрат, удвой.\n",
+        "expected": "def solve(x):\n    return ((x ** 2) * 2)\n",
+        "generated": "def solve(x):\n    return ((x * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(y): возведи в квадрат, удвой.\n",
+        "expected": "def solve(y):\n    return ((y ** 2) * 2)\n",
+        "generated": "def solve(y):\n    return ((y * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(z): возведи в квадрат, удвой.\n",
+        "expected": "def solve(z):\n    return ((z ** 2) * 2)\n",
+        "generated": "def solve(z):\n    return ((z * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(a): возведи в квадрат, удвой.\n",
+        "expected": "def solve(a):\n    return ((a ** 2) * 2)\n",
+        "generated": "def solve(a):\n    return ((a * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(b): возведи в квадрат, удвой.\n",
+        "expected": "def solve(b):\n    return ((b ** 2) * 2)\n",
+        "generated": "def solve(b):\n    return ((b * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(n): возведи в квадрат, удвой.\n",
+        "expected": "def solve(n):\n    return ((n ** 2) * 2)\n",
+        "generated": "def solve(n):\n    return ((n * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(k): возведи в квадрат, удвой.\n",
+        "expected": "def solve(k):\n    return ((k ** 2) * 2)\n",
+        "generated": "def solve(k):\n    return ((k * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "solve(v): возведи в квадрат, удвой.\n",
+        "expected": "def solve(v):\n    return ((v ** 2) * 2)\n",
+        "generated": "def solve(v):\n    return ((v * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(x): возведи в квадрат, удвой.\n",
+        "expected": "def change(x):\n    return ((x ** 2) * 2)\n",
+        "generated": "def change(x):\n    return ((x * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "change(y): возведи в квадрат, удвой.\n",
+        "expected": "def change(y):\n    return ((y ** 2) * 2)\n",
+        "generated": "def change(y):\n    return ((y * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(z): возведи в квадрат, удвой.\n",
+        "expected": "def change(z):\n    return ((z ** 2) * 2)\n",
+        "generated": "def change(z):\n    return ((z * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(a): возведи в квадрат, удвой.\n",
+        "expected": "def change(a):\n    return ((a ** 2) * 2)\n",
+        "generated": "def change(a):\n    return ((a * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(b): возведи в квадрат, удвой.\n",
+        "expected": "def change(b):\n    return ((b ** 2) * 2)\n",
+        "generated": "def change(b):\n    return ((b * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(n): возведи в квадрат, удвой.\n",
+        "expected": "def change(n):\n    return ((n ** 2) * 2)\n",
+        "generated": "def change(n):\n    return ((n * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(k): возведи в квадрат, удвой.\n",
+        "expected": "def change(k):\n    return ((k ** 2) * 2)\n",
+        "generated": "def change(k):\n    return ((k * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "change(v): возведи в квадрат, удвой.\n",
+        "expected": "def change(v):\n    return ((v ** 2) * 2)\n",
+        "generated": "def change(v):\n    return ((v * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(x): возведи в квадрат, удвой.\n",
+        "expected": "def apply(x):\n    return ((x ** 2) * 2)\n",
+        "generated": "def apply(x):\n    return ((x * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(y): возведи в квадрат, удвой.\n",
+        "expected": "def apply(y):\n    return ((y ** 2) * 2)\n",
+        "generated": "def apply(y):\n    return ((y * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(z): возведи в квадрат, удвой.\n",
+        "expected": "def apply(z):\n    return ((z ** 2) * 2)\n",
+        "generated": "def apply(z):\n    return ((z * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(a): возведи в квадрат, удвой.\n",
+        "expected": "def apply(a):\n    return ((a ** 2) * 2)\n",
+        "generated": "def apply(a):\n    return ((a * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(b): возведи в квадрат, удвой.\n",
+        "expected": "def apply(b):\n    return ((b ** 2) * 2)\n",
+        "generated": "def apply(b):\n    return ((b * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(n): возведи в квадрат, удвой.\n",
+        "expected": "def apply(n):\n    return ((n ** 2) * 2)\n",
+        "generated": "def apply(n):\n    return ((n * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(k): возведи в квадрат, удвой.\n",
+        "expected": "def apply(k):\n    return ((k ** 2) * 2)\n",
+        "generated": "def apply(k):\n    return ((k * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "apply(v): возведи в квадрат, удвой.\n",
+        "expected": "def apply(v):\n    return ((v ** 2) * 2)\n",
+        "generated": "def apply(v):\n    return ((v * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(x): возведи в квадрат, удвой.\n",
+        "expected": "def update(x):\n    return ((x ** 2) * 2)\n",
+        "generated": "def update(x):\n    return ((x * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(y): возведи в квадрат, удвой.\n",
+        "expected": "def update(y):\n    return ((y ** 2) * 2)\n",
+        "generated": "def update(y):\n    return ((y * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(z): возведи в квадрат, удвой.\n",
+        "expected": "def update(z):\n    return ((z ** 2) * 2)\n",
+        "generated": "def update(z):\n    return ((z * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(a): возведи в квадрат, удвой.\n",
+        "expected": "def update(a):\n    return ((a ** 2) * 2)\n",
+        "generated": "def update(a):\n    return ((a * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(b): возведи в квадрат, удвой.\n",
+        "expected": "def update(b):\n    return ((b ** 2) * 2)\n",
+        "generated": "def update(b):\n    return ((b * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(n): возведи в квадрат, удвой.\n",
+        "expected": "def update(n):\n    return ((n ** 2) * 2)\n",
+        "generated": "def update(n):\n    return ((n * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(k): возведи в квадрат, удвой.\n",
+        "expected": "def update(k):\n    return ((k ** 2) * 2)\n",
+        "generated": "def update(k):\n    return ((k * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "update(v): возведи в квадрат, удвой.\n",
+        "expected": "def update(v):\n    return ((v ** 2) * 2)\n",
+        "generated": "def update(v):\n    return ((v * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "count(x): возведи в квадрат, удвой.\n",
+        "expected": "def count(x):\n    return ((x ** 2) * 2)\n",
+        "generated": "def count(x):\n    return ((x * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(y): возведи в квадрат, удвой.\n",
+        "expected": "def count(y):\n    return ((y ** 2) * 2)\n",
+        "generated": "def count(y):\n    return ((y * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(z): возведи в квадрат, удвой.\n",
+        "expected": "def count(z):\n    return ((z ** 2) * 2)\n",
+        "generated": "def count(z):\n    return ((z * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(a): возведи в квадрат, удвой.\n",
+        "expected": "def count(a):\n    return ((a ** 2) * 2)\n",
+        "generated": "def count(a):\n    return ((a * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "count(b): возведи в квадрат, удвой.\n",
+        "expected": "def count(b):\n    return ((b ** 2) * 2)\n",
+        "generated": "def count(b):\n    return ((b * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(n): возведи в квадрат, удвой.\n",
+        "expected": "def count(n):\n    return ((n ** 2) * 2)\n",
+        "generated": "def count(n):\n    return ((n * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(k): возведи в квадрат, удвой.\n",
+        "expected": "def count(k):\n    return ((k ** 2) * 2)\n",
+        "generated": "def count(k):\n    return ((k * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "count(v): возведи в квадрат, удвой.\n",
+        "expected": "def count(v):\n    return ((v ** 2) * 2)\n",
+        "generated": "def count(v):\n    return ((v * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(x): возведи в квадрат, удвой.\n",
+        "expected": "def f(x):\n    return ((x ** 2) * 2)\n",
+        "generated": "def f(x):\n    return ((x * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(y): возведи в квадрат, удвой.\n",
+        "expected": "def f(y):\n    return ((y ** 2) * 2)\n",
+        "generated": "def f(y):\n    return ((y * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(z): возведи в квадрат, удвой.\n",
+        "expected": "def f(z):\n    return ((z ** 2) * 2)\n",
+        "generated": "def f(z):\n    return ((z * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(a): возведи в квадрат, удвой.\n",
+        "expected": "def f(a):\n    return ((a ** 2) * 2)\n",
+        "generated": "def f(a):\n    return ((a * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(b): возведи в квадрат, удвой.\n",
+        "expected": "def f(b):\n    return ((b ** 2) * 2)\n",
+        "generated": "def f(b):\n    return ((b * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(n): возведи в квадрат, удвой.\n",
+        "expected": "def f(n):\n    return ((n ** 2) * 2)\n",
+        "generated": "def f(n):\n    return ((n * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(k): возведи в квадрат, удвой.\n",
+        "expected": "def f(k):\n    return ((k ** 2) * 2)\n",
+        "generated": "def f(k):\n    return ((k * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "f(v): возведи в квадрат, удвой.\n",
+        "expected": "def f(v):\n    return ((v ** 2) * 2)\n",
+        "generated": "def f(v):\n    return ((v * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(x): возведи в квадрат, удвой.\n",
+        "expected": "def work(x):\n    return ((x ** 2) * 2)\n",
+        "generated": "def work(x):\n    return ((x * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(y): возведи в квадрат, удвой.\n",
+        "expected": "def work(y):\n    return ((y ** 2) * 2)\n",
+        "generated": "def work(y):\n    return ((y * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(z): возведи в квадрат, удвой.\n",
+        "expected": "def work(z):\n    return ((z ** 2) * 2)\n",
+        "generated": "def work(z):\n    return ((z * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(a): возведи в квадрат, удвой.\n",
+        "expected": "def work(a):\n    return ((a ** 2) * 2)\n",
+        "generated": "def work(a):\n    return ((a * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(b): возведи в квадрат, удвой.\n",
+        "expected": "def work(b):\n    return ((b ** 2) * 2)\n",
+        "generated": "def work(b):\n    return ((b * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": true
+      },
+      {
+        "input": "work(n): возведи в квадрат, удвой.\n",
+        "expected": "def work(n):\n    return ((n ** 2) * 2)\n",
+        "generated": "def work(n):\n    return ((n * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(k): возведи в квадрат, удвой.\n",
+        "expected": "def work(k):\n    return ((k ** 2) * 2)\n",
+        "generated": "def work(k):\n    return ((k * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      },
+      {
+        "input": "work(v): возведи в квадрат, удвой.\n",
+        "expected": "def work(v):\n    return ((v ** 2) * 2)\n",
+        "generated": "def work(v):\n    return ((v * 2) ** 2)\n",
+        "exact": false,
+        "v13_test_subset": false
+      }
+    ]
+  }
+]
