@@ -1,0 +1,131 @@
+{
+  "stencil-corpus-coverage-w128-17": {
+    "model": "stencil",
+    "seed": 17,
+    "width": 128,
+    "fingerprint": {
+      "train": "57838215e7e2b3a19cee2cb0fb3e3adb42d068aa8c056c974c8741c293e49c22",
+      "val": "ae12fbbb3fc30063f9ec77c0c67354024d6cdc53c25441db55a207774a22209f",
+      "vocab_train": "8ef79733aa0d4544ef10be9d70b2be2ba87e6808340b78f169571e57cc8083f5"
+    },
+    "params": 603366,
+    "train_n": 12746,
+    "steps": 4500,
+    "train_cpu_sec": 737.1078,
+    "examples": 107824,
+    "source_tokens": 7093857,
+    "target_tokens": 7241051,
+    "arg_slots": 4,
+    "arg_control": false,
+    "val_nll": 1.463358640236604,
+    "results": {
+      "broad-val.score.json": {
+        "n": 128,
+        "passed": 19,
+        "pass_at_1": 0.1484375,
+        "syntax_rate": 0.5703125,
+        "supported_rate": 0.5546875,
+        "statuses": {
+          "pass": 19,
+          "rejected": 3,
+          "runtime": 23,
+          "syntax": 55,
+          "unsupported": 2,
+          "wrong": 26
+        }
+      },
+      "mbpp-val.score.json": {
+        "n": 16,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.4375,
+        "supported_rate": 0.375,
+        "statuses": {
+          "runtime": 3,
+          "syntax": 9,
+          "unsupported": 1,
+          "wrong": 3
+        }
+      },
+      "synthetic-val.score.json": {
+        "n": 1146,
+        "passed": 728,
+        "pass_at_1": 0.6352530541012217,
+        "syntax_rate": 0.6919720767888308,
+        "supported_rate": 0.6910994764397905,
+        "statuses": {
+          "pass": 728,
+          "rejected": 1,
+          "runtime": 26,
+          "syntax": 353,
+          "unsupported": 1,
+          "wrong": 37
+        }
+      }
+    }
+  },
+  "rotary-corpus-coverage-w128-17": {
+    "model": "rotary",
+    "seed": 17,
+    "width": 128,
+    "fingerprint": {
+      "train": "57838215e7e2b3a19cee2cb0fb3e3adb42d068aa8c056c974c8741c293e49c22",
+      "val": "ae12fbbb3fc30063f9ec77c0c67354024d6cdc53c25441db55a207774a22209f",
+      "vocab_train": "8ef79733aa0d4544ef10be9d70b2be2ba87e6808340b78f169571e57cc8083f5"
+    },
+    "params": 603392,
+    "train_n": 12746,
+    "steps": 4500,
+    "train_cpu_sec": 1078.2676,
+    "examples": 107824,
+    "source_tokens": 7093857,
+    "target_tokens": 7241051,
+    "arg_slots": 4,
+    "arg_control": false,
+    "val_nll": 1.1045299704624523,
+    "results": {
+      "broad-val.score.json": {
+        "n": 128,
+        "passed": 18,
+        "pass_at_1": 0.140625,
+        "syntax_rate": 0.796875,
+        "supported_rate": 0.7890625,
+        "statuses": {
+          "pass": 18,
+          "rejected": 2,
+          "runtime": 26,
+          "syntax": 26,
+          "unsupported": 1,
+          "wrong": 55
+        }
+      },
+      "mbpp-val.score.json": {
+        "n": 16,
+        "passed": 1,
+        "pass_at_1": 0.0625,
+        "syntax_rate": 0.5,
+        "supported_rate": 0.5,
+        "statuses": {
+          "pass": 1,
+          "runtime": 2,
+          "syntax": 8,
+          "wrong": 5
+        }
+      },
+      "synthetic-val.score.json": {
+        "n": 1146,
+        "passed": 537,
+        "pass_at_1": 0.468586387434555,
+        "syntax_rate": 0.7260034904013961,
+        "supported_rate": 0.7260034904013961,
+        "statuses": {
+          "pass": 537,
+          "rejected": 3,
+          "runtime": 34,
+          "syntax": 314,
+          "wrong": 258
+        }
+      }
+    }
+  }
+}

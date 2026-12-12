@@ -1,0 +1,104 @@
+{
+  "stencil-copy-edit-w128-17": {
+    "model": "stencil",
+    "seed": 17,
+    "width": 128,
+    "fingerprint": {
+      "train": "b85ba396ae25eebed996b971b5ac3baef31a09ed43a84ad223ae73e37aa3d2ae",
+      "val": "14a4bc849ffd9291053a26c14cc66b47f8eb3fb590261664f498ba365756a085",
+      "vocab_train": "8ef79733aa0d4544ef10be9d70b2be2ba87e6808340b78f169571e57cc8083f5"
+    },
+    "params": 603366,
+    "train_n": 12746,
+    "steps": 1800,
+    "train_cpu_sec": 419.0955,
+    "examples": 43134,
+    "source_tokens": 6442398,
+    "target_tokens": 2549207,
+    "arg_slots": 4,
+    "arg_control": false,
+    "val_nll": 1.0801455712564512,
+    "results": {
+      "broad-copy-edit-val.score.json": {
+        "n": 128,
+        "passed": 12,
+        "pass_at_1": 0.09375,
+        "syntax_rate": 0.3671875,
+        "supported_rate": 0.328125,
+        "statuses": {
+          "pass": 12,
+          "rejected": 2,
+          "runtime": 14,
+          "syntax": 81,
+          "unsupported": 5,
+          "wrong": 14
+        }
+      },
+      "mbpp-copy-edit-val.score.json": {
+        "n": 16,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.3125,
+        "supported_rate": 0.25,
+        "statuses": {
+          "runtime": 1,
+          "syntax": 11,
+          "unsupported": 1,
+          "wrong": 3
+        }
+      }
+    }
+  },
+  "rotary-copy-edit-w128-17": {
+    "model": "rotary",
+    "seed": 17,
+    "width": 128,
+    "fingerprint": {
+      "train": "b85ba396ae25eebed996b971b5ac3baef31a09ed43a84ad223ae73e37aa3d2ae",
+      "val": "14a4bc849ffd9291053a26c14cc66b47f8eb3fb590261664f498ba365756a085",
+      "vocab_train": "8ef79733aa0d4544ef10be9d70b2be2ba87e6808340b78f169571e57cc8083f5"
+    },
+    "params": 603392,
+    "train_n": 12746,
+    "steps": 1800,
+    "train_cpu_sec": 696.6009,
+    "examples": 43134,
+    "source_tokens": 6442398,
+    "target_tokens": 2549207,
+    "arg_slots": 4,
+    "arg_control": false,
+    "val_nll": 0.8706253987481974,
+    "results": {
+      "broad-copy-edit-val.score.json": {
+        "n": 128,
+        "passed": 8,
+        "pass_at_1": 0.0625,
+        "syntax_rate": 0.7890625,
+        "supported_rate": 0.78125,
+        "statuses": {
+          "limit": 1,
+          "pass": 8,
+          "rejected": 6,
+          "runtime": 20,
+          "syntax": 27,
+          "unsupported": 1,
+          "wrong": 65
+        }
+      },
+      "mbpp-copy-edit-val.score.json": {
+        "n": 16,
+        "passed": 1,
+        "pass_at_1": 0.0625,
+        "syntax_rate": 0.75,
+        "supported_rate": 0.75,
+        "statuses": {
+          "pass": 1,
+          "rejected": 2,
+          "runtime": 2,
+          "syntax": 4,
+          "wrong": 7
+        }
+      }
+    }
+  }
+}

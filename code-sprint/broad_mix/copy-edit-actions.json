@@ -1,0 +1,30 @@
+{
+  "stencil": {
+    "broad": {
+      "n": 128,
+      "copy_requests": 16,
+      "copies_that_pass": 8,
+      "generated_that_pass": 4
+    },
+    "mbpp": {
+      "n": 16,
+      "copy_requests": 1,
+      "copies_that_pass": 0,
+      "generated_that_pass": 0
+    }
+  },
+  "rotary": {
+    "broad": {
+      "n": 128,
+      "copy_requests": 1,
+      "copies_that_pass": 1,
+      "generated_that_pass": 7
+    },
+    "mbpp": {
+      "n": 16,
+      "copy_requests": 0,
+      "copies_that_pass": 0,
+      "generated_that_pass": 1
+    }
+  }
+}
