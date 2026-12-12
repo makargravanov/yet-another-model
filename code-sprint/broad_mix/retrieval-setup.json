@@ -1,0 +1,20 @@
+{
+  "train": {
+    "n": 2707,
+    "with_retrieval": 2707,
+    "sha256": "6036216f0a63e3e17b002d2268eba4a9de399aa691a534eed6d0d0f7c13711f5"
+  },
+  "broad-val": {
+    "n": 128,
+    "with_retrieval": 128,
+    "sha256": "14a4bc849ffd9291053a26c14cc66b47f8eb3fb590261664f498ba365756a085"
+  },
+  "mbpp-val": {
+    "n": 16,
+    "with_retrieval": 16,
+    "sha256": "285b459aa11d9c48d35bab4007fafc21fcf9921fc6eb8244d68066f48a960cfe"
+  },
+  "indexed": 2707,
+  "candidate_code_byte_limit": 720,
+  "prep_cpu_s": 17.223
+}

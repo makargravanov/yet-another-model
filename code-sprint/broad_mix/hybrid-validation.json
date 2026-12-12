@@ -1,0 +1,156 @@
+{
+  "stencil-w128-17": {
+    "model": "stencil",
+    "seed": 17,
+    "width": 128,
+    "fingerprint": {
+      "train": "b5f307dc76511e4da66a3176fcf2dee3833f16077e40b3713a76ababf947fdd8",
+      "val": "ae12fbbb3fc30063f9ec77c0c67354024d6cdc53c25441db55a207774a22209f",
+      "vocab_train": "34bbbb6a1057cdbc368ea8ece760113970e682923aeecf61e4fe3349e27fe78e"
+    },
+    "params": 603366,
+    "train_n": 12746,
+    "steps": 1800,
+    "train_cpu_sec": 267.8382,
+    "examples": 43134,
+    "source_tokens": 2772198,
+    "target_tokens": 2660324,
+    "arg_slots": 4,
+    "arg_control": false,
+    "val_nll": 1.5289011671886361,
+    "results": {
+      "broad-prefix-val.score.json": {
+        "n": 128,
+        "passed": 17,
+        "pass_at_1": 0.1328125,
+        "syntax_rate": 0.6484375,
+        "supported_rate": 0.640625,
+        "statuses": {
+          "runtime": 21,
+          "syntax": 45,
+          "pass": 17,
+          "wrong": 40,
+          "unsupported": 1,
+          "rejected": 4
+        }
+      },
+      "broad-val.score.json": {
+        "n": 128,
+        "passed": 17,
+        "pass_at_1": 0.1328125,
+        "syntax_rate": 0.6484375,
+        "supported_rate": 0.640625,
+        "statuses": {
+          "pass": 17,
+          "rejected": 4,
+          "runtime": 21,
+          "syntax": 45,
+          "unsupported": 1,
+          "wrong": 40
+        }
+      },
+      "mbpp-prefix-val.score.json": {
+        "n": 16,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.4375,
+        "supported_rate": 0.375,
+        "statuses": {
+          "syntax": 9,
+          "runtime": 2,
+          "wrong": 4,
+          "unsupported": 1
+        }
+      },
+      "mbpp-val.score.json": {
+        "n": 16,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.4375,
+        "supported_rate": 0.375,
+        "statuses": {
+          "runtime": 2,
+          "syntax": 9,
+          "unsupported": 1,
+          "wrong": 4
+        }
+      },
+      "synthetic-val.score.json": {
+        "n": 1146,
+        "passed": 682,
+        "pass_at_1": 0.5951134380453752,
+        "syntax_rate": 0.6719022687609075,
+        "supported_rate": 0.6719022687609075,
+        "statuses": {
+          "pass": 682,
+          "runtime": 30,
+          "syntax": 376,
+          "wrong": 58
+        }
+      }
+    }
+  },
+  "stencil-hybrid-w128-17": {
+    "model": "stencil",
+    "seed": 17,
+    "width": 128,
+    "fingerprint": {
+      "train": "b5f307dc76511e4da66a3176fcf2dee3833f16077e40b3713a76ababf947fdd8",
+      "val": "ae12fbbb3fc30063f9ec77c0c67354024d6cdc53c25441db55a207774a22209f",
+      "vocab_train": "34bbbb6a1057cdbc368ea8ece760113970e682923aeecf61e4fe3349e27fe78e"
+    },
+    "params": 603366,
+    "train_n": 12746,
+    "steps": 1800,
+    "train_cpu_sec": 266.4123,
+    "examples": 43134,
+    "source_tokens": 2706016,
+    "target_tokens": 2548317,
+    "arg_slots": 4,
+    "arg_control": false,
+    "val_nll": 1.5525413438721025,
+    "results": {
+      "broad-val.score.json": {
+        "n": 128,
+        "passed": 19,
+        "pass_at_1": 0.1484375,
+        "syntax_rate": 0.5234375,
+        "supported_rate": 0.515625,
+        "statuses": {
+          "pass": 19,
+          "rejected": 4,
+          "runtime": 18,
+          "syntax": 61,
+          "unsupported": 1,
+          "wrong": 25
+        }
+      },
+      "mbpp-val.score.json": {
+        "n": 16,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.625,
+        "supported_rate": 0.625,
+        "statuses": {
+          "runtime": 5,
+          "syntax": 6,
+          "wrong": 5
+        }
+      },
+      "synthetic-val.score.json": {
+        "n": 1146,
+        "passed": 740,
+        "pass_at_1": 0.6457242582897034,
+        "syntax_rate": 0.7242582897033158,
+        "supported_rate": 0.7242582897033158,
+        "statuses": {
+          "pass": 740,
+          "rejected": 18,
+          "runtime": 27,
+          "syntax": 316,
+          "wrong": 45
+        }
+      }
+    }
+  }
+}

@@ -100,3 +100,21 @@ results. Then invoke `reports/eval_frozen.py` exactly once per checkpoint
 under full-function greedy generation and the ordinary guard. Keep
 the held-out scores separate from 128 internal OCI and 16 MBPP-dev
 results. Do not iterate based on those held-out predictions.
+
+## Prompt-only retrieval control and optional context
+
+TF–IDF on train-only words and character trigrams; rank same-arity training
+functions using only the supplied prompt. Copying one answer is a separate
+non-neural baseline. Top-5 chosen by a hidden evaluator is diagnostic only.
+It already outperformed the direct-generation pilots on internal OCI dev;
+this establishes that exact structural split alone is not semantically
+disjoint.
+
+For retrieval-conditioned training, append one eligible (≤720-byte) related
+training snippet to each natural example, keeping the task, supervised code,
+tests, sample order and vocabulary fixed. Exclude the example itself and all
+training examples in its coarse group. Derive validation hints only via
+the same read-only training index, no reference answers or probes. The
+condition changes source length and computation; compare at equal updates
+to the expanded-data no-context baseline and report CPU/token counts.
+Run Stencil and plain RoPE equally; report outputs without hints separately.

@@ -1,0 +1,8 @@
+{
+  "train": 1169,
+  "val": 16,
+  "passed": 1,
+  "oracle_top5": 2,
+  "total_index_and_rank_cpu_sec": 0.137194,
+  "note": "Same-arity train answer copied from prompt-only TF-IDF (word and character trigrams). Top-5 oracle sees dev values and is diagnostic only."
+}
