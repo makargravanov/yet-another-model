@@ -18,18 +18,24 @@ def run(row,out,extra):
         raise ValueError(f"invalid label {name}")
     checkpoint=Path(row["checkpoint"])
     tasks=Path(row["tasks"])
-    if digest(checkpoint)!=row["checkpoint_sha256"] or digest(tasks)!=row["tasks_sha256"]:
+    inputs=Path(row.get("input",row["tasks"]))
+    input_sha=row.get("input_sha256",row["tasks_sha256"])
+    if (digest(checkpoint)!=row["checkpoint_sha256"] or digest(tasks)!=row["tasks_sha256"]
+            or digest(inputs)!=input_sha):
         raise ValueError(f"frozen checksum mismatch: {name}")
     predictions=out/(name+".jsonl")
     score=out/(name+".score.json")
     details=out/(name+".details.jsonl")
     if score.is_file():
         gm=predictions.with_suffix(".jsonl.metrics.json")
-        if gm.is_file() and json.loads(gm.read_text()).get("checkpoint_sha256")==row["checkpoint_sha256"]:
-            return name,json.loads(score.read_text())
+        if gm.is_file():
+            observed = json.loads(gm.read_text())
+            if (observed.get("checkpoint_sha256") == row["checkpoint_sha256"]
+                    and observed.get("input_sha256") == input_sha):
+                return name,json.loads(score.read_text())
     with (out/(name+".log")).open("w") as log:
         subprocess.run([sys.executable,"-B","architecture/generate.py",
-                        "--checkpoint",str(checkpoint),"--input",str(tasks),
+                        "--checkpoint",str(checkpoint),"--input",str(inputs),
                         "--output",str(predictions),"--threads","1",
                         "--max-new-tokens",str(extra)],check=True,stdout=log,stderr=subprocess.STDOUT)
         subprocess.run([sys.executable,"-B","-m","benchmark.evaluate",

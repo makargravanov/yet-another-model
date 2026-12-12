@@ -1,0 +1,32 @@
+{
+  "cases": 332,
+  "families": {
+    "billing": 10,
+    "records": 10,
+    "text": 10,
+    "timeline": 10
+  },
+  "groups": 36,
+  "n": 40,
+  "normalized_overlaps": {
+    "body": 0,
+    "prompt": 0
+  },
+  "pair_disagreements": {
+    "attendance": 6,
+    "catalog": 4,
+    "quotes": 5,
+    "shipping": 4
+  },
+  "role": "sealed-external-only",
+  "sha256": {
+    "prompts.jsonl": "795abb4f67a2cf67959f2cfb97c04b3c372610568dcc150a98e0731cfc14b937",
+    "tasks.jsonl": "7dfe1a3650c5b05470ae19280f760878889ebf4b06716f6bc1260ebff29b1382"
+  },
+  "source_rows": {
+    "mbpp": 974,
+    "oci": 2849,
+    "utility": 24
+  },
+  "version": "work-v1"
+}
