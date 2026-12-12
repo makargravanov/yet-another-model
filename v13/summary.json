@@ -1,0 +1,677 @@
+{
+  "seeds": [
+    17,
+    83
+  ],
+  "literature": {
+    "graph": {
+      "params": 278168,
+      "cpu_seconds": 188.445,
+      "Смерть Ивана Ильича": {
+        "bpc": 2.220955,
+        "accuracy": 0.528574
+      },
+      "Хаджи-Мурат": {
+        "bpc": 2.606965,
+        "accuracy": 0.476145
+      },
+      "all": {
+        "bpc": 2.480886,
+        "accuracy": 0.493269
+      },
+      "words": {
+        "all": {
+          "correct_by_seed": [
+            4140,
+            3952
+          ],
+          "total_per_seed": 47834,
+          "accuracy": 0.084584
+        },
+        "length_1_4": {
+          "correct_by_seed": [
+            3856,
+            3681
+          ],
+          "total_per_seed": 22540,
+          "accuracy": 0.167192
+        },
+        "length_5_plus": {
+          "correct_by_seed": [
+            284,
+            271
+          ],
+          "total_per_seed": 25294,
+          "accuracy": 0.010971
+        }
+      }
+    },
+    "cut_edges": {
+      "Смерть Ивана Ильича": {
+        "bpc": 2.233964,
+        "accuracy": 0.524908
+      },
+      "Хаджи-Мурат": {
+        "bpc": 2.622865,
+        "accuracy": 0.47244
+      },
+      "all": {
+        "bpc": 2.495843,
+        "accuracy": 0.489577
+      }
+    },
+    "gru": {
+      "params": 277348,
+      "cpu_seconds": 201.595,
+      "Смерть Ивана Ильича": {
+        "bpc": 2.210593,
+        "accuracy": 0.527042
+      },
+      "Хаджи-Мурат": {
+        "bpc": 2.596853,
+        "accuracy": 0.474944
+      },
+      "all": {
+        "bpc": 2.470694,
+        "accuracy": 0.491961
+      },
+      "words": {
+        "all": {
+          "correct_by_seed": [
+            4084,
+            3938
+          ],
+          "total_per_seed": 47834,
+          "accuracy": 0.083852
+        },
+        "length_1_4": {
+          "correct_by_seed": [
+            3804,
+            3664
+          ],
+          "total_per_seed": 22540,
+          "accuracy": 0.165661
+        },
+        "length_5_plus": {
+          "correct_by_seed": [
+            280,
+            274
+          ],
+          "total_per_seed": 25294,
+          "accuracy": 0.010951
+        }
+      }
+    },
+    "transformer": {
+      "params": 278134,
+      "cpu_seconds": 129.815,
+      "Смерть Ивана Ильича": {
+        "bpc": 2.516869,
+        "accuracy": 0.473294
+      },
+      "Хаджи-Мурат": {
+        "bpc": 2.867112,
+        "accuracy": 0.422003
+      },
+      "all": {
+        "bpc": 2.752715,
+        "accuracy": 0.438755
+      },
+      "words": {
+        "all": {
+          "correct_by_seed": [
+            2844,
+            2620
+          ],
+          "total_per_seed": 47834,
+          "accuracy": 0.057114
+        },
+        "length_1_4": {
+          "correct_by_seed": [
+            2633,
+            2402
+          ],
+          "total_per_seed": 22540,
+          "accuracy": 0.11169
+        },
+        "length_5_plus": {
+          "correct_by_seed": [
+            211,
+            218
+          ],
+          "total_per_seed": 25294,
+          "accuracy": 0.00848
+        }
+      }
+    }
+  },
+  "mixed": {
+    "graph": {
+      "literature": {
+        "Смерть Ивана Ильича": {
+          "bpc": 2.234784,
+          "accuracy": 0.526204
+        },
+        "Хаджи-Мурат": {
+          "bpc": 2.626839,
+          "accuracy": 0.474392
+        },
+        "all": {
+          "bpc": 2.498786,
+          "accuracy": 0.491314
+        }
+      },
+      "tasks": {
+        "story_2": {
+          "correct_by_seed": [
+            254,
+            254
+          ],
+          "total_per_seed": 256,
+          "accuracy": 0.992188,
+          "all_questions_correct": 0.984375
+        },
+        "story_3": {
+          "correct_by_seed": [
+            365,
+            370
+          ],
+          "total_per_seed": 384,
+          "accuracy": 0.957031,
+          "all_questions_correct": 0.875
+        },
+        "code_2": {
+          "correct_by_seed": [
+            256,
+            256
+          ],
+          "total_per_seed": 256,
+          "accuracy": 1.0,
+          "all_questions_correct": 1.0
+        },
+        "code_3": {
+          "correct_by_seed": [
+            384,
+            384
+          ],
+          "total_per_seed": 384,
+          "accuracy": 1.0,
+          "all_questions_correct": 1.0
+        },
+        "write_known": {
+          "correct_by_seed": [
+            55,
+            33
+          ],
+          "total_per_seed": 397,
+          "accuracy": 0.110831,
+          "all_questions_correct": 0.110831
+        },
+        "write_novel": {
+          "correct_by_seed": [
+            0,
+            0
+          ],
+          "total_per_seed": 65,
+          "accuracy": 0.0,
+          "all_questions_correct": 0.0
+        }
+      }
+    },
+    "cut_edges": {
+      "literature": {
+        "Смерть Ивана Ильича": {
+          "bpc": 2.246128,
+          "accuracy": 0.523134
+        },
+        "Хаджи-Мурат": {
+          "bpc": 2.641069,
+          "accuracy": 0.47136
+        },
+        "all": {
+          "bpc": 2.512073,
+          "accuracy": 0.48827
+        }
+      },
+      "tasks": {
+        "story_2": {
+          "correct_by_seed": [
+            20,
+            2
+          ],
+          "total_per_seed": 256,
+          "accuracy": 0.042969,
+          "all_questions_correct": 0.007812
+        },
+        "story_3": {
+          "correct_by_seed": [
+            25,
+            5
+          ],
+          "total_per_seed": 384,
+          "accuracy": 0.039062,
+          "all_questions_correct": 0.0
+        },
+        "code_2": {
+          "correct_by_seed": [
+            33,
+            33
+          ],
+          "total_per_seed": 256,
+          "accuracy": 0.128906,
+          "all_questions_correct": 0.0
+        },
+        "code_3": {
+          "correct_by_seed": [
+            54,
+            35
+          ],
+          "total_per_seed": 384,
+          "accuracy": 0.115885,
+          "all_questions_correct": 0.0
+        },
+        "write_known": {
+          "correct_by_seed": [
+            0,
+            0
+          ],
+          "total_per_seed": 397,
+          "accuracy": 0.0,
+          "all_questions_correct": 0.0
+        },
+        "write_novel": {
+          "correct_by_seed": [
+            0,
+            0
+          ],
+          "total_per_seed": 65,
+          "accuracy": 0.0,
+          "all_questions_correct": 0.0
+        }
+      }
+    },
+    "gru": {
+      "literature": {
+        "Смерть Ивана Ильича": {
+          "bpc": 2.225374,
+          "accuracy": 0.525549
+        },
+        "Хаджи-Мурат": {
+          "bpc": 2.622887,
+          "accuracy": 0.473591
+        },
+        "all": {
+          "bpc": 2.493051,
+          "accuracy": 0.490562
+        }
+      },
+      "tasks": {
+        "story_2": {
+          "correct_by_seed": [
+            23,
+            34
+          ],
+          "total_per_seed": 256,
+          "accuracy": 0.111328,
+          "all_questions_correct": 0.003906
+        },
+        "story_3": {
+          "correct_by_seed": [
+            41,
+            38
+          ],
+          "total_per_seed": 384,
+          "accuracy": 0.102865,
+          "all_questions_correct": 0.0
+        },
+        "code_2": {
+          "correct_by_seed": [
+            124,
+            126
+          ],
+          "total_per_seed": 256,
+          "accuracy": 0.488281,
+          "all_questions_correct": 0.082031
+        },
+        "code_3": {
+          "correct_by_seed": [
+            127,
+            124
+          ],
+          "total_per_seed": 384,
+          "accuracy": 0.326823,
+          "all_questions_correct": 0.0
+        },
+        "write_known": {
+          "correct_by_seed": [
+            0,
+            0
+          ],
+          "total_per_seed": 397,
+          "accuracy": 0.0,
+          "all_questions_correct": 0.0
+        },
+        "write_novel": {
+          "correct_by_seed": [
+            0,
+            0
+          ],
+          "total_per_seed": 65,
+          "accuracy": 0.0,
+          "all_questions_correct": 0.0
+        }
+      }
+    },
+    "transformer": {
+      "literature": {
+        "Смерть Ивана Ильича": {
+          "bpc": 2.512595,
+          "accuracy": 0.473782
+        },
+        "Хаджи-Мурат": {
+          "bpc": 2.881272,
+          "accuracy": 0.423872
+        },
+        "all": {
+          "bpc": 2.760855,
+          "accuracy": 0.440174
+        }
+      },
+      "tasks": {
+        "story_2": {
+          "correct_by_seed": [
+            108,
+            128
+          ],
+          "total_per_seed": 256,
+          "accuracy": 0.460938,
+          "all_questions_correct": 0.078125
+        },
+        "story_3": {
+          "correct_by_seed": [
+            114,
+            129
+          ],
+          "total_per_seed": 384,
+          "accuracy": 0.316406,
+          "all_questions_correct": 0.0
+        },
+        "code_2": {
+          "correct_by_seed": [
+            123,
+            125
+          ],
+          "total_per_seed": 256,
+          "accuracy": 0.484375,
+          "all_questions_correct": 0.03125
+        },
+        "code_3": {
+          "correct_by_seed": [
+            127,
+            128
+          ],
+          "total_per_seed": 384,
+          "accuracy": 0.332031,
+          "all_questions_correct": 0.0
+        },
+        "write_known": {
+          "correct_by_seed": [
+            6,
+            13
+          ],
+          "total_per_seed": 397,
+          "accuracy": 0.023929,
+          "all_questions_correct": 0.023929
+        },
+        "write_novel": {
+          "correct_by_seed": [
+            0,
+            0
+          ],
+          "total_per_seed": 65,
+          "accuracy": 0.0,
+          "all_questions_correct": 0.0
+        }
+      }
+    }
+  },
+  "stress": {
+    "graph": {
+      "code_compact": {
+        "correct_by_seed": [
+          61,
+          35
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.1875,
+        "all_questions_correct": 0.027344
+      },
+      "code_renamed": {
+        "correct_by_seed": [
+          224,
+          241
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.908203,
+        "all_questions_correct": 0.820312
+      },
+      "story_renamed": {
+        "correct_by_seed": [
+          204,
+          172
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.734375,
+        "all_questions_correct": 0.527344
+      },
+      "story_rephrase": {
+        "correct_by_seed": [
+          254,
+          254
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.992188,
+        "all_questions_correct": 0.984375
+      },
+      "copy_and_reassign": {
+        "correct_by_seed": [
+          138,
+          139
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.541016,
+        "all_questions_correct": 0.144531
+      }
+    },
+    "gru": {
+      "code_compact": {
+        "correct_by_seed": [
+          86,
+          82
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.328125,
+        "all_questions_correct": 0.011719
+      },
+      "code_renamed": {
+        "correct_by_seed": [
+          133,
+          134
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.521484,
+        "all_questions_correct": 0.101562
+      },
+      "story_renamed": {
+        "correct_by_seed": [
+          26,
+          24
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.097656,
+        "all_questions_correct": 0.007812
+      },
+      "story_rephrase": {
+        "correct_by_seed": [
+          23,
+          33
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.109375,
+        "all_questions_correct": 0.003906
+      },
+      "copy_and_reassign": {
+        "correct_by_seed": [
+          131,
+          126
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.501953,
+        "all_questions_correct": 0.015625
+      }
+    },
+    "transformer": {
+      "code_compact": {
+        "correct_by_seed": [
+          121,
+          126
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.482422,
+        "all_questions_correct": 0.0
+      },
+      "code_renamed": {
+        "correct_by_seed": [
+          133,
+          122
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.498047,
+        "all_questions_correct": 0.082031
+      },
+      "story_renamed": {
+        "correct_by_seed": [
+          108,
+          130
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.464844,
+        "all_questions_correct": 0.074219
+      },
+      "story_rephrase": {
+        "correct_by_seed": [
+          49,
+          83
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.257812,
+        "all_questions_correct": 0.023438
+      },
+      "copy_and_reassign": {
+        "correct_by_seed": [
+          128,
+          127
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.498047,
+        "all_questions_correct": 0.007812
+      }
+    }
+  },
+  "spacing": {
+    "fixed": {
+      "standard": {
+        "correct_by_seed": [
+          256,
+          256
+        ],
+        "total_per_seed": 256,
+        "accuracy": 1.0,
+        "all_questions_correct": 1.0
+      },
+      "compact": {
+        "correct_by_seed": [
+          59,
+          38
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.189453,
+        "all_questions_correct": 0.027344
+      },
+      "different_lines": {
+        "correct_by_seed": [
+          149,
+          149
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.582031,
+        "all_questions_correct": 0.164062
+      },
+      "one_sided": {
+        "correct_by_seed": [
+          160,
+          104
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.515625,
+        "all_questions_correct": 0.273438
+      },
+      "double": {
+        "correct_by_seed": [
+          44,
+          61
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.205078,
+        "all_questions_correct": 0.007812
+      }
+    },
+    "varied": {
+      "standard": {
+        "correct_by_seed": [
+          256,
+          256
+        ],
+        "total_per_seed": 256,
+        "accuracy": 1.0,
+        "all_questions_correct": 1.0
+      },
+      "compact": {
+        "correct_by_seed": [
+          256,
+          255
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.998047,
+        "all_questions_correct": 0.996094
+      },
+      "different_lines": {
+        "correct_by_seed": [
+          256,
+          256
+        ],
+        "total_per_seed": 256,
+        "accuracy": 1.0,
+        "all_questions_correct": 1.0
+      },
+      "one_sided": {
+        "correct_by_seed": [
+          256,
+          244
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.976562,
+        "all_questions_correct": 0.953125
+      },
+      "double": {
+        "correct_by_seed": [
+          43,
+          49
+        ],
+        "total_per_seed": 256,
+        "accuracy": 0.179688,
+        "all_questions_correct": 0.023438
+      }
+    }
+  }
+}

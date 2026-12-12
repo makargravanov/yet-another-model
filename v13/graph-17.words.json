@@ -1,0 +1,14 @@
+{
+  "all": {
+    "correct": 4140,
+    "total": 47834
+  },
+  "length_1_4": {
+    "correct": 3856,
+    "total": 22540
+  },
+  "length_5_plus": {
+    "correct": 284,
+    "total": 25294
+  }
+}

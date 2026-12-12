@@ -1,0 +1,186 @@
+{
+  "full": {
+    "story_2": {
+      "correct": 254,
+      "total": 256,
+      "all_correct": 126,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Ани гусь. У Лены кит.\n",
+          "append": "Кто у Ани? ",
+          "expected": "гусь.\n",
+          "greedy": "гусь.\n"
+        },
+        {
+          "input": "У Веры кит. У Пети кот.\n",
+          "append": "Кто у Пети? ",
+          "expected": "кот.\n",
+          "greedy": "кит.\n"
+        }
+      ]
+    },
+    "story_3": {
+      "correct": 365,
+      "total": 384,
+      "all_correct": 110,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Миши ёж. У Оли кит. У Димы тигр.\n",
+          "append": "Кто у Миши? ",
+          "expected": "ёж.\n",
+          "greedy": "тигр"
+        }
+      ]
+    },
+    "code_2": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y = 3\nx = 9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "code_3": {
+      "correct": 384,
+      "total": 384,
+      "all_correct": 128,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "v = 4\nx = 5\ny = 9\n",
+          "append": "print(v)\n",
+          "expected": "4\n",
+          "greedy": "4\n"
+        }
+      ]
+    },
+    "write_known": {
+      "correct": 55,
+      "total": 397,
+      "all_correct": 55,
+      "groups": 397,
+      "samples": [
+        {
+          "input": "calc(x): вычти два, вычти два.\n",
+          "append": "",
+          "expected": "def calc(x):\n    return ((x - 2) - 2)\n",
+          "greedy": "def calc(x):\n    return ((x - 2) ** 2)"
+        }
+      ]
+    },
+    "write_novel": {
+      "correct": 0,
+      "total": 65,
+      "all_correct": 0,
+      "groups": 65,
+      "samples": [
+        {
+          "input": "calc(x): прибавь три, вычти два.\n",
+          "append": "",
+          "expected": "def calc(x):\n    return ((x + 3) - 2)\n",
+          "greedy": "def calc(x):\n    return ((x + 3) ** 2)"
+        }
+      ]
+    }
+  },
+  "cut_edges": {
+    "story_2": {
+      "correct": 20,
+      "total": 256,
+      "all_correct": 2,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Ани гусь. У Лены кит.\n",
+          "append": "Кто у Ани? ",
+          "expected": "гусь.\n",
+          "greedy": "гусь.\n"
+        },
+        {
+          "input": "У Ани гусь. У Лены кит.\n",
+          "append": "Кто у Лены? ",
+          "expected": "кит.\n",
+          "greedy": "гусь."
+        }
+      ]
+    },
+    "story_3": {
+      "correct": 25,
+      "total": 384,
+      "all_correct": 0,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Миши ёж. У Оли кит. У Димы тигр.\n",
+          "append": "Кто у Миши? ",
+          "expected": "ёж.\n",
+          "greedy": "кото"
+        }
+      ]
+    },
+    "code_2": {
+      "correct": 33,
+      "total": 256,
+      "all_correct": 0,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y = 3\nx = 9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "8\n"
+        }
+      ]
+    },
+    "code_3": {
+      "correct": 54,
+      "total": 384,
+      "all_correct": 0,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "v = 4\nx = 5\ny = 9\n",
+          "append": "print(v)\n",
+          "expected": "4\n",
+          "greedy": "6\n"
+        }
+      ]
+    },
+    "write_known": {
+      "correct": 0,
+      "total": 397,
+      "all_correct": 0,
+      "groups": 397,
+      "samples": [
+        {
+          "input": "calc(x): вычти два, вычти два.\n",
+          "append": "",
+          "expected": "def calc(x):\n    return ((x - 2) - 2)\n",
+          "greedy": "def count(x):\n    return ((-x) 2) - 2)"
+        }
+      ]
+    },
+    "write_novel": {
+      "correct": 0,
+      "total": 65,
+      "all_correct": 0,
+      "groups": 65,
+      "samples": [
+        {
+          "input": "calc(x): прибавь три, вычти два.\n",
+          "append": "",
+          "expected": "def calc(x):\n    return ((x + 3) - 2)\n",
+          "greedy": "def count(x):\n    return ((-x) 2) - 2)"
+        }
+      ]
+    }
+  }
+}

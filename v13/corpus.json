@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Детство",
+    "split": "train",
+    "chars": 188275,
+    "sha256": "52d5e307049744cda3f2f7670fc4136419e37de0d1131e1b231d45aa9947558f"
+  },
+  {
+    "name": "Отрочество",
+    "split": "train",
+    "chars": 140143,
+    "sha256": "b7f1f20c2e67f8531a1aff90b66e45fd7ea7a8b76101cc50d6e18c2ca2c573f6"
+  },
+  {
+    "name": "Юность",
+    "split": "train",
+    "chars": 310295,
+    "sha256": "7e8a7873be488d58d9d30ef074771667adcab61487f94fc751126be6ce4f5af5"
+  },
+  {
+    "name": "Два гусара",
+    "split": "train",
+    "chars": 110011,
+    "sha256": "bfd838afef169303e4c701cafac1342470e12d1a1fdd2eac685955aff479a5e0"
+  },
+  {
+    "name": "Семейное счастие",
+    "split": "train",
+    "chars": 162433,
+    "sha256": "965f278c2383c42469c0ccb48218aa5747a1311c6af24911844c71fcb55ff305"
+  },
+  {
+    "name": "Казаки",
+    "split": "dev",
+    "chars": 282782,
+    "sha256": "41f8aa00c3ea2874448b89b124f13345b9823c0e3c389f23ded30622f223b0a0"
+  },
+  {
+    "name": "Поликушка",
+    "split": "train",
+    "chars": 105625,
+    "sha256": "e324557c0c42ef29c6087b8b7b1cc83b0d97bbe579d22d00880b684e4346b431"
+  },
+  {
+    "name": "Анна Каренина, части 1–4",
+    "split": "train",
+    "chars": 907940,
+    "sha256": "10d54fb186a135174b419d54824ae6a3dbfa98b366969bb5df0758b5ba4b353d"
+  },
+  {
+    "name": "Анна Каренина, части 5–8",
+    "split": "train",
+    "chars": 786022,
+    "sha256": "36794e881fcf1e7b673e9d942d2ffabb74ca137322527a6112ef1e2b73297daf"
+  },
+  {
+    "name": "Смерть Ивана Ильича",
+    "split": "test",
+    "chars": 108459,
+    "sha256": "8b0fa539a9bf8c2207bd6d1b14e38c2d28bd73f9c3d12bebcfd9a810535fc846"
+  },
+  {
+    "name": "Воскресение",
+    "split": "train",
+    "chars": 883845,
+    "sha256": "b5bcc6cf83a5223a0fe4483e0e81b2e15158c1f3d3e13cc19e4a0282abe3d431"
+  },
+  {
+    "name": "Хаджи-Мурат",
+    "split": "test",
+    "chars": 223605,
+    "sha256": "0d804653936c0c9597ad37d3c1f06bb0450bf2d83c002b3145d5a0bf058b9349"
+  }
+]

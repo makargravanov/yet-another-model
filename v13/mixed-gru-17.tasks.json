@@ -1,0 +1,94 @@
+{
+  "full": {
+    "story_2": {
+      "correct": 23,
+      "total": 256,
+      "all_correct": 0,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Ани гусь. У Лены кит.\n",
+          "append": "Кто у Ани? ",
+          "expected": "гусь.\n",
+          "greedy": "кот.\nd"
+        }
+      ]
+    },
+    "story_3": {
+      "correct": 41,
+      "total": 384,
+      "all_correct": 0,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "У Миши ёж. У Оли кит. У Димы тигр.\n",
+          "append": "Кто у Миши? ",
+          "expected": "ёж.\n",
+          "greedy": "кот."
+        }
+      ]
+    },
+    "code_2": {
+      "correct": 124,
+      "total": 256,
+      "all_correct": 8,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y = 3\nx = 9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        },
+        {
+          "input": "y = 3\nx = 9\n",
+          "append": "print(x)\n",
+          "expected": "9\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "code_3": {
+      "correct": 127,
+      "total": 384,
+      "all_correct": 0,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "v = 4\nx = 5\ny = 9\n",
+          "append": "print(v)\n",
+          "expected": "4\n",
+          "greedy": "9\n"
+        }
+      ]
+    },
+    "write_known": {
+      "correct": 0,
+      "total": 397,
+      "all_correct": 0,
+      "groups": 397,
+      "samples": [
+        {
+          "input": "calc(x): вычти два, вычти два.\n",
+          "append": "",
+          "expected": "def calc(x):\n    return ((x - 2) - 2)\n",
+          "greedy": "def count(n):\n    return ((-b) - 2)\n\n\n"
+        }
+      ]
+    },
+    "write_novel": {
+      "correct": 0,
+      "total": 65,
+      "all_correct": 0,
+      "groups": 65,
+      "samples": [
+        {
+          "input": "calc(x): прибавь три, вычти два.\n",
+          "append": "",
+          "expected": "def calc(x):\n    return ((x + 3) - 2)\n",
+          "greedy": "def count(n):\n    return ((-b) - 2)\n\n\n"
+        }
+      ]
+    }
+  }
+}

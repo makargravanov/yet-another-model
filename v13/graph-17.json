@@ -1,0 +1,91 @@
+{
+  "kind": "graph",
+  "seed": 17,
+  "steps": 2500,
+  "batch": 16,
+  "length": 96,
+  "lr": 0.0025,
+  "params": 278168,
+  "vocab": 196,
+  "torch": "2.8.0+cpu",
+  "history": [
+    {
+      "step": 10,
+      "cpu": 0.96,
+      "train_bpc": 7.60308,
+      "dev_bpc": 6.72593
+    },
+    {
+      "step": 50,
+      "cpu": 4.23,
+      "train_bpc": 4.80664,
+      "dev_bpc": 3.91155
+    },
+    {
+      "step": 100,
+      "cpu": 7.93,
+      "train_bpc": 3.50989,
+      "dev_bpc": 3.37573
+    },
+    {
+      "step": 250,
+      "cpu": 18.9,
+      "train_bpc": 2.98027,
+      "dev_bpc": 3.04398
+    },
+    {
+      "step": 500,
+      "cpu": 37.74,
+      "train_bpc": 2.65564,
+      "dev_bpc": 2.84531
+    },
+    {
+      "step": 750,
+      "cpu": 56.27,
+      "train_bpc": 2.4731,
+      "dev_bpc": 2.76933
+    },
+    {
+      "step": 1000,
+      "cpu": 75.04,
+      "train_bpc": 2.38792,
+      "dev_bpc": 2.69912
+    },
+    {
+      "step": 1250,
+      "cpu": 93.66,
+      "train_bpc": 2.31147,
+      "dev_bpc": 2.6719
+    },
+    {
+      "step": 1500,
+      "cpu": 111.74,
+      "train_bpc": 2.27652,
+      "dev_bpc": 2.63408
+    },
+    {
+      "step": 1750,
+      "cpu": 129.8,
+      "train_bpc": 2.23759,
+      "dev_bpc": 2.61384
+    },
+    {
+      "step": 2000,
+      "cpu": 149.19,
+      "train_bpc": 2.21046,
+      "dev_bpc": 2.58781
+    },
+    {
+      "step": 2250,
+      "cpu": 168.97,
+      "train_bpc": 2.17717,
+      "dev_bpc": 2.58021
+    },
+    {
+      "step": 2500,
+      "cpu": 187.85,
+      "train_bpc": 2.17707,
+      "dev_bpc": 2.56873
+    }
+  ]
+}

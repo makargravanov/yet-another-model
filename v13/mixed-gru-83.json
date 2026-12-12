@@ -1,0 +1,108 @@
+{
+  "kind": "gru",
+  "seed": 83,
+  "steps": 1500,
+  "base": "gru-83.pt",
+  "history": [
+    {
+      "step": 150,
+      "cpu": 7.13,
+      "loss": {
+        "story": 1.07304,
+        "literature": 1.58016,
+        "code": 1.4986,
+        "write": 1.73579
+      }
+    },
+    {
+      "step": 300,
+      "cpu": 14.11,
+      "loss": {
+        "story": 0.49628,
+        "literature": 1.55023,
+        "code": 0.98446,
+        "write": 0.41951
+      }
+    },
+    {
+      "step": 450,
+      "cpu": 21.6,
+      "loss": {
+        "story": 0.47654,
+        "literature": 1.53998,
+        "code": 0.71631,
+        "write": 0.33226
+      }
+    },
+    {
+      "step": 600,
+      "cpu": 28.93,
+      "loss": {
+        "story": 0.4707,
+        "literature": 1.54169,
+        "code": 0.53477,
+        "write": 0.31079
+      }
+    },
+    {
+      "step": 750,
+      "cpu": 36.84,
+      "loss": {
+        "story": 0.46557,
+        "literature": 1.53284,
+        "code": 0.4617,
+        "write": 0.2958
+      }
+    },
+    {
+      "step": 900,
+      "cpu": 44.27,
+      "loss": {
+        "story": 0.45752,
+        "literature": 1.53543,
+        "code": 0.4311,
+        "write": 0.28892
+      }
+    },
+    {
+      "step": 1050,
+      "cpu": 52.3,
+      "loss": {
+        "story": 0.45006,
+        "literature": 1.51923,
+        "code": 0.41198,
+        "write": 0.28177
+      }
+    },
+    {
+      "step": 1200,
+      "cpu": 59.94,
+      "loss": {
+        "story": 0.45175,
+        "literature": 1.51656,
+        "code": 0.39786,
+        "write": 0.27627
+      }
+    },
+    {
+      "step": 1350,
+      "cpu": 67.49,
+      "loss": {
+        "story": 0.45003,
+        "literature": 1.49043,
+        "code": 0.38685,
+        "write": 0.27376
+      }
+    },
+    {
+      "step": 1500,
+      "cpu": 74.88,
+      "loss": {
+        "story": 0.45068,
+        "literature": 1.50792,
+        "code": 0.37143,
+        "write": 0.27267
+      }
+    }
+  ]
+}

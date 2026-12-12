@@ -1,0 +1,91 @@
+{
+  "kind": "graph",
+  "seed": 83,
+  "base": "mixed-graph-83.pt",
+  "steps": 200,
+  "varied": true,
+  "test": {
+    "standard": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y = 3\nx = 9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "compact": {
+      "correct": 255,
+      "total": 256,
+      "all_correct": 127,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y=3\nx=9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        },
+        {
+          "input": "z=4\nx=2\n",
+          "append": "print(z)\n",
+          "expected": "4\n",
+          "greedy": "2\n"
+        }
+      ]
+    },
+    "different_lines": {
+      "correct": 256,
+      "total": 256,
+      "all_correct": 128,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y=3\nx = 9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        }
+      ]
+    },
+    "one_sided": {
+      "correct": 244,
+      "total": 256,
+      "all_correct": 116,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y= 3\nx =9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "3\n"
+        },
+        {
+          "input": "n= 4\nb =2\n",
+          "append": "print(n)\n",
+          "expected": "4\n",
+          "greedy": "2\n"
+        }
+      ]
+    },
+    "double": {
+      "correct": 49,
+      "total": 256,
+      "all_correct": 5,
+      "groups": 128,
+      "samples": [
+        {
+          "input": "y  =  3\nx  =  9\n",
+          "append": "print(y)\n",
+          "expected": "3\n",
+          "greedy": "9\n"
+        }
+      ]
+    }
+  }
+}

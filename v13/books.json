@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Детство",
+    "split": "train",
+    "file": "v01_003_095_Detstvo.xml",
+    "sha256": "b1e063a7f685c3e5f6f83c6c14ba9f882d55b8d0e8811f2b8a8fc0b1f8a3f10b"
+  },
+  {
+    "name": "Отрочество",
+    "split": "train",
+    "file": "v02_003_075_Otrochestvo.xml",
+    "sha256": "0b88486b7e663cbb0324986751899366c871437f59b9da48e41afdac24bbf109"
+  },
+  {
+    "name": "Юность",
+    "split": "train",
+    "file": "v02_079_226_Junost.xml",
+    "sha256": "2ef269d799818ea44cc3a3b5b656e462396fdc844813d31c263e4b1f3ce70b8c"
+  },
+  {
+    "name": "Два гусара",
+    "split": "train",
+    "file": "v03_145_200_Dva_gusara_Povest.xml",
+    "sha256": "5a3f9406a86a36855fc3f28872de64542a26caa7f43eb7e45cc3065340faf1e9"
+  },
+  {
+    "name": "Семейное счастие",
+    "split": "train",
+    "file": "v05_067_143_Semejnoe_schastie.xml",
+    "sha256": "685008b41f58eb064f2b32eea7e3fae0fdd4ab0fd2c57fe823bee5ec8b4ff08b"
+  },
+  {
+    "name": "Казаки",
+    "split": "dev",
+    "file": "v06_003_150_Kazaki_Kavkazskaja_povest.xml",
+    "sha256": "cc4e4318d03b75a16b06b06d2d59ba25d0e66848eb15bf6d2676377c88435542"
+  },
+  {
+    "name": "Поликушка",
+    "split": "train",
+    "file": "v07_003_054_Polikushka.xml",
+    "sha256": "03cf8f180fba4700bedb80411ad7c5d30af958bc6fc84aaef256e03b30a69017"
+  },
+  {
+    "name": "Анна Каренина, части 1–4",
+    "split": "train",
+    "file": "v18_003_458_Anna_Karenina_Chasti_1_4.xml",
+    "sha256": "b301de9f3b23625c33318d9faaa76890c22e76726906ef48ff910a6acc5636e4"
+  },
+  {
+    "name": "Анна Каренина, части 5–8",
+    "split": "train",
+    "file": "v19_003_399_Anna_Karenina_Chasti_5_8.xml",
+    "sha256": "bf7fdd8b61bd761d994e48e6ea4b1ca4db39c0c250b6f4ae9ffd50a9426fb012"
+  },
+  {
+    "name": "Смерть Ивана Ильича",
+    "split": "test",
+    "file": "v26_061_113_Smert_Ivana_Ilicha.xml",
+    "sha256": "469d277846936adfe8a820bcb59b33b6a8d173ba2ac2bcedd62a50c7e5d42f9a"
+  },
+  {
+    "name": "Воскресение",
+    "split": "train",
+    "file": "v32_003_445_Voskresenie.xml",
+    "sha256": "b53d1f7d3d35e30fe6f4407286628e772d14097ad3ff645ea6725c69e5973c00"
+  },
+  {
+    "name": "Хаджи-Мурат",
+    "split": "test",
+    "file": "v35_005_118_Hadzhi_Murat.xml",
+    "sha256": "43800784dae5fcf06d1a6752d5d61bea52b8028f9655ddde1d205e2940a0f73e"
+  }
+]

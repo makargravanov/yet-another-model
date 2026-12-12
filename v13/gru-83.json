@@ -1,0 +1,91 @@
+{
+  "kind": "gru",
+  "seed": 83,
+  "steps": 2500,
+  "batch": 16,
+  "length": 96,
+  "lr": 0.0025,
+  "params": 277348,
+  "vocab": 196,
+  "torch": "2.8.0+cpu",
+  "history": [
+    {
+      "step": 10,
+      "cpu": 0.87,
+      "train_bpc": 7.45772,
+      "dev_bpc": 6.71766
+    },
+    {
+      "step": 50,
+      "cpu": 4.74,
+      "train_bpc": 4.82899,
+      "dev_bpc": 3.94014
+    },
+    {
+      "step": 100,
+      "cpu": 9.63,
+      "train_bpc": 3.49335,
+      "dev_bpc": 3.38707
+    },
+    {
+      "step": 250,
+      "cpu": 23.65,
+      "train_bpc": 2.95786,
+      "dev_bpc": 3.04922
+    },
+    {
+      "step": 500,
+      "cpu": 43.95,
+      "train_bpc": 2.64993,
+      "dev_bpc": 2.85104
+    },
+    {
+      "step": 750,
+      "cpu": 65.08,
+      "train_bpc": 2.4681,
+      "dev_bpc": 2.75887
+    },
+    {
+      "step": 1000,
+      "cpu": 83.0,
+      "train_bpc": 2.38552,
+      "dev_bpc": 2.69117
+    },
+    {
+      "step": 1250,
+      "cpu": 102.76,
+      "train_bpc": 2.31568,
+      "dev_bpc": 2.65234
+    },
+    {
+      "step": 1500,
+      "cpu": 125.19,
+      "train_bpc": 2.25142,
+      "dev_bpc": 2.62309
+    },
+    {
+      "step": 1750,
+      "cpu": 142.41,
+      "train_bpc": 2.23328,
+      "dev_bpc": 2.59197
+    },
+    {
+      "step": 2000,
+      "cpu": 161.72,
+      "train_bpc": 2.19229,
+      "dev_bpc": 2.57125
+    },
+    {
+      "step": 2250,
+      "cpu": 179.94,
+      "train_bpc": 2.17363,
+      "dev_bpc": 2.55539
+    },
+    {
+      "step": 2500,
+      "cpu": 197.26,
+      "train_bpc": 2.16368,
+      "dev_bpc": 2.55099
+    }
+  ]
+}
