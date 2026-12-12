@@ -41,3 +41,23 @@ The tool always treats its suggestion as unverified. It can select a
 different legal edit if it misreads the request. The source must use the
 lab's small Python grammar and have a unique token site; do not use
 this as a general Python editor. [Audit and limits](edit_transfer/RESULTS.md)
+
+## Short offline run: generate a Python pipeline
+
+The matched pipeline study needs no downloaded dataset. The examples and
+behavioral tests are generated locally. Install PyTorch once; then:
+
+```bash
+python -m benchmark.generate
+python -m pipeline_dsl.prepare
+PYTHON_BIN=python bash pipeline_dsl/run.sh stencil python 17
+python -m architecture.generate \
+  --checkpoint pipeline_dsl/runs/stencil-python-17/last.pt \
+  --input benchmark/data/val.jsonl --output pipeline_dsl/cache/predictions.jsonl
+python -m benchmark.evaluate \
+  benchmark/data/val.jsonl pipeline_dsl/cache/predictions.jsonl
+```
+
+This is the roughly 0.53M-parameter setting, about 96–97 CPU seconds of
+training on the tested machine. It practices explicit combinations of
+known transformations, not general Python tasks; see [held-out results](pipeline_dsl/RESULTS.md).
