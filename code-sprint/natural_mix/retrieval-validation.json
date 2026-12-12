@@ -1,0 +1,91 @@
+{
+  "train": 64,
+  "validation": 16,
+  "prompt_only_cpu_seconds": 0.00594,
+  "nearest_pass_at_1": 0,
+  "oracle_at_5": 0,
+  "oracle_all": 1,
+  "note": "The last two diagnostics see the validator and are not deployable scores; candidates retain train parameter names, scorer invokes positionally.",
+  "details": [
+    {
+      "id": "mbpp/525",
+      "n_candidates": 25,
+      "first_passing_rank": null
+    },
+    {
+      "id": "mbpp/532",
+      "n_candidates": 25,
+      "first_passing_rank": null
+    },
+    {
+      "id": "mbpp/535",
+      "n_candidates": 26,
+      "first_passing_rank": null
+    },
+    {
+      "id": "mbpp/546",
+      "n_candidates": 25,
+      "first_passing_rank": null
+    },
+    {
+      "id": "mbpp/549",
+      "n_candidates": 26,
+      "first_passing_rank": null
+    },
+    {
+      "id": "mbpp/552",
+      "n_candidates": 26,
+      "first_passing_rank": null
+    },
+    {
+      "id": "mbpp/555",
+      "n_candidates": 26,
+      "first_passing_rank": null
+    },
+    {
+      "id": "mbpp/559",
+      "n_candidates": 25,
+      "first_passing_rank": null
+    },
+    {
+      "id": "mbpp/564",
+      "n_candidates": 25,
+      "first_passing_rank": null
+    },
+    {
+      "id": "mbpp/565",
+      "n_candidates": 26,
+      "first_passing_rank": 22
+    },
+    {
+      "id": "mbpp/572",
+      "n_candidates": 26,
+      "first_passing_rank": null
+    },
+    {
+      "id": "mbpp/574",
+      "n_candidates": 25,
+      "first_passing_rank": null
+    },
+    {
+      "id": "mbpp/577",
+      "n_candidates": 26,
+      "first_passing_rank": null
+    },
+    {
+      "id": "mbpp/586",
+      "n_candidates": 13,
+      "first_passing_rank": null
+    },
+    {
+      "id": "mbpp/588",
+      "n_candidates": 26,
+      "first_passing_rank": null
+    },
+    {
+      "id": "mbpp/595",
+      "n_candidates": 25,
+      "first_passing_rank": null
+    }
+  ]
+}

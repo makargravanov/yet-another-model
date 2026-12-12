@@ -24,3 +24,20 @@ bash order/run.sh dual 17
 bash order/run.sh rclock 17
 python -m order.canonicalize order/cache/val-shuffled.jsonl /tmp/ordered.jsonl --match order/cache/val-ordered.jsonl
 ```
+
+## Frozen holdout
+
+The same rule was locked before held-out generation (see [protocol](frozen-order.json)).
+Counts are functional pass@1 out of 384 per cell.
+
+| Model | Seed | Ordered | Shuffled | Reversed |
+|---|---:|---:|---:|---:|
+| Dual clock + cursor | 17 | 192 | 192 | 192 |
+| Dual clock + cursor | 83 | 193 | 194 | 193 |
+| RoPE + clock | 17 | 171 | 67 | 68 |
+| RoPE + clock | 83 | 135 | 49 | 42 |
+
+These are the **same 384 tasks** across each row. Stability under reordering
+does not imply high absolute synthesis quality. For seed 17, Dual solved the
+96 known-vocabulary compositions and 96 familiar-language tasks at all three
+orders, and failed all 192 novel-depth/literal tasks. See the [breakdown](order-holdout/summary.json).

@@ -42,3 +42,11 @@ python external/prepare_repair.py benchmark/data/test.jsonl external/cache/repai
 python reports/paired.py benchmark/data/test.jsonl predictions-a.jsonl predictions-b.jsonl \
   --out reports/paired-test.json
 ```
+
+## Results and known limits
+
+- [Stage A: pipeline, richer control flow and repair](reports/stage-a.md)
+- [Stage B: matched mixed tasks and independent audit](reports/stage-b.md)
+- [Genuine local code editing](reports/repair-study.md)
+- [Routing across reordered instructions](reports/order.md)
+- [Guard-compatible official MBPP partitions](benchmark/MBPP.md)
