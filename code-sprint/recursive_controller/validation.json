@@ -1,0 +1,241 @@
+{
+  "folds": {
+    "broad": "ae12fbbb3fc30063f9ec77c0c67354024d6cdc53c25441db55a207774a22209f",
+    "mbpp": "8b50923854874caa033af8719807ff623c2e0f908010f89611f104356f9acb04",
+    "synthetic": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241"
+  },
+  "runs": {
+    "dual-17": {
+      "params": 604042,
+      "train_cpu_sec": 144.1352,
+      "source_tokens": 921075,
+      "target_tokens": 887498,
+      "folds": {
+        "broad": {
+          "passed": 15,
+          "n": 128,
+          "syntax_rate": 0.828125,
+          "cpu_sec": 1.060142091,
+          "generated_tokens": 5847
+        },
+        "mbpp": {
+          "passed": 0,
+          "n": 16,
+          "syntax_rate": 0.625,
+          "cpu_sec": 0.20267468999999982,
+          "generated_tokens": 944
+        },
+        "synthetic": {
+          "passed": 568,
+          "n": 1146,
+          "syntax_rate": 0.712914485165794,
+          "cpu_sec": 8.82650426,
+          "generated_tokens": 63973
+        }
+      }
+    },
+    "dual-recursive-17": {
+      "params": 604040,
+      "train_cpu_sec": 165.1767,
+      "source_tokens": 921075,
+      "target_tokens": 887498,
+      "folds": {
+        "broad": {
+          "passed": 14,
+          "n": 128,
+          "syntax_rate": 0.796875,
+          "cpu_sec": 2.342536394,
+          "generated_tokens": 5708
+        },
+        "mbpp": {
+          "passed": 0,
+          "n": 16,
+          "syntax_rate": 0.75,
+          "cpu_sec": 0.4962422460000001,
+          "generated_tokens": 784
+        },
+        "synthetic": {
+          "passed": 496,
+          "n": 1146,
+          "syntax_rate": 0.7260034904013961,
+          "cpu_sec": 18.076374507,
+          "generated_tokens": 61616
+        }
+      }
+    },
+    "stencil-17": {
+      "params": 603366,
+      "train_cpu_sec": 97.7946,
+      "source_tokens": 921075,
+      "target_tokens": 887498,
+      "folds": {
+        "broad": {
+          "passed": 8,
+          "n": 128,
+          "syntax_rate": 0.5859375,
+          "cpu_sec": 0.8236811739999998,
+          "generated_tokens": 6332
+        },
+        "mbpp": {
+          "passed": 0,
+          "n": 16,
+          "syntax_rate": 0.5,
+          "cpu_sec": 0.33276129799999987,
+          "generated_tokens": 809
+        },
+        "synthetic": {
+          "passed": 587,
+          "n": 1146,
+          "syntax_rate": 0.6797556719022687,
+          "cpu_sec": 8.146818962,
+          "generated_tokens": 64314
+        }
+      }
+    },
+    "rotary-17": {
+      "params": 603392,
+      "train_cpu_sec": 144.5427,
+      "source_tokens": 921075,
+      "target_tokens": 887498,
+      "folds": {
+        "broad": {
+          "passed": 10,
+          "n": 128,
+          "syntax_rate": 0.8125,
+          "cpu_sec": 1.177095685,
+          "generated_tokens": 5344
+        },
+        "mbpp": {
+          "passed": 0,
+          "n": 16,
+          "syntax_rate": 0.75,
+          "cpu_sec": 0.25617514099999994,
+          "generated_tokens": 1063
+        },
+        "synthetic": {
+          "passed": 5,
+          "n": 1146,
+          "syntax_rate": 0.5959860383944153,
+          "cpu_sec": 13.008247595,
+          "generated_tokens": 58876
+        }
+      }
+    },
+    "dual-83": {
+      "params": 604042,
+      "train_cpu_sec": 143.6481,
+      "source_tokens": 925618,
+      "target_tokens": 889267,
+      "folds": {
+        "broad": {
+          "passed": 13,
+          "n": 128,
+          "syntax_rate": 0.7734375,
+          "cpu_sec": 1.4827748389999997,
+          "generated_tokens": 6825
+        },
+        "mbpp": {
+          "passed": 0,
+          "n": 16,
+          "syntax_rate": 0.6875,
+          "cpu_sec": 0.19213024599999984,
+          "generated_tokens": 1256
+        },
+        "synthetic": {
+          "passed": 550,
+          "n": 1146,
+          "syntax_rate": 0.6989528795811518,
+          "cpu_sec": 8.763208051,
+          "generated_tokens": 63311
+        }
+      }
+    },
+    "dual-recursive-83": {
+      "params": 604040,
+      "train_cpu_sec": 164.3988,
+      "source_tokens": 925618,
+      "target_tokens": 889267,
+      "folds": {
+        "broad": {
+          "passed": 5,
+          "n": 128,
+          "syntax_rate": 0.7578125,
+          "cpu_sec": 2.770720025,
+          "generated_tokens": 5973
+        },
+        "mbpp": {
+          "passed": 0,
+          "n": 16,
+          "syntax_rate": 0.8125,
+          "cpu_sec": 0.1862332659999999,
+          "generated_tokens": 615
+        },
+        "synthetic": {
+          "passed": 537,
+          "n": 1146,
+          "syntax_rate": 0.7303664921465969,
+          "cpu_sec": 17.539495653000003,
+          "generated_tokens": 59749
+        }
+      }
+    },
+    "stencil-83": {
+      "params": 603366,
+      "train_cpu_sec": 98.5316,
+      "source_tokens": 925618,
+      "target_tokens": 889267,
+      "folds": {
+        "broad": {
+          "passed": 8,
+          "n": 128,
+          "syntax_rate": 0.5,
+          "cpu_sec": 1.126547309,
+          "generated_tokens": 7043
+        },
+        "mbpp": {
+          "passed": 0,
+          "n": 16,
+          "syntax_rate": 0.625,
+          "cpu_sec": 0.15919939999999988,
+          "generated_tokens": 1036
+        },
+        "synthetic": {
+          "passed": 533,
+          "n": 1146,
+          "syntax_rate": 0.6849912739965096,
+          "cpu_sec": 9.531785421,
+          "generated_tokens": 65900
+        }
+      }
+    },
+    "rotary-83": {
+      "params": 603392,
+      "train_cpu_sec": 137.648,
+      "source_tokens": 925618,
+      "target_tokens": 889267,
+      "folds": {
+        "broad": {
+          "passed": 3,
+          "n": 128,
+          "syntax_rate": 0.8125,
+          "cpu_sec": 1.6984771799999998,
+          "generated_tokens": 5485
+        },
+        "mbpp": {
+          "passed": 1,
+          "n": 16,
+          "syntax_rate": 0.875,
+          "cpu_sec": 0.135327223,
+          "generated_tokens": 598
+        },
+        "synthetic": {
+          "passed": 1,
+          "n": 1146,
+          "syntax_rate": 0.18586387434554974,
+          "cpu_sec": 11.324715023,
+          "generated_tokens": 63076
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "seed": 17,
+  "threads": 1,
+  "trials": 5,
+  "decode_tokens": 64,
+  "cases": {
+    "64": {
+      "dual": {
+        "encode_ms": 1.8584,
+        "decode_ms": 33.3004,
+        "encoder_state_bytes": 66880,
+        "decoder_state_bytes": 1284
+      },
+      "dual-recursive": {
+        "encode_ms": 1.9582,
+        "decode_ms": 67.4105,
+        "encoder_state_bytes": 66880,
+        "decoder_state_bytes": 9988
+      },
+      "stencil": {
+        "encode_ms": 0.7445,
+        "decode_ms": 29.2514,
+        "encoder_state_bytes": 66368,
+        "decoder_state_bytes": 9220
+      },
+      "rotary": {
+        "encode_ms": 1.3393,
+        "decode_ms": 35.337,
+        "encoder_state_bytes": 135232,
+        "decoder_state_bytes": 90112
+      }
+    },
+    "512": {
+      "dual": {
+        "encode_ms": 12.8284,
+        "decode_ms": 38.1405,
+        "encoder_state_bytes": 527872,
+        "decoder_state_bytes": 3076
+      },
+      "dual-recursive": {
+        "encode_ms": 12.9377,
+        "decode_ms": 71.4611,
+        "encoder_state_bytes": 527872,
+        "decoder_state_bytes": 11780
+      },
+      "stencil": {
+        "encode_ms": 2.9763,
+        "decode_ms": 31.7423,
+        "encoder_state_bytes": 527360,
+        "decoder_state_bytes": 9220
+      },
+      "rotary": {
+        "encode_ms": 9.5143,
+        "decode_ms": 37.3381,
+        "encoder_state_bytes": 1081856,
+        "decoder_state_bytes": 90112
+      }
+    }
+  }
+}
