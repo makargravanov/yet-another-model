@@ -1,0 +1,294 @@
+{
+  "mbpp": {
+    "lookup": {
+      "tfidf": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 24,
+        "functional": 11,
+        "functional_and_exact_formals": 2
+      },
+      "rerank": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 27,
+        "functional": 14,
+        "functional_and_exact_formals": 2
+      }
+    },
+    "direct": {
+      "stencil-w128-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 51,
+        "functional": 1,
+        "functional_and_exact_formals": 1
+      },
+      "rotary-w128-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 69,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rclock-w128-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 63,
+        "functional": 3,
+        "functional_and_exact_formals": 3
+      },
+      "stencil-w128-83": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 63,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rotary-w128-83": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 74,
+        "functional": 2,
+        "functional_and_exact_formals": 2
+      },
+      "rclock-w128-83": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 67,
+        "functional": 3,
+        "functional_and_exact_formals": 3
+      },
+      "stencil-w224-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 65,
+        "functional": 2,
+        "functional_and_exact_formals": 2
+      },
+      "rotary-w224-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 63,
+        "functional": 1,
+        "functional_and_exact_formals": 1
+      },
+      "rclock-w224-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 78,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "stencil-corpus-control-w128-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 46,
+        "functional": 2,
+        "functional_and_exact_formals": 2
+      },
+      "rotary-corpus-control-w128-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 48,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "stencil-corpus-expanded-w128-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 56,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rotary-corpus-expanded-w128-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 82,
+        "functional": 3,
+        "functional_and_exact_formals": 3
+      },
+      "stencil-corpus-coverage-w128-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 53,
+        "functional": 2,
+        "functional_and_exact_formals": 2
+      },
+      "rotary-corpus-coverage-w128-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 58,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "stencil-lr-0.001-w128-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 42,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "stencil-retrieval-w128-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 35,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rotary-retrieval-w128-17": {
+        "n": 113,
+        "signature_present": 113,
+        "exact_formals": 91,
+        "functional": 1,
+        "functional_and_exact_formals": 1
+      }
+    }
+  },
+  "fresh": {
+    "lookup": {
+      "tfidf": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 0,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rerank": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 0,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      }
+    },
+    "direct": {
+      "stencil-w128-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 12,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rotary-w128-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 13,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rclock-w128-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 16,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "stencil-w128-83": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 11,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rotary-w128-83": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 9,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rclock-w128-83": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 13,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "stencil-w224-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 5,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rotary-w224-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 22,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rclock-w224-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 16,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "stencil-corpus-control-w128-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 5,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rotary-corpus-control-w128-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 9,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "stencil-corpus-expanded-w128-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 9,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rotary-corpus-expanded-w128-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 29,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "stencil-corpus-coverage-w128-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 6,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rotary-corpus-coverage-w128-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 12,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "stencil-lr-0.001-w128-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 4,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "stencil-retrieval-w128-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 6,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      },
+      "rotary-retrieval-w128-17": {
+        "n": 40,
+        "signature_present": 40,
+        "exact_formals": 30,
+        "functional": 0,
+        "functional_and_exact_formals": 0
+      }
+    }
+  }
+}

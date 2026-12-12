@@ -1,0 +1,110 @@
+{
+  "stencil": {
+    "original": {
+      "novel": {
+        "n": 136,
+        "passed": 60,
+        "same_site_pairs": 11,
+        "both_pass": 6,
+        "identical_outputs_on_pair": 0
+      },
+      "semantic": {
+        "n": 136,
+        "passed": 60,
+        "same_site_pairs": 11,
+        "both_pass": 0,
+        "identical_outputs_on_pair": 2
+      },
+      "val": {
+        "n": 136,
+        "passed": 136,
+        "same_site_pairs": 11,
+        "both_pass": 11,
+        "identical_outputs_on_pair": 0
+      },
+      "train_cpu_sec": 97.1219
+    },
+    "mixed": {
+      "novel": {
+        "n": 136,
+        "passed": 81,
+        "same_site_pairs": 11,
+        "both_pass": 7,
+        "identical_outputs_on_pair": 3
+      },
+      "semantic": {
+        "n": 136,
+        "passed": 135,
+        "same_site_pairs": 11,
+        "both_pass": 10,
+        "identical_outputs_on_pair": 1
+      },
+      "val": {
+        "n": 136,
+        "passed": 134,
+        "same_site_pairs": 11,
+        "both_pass": 10,
+        "identical_outputs_on_pair": 0
+      },
+      "train_cpu_sec": 105.001
+    }
+  },
+  "rotary": {
+    "original": {
+      "novel": {
+        "n": 136,
+        "passed": 26,
+        "same_site_pairs": 11,
+        "both_pass": 0,
+        "identical_outputs_on_pair": 0
+      },
+      "semantic": {
+        "n": 136,
+        "passed": 28,
+        "same_site_pairs": 11,
+        "both_pass": 0,
+        "identical_outputs_on_pair": 11
+      },
+      "val": {
+        "n": 136,
+        "passed": 136,
+        "same_site_pairs": 11,
+        "both_pass": 11,
+        "identical_outputs_on_pair": 0
+      },
+      "train_cpu_sec": 191.8109
+    },
+    "mixed": {
+      "novel": {
+        "n": 136,
+        "passed": 68,
+        "same_site_pairs": 11,
+        "both_pass": 4,
+        "identical_outputs_on_pair": 3
+      },
+      "semantic": {
+        "n": 136,
+        "passed": 136,
+        "same_site_pairs": 11,
+        "both_pass": 11,
+        "identical_outputs_on_pair": 0
+      },
+      "val": {
+        "n": 136,
+        "passed": 135,
+        "same_site_pairs": 11,
+        "both_pass": 10,
+        "identical_outputs_on_pair": 0
+      },
+      "train_cpu_sec": 211.7544
+    }
+  },
+  "input_manifest": {
+    "train": 3029,
+    "explicit": 1492,
+    "semantic": 1537,
+    "dev": 136,
+    "train_sha256": "b1b5ab5ef2d7cf87d4f1b2055a3a1a4c0af451996373e379c3da0b92e85bc098",
+    "novel_sha256": "84f012530c52ecec1b33d67517d0414e327c53316f854d5ec486d567b4f2272c"
+  }
+}

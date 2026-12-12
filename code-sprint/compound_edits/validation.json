@@ -1,0 +1,159 @@
+{
+  "n": 29,
+  "joint": {
+    "stencil": {
+      "train_cpu_sec": 89.8437,
+      "source_tokens": 3917012,
+      "target_tokens": 771390,
+      "outcomes": {
+        "literal": {
+          "passed": 26,
+          "compiled": 27,
+          "statuses": {
+            "pass": 26,
+            "wrong": 1,
+            "unsupported": 2
+          }
+        },
+        "reversed": {
+          "passed": 21,
+          "compiled": 21,
+          "statuses": {
+            "pass": 21,
+            "unsupported": 8
+          }
+        },
+        "semantic": {
+          "passed": 21,
+          "compiled": 22,
+          "statuses": {
+            "unsupported": 7,
+            "pass": 21,
+            "wrong": 1
+          }
+        }
+      }
+    },
+    "rotary": {
+      "train_cpu_sec": 172.3718,
+      "source_tokens": 3917012,
+      "target_tokens": 771390,
+      "outcomes": {
+        "literal": {
+          "passed": 29,
+          "compiled": 29,
+          "statuses": {
+            "pass": 29
+          }
+        },
+        "reversed": {
+          "passed": 28,
+          "compiled": 29,
+          "statuses": {
+            "pass": 28,
+            "wrong": 1
+          }
+        },
+        "semantic": {
+          "passed": 24,
+          "compiled": 28,
+          "statuses": {
+            "wrong": 4,
+            "pass": 24,
+            "unsupported": 1
+          }
+        }
+      }
+    }
+  },
+  "explicit_rule": {
+    "literal": {
+      "passed": 29,
+      "compiled": 29,
+      "statuses": {
+        "pass": 29
+      }
+    },
+    "reversed": {
+      "passed": 29,
+      "compiled": 29,
+      "statuses": {
+        "pass": 29
+      }
+    }
+  },
+  "independent_actions": {
+    "stencil": {
+      "original_training_semantic": {
+        "passed": 4,
+        "compiled": 6,
+        "statuses": {
+          "unsupported": 23,
+          "pass": 4,
+          "wrong": 2
+        }
+      },
+      "original_training_novel": {
+        "passed": 3,
+        "compiled": 8,
+        "statuses": {
+          "wrong": 5,
+          "unsupported": 21,
+          "pass": 3
+        }
+      },
+      "mixed_training_semantic": {
+        "passed": 29,
+        "compiled": 29,
+        "statuses": {
+          "pass": 29
+        }
+      },
+      "mixed_training_novel": {
+        "passed": 5,
+        "compiled": 10,
+        "statuses": {
+          "wrong": 5,
+          "pass": 5,
+          "unsupported": 19
+        }
+      }
+    },
+    "rotary": {
+      "original_training_semantic": {
+        "passed": 1,
+        "compiled": 2,
+        "statuses": {
+          "wrong": 1,
+          "unsupported": 27,
+          "pass": 1
+        }
+      },
+      "original_training_novel": {
+        "passed": 2,
+        "compiled": 4,
+        "statuses": {
+          "unsupported": 25,
+          "pass": 2,
+          "wrong": 2
+        }
+      },
+      "mixed_training_semantic": {
+        "passed": 29,
+        "compiled": 29,
+        "statuses": {
+          "pass": 29
+        }
+      },
+      "mixed_training_novel": {
+        "passed": 9,
+        "compiled": 14,
+        "statuses": {
+          "unsupported": 15,
+          "wrong": 5,
+          "pass": 9
+        }
+      }
+    }
+  }
+}

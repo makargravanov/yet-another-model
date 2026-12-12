@@ -1,0 +1,1157 @@
+{
+  "data": {
+    "inputs": {
+      "benchmark/cache/oci_extended/broad-filtered.jsonl": "ba5f26861af6592075e8137a5d9ca25e18b8561ed68b5a972b9a6be6e1da18ed",
+      "broad_mix/cache/broad-val.jsonl": "ae12fbbb3fc30063f9ec77c0c67354024d6cdc53c25441db55a207774a22209f"
+    },
+    "train": {
+      "n": 3029,
+      "sources": 1812,
+      "sha256": "06010e4e627196f10fe60f5e21324b62d9858de8adc07ab99b621d62544e271c",
+      "families": {
+        "equality": 659,
+        "number": 1440,
+        "boundary": 549,
+        "builtin": 285,
+        "method": 96
+      }
+    },
+    "val": {
+      "n": 136,
+      "sources": 85,
+      "sha256": "128658aac817909a9d2cdf29610b16db59ea73c4d5c8b1b67a46232f8168e5eb",
+      "families": {
+        "number": 66,
+        "builtin": 13,
+        "equality": 28,
+        "boundary": 22,
+        "method": 7
+      }
+    },
+    "paraphrase": {
+      "n": 136,
+      "sources": 85,
+      "sha256": "9ffd468769b3ff10bcea6115c80a19a1c1a9777a5bb0256feb7f21620f4f7d85",
+      "families": {
+        "number": 66,
+        "builtin": 13,
+        "equality": 28,
+        "boundary": 22,
+        "method": 7
+      }
+    },
+    "train_stats": {
+      "sources_with_1_edits": 595,
+      "sources_with_2_edits": 1217,
+      "sources_with_0_edits": 834
+    },
+    "val_stats": {
+      "sources_with_0_edits": 43,
+      "sources_with_2_edits": 51,
+      "sources_with_1_edits": 34
+    }
+  },
+  "source_copy_pass": 0,
+  "rule_exact": {
+    "val": 136,
+    "paraphrase": 136,
+    "semantic": 0
+  },
+  "runs": {
+    "stencil": {
+      "params": 476874,
+      "scores": {
+        "val-600": {
+          "step": 600,
+          "train_cpu_s": 73.3857,
+          "val_nll": 0.029536730470356883,
+          "decode_cpu_s": 1.21807,
+          "verify_cpu_s": 0.06717,
+          "checkpoint_sha256": "88f8ca7ef5b1ea8fabc5e0d2dff1e583286972c771e79a2b6d12244e44d50ff7",
+          "details_sha256": "f0dd6f217b9086b0179557b6195d1ac71e4c405b519005dd33b9c7ccce8da474",
+          "capped": 0,
+          "generated_tokens": 9260,
+          "overall": {
+            "n": 136,
+            "passed": 61,
+            "exact": 58,
+            "ast_exact": 58,
+            "echo": 36,
+            "syntax_valid": 131,
+            "case_only": 3
+          },
+          "twin_sources": {
+            "n": 51,
+            "both_pass": 11,
+            "both_exact": 9,
+            "same_output": 19
+          },
+          "families": {
+            "boundary": {
+              "n": 22,
+              "passed": 13,
+              "exact": 13,
+              "ast_exact": 13,
+              "echo": 5,
+              "syntax_valid": 20,
+              "case_only": 0
+            },
+            "builtin": {
+              "n": 13,
+              "passed": 5,
+              "exact": 5,
+              "ast_exact": 5,
+              "echo": 3,
+              "syntax_valid": 13,
+              "case_only": 0
+            },
+            "equality": {
+              "n": 28,
+              "passed": 16,
+              "exact": 14,
+              "ast_exact": 14,
+              "echo": 7,
+              "syntax_valid": 27,
+              "case_only": 2
+            },
+            "method": {
+              "n": 7,
+              "passed": 1,
+              "exact": 1,
+              "ast_exact": 1,
+              "echo": 5,
+              "syntax_valid": 6,
+              "case_only": 0
+            },
+            "number": {
+              "n": 66,
+              "passed": 26,
+              "exact": 25,
+              "ast_exact": 25,
+              "echo": 16,
+              "syntax_valid": 65,
+              "case_only": 1
+            }
+          },
+          "spelling": {
+            "source_bytes": {
+              "n": 33,
+              "passed": 10,
+              "exact": 9,
+              "ast_exact": 9,
+              "echo": 8,
+              "syntax_valid": 30,
+              "case_only": 1
+            },
+            "source_lexemes": {
+              "n": 103,
+              "passed": 51,
+              "exact": 49,
+              "ast_exact": 49,
+              "echo": 28,
+              "syntax_valid": 101,
+              "case_only": 2
+            }
+          },
+          "statuses": {
+            "pass": 61,
+            "runtime": 2,
+            "syntax": 5,
+            "wrong": 68
+          }
+        },
+        "val-1200": {
+          "step": 1200,
+          "train_cpu_s": 146.8786,
+          "val_nll": 0.008938619403114698,
+          "decode_cpu_s": 1.14168,
+          "verify_cpu_s": 0.06491,
+          "checkpoint_sha256": "de1a1528582c8ecb9390e354ee42946b15a7a19eb3a5f6548954ad6fcae336e4",
+          "details_sha256": "87cc81580a0d4910b09124fef1741435b85995cbc8aa3df01b07cf77916b19ca",
+          "capped": 0,
+          "generated_tokens": 9268,
+          "overall": {
+            "n": 136,
+            "passed": 123,
+            "exact": 123,
+            "ast_exact": 123,
+            "echo": 8,
+            "syntax_valid": 136,
+            "case_only": 0
+          },
+          "twin_sources": {
+            "n": 51,
+            "both_pass": 43,
+            "both_exact": 43,
+            "same_output": 3
+          },
+          "families": {
+            "boundary": {
+              "n": 22,
+              "passed": 19,
+              "exact": 19,
+              "ast_exact": 19,
+              "echo": 0,
+              "syntax_valid": 22,
+              "case_only": 0
+            },
+            "builtin": {
+              "n": 13,
+              "passed": 12,
+              "exact": 12,
+              "ast_exact": 12,
+              "echo": 1,
+              "syntax_valid": 13,
+              "case_only": 0
+            },
+            "equality": {
+              "n": 28,
+              "passed": 27,
+              "exact": 27,
+              "ast_exact": 27,
+              "echo": 1,
+              "syntax_valid": 28,
+              "case_only": 0
+            },
+            "method": {
+              "n": 7,
+              "passed": 6,
+              "exact": 6,
+              "ast_exact": 6,
+              "echo": 1,
+              "syntax_valid": 7,
+              "case_only": 0
+            },
+            "number": {
+              "n": 66,
+              "passed": 59,
+              "exact": 59,
+              "ast_exact": 59,
+              "echo": 5,
+              "syntax_valid": 66,
+              "case_only": 0
+            }
+          },
+          "spelling": {
+            "source_bytes": {
+              "n": 33,
+              "passed": 26,
+              "exact": 26,
+              "ast_exact": 26,
+              "echo": 4,
+              "syntax_valid": 33,
+              "case_only": 0
+            },
+            "source_lexemes": {
+              "n": 103,
+              "passed": 97,
+              "exact": 97,
+              "ast_exact": 97,
+              "echo": 4,
+              "syntax_valid": 103,
+              "case_only": 0
+            }
+          },
+          "statuses": {
+            "pass": 123,
+            "wrong": 13
+          }
+        },
+        "val-1800": {
+          "step": 1800,
+          "train_cpu_s": 215.3874,
+          "val_nll": 0.008816567381034394,
+          "decode_cpu_s": 1.13157,
+          "verify_cpu_s": 0.06664,
+          "checkpoint_sha256": "feecb467539f44840b06a9d8c3cdd4d0608a1df685b276105561e6c6080ceefa",
+          "details_sha256": "51758142d07a9eed54a2ebc70b6ee081b5d56c9242d507ae0a018323e7be257f",
+          "capped": 0,
+          "generated_tokens": 9268,
+          "overall": {
+            "n": 136,
+            "passed": 122,
+            "exact": 122,
+            "ast_exact": 122,
+            "echo": 9,
+            "syntax_valid": 135,
+            "case_only": 0
+          },
+          "twin_sources": {
+            "n": 51,
+            "both_pass": 43,
+            "both_exact": 43,
+            "same_output": 2
+          },
+          "families": {
+            "boundary": {
+              "n": 22,
+              "passed": 18,
+              "exact": 18,
+              "ast_exact": 18,
+              "echo": 1,
+              "syntax_valid": 21,
+              "case_only": 0
+            },
+            "builtin": {
+              "n": 13,
+              "passed": 12,
+              "exact": 12,
+              "ast_exact": 12,
+              "echo": 1,
+              "syntax_valid": 13,
+              "case_only": 0
+            },
+            "equality": {
+              "n": 28,
+              "passed": 27,
+              "exact": 27,
+              "ast_exact": 27,
+              "echo": 1,
+              "syntax_valid": 28,
+              "case_only": 0
+            },
+            "method": {
+              "n": 7,
+              "passed": 6,
+              "exact": 6,
+              "ast_exact": 6,
+              "echo": 1,
+              "syntax_valid": 7,
+              "case_only": 0
+            },
+            "number": {
+              "n": 66,
+              "passed": 59,
+              "exact": 59,
+              "ast_exact": 59,
+              "echo": 5,
+              "syntax_valid": 66,
+              "case_only": 0
+            }
+          },
+          "spelling": {
+            "source_bytes": {
+              "n": 33,
+              "passed": 23,
+              "exact": 23,
+              "ast_exact": 23,
+              "echo": 5,
+              "syntax_valid": 32,
+              "case_only": 0
+            },
+            "source_lexemes": {
+              "n": 103,
+              "passed": 99,
+              "exact": 99,
+              "ast_exact": 99,
+              "echo": 4,
+              "syntax_valid": 103,
+              "case_only": 0
+            }
+          },
+          "statuses": {
+            "pass": 122,
+            "syntax": 1,
+            "wrong": 13
+          }
+        },
+        "paraphrase-1800": {
+          "step": 1800,
+          "train_cpu_s": 215.3874,
+          "val_nll": 0.008816567381034394,
+          "decode_cpu_s": 1.11374,
+          "verify_cpu_s": 0.06519,
+          "checkpoint_sha256": "feecb467539f44840b06a9d8c3cdd4d0608a1df685b276105561e6c6080ceefa",
+          "details_sha256": "5793e0878b9c737d09e9685a15f432a947a66d69bfcd279878fc2aff5576d11a",
+          "capped": 0,
+          "generated_tokens": 9268,
+          "overall": {
+            "n": 136,
+            "passed": 102,
+            "exact": 102,
+            "ast_exact": 102,
+            "echo": 31,
+            "syntax_valid": 135,
+            "case_only": 0
+          },
+          "twin_sources": {
+            "n": 51,
+            "both_pass": 34,
+            "both_exact": 34,
+            "same_output": 9
+          },
+          "families": {
+            "boundary": {
+              "n": 22,
+              "passed": 16,
+              "exact": 16,
+              "ast_exact": 16,
+              "echo": 4,
+              "syntax_valid": 21,
+              "case_only": 0
+            },
+            "builtin": {
+              "n": 13,
+              "passed": 7,
+              "exact": 7,
+              "ast_exact": 7,
+              "echo": 6,
+              "syntax_valid": 13,
+              "case_only": 0
+            },
+            "equality": {
+              "n": 28,
+              "passed": 25,
+              "exact": 25,
+              "ast_exact": 25,
+              "echo": 3,
+              "syntax_valid": 28,
+              "case_only": 0
+            },
+            "method": {
+              "n": 7,
+              "passed": 3,
+              "exact": 3,
+              "ast_exact": 3,
+              "echo": 4,
+              "syntax_valid": 7,
+              "case_only": 0
+            },
+            "number": {
+              "n": 66,
+              "passed": 51,
+              "exact": 51,
+              "ast_exact": 51,
+              "echo": 14,
+              "syntax_valid": 66,
+              "case_only": 0
+            }
+          },
+          "spelling": {
+            "source_bytes": {
+              "n": 33,
+              "passed": 15,
+              "exact": 15,
+              "ast_exact": 15,
+              "echo": 15,
+              "syntax_valid": 32,
+              "case_only": 0
+            },
+            "source_lexemes": {
+              "n": 103,
+              "passed": 87,
+              "exact": 87,
+              "ast_exact": 87,
+              "echo": 16,
+              "syntax_valid": 103,
+              "case_only": 0
+            }
+          },
+          "statuses": {
+            "pass": 102,
+            "syntax": 1,
+            "wrong": 33
+          }
+        },
+        "semantic-1800": {
+          "step": 1800,
+          "train_cpu_s": 215.3874,
+          "val_nll": 0.008816567381034394,
+          "decode_cpu_s": 1.18903,
+          "verify_cpu_s": 0.065,
+          "checkpoint_sha256": "feecb467539f44840b06a9d8c3cdd4d0608a1df685b276105561e6c6080ceefa",
+          "details_sha256": "760fc578405049a69da5420ac36f959ca05da2178344ac368be9e0360a448839",
+          "capped": 0,
+          "generated_tokens": 9266,
+          "overall": {
+            "n": 136,
+            "passed": 7,
+            "exact": 7,
+            "ast_exact": 7,
+            "echo": 125,
+            "syntax_valid": 134,
+            "case_only": 0
+          },
+          "twin_sources": {
+            "n": 51,
+            "both_pass": 0,
+            "both_exact": 0,
+            "same_output": 51
+          },
+          "families": {
+            "boundary": {
+              "n": 22,
+              "passed": 0,
+              "exact": 0,
+              "ast_exact": 0,
+              "echo": 20,
+              "syntax_valid": 21,
+              "case_only": 0
+            },
+            "builtin": {
+              "n": 13,
+              "passed": 4,
+              "exact": 4,
+              "ast_exact": 4,
+              "echo": 9,
+              "syntax_valid": 13,
+              "case_only": 0
+            },
+            "equality": {
+              "n": 28,
+              "passed": 1,
+              "exact": 1,
+              "ast_exact": 1,
+              "echo": 27,
+              "syntax_valid": 28,
+              "case_only": 0
+            },
+            "method": {
+              "n": 7,
+              "passed": 2,
+              "exact": 2,
+              "ast_exact": 2,
+              "echo": 4,
+              "syntax_valid": 6,
+              "case_only": 0
+            },
+            "number": {
+              "n": 66,
+              "passed": 0,
+              "exact": 0,
+              "ast_exact": 0,
+              "echo": 65,
+              "syntax_valid": 66,
+              "case_only": 0
+            }
+          },
+          "spelling": {
+            "source_bytes": {
+              "n": 33,
+              "passed": 3,
+              "exact": 3,
+              "ast_exact": 3,
+              "echo": 26,
+              "syntax_valid": 31,
+              "case_only": 0
+            },
+            "source_lexemes": {
+              "n": 103,
+              "passed": 4,
+              "exact": 4,
+              "ast_exact": 4,
+              "echo": 99,
+              "syntax_valid": 103,
+              "case_only": 0
+            }
+          },
+          "statuses": {
+            "pass": 7,
+            "syntax": 2,
+            "wrong": 127
+          }
+        }
+      },
+      "standard_vs_paraphrase": {
+        "first_only": 21,
+        "second_only": 1,
+        "both": 101
+      },
+      "standard_vs_semantic": {
+        "first_only": 115,
+        "second_only": 0,
+        "both": 7
+      }
+    },
+    "rotary": {
+      "params": 476808,
+      "scores": {
+        "val-600": {
+          "step": 600,
+          "train_cpu_s": 104.3486,
+          "val_nll": 0.009637675719576043,
+          "decode_cpu_s": 1.94395,
+          "verify_cpu_s": 0.06696,
+          "checkpoint_sha256": "ea153e2e481ee44e7c203d958f7d48abd8e26fe233285b85879939d1ce5088b5",
+          "details_sha256": "e0e8d50063342c5f4c9af5f3055cd2ccf8253e66db4a839448b10e48ffcd0d35",
+          "capped": 0,
+          "generated_tokens": 9268,
+          "overall": {
+            "n": 136,
+            "passed": 115,
+            "exact": 115,
+            "ast_exact": 115,
+            "echo": 13,
+            "syntax_valid": 136,
+            "case_only": 0
+          },
+          "twin_sources": {
+            "n": 51,
+            "both_pass": 38,
+            "both_exact": 38,
+            "same_output": 1
+          },
+          "families": {
+            "boundary": {
+              "n": 22,
+              "passed": 14,
+              "exact": 14,
+              "ast_exact": 14,
+              "echo": 3,
+              "syntax_valid": 22,
+              "case_only": 0
+            },
+            "builtin": {
+              "n": 13,
+              "passed": 6,
+              "exact": 6,
+              "ast_exact": 6,
+              "echo": 6,
+              "syntax_valid": 13,
+              "case_only": 0
+            },
+            "equality": {
+              "n": 28,
+              "passed": 28,
+              "exact": 28,
+              "ast_exact": 28,
+              "echo": 0,
+              "syntax_valid": 28,
+              "case_only": 0
+            },
+            "method": {
+              "n": 7,
+              "passed": 5,
+              "exact": 5,
+              "ast_exact": 5,
+              "echo": 2,
+              "syntax_valid": 7,
+              "case_only": 0
+            },
+            "number": {
+              "n": 66,
+              "passed": 62,
+              "exact": 62,
+              "ast_exact": 62,
+              "echo": 2,
+              "syntax_valid": 66,
+              "case_only": 0
+            }
+          },
+          "spelling": {
+            "source_bytes": {
+              "n": 33,
+              "passed": 26,
+              "exact": 26,
+              "ast_exact": 26,
+              "echo": 3,
+              "syntax_valid": 33,
+              "case_only": 0
+            },
+            "source_lexemes": {
+              "n": 103,
+              "passed": 89,
+              "exact": 89,
+              "ast_exact": 89,
+              "echo": 10,
+              "syntax_valid": 103,
+              "case_only": 0
+            }
+          },
+          "statuses": {
+            "pass": 115,
+            "runtime": 1,
+            "wrong": 20
+          }
+        },
+        "val-1200": {
+          "step": 1200,
+          "train_cpu_s": 207.0305,
+          "val_nll": 0.004875272081543466,
+          "decode_cpu_s": 2.1026,
+          "verify_cpu_s": 0.06585,
+          "checkpoint_sha256": "55ab7f2d940a087ec1b9b8be15fd6609ffc3bcdd38b1320c057a5574f97eb366",
+          "details_sha256": "ef042fd7a78e2efe8cf7b6829ecd3ad94eff4971029ce90d1e5ca3cf113dc5c9",
+          "capped": 0,
+          "generated_tokens": 9268,
+          "overall": {
+            "n": 136,
+            "passed": 128,
+            "exact": 128,
+            "ast_exact": 128,
+            "echo": 3,
+            "syntax_valid": 136,
+            "case_only": 0
+          },
+          "twin_sources": {
+            "n": 51,
+            "both_pass": 47,
+            "both_exact": 47,
+            "same_output": 1
+          },
+          "families": {
+            "boundary": {
+              "n": 22,
+              "passed": 20,
+              "exact": 20,
+              "ast_exact": 20,
+              "echo": 0,
+              "syntax_valid": 22,
+              "case_only": 0
+            },
+            "builtin": {
+              "n": 13,
+              "passed": 13,
+              "exact": 13,
+              "ast_exact": 13,
+              "echo": 0,
+              "syntax_valid": 13,
+              "case_only": 0
+            },
+            "equality": {
+              "n": 28,
+              "passed": 28,
+              "exact": 28,
+              "ast_exact": 28,
+              "echo": 0,
+              "syntax_valid": 28,
+              "case_only": 0
+            },
+            "method": {
+              "n": 7,
+              "passed": 6,
+              "exact": 6,
+              "ast_exact": 6,
+              "echo": 1,
+              "syntax_valid": 7,
+              "case_only": 0
+            },
+            "number": {
+              "n": 66,
+              "passed": 61,
+              "exact": 61,
+              "ast_exact": 61,
+              "echo": 2,
+              "syntax_valid": 66,
+              "case_only": 0
+            }
+          },
+          "spelling": {
+            "source_bytes": {
+              "n": 33,
+              "passed": 28,
+              "exact": 28,
+              "ast_exact": 28,
+              "echo": 2,
+              "syntax_valid": 33,
+              "case_only": 0
+            },
+            "source_lexemes": {
+              "n": 103,
+              "passed": 100,
+              "exact": 100,
+              "ast_exact": 100,
+              "echo": 1,
+              "syntax_valid": 103,
+              "case_only": 0
+            }
+          },
+          "statuses": {
+            "pass": 128,
+            "wrong": 8
+          }
+        },
+        "val-1800": {
+          "step": 1800,
+          "train_cpu_s": 310.1009,
+          "val_nll": 0.004112147820577263,
+          "decode_cpu_s": 2.43933,
+          "verify_cpu_s": 0.07327,
+          "checkpoint_sha256": "e1b40d9007206729f6fd0d3270135a6b230835b5a0ea49505aee90d16e8dee93",
+          "details_sha256": "3333e19f204623ffb150b120a3366d38fa79c7fb52d7a90626703559a6b8c65f",
+          "capped": 0,
+          "generated_tokens": 9268,
+          "overall": {
+            "n": 136,
+            "passed": 130,
+            "exact": 130,
+            "ast_exact": 130,
+            "echo": 1,
+            "syntax_valid": 136,
+            "case_only": 0
+          },
+          "twin_sources": {
+            "n": 51,
+            "both_pass": 48,
+            "both_exact": 48,
+            "same_output": 1
+          },
+          "families": {
+            "boundary": {
+              "n": 22,
+              "passed": 20,
+              "exact": 20,
+              "ast_exact": 20,
+              "echo": 0,
+              "syntax_valid": 22,
+              "case_only": 0
+            },
+            "builtin": {
+              "n": 13,
+              "passed": 13,
+              "exact": 13,
+              "ast_exact": 13,
+              "echo": 0,
+              "syntax_valid": 13,
+              "case_only": 0
+            },
+            "equality": {
+              "n": 28,
+              "passed": 28,
+              "exact": 28,
+              "ast_exact": 28,
+              "echo": 0,
+              "syntax_valid": 28,
+              "case_only": 0
+            },
+            "method": {
+              "n": 7,
+              "passed": 7,
+              "exact": 7,
+              "ast_exact": 7,
+              "echo": 0,
+              "syntax_valid": 7,
+              "case_only": 0
+            },
+            "number": {
+              "n": 66,
+              "passed": 62,
+              "exact": 62,
+              "ast_exact": 62,
+              "echo": 1,
+              "syntax_valid": 66,
+              "case_only": 0
+            }
+          },
+          "spelling": {
+            "source_bytes": {
+              "n": 33,
+              "passed": 30,
+              "exact": 30,
+              "ast_exact": 30,
+              "echo": 0,
+              "syntax_valid": 33,
+              "case_only": 0
+            },
+            "source_lexemes": {
+              "n": 103,
+              "passed": 100,
+              "exact": 100,
+              "ast_exact": 100,
+              "echo": 1,
+              "syntax_valid": 103,
+              "case_only": 0
+            }
+          },
+          "statuses": {
+            "pass": 130,
+            "wrong": 6
+          }
+        },
+        "paraphrase-1800": {
+          "step": 1800,
+          "train_cpu_s": 310.1009,
+          "val_nll": 0.004112147820577263,
+          "decode_cpu_s": 1.9703,
+          "verify_cpu_s": 0.06648,
+          "checkpoint_sha256": "e1b40d9007206729f6fd0d3270135a6b230835b5a0ea49505aee90d16e8dee93",
+          "details_sha256": "72a33b729eb551445d88b2d93a560dd939f2c42c2fc15c04fe2a4314d2c3b299",
+          "capped": 0,
+          "generated_tokens": 9268,
+          "overall": {
+            "n": 136,
+            "passed": 132,
+            "exact": 132,
+            "ast_exact": 132,
+            "echo": 1,
+            "syntax_valid": 136,
+            "case_only": 0
+          },
+          "twin_sources": {
+            "n": 51,
+            "both_pass": 50,
+            "both_exact": 50,
+            "same_output": 0
+          },
+          "families": {
+            "boundary": {
+              "n": 22,
+              "passed": 20,
+              "exact": 20,
+              "ast_exact": 20,
+              "echo": 0,
+              "syntax_valid": 22,
+              "case_only": 0
+            },
+            "builtin": {
+              "n": 13,
+              "passed": 13,
+              "exact": 13,
+              "ast_exact": 13,
+              "echo": 0,
+              "syntax_valid": 13,
+              "case_only": 0
+            },
+            "equality": {
+              "n": 28,
+              "passed": 28,
+              "exact": 28,
+              "ast_exact": 28,
+              "echo": 0,
+              "syntax_valid": 28,
+              "case_only": 0
+            },
+            "method": {
+              "n": 7,
+              "passed": 7,
+              "exact": 7,
+              "ast_exact": 7,
+              "echo": 0,
+              "syntax_valid": 7,
+              "case_only": 0
+            },
+            "number": {
+              "n": 66,
+              "passed": 64,
+              "exact": 64,
+              "ast_exact": 64,
+              "echo": 1,
+              "syntax_valid": 66,
+              "case_only": 0
+            }
+          },
+          "spelling": {
+            "source_bytes": {
+              "n": 33,
+              "passed": 31,
+              "exact": 31,
+              "ast_exact": 31,
+              "echo": 0,
+              "syntax_valid": 33,
+              "case_only": 0
+            },
+            "source_lexemes": {
+              "n": 103,
+              "passed": 101,
+              "exact": 101,
+              "ast_exact": 101,
+              "echo": 1,
+              "syntax_valid": 103,
+              "case_only": 0
+            }
+          },
+          "statuses": {
+            "pass": 132,
+            "wrong": 4
+          }
+        },
+        "semantic-1800": {
+          "step": 1800,
+          "train_cpu_s": 310.1009,
+          "val_nll": 0.004112147820577263,
+          "decode_cpu_s": 2.38541,
+          "verify_cpu_s": 0.06699,
+          "checkpoint_sha256": "e1b40d9007206729f6fd0d3270135a6b230835b5a0ea49505aee90d16e8dee93",
+          "details_sha256": "f006487dedc056b75a4d4285c78d7a157492c7703e6b1853aa077ab34ac64e3c",
+          "capped": 0,
+          "generated_tokens": 9268,
+          "overall": {
+            "n": 136,
+            "passed": 26,
+            "exact": 22,
+            "ast_exact": 22,
+            "echo": 69,
+            "syntax_valid": 136,
+            "case_only": 4
+          },
+          "twin_sources": {
+            "n": 51,
+            "both_pass": 0,
+            "both_exact": 0,
+            "same_output": 28
+          },
+          "families": {
+            "boundary": {
+              "n": 22,
+              "passed": 0,
+              "exact": 0,
+              "ast_exact": 0,
+              "echo": 16,
+              "syntax_valid": 22,
+              "case_only": 0
+            },
+            "builtin": {
+              "n": 13,
+              "passed": 4,
+              "exact": 0,
+              "ast_exact": 0,
+              "echo": 8,
+              "syntax_valid": 13,
+              "case_only": 4
+            },
+            "equality": {
+              "n": 28,
+              "passed": 0,
+              "exact": 0,
+              "ast_exact": 0,
+              "echo": 20,
+              "syntax_valid": 28,
+              "case_only": 0
+            },
+            "method": {
+              "n": 7,
+              "passed": 7,
+              "exact": 7,
+              "ast_exact": 7,
+              "echo": 0,
+              "syntax_valid": 7,
+              "case_only": 0
+            },
+            "number": {
+              "n": 66,
+              "passed": 15,
+              "exact": 15,
+              "ast_exact": 15,
+              "echo": 25,
+              "syntax_valid": 66,
+              "case_only": 0
+            }
+          },
+          "spelling": {
+            "source_bytes": {
+              "n": 33,
+              "passed": 9,
+              "exact": 7,
+              "ast_exact": 7,
+              "echo": 18,
+              "syntax_valid": 33,
+              "case_only": 2
+            },
+            "source_lexemes": {
+              "n": 103,
+              "passed": 17,
+              "exact": 15,
+              "ast_exact": 15,
+              "echo": 51,
+              "syntax_valid": 103,
+              "case_only": 2
+            }
+          },
+          "statuses": {
+            "pass": 26,
+            "runtime": 3,
+            "wrong": 107
+          }
+        }
+      },
+      "standard_vs_paraphrase": {
+        "first_only": 0,
+        "second_only": 2,
+        "both": 130
+      },
+      "standard_vs_semantic": {
+        "first_only": 105,
+        "second_only": 1,
+        "both": 25
+      }
+    }
+  },
+  "exposure": {
+    "600": {
+      "examples": 14324,
+      "source_tokens": 1332804,
+      "target_tokens": 988922
+    },
+    "1200": {
+      "examples": 28629,
+      "source_tokens": 2664469,
+      "target_tokens": 1977104
+    },
+    "1800": {
+      "examples": 42934,
+      "source_tokens": 3992918,
+      "target_tokens": 2962048
+    }
+  },
+  "decode": {
+    "batch": 24,
+    "max_new_tokens": 384,
+    "greedy": true,
+    "threads": 1
+  },
+  "shared": {
+    "train": "broad_edit/cache/train.jsonl",
+    "vocab_train": null,
+    "val": "broad_edit/cache/val.jsonl",
+    "init": "random",
+    "width": 112,
+    "steps": 1800,
+    "pretrain": null,
+    "presteps": 0,
+    "seed": 83,
+    "threads": 1,
+    "batch": 24,
+    "lr": 0.002,
+    "dropout": 0.0,
+    "address_loss": 0.0,
+    "move_header": 0.0,
+    "byte_rate": 0.0,
+    "symbols": 0,
+    "arg_slots": 0,
+    "arg_control": false,
+    "tokenizer": "lexical",
+    "max_tokens": 1024,
+    "val_every": 300,
+    "log_every": 50,
+    "snapshots": [
+      600,
+      1200
+    ],
+    "train_n": 3029,
+    "val_n": 136,
+    "init_stats": null,
+    "torch": "2.8.0+cpu",
+    "fingerprints": {
+      "train": "06010e4e627196f10fe60f5e21324b62d9858de8adc07ab99b621d62544e271c",
+      "val": "128658aac817909a9d2cdf29610b16db59ea73c4d5c8b1b67a46232f8168e5eb"
+    }
+  },
+  "vocab_sha256": "4b3078a80f560b1f6e84e2f3f86d6649cfd134de7312494f0e3e2931310d111a",
+  "stencil_vs_rotary": {
+    "val-600": {
+      "first_only": 4,
+      "second_only": 58,
+      "both": 57
+    },
+    "val-1200": {
+      "first_only": 2,
+      "second_only": 7,
+      "both": 121
+    },
+    "val-1800": {
+      "first_only": 0,
+      "second_only": 8,
+      "both": 122
+    },
+    "paraphrase-1800": {
+      "first_only": 1,
+      "second_only": 31,
+      "both": 101
+    },
+    "semantic-1800": {
+      "first_only": 2,
+      "second_only": 21,
+      "both": 5
+    }
+  }
+}

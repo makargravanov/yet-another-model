@@ -43,3 +43,23 @@ The artifact remains useful because it separates large synthetic task
 wins, cheap memory-backed selection, secure bounded editing actions, and
 a **negative result on independent end-to-end synthesis**. A higher pass
 rate on any of those first three is not a substitute for the last.
+
+## Interface and failure diagnostics (no reselection)
+
+The primary guard tests call functions positionally. As a secondary API
+check, compare the emitted formal names with the explicitly requested
+signature. All 113 MBPP-slice prompts provide it. Of 11 lexical passes
+and 14 reranked passes, only **2 in each method** also preserve all exact
+formal names; retrieval returns a stored function as-is. Different names
+can break keyword calls even on a passing row. No such program is
+automatically renamed or upgraded in the official counts.
+[Signature-only audit of the same predictions](closed-signatures.json)
+
+On the 40 practical requests, the highest syntax rate among 18 models
+was 30/40, not zero. That model had 13 runtime failures, 16 wrong outputs
+and one rejected candidate among those 30, so fixing syntax alone would
+not close the gap. A concrete separate output on an inventory task:
+given stock 1, target 7 and packs of 3, return 6 individual items to order.
+The expanded-data plain RoPE emitted a well-formed function that
+multiplies current stock by pack size and returned 3. It did not infer
+the difference-to-target rule, even though its Python was parseable.
