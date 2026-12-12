@@ -43,8 +43,10 @@ not a new deployable quality improvement.
 | Mask plus compacting the Stencil clock | 37/35 | Not applicable |
 | Noisy tape, clean global vector only | 37/35 | Not applicable |
 
-Restoring the global vector is sufficient to recover the original pass
-**counts** here. Compressing the clock did not help further after masking.
+Restoring the global vector, or masking the gap, reproduces the original
+Stencil action **on all 39 cases in both seeds**, not just the same pass
+count. Compressing the clock did not help further after masking. Noise
+changed 13 or 19 actions (the two seeds) before these interventions.
 Thus the weakness isn't just how far apart code and request are: having
 unrelated words in the single global summary matters on these cases.
 If training a successor, test letting it learn separate request/code

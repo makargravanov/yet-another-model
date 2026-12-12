@@ -36,6 +36,11 @@ def freeze(rows,mode):
     d=dict(test_template_source=fingerprint(HERE/"prepare.py"),scorer_source=fingerprint(HERE/"score.py"),
            data_definition=fingerprint(HERE/"frozen-data.json"),oci_dev=fingerprint(TASKS),
            n=len(rows),framing=list(FRAMINGS),checkpoints={})
+    original=json.loads((LAB/"frozen-data.json").read_text())
+    augmented=json.loads((HERE/"frozen-data.json").read_text())
+    expected_train={"plain":original["train"]["sha256"], "noise_aug":augmented["train_sha256"]}
+    expected_vocab=fingerprint(Path("broad_edit/cache/train.jsonl"))
+    expected_val=fingerprint(Path("broad_edit/cache/val.jsonl"))
     for key,models in paths():
         name,seed=key.split("-")
         basecfg=None
@@ -46,6 +51,9 @@ def freeze(rows,mode):
             actual=dict(model=name,seed=int(seed),threads=1,width=112,steps=1800,batch=24)
             if loaded["meta"]["step"]!=1800 or any(cfg[k]!=v for k,v in actual.items()):
                 raise ValueError(f"{key}: unmatched experiment")
+            pins=dict(train=expected_train[variant],vocab_train=expected_vocab,val=expected_val)
+            if cfg["fingerprints"]!=pins:
+                raise ValueError(f"{key}: changed corpus or vocabulary")
             sig={k:v for k,v in cfg.items()
                  if k not in ("train","out","fingerprints","recovery_engine_sha256")}
             if basecfg is not None and sig!=basecfg:

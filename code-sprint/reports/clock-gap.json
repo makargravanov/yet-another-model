@@ -10,6 +10,26 @@
       "original": 32,
       "raw_gap": 30,
       "masked_gap": 32
+    },
+    "paired": {
+      "original": {
+        "same_pass": 32,
+        "lost": 0,
+        "gained": 0,
+        "changed_actions": 0
+      },
+      "raw_gap": {
+        "same_pass": 25,
+        "lost": 7,
+        "gained": 5,
+        "changed_actions": 14
+      },
+      "masked_gap": {
+        "same_pass": 29,
+        "lost": 3,
+        "gained": 3,
+        "changed_actions": 9
+      }
     }
   },
   "rotary-83": {
@@ -23,6 +43,26 @@
       "original": 33,
       "raw_gap": 28,
       "masked_gap": 29
+    },
+    "paired": {
+      "original": {
+        "same_pass": 33,
+        "lost": 0,
+        "gained": 0,
+        "changed_actions": 0
+      },
+      "raw_gap": {
+        "same_pass": 27,
+        "lost": 6,
+        "gained": 1,
+        "changed_actions": 11
+      },
+      "masked_gap": {
+        "same_pass": 27,
+        "lost": 6,
+        "gained": 2,
+        "changed_actions": 10
+      }
     }
   },
   "stencil-17": {
@@ -38,6 +78,38 @@
       "masked_gap": 37,
       "mask_and_compact_clock": 37,
       "raw_gap_clean_summary": 37
+    },
+    "paired": {
+      "original": {
+        "same_pass": 37,
+        "lost": 0,
+        "gained": 0,
+        "changed_actions": 0
+      },
+      "raw_gap": {
+        "same_pass": 27,
+        "lost": 10,
+        "gained": 1,
+        "changed_actions": 13
+      },
+      "masked_gap": {
+        "same_pass": 37,
+        "lost": 0,
+        "gained": 0,
+        "changed_actions": 0
+      },
+      "mask_and_compact_clock": {
+        "same_pass": 37,
+        "lost": 0,
+        "gained": 0,
+        "changed_actions": 0
+      },
+      "raw_gap_clean_summary": {
+        "same_pass": 37,
+        "lost": 0,
+        "gained": 0,
+        "changed_actions": 0
+      }
     }
   },
   "stencil-83": {
@@ -53,6 +125,38 @@
       "masked_gap": 35,
       "mask_and_compact_clock": 35,
       "raw_gap_clean_summary": 35
+    },
+    "paired": {
+      "original": {
+        "same_pass": 35,
+        "lost": 0,
+        "gained": 0,
+        "changed_actions": 0
+      },
+      "raw_gap": {
+        "same_pass": 24,
+        "lost": 11,
+        "gained": 2,
+        "changed_actions": 19
+      },
+      "masked_gap": {
+        "same_pass": 35,
+        "lost": 0,
+        "gained": 0,
+        "changed_actions": 0
+      },
+      "mask_and_compact_clock": {
+        "same_pass": 35,
+        "lost": 0,
+        "gained": 0,
+        "changed_actions": 0
+      },
+      "raw_gap_clean_summary": {
+        "same_pass": 35,
+        "lost": 0,
+        "gained": 0,
+        "changed_actions": 0
+      }
     }
   }
 }

@@ -59,5 +59,6 @@ python -m benchmark.evaluate \
 ```
 
 This is the roughly 0.53M-parameter setting, about 96–97 CPU seconds of
-training on the tested machine. It practices explicit combinations of
+training on the tested machine. In a clean source snapshot this exact recipe
+reproduced 283/384 on the guarded validation slice. It practices explicit combinations of
 known transformations, not general Python tasks; see [held-out results](pipeline_dsl/RESULTS.md).

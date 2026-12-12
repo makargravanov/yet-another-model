@@ -66,11 +66,13 @@ def check(model,vocab,rows,kind):
     raw=torch.tensor([noise[:GAP]],dtype=torch.long)
     hidden=torch.full_like(raw,PAD)
     results={}
+    outcomes={}
     modes=("original","raw_gap","masked_gap")
     if kind=="stencil":
         modes+=("mask_and_compact_clock","raw_gap_clean_summary")
     for mode in modes:
-        count=0
+        passed=set()
+        predicted={}
         for r in rows:
             prompt=r["prompt"]
             if mode=="original":
@@ -80,9 +82,18 @@ def check(model,vocab,rows,kind):
                 compare=GapModel(model,index,raw if mode.startswith("raw_gap") else hidden,
                                  mode=="mask_and_compact_clock", mode=="raw_gap_clean_summary")
             action,_=rank(compare,vocab,prompt)
-            count+=evaluate(apply(prompt,action),r["cases"])["passed"]
-        results[mode]=count
-    return results
+            predicted[r["id"]]=action
+            if evaluate(apply(prompt,action),r["cases"])["passed"]:
+                passed.add(r["id"])
+        results[mode]=len(passed)
+        outcomes[mode]=(passed,predicted)
+    original, actions = outcomes["original"]
+    paired={}
+    for mode,(passed,predicted) in outcomes.items():
+        paired[mode]=dict(same_pass=len(passed&original), lost=len(original-passed),
+                          gained=len(passed-original),
+                          changed_actions=sum(predicted[k]!=actions[k] for k in actions))
+    return results,paired
 
 
 def main():
@@ -98,9 +109,10 @@ def main():
     model,vocab,meta=load(ckpt)
     if meta["step"]!=1800:
         raise ValueError("Use the existing final source-linked model")
+    result,paired=check(model,vocab,rows,args.arch)
     outcome=dict(arch=args.arch,seed=args.seed,n=len(rows),gap=GAP,
                  checkpoint_sha256=fingerprint(ckpt),tasks_sha256=fingerprint(tasks),
-                 results=check(model,vocab,rows,args.arch))
+                 results=result,paired=paired)
     path=LAB/"runs"/name/"clock-gap.json"
     path.write_text(json.dumps(outcome,indent=2)+"\n")
     print(outcome,flush=True)
