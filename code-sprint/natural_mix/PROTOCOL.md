@@ -51,3 +51,13 @@ identical perturbed input across both arms, separates exact public signature
 fidelity from functional equality and does not change hidden cases. The
 existing numeric slot permutation also changes when the prompt changes, but
 is the same in both arms on each fixed prompt.
+
+Secondary decoding diagnostic: all model weights and prompts held constant.
+Mask only output IDs reserved for local numerals or formal names that
+are **undefined in that input**. Ordinary byte/word IDs are unchanged,
+no constraints on Python grammar, plans, expected outputs or selection
+among alternative programs. Report masked and unmasked validation side by
+side. Starting control error motivating the probe: every initially
+unseen MBPP-dev prompt triggered malformed output, frequently because of
+an unbound numeric slot. This is post hoc development, never an update to
+the previously frozen public or synthetic test score.
