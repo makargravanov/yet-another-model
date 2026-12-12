@@ -1,0 +1,984 @@
+{
+  "selection_sha256": "b3bc08e5f6e67ab3829a4fd62df2a7adb552bb761508eb3773cff4cdc9c02379",
+  "generators": {
+    "mbpp": {
+      "stencil-w128-17": {
+        "n": 113,
+        "passed": 1,
+        "pass_at_1": 0.008849557522123894,
+        "syntax_rate": 0.45132743362831856,
+        "supported_rate": 0.45132743362831856,
+        "statuses": {
+          "pass": 1,
+          "rejected": 9,
+          "runtime": 16,
+          "syntax": 62,
+          "wrong": 25
+        },
+        "cohort": "original-w128-17",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603366,
+        "steps": 1800,
+        "train_cpu_sec": 267.8382,
+        "inference_cpu_sec": 0.9511601679999999
+      },
+      "rotary-w128-17": {
+        "n": 113,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.6194690265486725,
+        "supported_rate": 0.6106194690265486,
+        "statuses": {
+          "rejected": 5,
+          "runtime": 25,
+          "syntax": 43,
+          "unsupported": 1,
+          "wrong": 39
+        },
+        "cohort": "original-w128-17",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603392,
+        "steps": 1800,
+        "train_cpu_sec": 373.7721,
+        "inference_cpu_sec": 1.623691274
+      },
+      "rclock-w128-17": {
+        "n": 113,
+        "passed": 3,
+        "pass_at_1": 0.02654867256637168,
+        "syntax_rate": 0.5575221238938053,
+        "supported_rate": 0.5309734513274337,
+        "statuses": {
+          "pass": 3,
+          "rejected": 3,
+          "runtime": 18,
+          "syntax": 50,
+          "unsupported": 3,
+          "wrong": 36
+        },
+        "cohort": "original-w128-17",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603746,
+        "steps": 1800,
+        "train_cpu_sec": 390.656,
+        "inference_cpu_sec": 1.5312367649999998
+      },
+      "stencil-w128-83": {
+        "n": 113,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.5575221238938053,
+        "supported_rate": 0.5486725663716814,
+        "statuses": {
+          "rejected": 6,
+          "runtime": 12,
+          "syntax": 50,
+          "unsupported": 1,
+          "wrong": 44
+        },
+        "cohort": "original-w128-83",
+        "context": false,
+        "seed": 83,
+        "width": 128,
+        "params": 603366,
+        "steps": 1800,
+        "train_cpu_sec": 287.7215,
+        "inference_cpu_sec": 0.847417009
+      },
+      "rotary-w128-83": {
+        "n": 113,
+        "passed": 2,
+        "pass_at_1": 0.017699115044247787,
+        "syntax_rate": 0.6548672566371682,
+        "supported_rate": 0.6548672566371682,
+        "statuses": {
+          "pass": 2,
+          "rejected": 5,
+          "runtime": 23,
+          "syntax": 39,
+          "wrong": 44
+        },
+        "cohort": "original-w128-83",
+        "context": false,
+        "seed": 83,
+        "width": 128,
+        "params": 603392,
+        "steps": 1800,
+        "train_cpu_sec": 410.6669,
+        "inference_cpu_sec": 1.3856137739999999
+      },
+      "rclock-w128-83": {
+        "n": 113,
+        "passed": 3,
+        "pass_at_1": 0.02654867256637168,
+        "syntax_rate": 0.5929203539823009,
+        "supported_rate": 0.5929203539823009,
+        "statuses": {
+          "pass": 3,
+          "rejected": 6,
+          "runtime": 15,
+          "syntax": 46,
+          "wrong": 43
+        },
+        "cohort": "original-w128-83",
+        "context": false,
+        "seed": 83,
+        "width": 128,
+        "params": 603746,
+        "steps": 1800,
+        "train_cpu_sec": 426.2419,
+        "inference_cpu_sec": 1.840262138
+      },
+      "stencil-w224-17": {
+        "n": 113,
+        "passed": 2,
+        "pass_at_1": 0.017699115044247787,
+        "syntax_rate": 0.5752212389380531,
+        "supported_rate": 0.5663716814159292,
+        "statuses": {
+          "pass": 2,
+          "rejected": 12,
+          "runtime": 15,
+          "syntax": 48,
+          "unsupported": 1,
+          "wrong": 35
+        },
+        "cohort": "original-w224-17",
+        "context": false,
+        "seed": 17,
+        "width": 224,
+        "params": 1668750,
+        "steps": 1800,
+        "train_cpu_sec": 628.6718,
+        "inference_cpu_sec": 1.724687704
+      },
+      "rotary-w224-17": {
+        "n": 113,
+        "passed": 1,
+        "pass_at_1": 0.008849557522123894,
+        "syntax_rate": 0.5663716814159292,
+        "supported_rate": 0.5575221238938053,
+        "statuses": {
+          "pass": 1,
+          "rejected": 6,
+          "runtime": 16,
+          "syntax": 49,
+          "unsupported": 1,
+          "wrong": 40
+        },
+        "cohort": "original-w224-17",
+        "context": false,
+        "seed": 17,
+        "width": 224,
+        "params": 1668428,
+        "steps": 1800,
+        "train_cpu_sec": 831.6191,
+        "inference_cpu_sec": 3.234001772
+      },
+      "rclock-w224-17": {
+        "n": 113,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.6902654867256637,
+        "supported_rate": 0.6814159292035398,
+        "statuses": {
+          "rejected": 8,
+          "runtime": 27,
+          "syntax": 35,
+          "unsupported": 1,
+          "wrong": 42
+        },
+        "cohort": "original-w224-17",
+        "context": false,
+        "seed": 17,
+        "width": 224,
+        "params": 1669038,
+        "steps": 1800,
+        "train_cpu_sec": 858.6296,
+        "inference_cpu_sec": 3.1809691950000003
+      },
+      "stencil-corpus-control-w128-17": {
+        "n": 113,
+        "passed": 2,
+        "pass_at_1": 0.017699115044247787,
+        "syntax_rate": 0.40707964601769914,
+        "supported_rate": 0.3805309734513274,
+        "statuses": {
+          "pass": 2,
+          "rejected": 3,
+          "runtime": 12,
+          "syntax": 67,
+          "unsupported": 3,
+          "wrong": 26
+        },
+        "cohort": "strict-control",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603366,
+        "steps": 1800,
+        "train_cpu_sec": 289.9702,
+        "inference_cpu_sec": 0.8775487759999998
+      },
+      "rotary-corpus-control-w128-17": {
+        "n": 113,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.4424778761061947,
+        "supported_rate": 0.4247787610619469,
+        "statuses": {
+          "rejected": 7,
+          "runtime": 12,
+          "syntax": 63,
+          "unsupported": 2,
+          "wrong": 29
+        },
+        "cohort": "strict-control",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603392,
+        "steps": 1800,
+        "train_cpu_sec": 395.0851,
+        "inference_cpu_sec": 1.5650352170000001
+      },
+      "stencil-corpus-expanded-w128-17": {
+        "n": 113,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.49557522123893805,
+        "supported_rate": 0.48672566371681414,
+        "statuses": {
+          "rejected": 7,
+          "runtime": 17,
+          "syntax": 57,
+          "unsupported": 1,
+          "wrong": 31
+        },
+        "cohort": "strict-expanded",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603366,
+        "steps": 1800,
+        "train_cpu_sec": 313.2508,
+        "inference_cpu_sec": 0.862315018
+      },
+      "rotary-corpus-expanded-w128-17": {
+        "n": 113,
+        "passed": 3,
+        "pass_at_1": 0.02654867256637168,
+        "syntax_rate": 0.7345132743362832,
+        "supported_rate": 0.7345132743362832,
+        "statuses": {
+          "pass": 3,
+          "rejected": 8,
+          "runtime": 16,
+          "syntax": 30,
+          "wrong": 56
+        },
+        "cohort": "strict-expanded",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603392,
+        "steps": 1800,
+        "train_cpu_sec": 434.4741,
+        "inference_cpu_sec": 1.9062977289999998
+      },
+      "stencil-corpus-coverage-w128-17": {
+        "n": 113,
+        "passed": 2,
+        "pass_at_1": 0.017699115044247787,
+        "syntax_rate": 0.4778761061946903,
+        "supported_rate": 0.45132743362831856,
+        "statuses": {
+          "pass": 2,
+          "rejected": 3,
+          "runtime": 17,
+          "syntax": 59,
+          "unsupported": 3,
+          "wrong": 29
+        },
+        "cohort": "strict-coverage",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603366,
+        "steps": 4500,
+        "train_cpu_sec": 737.1078,
+        "inference_cpu_sec": 0.865007979
+      },
+      "rotary-corpus-coverage-w128-17": {
+        "n": 113,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.5221238938053098,
+        "supported_rate": 0.49557522123893805,
+        "statuses": {
+          "rejected": 4,
+          "runtime": 16,
+          "syntax": 54,
+          "unsupported": 3,
+          "wrong": 36
+        },
+        "cohort": "strict-coverage",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603392,
+        "steps": 4500,
+        "train_cpu_sec": 1078.2676,
+        "inference_cpu_sec": 1.7107025710000001
+      },
+      "stencil-lr-0.001-w128-17": {
+        "n": 113,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.37168141592920356,
+        "supported_rate": 0.36283185840707965,
+        "statuses": {
+          "rejected": 6,
+          "runtime": 14,
+          "syntax": 71,
+          "unsupported": 1,
+          "wrong": 21
+        },
+        "cohort": "development-tuned",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603366,
+        "steps": 1800,
+        "train_cpu_sec": 275.7966,
+        "inference_cpu_sec": 1.046593332
+      },
+      "stencil-retrieval-w128-17": {
+        "n": 113,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.30973451327433627,
+        "supported_rate": 0.30973451327433627,
+        "statuses": {
+          "rejected": 3,
+          "runtime": 15,
+          "syntax": 78,
+          "wrong": 17
+        },
+        "cohort": "retrieval-context",
+        "context": true,
+        "seed": 17,
+        "width": 128,
+        "params": 603366,
+        "steps": 1800,
+        "train_cpu_sec": 420.5198,
+        "inference_cpu_sec": 1.3041973269999998
+      },
+      "rotary-retrieval-w128-17": {
+        "n": 113,
+        "passed": 1,
+        "pass_at_1": 0.008849557522123894,
+        "syntax_rate": 0.8141592920353983,
+        "supported_rate": 0.7787610619469026,
+        "statuses": {
+          "pass": 1,
+          "rejected": 10,
+          "runtime": 26,
+          "syntax": 21,
+          "unsupported": 4,
+          "wrong": 51
+        },
+        "cohort": "retrieval-context",
+        "context": true,
+        "seed": 17,
+        "width": 128,
+        "params": 603392,
+        "steps": 1800,
+        "train_cpu_sec": 669.8972,
+        "inference_cpu_sec": 2.654024463
+      }
+    },
+    "fresh": {
+      "stencil-w128-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.3,
+        "supported_rate": 0.275,
+        "statuses": {
+          "rejected": 2,
+          "runtime": 4,
+          "syntax": 28,
+          "unsupported": 1,
+          "wrong": 5
+        },
+        "cohort": "original-w128-17",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603366,
+        "steps": 1800,
+        "train_cpu_sec": 267.8382,
+        "inference_cpu_sec": 0.8588773249999999
+      },
+      "rotary-w128-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.375,
+        "supported_rate": 0.35,
+        "statuses": {
+          "rejected": 3,
+          "runtime": 9,
+          "syntax": 25,
+          "unsupported": 1,
+          "wrong": 2
+        },
+        "cohort": "original-w128-17",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603392,
+        "steps": 1800,
+        "train_cpu_sec": 373.7721,
+        "inference_cpu_sec": 1.059836544
+      },
+      "rclock-w128-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.4,
+        "supported_rate": 0.4,
+        "statuses": {
+          "rejected": 1,
+          "runtime": 12,
+          "syntax": 24,
+          "wrong": 3
+        },
+        "cohort": "original-w128-17",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603746,
+        "steps": 1800,
+        "train_cpu_sec": 390.656,
+        "inference_cpu_sec": 0.91290372
+      },
+      "stencil-w128-83": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.275,
+        "supported_rate": 0.25,
+        "statuses": {
+          "rejected": 4,
+          "runtime": 4,
+          "syntax": 29,
+          "unsupported": 1,
+          "wrong": 2
+        },
+        "cohort": "original-w128-83",
+        "context": false,
+        "seed": 83,
+        "width": 128,
+        "params": 603366,
+        "steps": 1800,
+        "train_cpu_sec": 287.7215,
+        "inference_cpu_sec": 0.371041854
+      },
+      "rotary-w128-83": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.25,
+        "supported_rate": 0.25,
+        "statuses": {
+          "rejected": 2,
+          "runtime": 4,
+          "syntax": 30,
+          "wrong": 4
+        },
+        "cohort": "original-w128-83",
+        "context": false,
+        "seed": 83,
+        "width": 128,
+        "params": 603392,
+        "steps": 1800,
+        "train_cpu_sec": 410.6669,
+        "inference_cpu_sec": 0.8448684699999999
+      },
+      "rclock-w128-83": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.35,
+        "supported_rate": 0.35,
+        "statuses": {
+          "rejected": 3,
+          "runtime": 7,
+          "syntax": 26,
+          "wrong": 4
+        },
+        "cohort": "original-w128-83",
+        "context": false,
+        "seed": 83,
+        "width": 128,
+        "params": 603746,
+        "steps": 1800,
+        "train_cpu_sec": 426.2419,
+        "inference_cpu_sec": 0.838103007
+      },
+      "stencil-w224-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.125,
+        "supported_rate": 0.1,
+        "statuses": {
+          "runtime": 2,
+          "syntax": 35,
+          "unsupported": 1,
+          "wrong": 2
+        },
+        "cohort": "original-w224-17",
+        "context": false,
+        "seed": 17,
+        "width": 224,
+        "params": 1668750,
+        "steps": 1800,
+        "train_cpu_sec": 628.6718,
+        "inference_cpu_sec": 1.156639449
+      },
+      "rotary-w224-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.625,
+        "supported_rate": 0.625,
+        "statuses": {
+          "rejected": 3,
+          "runtime": 16,
+          "syntax": 15,
+          "wrong": 6
+        },
+        "cohort": "original-w224-17",
+        "context": false,
+        "seed": 17,
+        "width": 224,
+        "params": 1668428,
+        "steps": 1800,
+        "train_cpu_sec": 831.6191,
+        "inference_cpu_sec": 0.973252947
+      },
+      "rclock-w224-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.4,
+        "supported_rate": 0.375,
+        "statuses": {
+          "runtime": 11,
+          "syntax": 24,
+          "unsupported": 1,
+          "wrong": 4
+        },
+        "cohort": "original-w224-17",
+        "context": false,
+        "seed": 17,
+        "width": 224,
+        "params": 1669038,
+        "steps": 1800,
+        "train_cpu_sec": 858.6296,
+        "inference_cpu_sec": 1.661205259
+      },
+      "stencil-corpus-control-w128-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.125,
+        "supported_rate": 0.125,
+        "statuses": {
+          "rejected": 2,
+          "runtime": 1,
+          "syntax": 35,
+          "wrong": 2
+        },
+        "cohort": "strict-control",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603366,
+        "steps": 1800,
+        "train_cpu_sec": 289.9702,
+        "inference_cpu_sec": 0.4625142309999999
+      },
+      "rotary-corpus-control-w128-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.225,
+        "supported_rate": 0.225,
+        "statuses": {
+          "runtime": 6,
+          "syntax": 31,
+          "wrong": 3
+        },
+        "cohort": "strict-control",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603392,
+        "steps": 1800,
+        "train_cpu_sec": 395.0851,
+        "inference_cpu_sec": 1.0654665259999998
+      },
+      "stencil-corpus-expanded-w128-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.225,
+        "supported_rate": 0.175,
+        "statuses": {
+          "rejected": 1,
+          "runtime": 2,
+          "syntax": 31,
+          "unsupported": 2,
+          "wrong": 4
+        },
+        "cohort": "strict-expanded",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603366,
+        "steps": 1800,
+        "train_cpu_sec": 313.2508,
+        "inference_cpu_sec": 0.4343394059999999
+      },
+      "rotary-corpus-expanded-w128-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.725,
+        "supported_rate": 0.675,
+        "statuses": {
+          "runtime": 13,
+          "syntax": 11,
+          "unsupported": 2,
+          "wrong": 14
+        },
+        "cohort": "strict-expanded",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603392,
+        "steps": 1800,
+        "train_cpu_sec": 434.4741,
+        "inference_cpu_sec": 0.971639016
+      },
+      "stencil-corpus-coverage-w128-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.15,
+        "supported_rate": 0.15,
+        "statuses": {
+          "rejected": 1,
+          "runtime": 4,
+          "syntax": 34,
+          "wrong": 1
+        },
+        "cohort": "strict-coverage",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603366,
+        "steps": 4500,
+        "train_cpu_sec": 737.1078,
+        "inference_cpu_sec": 0.529341023
+      },
+      "rotary-corpus-coverage-w128-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.325,
+        "supported_rate": 0.325,
+        "statuses": {
+          "rejected": 2,
+          "runtime": 4,
+          "syntax": 27,
+          "wrong": 7
+        },
+        "cohort": "strict-coverage",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603392,
+        "steps": 4500,
+        "train_cpu_sec": 1078.2676,
+        "inference_cpu_sec": 0.99395046
+      },
+      "stencil-lr-0.001-w128-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.1,
+        "supported_rate": 0.075,
+        "statuses": {
+          "syntax": 36,
+          "unsupported": 1,
+          "wrong": 3
+        },
+        "cohort": "development-tuned",
+        "context": false,
+        "seed": 17,
+        "width": 128,
+        "params": 603366,
+        "steps": 1800,
+        "train_cpu_sec": 275.7966,
+        "inference_cpu_sec": 0.424778687
+      },
+      "stencil-retrieval-w128-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.15,
+        "supported_rate": 0.15,
+        "statuses": {
+          "rejected": 2,
+          "runtime": 2,
+          "syntax": 34,
+          "wrong": 2
+        },
+        "cohort": "retrieval-context",
+        "context": true,
+        "seed": 17,
+        "width": 128,
+        "params": 603366,
+        "steps": 1800,
+        "train_cpu_sec": 420.5198,
+        "inference_cpu_sec": 1.071250556
+      },
+      "rotary-retrieval-w128-17": {
+        "n": 40,
+        "passed": 0,
+        "pass_at_1": 0.0,
+        "syntax_rate": 0.75,
+        "supported_rate": 0.75,
+        "statuses": {
+          "rejected": 1,
+          "runtime": 13,
+          "syntax": 10,
+          "wrong": 16
+        },
+        "cohort": "retrieval-context",
+        "context": true,
+        "seed": 17,
+        "width": 128,
+        "params": 603392,
+        "steps": 1800,
+        "train_cpu_sec": 669.8972,
+        "inference_cpu_sec": 1.4745555020000003
+      }
+    }
+  },
+  "retrieval": {
+    "mbpp": {
+      "methods": {
+        "tfidf": {
+          "n": 113,
+          "passed": 11,
+          "pass_at_1": 0.09734513274336283,
+          "syntax_rate": 0.9911504424778761,
+          "supported_rate": 0.9911504424778761,
+          "statuses": {
+            "rejected": 11,
+            "pass": 11,
+            "runtime": 20,
+            "wrong": 70,
+            "missing": 1
+          }
+        },
+        "rerank": {
+          "n": 113,
+          "passed": 14,
+          "pass_at_1": 0.12389380530973451,
+          "syntax_rate": 0.9911504424778761,
+          "supported_rate": 0.9911504424778761,
+          "statuses": {
+            "wrong": 63,
+            "pass": 14,
+            "runtime": 21,
+            "rejected": 14,
+            "missing": 1
+          }
+        }
+      },
+      "paired": {
+        "both": 10,
+        "lexical_only": 1,
+        "rerank_only": 4,
+        "neither": 98
+      },
+      "seconds": {
+        "build": 0.73193,
+        "search": 1.02632,
+        "rerank": 0.08223
+      }
+    },
+    "fresh": {
+      "methods": {
+        "tfidf": {
+          "n": 40,
+          "passed": 0,
+          "pass_at_1": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "rejected": 7,
+            "wrong": 19,
+            "runtime": 14
+          }
+        },
+        "rerank": {
+          "n": 40,
+          "passed": 0,
+          "pass_at_1": 0.0,
+          "syntax_rate": 1.0,
+          "supported_rate": 1.0,
+          "statuses": {
+            "wrong": 21,
+            "runtime": 16,
+            "rejected": 3
+          }
+        }
+      },
+      "paired": {
+        "both": 0,
+        "lexical_only": 0,
+        "rerank_only": 0,
+        "neither": 40
+      },
+      "seconds": {
+        "build": 0.76653,
+        "search": 0.30737,
+        "rerank": 0.04039
+      }
+    }
+  },
+  "practical_contrasts": {
+    "rclock-w128-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "rclock-w128-83": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "rclock-w224-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "rotary-corpus-control-w128-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "rotary-corpus-coverage-w128-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "rotary-corpus-expanded-w128-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "rotary-retrieval-w128-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "rotary-w128-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "rotary-w128-83": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "rotary-w224-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "stencil-corpus-control-w128-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "stencil-corpus-coverage-w128-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "stencil-corpus-expanded-w128-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "stencil-lr-0.001-w128-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "stencil-retrieval-w128-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "stencil-w128-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "stencil-w128-83": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    },
+    "stencil-w224-17": {
+      "pairs": 4,
+      "both": 0,
+      "only_one": 0,
+      "neither": 4
+    }
+  }
+}

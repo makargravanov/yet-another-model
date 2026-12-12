@@ -53,6 +53,7 @@ python reports/paired.py benchmark/data/test.jsonl predictions-a.jsonl predictio
 - [Guard-compatible official MBPP partitions](benchmark/MBPP.md)
 - [First natural-data transfer comparison](natural_mix/MBPP-v1.md)
 - [Broader English coding validation and stress checks](broad_mix/PRIMARY-17.md)
+- [Closed English-to-Python evaluation](broad_mix/CLOSED.md)
 - [Scaling from 0.60M to 1.67M](broad_mix/SCALE.md)
 - [More distinct training tasks at fixed updates](broad_mix/CORPUS-1800.md)
 - [More updates on the expanded pool](broad_mix/COVERAGE.md)
