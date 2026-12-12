@@ -88,13 +88,7 @@ class DeltaLM(nn.Module):
         state.address, state.table = a, M
         q = self.query(h)
         bank = torch.stack(before, dim=1) if links else None
-        for depth in range(2):
-            if links:
-                address = k if depth == 0 else F.normalize(k + self.refine(q), dim=-1)
-                msg = read * torch.matmul(address.unsqueeze(-2), bank).squeeze(-2)
-            else:
-                msg = torch.zeros_like(q)
-            q = self.norm(q + self.update(torch.cat((q, msg), -1)).tanh())
+        q = self.read_memory(q, k, read, bank, trace)
         if trace is not None:
             trace.update(switch=switch, write=write, read=read, key=k)
         z, state.second = self.second(torch.cat((h, q), -1), state.second)
@@ -102,6 +96,16 @@ class DeltaLM(nn.Module):
 
     def forward(self, ids, links=True):
         return self.scan(ids, State(), links)
+
+    def read_memory(self, q, k, read, bank, trace):
+        for depth in range(2):
+            if bank is not None:
+                address = k if depth == 0 else F.normalize(k + self.refine(q), dim=-1)
+                msg = read * torch.matmul(address.unsqueeze(-2), bank).squeeze(-2)
+            else:
+                msg = torch.zeros_like(q)
+            q = self.norm(q + self.update(torch.cat((q, msg), -1)).tanh())
+        return q
 
     @torch.inference_mode()
     def step(self, token, state, links=True):

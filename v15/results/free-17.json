@@ -1,0 +1,3123 @@
+{
+  "seed": 17,
+  "mode": "free",
+  "tasks": {
+    "spaces_1": {
+      "correct": 256,
+      "total": 256,
+      "joint": 128,
+      "groups": 128,
+      "reads": {
+        "all": {
+          "counts": [
+            188,
+            4826,
+            297,
+            137,
+            184
+          ],
+          "mean": 2.166016
+        },
+        "prompt": {
+          "counts": [
+            188,
+            4570,
+            297,
+            137,
+            184
+          ],
+          "mean": 2.173921
+        },
+        "target": {
+          "counts": [
+            0,
+            426,
+            39,
+            23,
+            24
+          ],
+          "mean": 2.306641
+        },
+        "first": {
+          "counts": [
+            0,
+            170,
+            39,
+            23,
+            24
+          ],
+          "mean": 2.613281
+        },
+        "identifier": {
+          "counts": [
+            0,
+            50,
+            65,
+            47,
+            94
+          ],
+          "mean": 3.722656
+        }
+      },
+      "outcomes": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"
+    },
+    "spaces_4": {
+      "correct": 256,
+      "total": 256,
+      "joint": 128,
+      "groups": 128,
+      "reads": {
+        "all": {
+          "counts": [
+            1270,
+            7005,
+            242,
+            74,
+            113
+          ],
+          "mean": 1.937845
+        },
+        "prompt": {
+          "counts": [
+            1270,
+            6750,
+            241,
+            74,
+            113
+          ],
+          "mean": 1.935843
+        },
+        "target": {
+          "counts": [
+            0,
+            441,
+            51,
+            8,
+            12
+          ],
+          "mean": 2.201172
+        },
+        "first": {
+          "counts": [
+            0,
+            186,
+            50,
+            8,
+            12
+          ],
+          "mean": 2.398438
+        },
+        "identifier": {
+          "counts": [
+            0,
+            65,
+            80,
+            43,
+            68
+          ],
+          "mean": 3.445312
+        }
+      },
+      "outcomes": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"
+    },
+    "spaces_8": {
+      "correct": 246,
+      "total": 256,
+      "joint": 118,
+      "groups": 128,
+      "reads": {
+        "all": {
+          "counts": [
+            1998,
+            10376,
+            229,
+            85,
+            112
+          ],
+          "mean": 1.901328
+        },
+        "prompt": {
+          "counts": [
+            1998,
+            10123,
+            226,
+            85,
+            112
+          ],
+          "mean": 1.899075
+        },
+        "target": {
+          "counts": [
+            0,
+            436,
+            57,
+            7,
+            12
+          ],
+          "mean": 2.208984
+        },
+        "first": {
+          "counts": [
+            0,
+            183,
+            54,
+            7,
+            12
+          ],
+          "mean": 2.40625
+        },
+        "identifier": {
+          "counts": [
+            0,
+            62,
+            68,
+            58,
+            68
+          ],
+          "mean": 3.515625
+        }
+      },
+      "outcomes": "1111111111111111111111111111111111110111110111111111111111011111111111111111111111011111111111011111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111101111111111111111111111111111101101101111101111111111111111111"
+    },
+    "code_3": {
+      "correct": 381,
+      "total": 384,
+      "joint": 125,
+      "groups": 128,
+      "reads": {
+        "all": {
+          "counts": [
+            216,
+            9077,
+            802,
+            282,
+            375
+          ],
+          "mean": 2.211589
+        },
+        "prompt": {
+          "counts": [
+            216,
+            8699,
+            796,
+            282,
+            375
+          ],
+          "mean": 2.218846
+        },
+        "target": {
+          "counts": [
+            0,
+            579,
+            105,
+            37,
+            47
+          ],
+          "mean": 2.416667
+        },
+        "first": {
+          "counts": [
+            0,
+            201,
+            99,
+            37,
+            47
+          ],
+          "mean": 2.817708
+        },
+        "identifier": {
+          "counts": [
+            0,
+            52,
+            78,
+            63,
+            191
+          ],
+          "mean": 4.023438
+        }
+      },
+      "outcomes": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111101111111111111111111111111111111111111111111111111111111011111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111101111111111111111111111111111111111111111111111111111111111111111111111111111"
+    },
+    "copy_and_reassign": {
+      "correct": 203,
+      "total": 256,
+      "joint": 75,
+      "groups": 128,
+      "reads": {
+        "all": {
+          "counts": [
+            162,
+            6247,
+            424,
+            138,
+            197
+          ],
+          "mean": 2.157506
+        },
+        "prompt": {
+          "counts": [
+            162,
+            5991,
+            424,
+            138,
+            197
+          ],
+          "mean": 2.163339
+        },
+        "target": {
+          "counts": [
+            0,
+            421,
+            39,
+            26,
+            26
+          ],
+          "mean": 2.330078
+        },
+        "first": {
+          "counts": [
+            0,
+            165,
+            39,
+            26,
+            26
+          ],
+          "mean": 2.660156
+        },
+        "identifier": {
+          "counts": [
+            0,
+            46,
+            52,
+            41,
+            117
+          ],
+          "mean": 3.894531
+        }
+      },
+      "outcomes": "1010111011101011111111111111111110101010111011111110111110101110111010101111101111101011111110101111101111111011111111111011101110111010111111111111101111111010111011111110101010101111101011111110101010111010111111111011111010111110111011111011101111111111"
+    },
+    "story_3": {
+      "correct": 384,
+      "total": 384,
+      "joint": 128,
+      "groups": 128,
+      "reads": {
+        "all": {
+          "counts": [
+            3881,
+            14914,
+            1059,
+            192,
+            135
+          ],
+          "mean": 1.899262
+        },
+        "prompt": {
+          "counts": [
+            3875,
+            13264,
+            794,
+            130,
+            120
+          ],
+          "mean": 1.864654
+        },
+        "target": {
+          "counts": [
+            6,
+            1464,
+            413,
+            93,
+            45
+          ],
+          "mean": 2.360218
+        },
+        "first": {
+          "counts": [
+            0,
+            160,
+            162,
+            32,
+            30
+          ],
+          "mean": 2.822917
+        }
+      },
+      "outcomes": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"
+    },
+    "write_known": {
+      "correct": 397,
+      "total": 397,
+      "joint": 397,
+      "groups": 397,
+      "reads": {
+        "all": {
+          "counts": [
+            2166,
+            19907,
+            5215,
+            984,
+            488
+          ],
+          "mean": 2.225348
+        },
+        "prompt": {
+          "counts": [
+            2056,
+            10329,
+            1327,
+            138,
+            11
+          ],
+          "mean": 1.969699
+        },
+        "target": {
+          "counts": [
+            110,
+            9572,
+            3918,
+            846,
+            477
+          ],
+          "mean": 2.464451
+        },
+        "first": {
+          "counts": [
+            0,
+            358,
+            39,
+            0,
+            0
+          ],
+          "mean": 2.098237
+        }
+      },
+      "outcomes": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"
+    },
+    "write_novel": {
+      "correct": 156,
+      "total": 384,
+      "joint": 156,
+      "groups": 384,
+      "reads": {
+        "all": {
+          "counts": [
+            2187,
+            19188,
+            5004,
+            1005,
+            424
+          ],
+          "mean": 2.219325
+        },
+        "prompt": {
+          "counts": [
+            2075,
+            9975,
+            1300,
+            142,
+            12
+          ],
+          "mean": 1.966306
+        },
+        "target": {
+          "counts": [
+            112,
+            9291,
+            3722,
+            863,
+            412
+          ],
+          "mean": 2.456389
+        },
+        "first": {
+          "counts": [
+            0,
+            347,
+            37,
+            0,
+            0
+          ],
+          "mean": 2.096354
+        }
+      },
+      "outcomes": "000010101110101010101010100010101110101111011011100010101110101000000000000000000000000000000000000000000000000000000000000000001110111111111111111111111111111111111111111111111111111111100000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111111111111111111110000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "ask_0": {
+      "correct": 183,
+      "total": 256,
+      "joint": 57,
+      "groups": 128,
+      "reads": {
+        "all": {
+          "counts": [
+            120,
+            11043,
+            2276,
+            622,
+            787
+          ],
+          "mean": 2.387998
+        },
+        "prompt": {
+          "counts": [
+            120,
+            10803,
+            2262,
+            620,
+            787
+          ],
+          "mean": 2.393572
+        },
+        "target": {
+          "counts": [
+            0,
+            370,
+            68,
+            32,
+            42
+          ],
+          "mean": 2.503906
+        },
+        "first": {
+          "counts": [
+            0,
+            130,
+            54,
+            30,
+            42
+          ],
+          "mean": 2.9375
+        },
+        "identifier": {
+          "counts": [
+            0,
+            0,
+            0,
+            9,
+            247
+          ],
+          "mean": 4.964844
+        }
+      },
+      "outcomes": "1101110111011101011011111001111100010110111101010111011101110110111111011110101101111111100101100111010100100110011110101111010111111011111101011010010111101101101110111110011010011111111110100111110111011001110110111111111111011111101101111111101101011101"
+    },
+    "ask_1": {
+      "correct": 135,
+      "total": 256,
+      "joint": 20,
+      "groups": 128,
+      "reads": {
+        "all": {
+          "counts": [
+            120,
+            11038,
+            2280,
+            620,
+            790
+          ],
+          "mean": 2.388605
+        },
+        "prompt": {
+          "counts": [
+            120,
+            10802,
+            2261,
+            619,
+            790
+          ],
+          "mean": 2.393983
+        },
+        "target": {
+          "counts": [
+            0,
+            367,
+            70,
+            34,
+            41
+          ],
+          "mean": 2.509766
+        },
+        "first": {
+          "counts": [
+            0,
+            131,
+            51,
+            33,
+            41
+          ],
+          "mean": 2.9375
+        },
+        "identifier": {
+          "counts": [
+            0,
+            0,
+            1,
+            5,
+            250
+          ],
+          "mean": 4.972656
+        }
+      },
+      "outcomes": "0100100100111101011101101111001011011110011001010101011001100111000110010110101001100111101001100110000100100010111110100100010111011010011101011010000111101101100010100110011010011111100110100110100110001001010110000001111011010110100101011101101001010101"
+    },
+    "ask_2": {
+      "correct": 118,
+      "total": 256,
+      "joint": 16,
+      "groups": 128,
+      "reads": {
+        "all": {
+          "counts": [
+            120,
+            11053,
+            2265,
+            618,
+            792
+          ],
+          "mean": 2.387729
+        },
+        "prompt": {
+          "counts": [
+            120,
+            10811,
+            2254,
+            615,
+            792
+          ],
+          "mean": 2.393366
+        },
+        "target": {
+          "counts": [
+            0,
+            381,
+            58,
+            31,
+            42
+          ],
+          "mean": 2.480469
+        },
+        "first": {
+          "counts": [
+            0,
+            139,
+            47,
+            28,
+            42
+          ],
+          "mean": 2.894531
+        },
+        "identifier": {
+          "counts": [
+            0,
+            0,
+            0,
+            8,
+            248
+          ],
+          "mean": 4.96875
+        }
+      },
+      "outcomes": "0010100011110001011100100000111001011110011000010101011101100110000101010101101001001000101000100100010100100010001000101110011101110110010101011010010100100001100010101010011010010011111010101110000101001001000110010101100010010010100111000111100101110111"
+    },
+    "ask_3": {
+      "correct": 123,
+      "total": 256,
+      "joint": 14,
+      "groups": 128,
+      "reads": {
+        "all": {
+          "counts": [
+            120,
+            11023,
+            2283,
+            612,
+            810
+          ],
+          "mean": 2.39177
+        },
+        "prompt": {
+          "counts": [
+            120,
+            10791,
+            2262,
+            609,
+            810
+          ],
+          "mean": 2.396793
+        },
+        "target": {
+          "counts": [
+            0,
+            350,
+            77,
+            34,
+            51
+          ],
+          "mean": 2.582031
+        },
+        "first": {
+          "counts": [
+            0,
+            118,
+            56,
+            31,
+            51
+          ],
+          "mean": 3.058594
+        },
+        "identifier": {
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            256
+          ],
+          "mean": 5.0
+        }
+      },
+      "outcomes": "0011100111110001010110001000011001110110011001100101011101100100100111010100101001100100100001100000000101101110011101101011010101010110010101011010010100101101100010100110011010010010100100000110100100011001010110010111101011000110100101001101101101010101"
+    },
+    "chain_1": {
+      "correct": 162,
+      "total": 256,
+      "joint": 50,
+      "groups": 128,
+      "reads": {
+        "all": {
+          "counts": [
+            170,
+            7459,
+            590,
+            119,
+            366
+          ],
+          "mean": 2.201746
+        },
+        "prompt": {
+          "counts": [
+            170,
+            7213,
+            580,
+            119,
+            366
+          ],
+          "mean": 2.206676
+        },
+        "target": {
+          "counts": [
+            0,
+            395,
+            62,
+            22,
+            33
+          ],
+          "mean": 2.400391
+        },
+        "first": {
+          "counts": [
+            0,
+            149,
+            52,
+            22,
+            33
+          ],
+          "mean": 2.761719
+        },
+        "identifier": {
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            254
+          ],
+          "mean": 4.992188
+        }
+      },
+      "outcomes": "1011111101111001111011001100111001101101011000110010111010000101010110101111100110100010011110111101011011110011111010110111010111111101100100101100000101011111000011110110111111100110001111111011011110111101011010100010011100111111111110111111010110100011"
+    },
+    "chain_2": {
+      "correct": 135,
+      "total": 256,
+      "joint": 23,
+      "groups": 128,
+      "reads": {
+        "all": {
+          "counts": [
+            170,
+            9353,
+            1563,
+            262,
+            428
+          ],
+          "mean": 2.271824
+        },
+        "prompt": {
+          "counts": [
+            170,
+            9109,
+            1551,
+            262,
+            428
+          ],
+          "mean": 2.276823
+        },
+        "target": {
+          "counts": [
+            0,
+            381,
+            73,
+            34,
+            24
+          ],
+          "mean": 2.416016
+        },
+        "first": {
+          "counts": [
+            0,
+            137,
+            61,
+            34,
+            24
+          ],
+          "mean": 2.785156
+        },
+        "identifier": {
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            256
+          ],
+          "mean": 5.0
+        }
+      },
+      "outcomes": "0101011001100100001111001101101100000110010110101010111110011101101101100001011100101001011001101000010010110110001000010101111000011011010001100101101010100111100101010101101001001010101110011011011001100011100001010111111010011010011111010111011110111001"
+    }
+  },
+  "greedy": [
+    {
+      "prompt": "calc(x): удвой, прибавь три.\n",
+      "greedy": "def calc(x):\n    return ((x + 3)\n",
+      "expected": "def calc(x):\n    return ((x * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(y): удвой, прибавь три.\n",
+      "greedy": "def calc(y):\n    return ((y + 3) * 2)\n",
+      "expected": "def calc(y):\n    return ((y * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(z): удвой, прибавь три.\n",
+      "greedy": "def calc(z):\n    return ((z + 3) + 3)\n",
+      "expected": "def calc(z):\n    return ((z * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(a): удвой, прибавь три.\n",
+      "greedy": "def calc(a):\n    return ((a + 3) + 3)\n",
+      "expected": "def calc(a):\n    return ((a * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(b): удвой, прибавь три.\n",
+      "greedy": "def calc(b):\n    return ((b * 2) + 3)\n",
+      "expected": "def calc(b):\n    return ((b * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(n): удвой, прибавь три.\n",
+      "greedy": "def calc(n):\n    return ((n + 3) + 3)\n",
+      "expected": "def calc(n):\n    return ((n * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(k): удвой, прибавь три.\n",
+      "greedy": "def calc(k):\n    return ((k * 2) + 3)\n",
+      "expected": "def calc(k):\n    return ((k * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(v): удвой, прибавь три.\n",
+      "greedy": "def calc(v):\n    return ((v + 3) * 2)\n",
+      "expected": "def calc(v):\n    return ((v * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(x): удвой, прибавь три.\n",
+      "greedy": "def solve(x):\n    return ((x * 2) + 3)\n",
+      "expected": "def solve(x):\n    return ((x * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(y): удвой, прибавь три.\n",
+      "greedy": "def solve(y):\n    return ((y * 2) + 3)\n",
+      "expected": "def solve(y):\n    return ((y * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(z): удвой, прибавь три.\n",
+      "greedy": "def solve(z):\n    return ((z * 2) + 3)\n",
+      "expected": "def solve(z):\n    return ((z * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(a): удвой, прибавь три.\n",
+      "greedy": "def solve(a):\n    return ((a + 3) + 3)\n",
+      "expected": "def solve(a):\n    return ((a * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(b): удвой, прибавь три.\n",
+      "greedy": "def solve(b):\n    return ((b * 2) + 3)\n",
+      "expected": "def solve(b):\n    return ((b * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(n): удвой, прибавь три.\n",
+      "greedy": "def solve(n):\n    return ((n + 3) * 2)\n",
+      "expected": "def solve(n):\n    return ((n * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(k): удвой, прибавь три.\n",
+      "greedy": "def solve(k):\n    return ((k * 2) + 3)\n",
+      "expected": "def solve(k):\n    return ((k * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(v): удвой, прибавь три.\n",
+      "greedy": "def solve(v):\n    return ((v + 3) * 2)\n",
+      "expected": "def solve(v):\n    return ((v * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(x): удвой, прибавь три.\n",
+      "greedy": "def change(x):\n    return ((x * 2) + 3)\n",
+      "expected": "def change(x):\n    return ((x * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(y): удвой, прибавь три.\n",
+      "greedy": "def change(y):\n    return ((y + 3) * 2)\n",
+      "expected": "def change(y):\n    return ((y * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(z): удвой, прибавь три.\n",
+      "greedy": "def change(z):\n    return ((z * 2) + 3)\n",
+      "expected": "def change(z):\n    return ((z * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(a): удвой, прибавь три.\n",
+      "greedy": "def change(a):\n    return ((a + 3) + 3)\n",
+      "expected": "def change(a):\n    return ((a * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(b): удвой, прибавь три.\n",
+      "greedy": "def change(b):\n    return ((b * 2) + 3)\n",
+      "expected": "def change(b):\n    return ((b * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(n): удвой, прибавь три.\n",
+      "greedy": "def change(n):\n    return ((n + 3) * 2)\n",
+      "expected": "def change(n):\n    return ((n * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(k): удвой, прибавь три.\n",
+      "greedy": "def change(k):\n    return ((k * 2) + 3)\n",
+      "expected": "def change(k):\n    return ((k * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(v): удвой, прибавь три.\n",
+      "greedy": "def change(v):\n    return ((v + 3) * 2)\n",
+      "expected": "def change(v):\n    return ((v * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(x): удвой, прибавь три.\n",
+      "greedy": "def apply(x):\n    return ((x * 2) + 3)\n",
+      "expected": "def apply(x):\n    return ((x * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(y): удвой, прибавь три.\n",
+      "greedy": "def apply(y):\n    return ((y + 3))\n",
+      "expected": "def apply(y):\n    return ((y * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(z): удвой, прибавь три.\n",
+      "greedy": "def apply(z):\n    return ((z + 3) + 3)\n",
+      "expected": "def apply(z):\n    return ((z * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(a): удвой, прибавь три.\n",
+      "greedy": "def apply(a):\n    return ((a + 3) + 3)\n",
+      "expected": "def apply(a):\n    return ((a * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(b): удвой, прибавь три.\n",
+      "greedy": "def apply(b):\n    return ((b * 2) + 3)\n",
+      "expected": "def apply(b):\n    return ((b * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(n): удвой, прибавь три.\n",
+      "greedy": "def apply(n):\n    return ((n + 3) + 3)\n",
+      "expected": "def apply(n):\n    return ((n * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(k): удвой, прибавь три.\n",
+      "greedy": "def apply(k):\n    return ((k * 2) + 3)\n",
+      "expected": "def apply(k):\n    return ((k * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(v): удвой, прибавь три.\n",
+      "greedy": "def apply(v):\n    return ((v + 3) + 3)\n",
+      "expected": "def apply(v):\n    return ((v * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(x): удвой, прибавь три.\n",
+      "greedy": "def update(x):\n    return ((x * 2) + 3)\n",
+      "expected": "def update(x):\n    return ((x * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(y): удвой, прибавь три.\n",
+      "greedy": "def update(y):\n    return ((y * 2) + 3)\n",
+      "expected": "def update(y):\n    return ((y * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(z): удвой, прибавь три.\n",
+      "greedy": "def update(z):\n    return ((z * 2) + 3)\n",
+      "expected": "def update(z):\n    return ((z * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(a): удвой, прибавь три.\n",
+      "greedy": "def update(a):\n    return ((a + 3) * 2)\n",
+      "expected": "def update(a):\n    return ((a * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(b): удвой, прибавь три.\n",
+      "greedy": "def update(b):\n    return ((b * 2) + 3)\n",
+      "expected": "def update(b):\n    return ((b * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(n): удвой, прибавь три.\n",
+      "greedy": "def update(n):\n    return ((n + 3) + 3)\n",
+      "expected": "def update(n):\n    return ((n * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(k): удвой, прибавь три.\n",
+      "greedy": "def update(k):\n    return ((k * 2) + 3)\n",
+      "expected": "def update(k):\n    return ((k * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(v): удвой, прибавь три.\n",
+      "greedy": "def update(v):\n    return ((v * 2) + 3)\n",
+      "expected": "def update(v):\n    return ((v * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(x): удвой, прибавь три.\n",
+      "greedy": "def count(x):\n    return ((x * 2) + 3)\n",
+      "expected": "def count(x):\n    return ((x * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(y): удвой, прибавь три.\n",
+      "greedy": "def count(y):\n    return ((y * 2) + 3)\n",
+      "expected": "def count(y):\n    return ((y * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(z): удвой, прибавь три.\n",
+      "greedy": "def count(z):\n    return ((z + 3) * 2)\n",
+      "expected": "def count(z):\n    return ((z * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(a): удвой, прибавь три.\n",
+      "greedy": "def count(a):\n    return ((a * 2) + 3)\n",
+      "expected": "def count(a):\n    return ((a * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(b): удвой, прибавь три.\n",
+      "greedy": "def count(b):\n    return ((b * 2) + 3)\n",
+      "expected": "def count(b):\n    return ((b * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(n): удвой, прибавь три.\n",
+      "greedy": "def count(n):\n    return ((n + 3) * 2)\n",
+      "expected": "def count(n):\n    return ((n * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(k): удвой, прибавь три.\n",
+      "greedy": "def count(k):\n    return ((k * 2) + 3)\n",
+      "expected": "def count(k):\n    return ((k * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(v): удвой, прибавь три.\n",
+      "greedy": "def count(v):\n    return ((v * 2) + 3)\n",
+      "expected": "def count(v):\n    return ((v * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(x): удвой, прибавь три.\n",
+      "greedy": "def f(x):\n    return ((x * 2) + 3)\n",
+      "expected": "def f(x):\n    return ((x * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(y): удвой, прибавь три.\n",
+      "greedy": "def f(y):\n    return ((y + 3) * 2)\n",
+      "expected": "def f(y):\n    return ((y * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(z): удвой, прибавь три.\n",
+      "greedy": "def f(z):\n    return ((z + 3) * 2)\n",
+      "expected": "def f(z):\n    return ((z * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(a): удвой, прибавь три.\n",
+      "greedy": "def f(a):\n    return ((a + 3) * 2)\n",
+      "expected": "def f(a):\n    return ((a * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(b): удвой, прибавь три.\n",
+      "greedy": "def f(b):\n    return ((b * 2) + 3)\n",
+      "expected": "def f(b):\n    return ((b * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(n): удвой, прибавь три.\n",
+      "greedy": "def f(n):\n    return ((n + 3) * 2)\n",
+      "expected": "def f(n):\n    return ((n * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(k): удвой, прибавь три.\n",
+      "greedy": "def f(k):\n    return ((k * 2) + 3)\n",
+      "expected": "def f(k):\n    return ((k * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(v): удвой, прибавь три.\n",
+      "greedy": "def f(v):\n    return ((v + 3) * 2)\n",
+      "expected": "def f(v):\n    return ((v * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(x): удвой, прибавь три.\n",
+      "greedy": "def work(x):\n    return ((x * 2) + 3)\n",
+      "expected": "def work(x):\n    return ((x * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(y): удвой, прибавь три.\n",
+      "greedy": "def work(y):\n    return ((y * 2) + 3)\n",
+      "expected": "def work(y):\n    return ((y * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(z): удвой, прибавь три.\n",
+      "greedy": "def work(z):\n    return ((z * 2) + 3)\n",
+      "expected": "def work(z):\n    return ((z * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(a): удвой, прибавь три.\n",
+      "greedy": "def work(a):\n    return ((a + 3) * 2)\n",
+      "expected": "def work(a):\n    return ((a * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(b): удвой, прибавь три.\n",
+      "greedy": "def work(b):\n    return ((b * 2) + 3)\n",
+      "expected": "def work(b):\n    return ((b * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(n): удвой, прибавь три.\n",
+      "greedy": "def work(n):\n    return ((n + 3) * 2)\n",
+      "expected": "def work(n):\n    return ((n * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(k): удвой, прибавь три.\n",
+      "greedy": "def work(k):\n    return ((k * 2) + 3)\n",
+      "expected": "def work(k):\n    return ((k * 2) + 3)\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(v): удвой, прибавь три.\n",
+      "greedy": "def work(v):\n    return ((v + 3) * 2)\n",
+      "expected": "def work(v):\n    return ((v * 2) + 3)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(x): прибавь три, вычти два.\n",
+      "greedy": "def calc(x):\n    return ((x * 2) - 2)\n",
+      "expected": "def calc(x):\n    return ((x + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(y): прибавь три, вычти два.\n",
+      "greedy": "def calc(y):\n    return ((y * 2) - 2)\n",
+      "expected": "def calc(y):\n    return ((y + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(z): прибавь три, вычти два.\n",
+      "greedy": "def calc(z):\n    return ((z * 2) - 2)\n",
+      "expected": "def calc(z):\n    return ((z + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(a): прибавь три, вычти два.\n",
+      "greedy": "def calc(a):\n    return ((a * 2) - 2)\n",
+      "expected": "def calc(a):\n    return ((a + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(b): прибавь три, вычти два.\n",
+      "greedy": "def calc(b):\n    return ((b * 2) - 2)\n",
+      "expected": "def calc(b):\n    return ((b + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(n): прибавь три, вычти два.\n",
+      "greedy": "def calc(n):\n    return ((n - 2) + 3)\n",
+      "expected": "def calc(n):\n    return ((n + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(k): прибавь три, вычти два.\n",
+      "greedy": "def calc(k):\n    return ((k * 2) - 2)\n",
+      "expected": "def calc(k):\n    return ((k + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(v): прибавь три, вычти два.\n",
+      "greedy": "def calc(v):\n    return ((v - 2) * 2)\n",
+      "expected": "def calc(v):\n    return ((v + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(x): прибавь три, вычти два.\n",
+      "greedy": "def solve(x):\n    return ((x * 2) - 2)\n",
+      "expected": "def solve(x):\n    return ((x + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(y): прибавь три, вычти два.\n",
+      "greedy": "def solve(y):\n    return ((y * 2) - 2)\n",
+      "expected": "def solve(y):\n    return ((y + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(z): прибавь три, вычти два.\n",
+      "greedy": "def solve(z):\n    return ((z * 2) - 2)\n",
+      "expected": "def solve(z):\n    return ((z + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(a): прибавь три, вычти два.\n",
+      "greedy": "def solve(a):\n    return ((a * 2) - 2)\n",
+      "expected": "def solve(a):\n    return ((a + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(b): прибавь три, вычти два.\n",
+      "greedy": "def solve(b):\n    return ((b - 2) * 2)\n",
+      "expected": "def solve(b):\n    return ((b + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(n): прибавь три, вычти два.\n",
+      "greedy": "def solve(n):\n    return ((n - 2) * 2)\n",
+      "expected": "def solve(n):\n    return ((n + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(k): прибавь три, вычти два.\n",
+      "greedy": "def solve(k):\n    return ((k - 2) * 2)\n",
+      "expected": "def solve(k):\n    return ((k + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(v): прибавь три, вычти два.\n",
+      "greedy": "def solve(v):\n    return ((v - 2) * 2)\n",
+      "expected": "def solve(v):\n    return ((v + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(x): прибавь три, вычти два.\n",
+      "greedy": "def change(x):\n    return ((x * 2) - 2)\n",
+      "expected": "def change(x):\n    return ((x + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(y): прибавь три, вычти два.\n",
+      "greedy": "def change(y):\n    return ((y * 2) - 2)\n",
+      "expected": "def change(y):\n    return ((y + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(z): прибавь три, вычти два.\n",
+      "greedy": "def change(z):\n    return ((z * 2) - 2)\n",
+      "expected": "def change(z):\n    return ((z + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(a): прибавь три, вычти два.\n",
+      "greedy": "def change(a):\n    return ((a * 2) - 2)\n",
+      "expected": "def change(a):\n    return ((a + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(b): прибавь три, вычти два.\n",
+      "greedy": "def change(b):\n    return ((b - 2) * 2)\n",
+      "expected": "def change(b):\n    return ((b + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(n): прибавь три, вычти два.\n",
+      "greedy": "def change(n):\n    return ((n - 2) * 2)\n",
+      "expected": "def change(n):\n    return ((n + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(k): прибавь три, вычти два.\n",
+      "greedy": "def change(k):\n    return ((k * 2) - 2)\n",
+      "expected": "def change(k):\n    return ((k + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(v): прибавь три, вычти два.\n",
+      "greedy": "def change(v):\n    return ((v - 2) * 2)\n",
+      "expected": "def change(v):\n    return ((v + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(x): прибавь три, вычти два.\n",
+      "greedy": "def apply(x):\n    return ((x * 2) - 2)\n",
+      "expected": "def apply(x):\n    return ((x + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(y): прибавь три, вычти два.\n",
+      "greedy": "def apply(y):\n    return ((y * 2) - 2)\n",
+      "expected": "def apply(y):\n    return ((y + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(z): прибавь три, вычти два.\n",
+      "greedy": "def apply(z):\n    return ((z * 2) - 2)\n",
+      "expected": "def apply(z):\n    return ((z + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(a): прибавь три, вычти два.\n",
+      "greedy": "def apply(a):\n    return ((a * 2) - 2)\n",
+      "expected": "def apply(a):\n    return ((a + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(b): прибавь три, вычти два.\n",
+      "greedy": "def apply(b):\n    return ((b - 2) + 3)\n",
+      "expected": "def apply(b):\n    return ((b + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(n): прибавь три, вычти два.\n",
+      "greedy": "def apply(n):\n    return ((n - 2) + 3)\n",
+      "expected": "def apply(n):\n    return ((n + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(k): прибавь три, вычти два.\n",
+      "greedy": "def apply(k):\n    return ((k * 2) - 2)\n",
+      "expected": "def apply(k):\n    return ((k + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(v): прибавь три, вычти два.\n",
+      "greedy": "def apply(n):\n    return ((n - 2) * 2)\n",
+      "expected": "def apply(v):\n    return ((v + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(x): прибавь три, вычти два.\n",
+      "greedy": "def update(x):\n    return ((x * 2) - 2)\n",
+      "expected": "def update(x):\n    return ((x + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(y): прибавь три, вычти два.\n",
+      "greedy": "def update(y):\n    return ((y * 2) - 2)\n",
+      "expected": "def update(y):\n    return ((y + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(z): прибавь три, вычти два.\n",
+      "greedy": "def update(z):\n    return ((z * 2) - 2)\n",
+      "expected": "def update(z):\n    return ((z + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(a): прибавь три, вычти два.\n",
+      "greedy": "def update(a):\n    return ((a * 2) - 2)\n",
+      "expected": "def update(a):\n    return ((a + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(b): прибавь три, вычти два.\n",
+      "greedy": "def update(b):\n    return ((b * 2) - 2)\n",
+      "expected": "def update(b):\n    return ((b + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(n): прибавь три, вычти два.\n",
+      "greedy": "def update(n):\n    return ((n - 2) * 2)\n",
+      "expected": "def update(n):\n    return ((n + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(k): прибавь три, вычти два.\n",
+      "greedy": "def update(k):\n    return ((k * 2) - 2)\n",
+      "expected": "def update(k):\n    return ((k + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(v): прибавь три, вычти два.\n",
+      "greedy": "def update(v):\n    return ((v - 2) * 2)\n",
+      "expected": "def update(v):\n    return ((v + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(x): прибавь три, вычти два.\n",
+      "greedy": "def count(x):\n    return ((x * 2) - 2)\n",
+      "expected": "def count(x):\n    return ((x + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(y): прибавь три, вычти два.\n",
+      "greedy": "def count(y):\n    return ((y - 2) * 2)\n",
+      "expected": "def count(y):\n    return ((y + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(z): прибавь три, вычти два.\n",
+      "greedy": "def count(z):\n    return ((z * 2) - 2)\n",
+      "expected": "def count(z):\n    return ((z + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(a): прибавь три, вычти два.\n",
+      "greedy": "def count(a):\n    return ((a - 2) * 2)\n",
+      "expected": "def count(a):\n    return ((a + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(b): прибавь три, вычти два.\n",
+      "greedy": "def count(b):\n    return ((b - 2) * 2)\n",
+      "expected": "def count(b):\n    return ((b + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(n): прибавь три, вычти два.\n",
+      "greedy": "def count(n):\n    return ((n - 2) * 2)\n",
+      "expected": "def count(n):\n    return ((n + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(k): прибавь три, вычти два.\n",
+      "greedy": "def count(k):\n    return ((k * 2) - 2)\n",
+      "expected": "def count(k):\n    return ((k + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(v): прибавь три, вычти два.\n",
+      "greedy": "def count(v):\n    return ((v - 2) * 2)\n",
+      "expected": "def count(v):\n    return ((v + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(x): прибавь три, вычти два.\n",
+      "greedy": "def f(x):\n    return ((x * 2) - 2)\n",
+      "expected": "def f(x):\n    return ((x + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(y): прибавь три, вычти два.\n",
+      "greedy": "def f(y):\n    return ((y * 2) - 2)\n",
+      "expected": "def f(y):\n    return ((y + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(z): прибавь три, вычти два.\n",
+      "greedy": "def f(z):\n    return ((z * 2) - 2)\n",
+      "expected": "def f(z):\n    return ((z + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(a): прибавь три, вычти два.\n",
+      "greedy": "def f(a):\n    return ((a * 2) - 2)\n",
+      "expected": "def f(a):\n    return ((a + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(b): прибавь три, вычти два.\n",
+      "greedy": "def f(b):\n    return ((b - 2) * 2)\n",
+      "expected": "def f(b):\n    return ((b + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(n): прибавь три, вычти два.\n",
+      "greedy": "def f(n):\n    return ((n - 2) * 2)\n",
+      "expected": "def f(n):\n    return ((n + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(k): прибавь три, вычти два.\n",
+      "greedy": "def f(k):\n    return ((k * 2) - 2)\n",
+      "expected": "def f(k):\n    return ((k + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(v): прибавь три, вычти два.\n",
+      "greedy": "def f(v):\n    return ((v - 2) * 2)\n",
+      "expected": "def f(v):\n    return ((v + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(x): прибавь три, вычти два.\n",
+      "greedy": "def work(x):\n    return ((x * 2) - 2)\n",
+      "expected": "def work(x):\n    return ((x + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(y): прибавь три, вычти два.\n",
+      "greedy": "def work(y):\n    return ((y * 2) - 2)\n",
+      "expected": "def work(y):\n    return ((y + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(z): прибавь три, вычти два.\n",
+      "greedy": "def work(z):\n    return ((z * 2) - 2)\n",
+      "expected": "def work(z):\n    return ((z + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(a): прибавь три, вычти два.\n",
+      "greedy": "def work(a):\n    return ((a * 2) - 2)\n",
+      "expected": "def work(a):\n    return ((a + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(b): прибавь три, вычти два.\n",
+      "greedy": "def work(b):\n    return ((b * 2) - 2)\n",
+      "expected": "def work(b):\n    return ((b + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(n): прибавь три, вычти два.\n",
+      "greedy": "def work(n):\n    return ((n - 2) * 2)\n",
+      "expected": "def work(n):\n    return ((n + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(k): прибавь три, вычти два.\n",
+      "greedy": "def work(k):\n    return ((k * 2) - 2)\n",
+      "expected": "def work(k):\n    return ((k + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(v): прибавь три, вычти два.\n",
+      "greedy": "def work(v):\n    return ((v - 2) * 2)\n",
+      "expected": "def work(v):\n    return ((v + 3) - 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(x): вычти два, возьми модуль.\n",
+      "greedy": "def calc(x):\n    return abs((x - 2))\n",
+      "expected": "def calc(x):\n    return abs((x - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(y): вычти два, возьми модуль.\n",
+      "greedy": "def calc(y):\n    return abs((y - 2))\n",
+      "expected": "def calc(y):\n    return abs((y - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(z): вычти два, возьми модуль.\n",
+      "greedy": "def calc(z):\n    return abs((z - 2))\n",
+      "expected": "def calc(z):\n    return abs((z - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(a): вычти два, возьми модуль.\n",
+      "greedy": "def calc(a):\n    return abs(abs(a))\n",
+      "expected": "def calc(a):\n    return abs((a - 2))\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(b): вычти два, возьми модуль.\n",
+      "greedy": "def calc(b):\n    return abs((b - 2))\n",
+      "expected": "def calc(b):\n    return abs((b - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(n): вычти два, возьми модуль.\n",
+      "greedy": "def calc(n):\n    return abs((n - 2))\n",
+      "expected": "def calc(n):\n    return abs((n - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(k): вычти два, возьми модуль.\n",
+      "greedy": "def calc(k):\n    return abs((k - 2))\n",
+      "expected": "def calc(k):\n    return abs((k - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(v): вычти два, возьми модуль.\n",
+      "greedy": "def calc(v):\n    return abs((v - 2))\n",
+      "expected": "def calc(v):\n    return abs((v - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(x): вычти два, возьми модуль.\n",
+      "greedy": "def solve(x):\n    return abs((x - 2))\n",
+      "expected": "def solve(x):\n    return abs((x - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(y): вычти два, возьми модуль.\n",
+      "greedy": "def solve(y):\n    return abs((y - 2))\n",
+      "expected": "def solve(y):\n    return abs((y - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(z): вычти два, возьми модуль.\n",
+      "greedy": "def solve(z):\n    return abs((z - 2))\n",
+      "expected": "def solve(z):\n    return abs((z - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(a): вычти два, возьми модуль.\n",
+      "greedy": "def solve(a):\n    return abs((a - 2))\n",
+      "expected": "def solve(a):\n    return abs((a - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(b): вычти два, возьми модуль.\n",
+      "greedy": "def solve(b):\n    return abs((b - 2))\n",
+      "expected": "def solve(b):\n    return abs((b - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(n): вычти два, возьми модуль.\n",
+      "greedy": "def solve(n):\n    return abs((n - 2))\n",
+      "expected": "def solve(n):\n    return abs((n - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(k): вычти два, возьми модуль.\n",
+      "greedy": "def solve(k):\n    return abs((k - 2))\n",
+      "expected": "def solve(k):\n    return abs((k - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(v): вычти два, возьми модуль.\n",
+      "greedy": "def solve(v):\n    return abs((v - 2))\n",
+      "expected": "def solve(v):\n    return abs((v - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(x): вычти два, возьми модуль.\n",
+      "greedy": "def change(x):\n    return abs((x - 2))\n",
+      "expected": "def change(x):\n    return abs((x - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(y): вычти два, возьми модуль.\n",
+      "greedy": "def change(y):\n    return abs((y - 2))\n",
+      "expected": "def change(y):\n    return abs((y - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(z): вычти два, возьми модуль.\n",
+      "greedy": "def change(z):\n    return abs((z - 2))\n",
+      "expected": "def change(z):\n    return abs((z - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(a): вычти два, возьми модуль.\n",
+      "greedy": "def change(a):\n    return abs((a - 2))\n",
+      "expected": "def change(a):\n    return abs((a - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(b): вычти два, возьми модуль.\n",
+      "greedy": "def change(b):\n    return abs((b - 2))\n",
+      "expected": "def change(b):\n    return abs((b - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(n): вычти два, возьми модуль.\n",
+      "greedy": "def change(n):\n    return abs((n - 2))\n",
+      "expected": "def change(n):\n    return abs((n - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(k): вычти два, возьми модуль.\n",
+      "greedy": "def change(k):\n    return abs((k - 2))\n",
+      "expected": "def change(k):\n    return abs((k - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(v): вычти два, возьми модуль.\n",
+      "greedy": "def change(v):\n    return abs((v - 2))\n",
+      "expected": "def change(v):\n    return abs((v - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(x): вычти два, возьми модуль.\n",
+      "greedy": "def apply(x):\n    return abs((x - 2))\n",
+      "expected": "def apply(x):\n    return abs((x - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(y): вычти два, возьми модуль.\n",
+      "greedy": "def apply(y):\n    return abs((y - 2))\n",
+      "expected": "def apply(y):\n    return abs((y - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(z): вычти два, возьми модуль.\n",
+      "greedy": "def apply(z):\n    return abs((z - 2))\n",
+      "expected": "def apply(z):\n    return abs((z - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(a): вычти два, возьми модуль.\n",
+      "greedy": "def apply(a):\n    return abs((a - 2))\n",
+      "expected": "def apply(a):\n    return abs((a - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(b): вычти два, возьми модуль.\n",
+      "greedy": "def apply(b):\n    return abs((b - 2))\n",
+      "expected": "def apply(b):\n    return abs((b - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(n): вычти два, возьми модуль.\n",
+      "greedy": "def apply(n):\n    return abs((n - 2))\n",
+      "expected": "def apply(n):\n    return abs((n - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(k): вычти два, возьми модуль.\n",
+      "greedy": "def apply(k):\n    return abs((k - 2))\n",
+      "expected": "def apply(k):\n    return abs((k - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(v): вычти два, возьми модуль.\n",
+      "greedy": "def apply(v):\n    return abs((v - 2))\n",
+      "expected": "def apply(v):\n    return abs((v - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(x): вычти два, возьми модуль.\n",
+      "greedy": "def update(x):\n    return abs((x - 2))\n",
+      "expected": "def update(x):\n    return abs((x - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(y): вычти два, возьми модуль.\n",
+      "greedy": "def update(y):\n    return abs((y - 2))\n",
+      "expected": "def update(y):\n    return abs((y - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(z): вычти два, возьми модуль.\n",
+      "greedy": "def update(z):\n    return abs((z - 2))\n",
+      "expected": "def update(z):\n    return abs((z - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(a): вычти два, возьми модуль.\n",
+      "greedy": "def update(a):\n    return abs((a - 2))\n",
+      "expected": "def update(a):\n    return abs((a - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(b): вычти два, возьми модуль.\n",
+      "greedy": "def update(b):\n    return abs((b - 2))\n",
+      "expected": "def update(b):\n    return abs((b - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(n): вычти два, возьми модуль.\n",
+      "greedy": "def update(n):\n    return abs((n - 2))\n",
+      "expected": "def update(n):\n    return abs((n - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(k): вычти два, возьми модуль.\n",
+      "greedy": "def update(k):\n    return abs((k - 2))\n",
+      "expected": "def update(k):\n    return abs((k - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(v): вычти два, возьми модуль.\n",
+      "greedy": "def update(v):\n    return abs((v - 2))\n",
+      "expected": "def update(v):\n    return abs((v - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(x): вычти два, возьми модуль.\n",
+      "greedy": "def count(x):\n    return abs((x - 2))\n",
+      "expected": "def count(x):\n    return abs((x - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(y): вычти два, возьми модуль.\n",
+      "greedy": "def count(y):\n    return abs((y - 2))\n",
+      "expected": "def count(y):\n    return abs((y - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(z): вычти два, возьми модуль.\n",
+      "greedy": "def count(z):\n    return abs((z - 2))\n",
+      "expected": "def count(z):\n    return abs((z - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(a): вычти два, возьми модуль.\n",
+      "greedy": "def count(a):\n    return abs((a - 2))\n",
+      "expected": "def count(a):\n    return abs((a - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(b): вычти два, возьми модуль.\n",
+      "greedy": "def count(b):\n    return abs((b - 2))\n",
+      "expected": "def count(b):\n    return abs((b - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(n): вычти два, возьми модуль.\n",
+      "greedy": "def count(n):\n    return abs((n - 2))\n",
+      "expected": "def count(n):\n    return abs((n - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(k): вычти два, возьми модуль.\n",
+      "greedy": "def count(k):\n    return abs((k - 2))\n",
+      "expected": "def count(k):\n    return abs((k - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(v): вычти два, возьми модуль.\n",
+      "greedy": "def count(v):\n    return abs((v - 2))\n",
+      "expected": "def count(v):\n    return abs((v - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(x): вычти два, возьми модуль.\n",
+      "greedy": "def f(x):\n    return abs((x - 2))\n",
+      "expected": "def f(x):\n    return abs((x - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(y): вычти два, возьми модуль.\n",
+      "greedy": "def f(y):\n    return abs((y - 2))\n",
+      "expected": "def f(y):\n    return abs((y - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(z): вычти два, возьми модуль.\n",
+      "greedy": "def f(z):\n    return abs((z - 2))\n",
+      "expected": "def f(z):\n    return abs((z - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(a): вычти два, возьми модуль.\n",
+      "greedy": "def f(a):\n    return abs((a - 2))\n",
+      "expected": "def f(a):\n    return abs((a - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(b): вычти два, возьми модуль.\n",
+      "greedy": "def f(b):\n    return abs((b - 2))\n",
+      "expected": "def f(b):\n    return abs((b - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(n): вычти два, возьми модуль.\n",
+      "greedy": "def f(n):\n    return abs((n - 2))\n",
+      "expected": "def f(n):\n    return abs((n - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(k): вычти два, возьми модуль.\n",
+      "greedy": "def f(k):\n    return abs((k - 2))\n",
+      "expected": "def f(k):\n    return abs((k - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(v): вычти два, возьми модуль.\n",
+      "greedy": "def f(v):\n    return abs((v - 2))\n",
+      "expected": "def f(v):\n    return abs((v - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(x): вычти два, возьми модуль.\n",
+      "greedy": "def work(x):\n    return abs((x - 2))\n",
+      "expected": "def work(x):\n    return abs((x - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(y): вычти два, возьми модуль.\n",
+      "greedy": "def work(y):\n    return abs((y - 2))\n",
+      "expected": "def work(y):\n    return abs((y - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(z): вычти два, возьми модуль.\n",
+      "greedy": "def work(z):\n    return abs((z - 2))\n",
+      "expected": "def work(z):\n    return abs((z - 2))\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(a): вычти два, возьми модуль.\n",
+      "greedy": "def work(a):\n    return abs(abs(a))\n",
+      "expected": "def work(a):\n    return abs((a - 2))\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(b): вычти два, возьми модуль.\n",
+      "greedy": "def work(b):\n    return (abs(b) - 2)\n",
+      "expected": "def work(b):\n    return abs((b - 2))\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(n): вычти два, возьми модуль.\n",
+      "greedy": "def work(n):\n    return (abs(n) - 2)\n",
+      "expected": "def work(n):\n    return abs((n - 2))\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(k): вычти два, возьми модуль.\n",
+      "greedy": "def work(k):\n    return (abs(k) - 2)\n",
+      "expected": "def work(k):\n    return abs((k - 2))\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(v): вычти два, возьми модуль.\n",
+      "greedy": "def work(v):\n    return (abs(v) - 2)\n",
+      "expected": "def work(v):\n    return abs((v - 2))\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(x): возьми модуль, смени знак.\n",
+      "greedy": "def calc(x):\n    return (-(-x))\n",
+      "expected": "def calc(x):\n    return (-abs(x))\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(y): возьми модуль, смени знак.\n",
+      "greedy": "def calc(y):\n    return (-(y * 2))\n",
+      "expected": "def calc(y):\n    return (-abs(y))\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(z): возьми модуль, смени знак.\n",
+      "greedy": "def calc(z):\n    return (-(-z))\n",
+      "expected": "def calc(z):\n    return (-abs(z))\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(a): возьми модуль, смени знак.\n",
+      "greedy": "def calc(a):\n    return (-a) * 2)\n",
+      "expected": "def calc(a):\n    return (-abs(a))\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(b): возьми модуль, смени знак.\n",
+      "greedy": "def calc(b):\n    return (-(-b))\n",
+      "expected": "def calc(b):\n    return (-abs(b))\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(n): возьми модуль, смени знак.\n",
+      "greedy": "def calc(n):\n    return (-n) * 2)\n",
+      "expected": "def calc(n):\n    return (-abs(n))\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(k): возьми модуль, смени знак.\n",
+      "greedy": "def calc(k):\n    return (-(-k))\n",
+      "expected": "def calc(k):\n    return (-abs(k))\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(v): возьми модуль, смени знак.\n",
+      "greedy": "def calc(v):\n    return (-(v * 2))\n",
+      "expected": "def calc(v):\n    return (-abs(v))\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(x): возьми модуль, смени знак.\n",
+      "greedy": "def solve(x):\n    return (-(-x))\n",
+      "expected": "def solve(x):\n    return (-abs(x))\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(y): возьми модуль, смени знак.\n",
+      "greedy": "def solve(y):\n    return (-(y * 2))\n",
+      "expected": "def solve(y):\n    return (-abs(y))\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(z): возьми модуль, смени знак.\n",
+      "greedy": "def solve(z):\n    return (-(-z))\n",
+      "expected": "def solve(z):\n    return (-abs(z))\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(a): возьми модуль, смени знак.\n",
+      "greedy": "def solve(a):\n    return (-a) * 2)\n",
+      "expected": "def solve(a):\n    return (-abs(a))\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(b): возьми модуль, смени знак.\n",
+      "greedy": "def solve(b):\n    return (-(-b))\n",
+      "expected": "def solve(b):\n    return (-abs(b))\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(n): возьми модуль, смени знак.\n",
+      "greedy": "def solve(n):\n    return (-n))\n",
+      "expected": "def solve(n):\n    return (-abs(n))\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(k): возьми модуль, смени знак.\n",
+      "greedy": "def solve(k):\n    return (-(-k))\n",
+      "expected": "def solve(k):\n    return (-abs(k))\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(v): возьми модуль, смени знак.\n",
+      "greedy": "def solve(v):\n    return (-(-v))\n",
+      "expected": "def solve(v):\n    return (-abs(v))\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(x): возьми модуль, смени знак.\n",
+      "greedy": "def change(x):\n    return (-(x * 2))\n",
+      "expected": "def change(x):\n    return (-abs(x))\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(y): возьми модуль, смени знак.\n",
+      "greedy": "def change(y):\n    return (-(y * 2))\n",
+      "expected": "def change(y):\n    return (-abs(y))\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(z): возьми модуль, смени знак.\n",
+      "greedy": "def change(z):\n    return (-(abs(z) * 2)\n",
+      "expected": "def change(z):\n    return (-abs(z))\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(a): возьми модуль, смени знак.\n",
+      "greedy": "def change(a):\n    return (-a) * 2)\n",
+      "expected": "def change(a):\n    return (-abs(a))\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(b): возьми модуль, смени знак.\n",
+      "greedy": "def change(b):\n    return (-(-b))\n",
+      "expected": "def change(b):\n    return (-abs(b))\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(n): возьми модуль, смени знак.\n",
+      "greedy": "def change(n):\n    return (-(-n))\n",
+      "expected": "def change(n):\n    return (-abs(n))\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(k): возьми модуль, смени знак.\n",
+      "greedy": "def change(k):\n    return (-(-k))\n",
+      "expected": "def change(k):\n    return (-abs(k))\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(v): возьми модуль, смени знак.\n",
+      "greedy": "def change(v):\n    return (-(v * 2))\n",
+      "expected": "def change(v):\n    return (-abs(v))\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(x): возьми модуль, смени знак.\n",
+      "greedy": "def apply(x):\n    return (-(-x))\n",
+      "expected": "def apply(x):\n    return (-abs(x))\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(y): возьми модуль, смени знак.\n",
+      "greedy": "def apply(y):\n    return (-(a * 2))\n",
+      "expected": "def apply(y):\n    return (-abs(y))\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(z): возьми модуль, смени знак.\n",
+      "greedy": "def apply(z):\n    return (-(a * 2))\n",
+      "expected": "def apply(z):\n    return (-abs(z))\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(a): возьми модуль, смени знак.\n",
+      "greedy": "def apply(a):\n    return (-a) * 2)\n",
+      "expected": "def apply(a):\n    return (-abs(a))\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(b): возьми модуль, смени знак.\n",
+      "greedy": "def apply(b):\n    return (-(-b))\n",
+      "expected": "def apply(b):\n    return (-abs(b))\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(n): возьми модуль, смени знак.\n",
+      "greedy": "def apply(n):\n    return (-n))\n",
+      "expected": "def apply(n):\n    return (-abs(n))\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(k): возьми модуль, смени знак.\n",
+      "greedy": "def apply(k):\n    return (-(-k))\n",
+      "expected": "def apply(k):\n    return (-abs(k))\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(v): возьми модуль, смени знак.\n",
+      "greedy": "def apply(v):\n    return (-(-v))\n",
+      "expected": "def apply(v):\n    return (-abs(v))\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(x): возьми модуль, смени знак.\n",
+      "greedy": "def update(x):\n    return (-(-x))\n",
+      "expected": "def update(x):\n    return (-abs(x))\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(y): возьми модуль, смени знак.\n",
+      "greedy": "def update(y):\n    return (-(a * 2))\n",
+      "expected": "def update(y):\n    return (-abs(y))\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(z): возьми модуль, смени знак.\n",
+      "greedy": "def update(z):\n    return (-(-z))\n",
+      "expected": "def update(z):\n    return (-abs(z))\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(a): возьми модуль, смени знак.\n",
+      "greedy": "def update(a):\n    return (-a) * 2)\n",
+      "expected": "def update(a):\n    return (-abs(a))\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(b): возьми модуль, смени знак.\n",
+      "greedy": "def update(b):\n    return (-(-n))\n",
+      "expected": "def update(b):\n    return (-abs(b))\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(n): возьми модуль, смени знак.\n",
+      "greedy": "def update(n):\n    return (-(n * 2))\n",
+      "expected": "def update(n):\n    return (-abs(n))\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(k): возьми модуль, смени знак.\n",
+      "greedy": "def update(k):\n    return (-(-k))\n",
+      "expected": "def update(k):\n    return (-abs(k))\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(v): возьми модуль, смени знак.\n",
+      "greedy": "def update(v):\n    return (-(v * 2))\n",
+      "expected": "def update(v):\n    return (-abs(v))\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(x): возьми модуль, смени знак.\n",
+      "greedy": "def count(x):\n    return (-(-x))\n",
+      "expected": "def count(x):\n    return (-abs(x))\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(y): возьми модуль, смени знак.\n",
+      "greedy": "def count(y):\n    return (-(a * 2))\n",
+      "expected": "def count(y):\n    return (-abs(y))\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(z): возьми модуль, смени знак.\n",
+      "greedy": "def count(z):\n    return (-(-z))\n",
+      "expected": "def count(z):\n    return (-abs(z))\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(a): возьми модуль, смени знак.\n",
+      "greedy": "def count(a):\n    return (-a) * 2)\n",
+      "expected": "def count(a):\n    return (-abs(a))\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(b): возьми модуль, смени знак.\n",
+      "greedy": "def count(b):\n    return (-(-b))\n",
+      "expected": "def count(b):\n    return (-abs(b))\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(n): возьми модуль, смени знак.\n",
+      "greedy": "def count(n):\n    return (-(-n))\n",
+      "expected": "def count(n):\n    return (-abs(n))\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(k): возьми модуль, смени знак.\n",
+      "greedy": "def count(k):\n    return (-(-k))\n",
+      "expected": "def count(k):\n    return (-abs(k))\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(v): возьми модуль, смени знак.\n",
+      "greedy": "def count(v):\n    return (-(-v))\n",
+      "expected": "def count(v):\n    return (-abs(v))\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(x): возьми модуль, смени знак.\n",
+      "greedy": "def f(x):\n    return (-(-x))\n",
+      "expected": "def f(x):\n    return (-abs(x))\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(y): возьми модуль, смени знак.\n",
+      "greedy": "def f(y):\n    return (-abs(abs(y))\n",
+      "expected": "def f(y):\n    return (-abs(y))\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(z): возьми модуль, смени знак.\n",
+      "greedy": "def f(z):\n    return (-(a * 2))\n",
+      "expected": "def f(z):\n    return (-abs(z))\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(a): возьми модуль, смени знак.\n",
+      "greedy": "def f(a):\n    return (-a) * 2)\n",
+      "expected": "def f(a):\n    return (-abs(a))\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(b): возьми модуль, смени знак.\n",
+      "greedy": "def f(b):\n    return (-(-b))\n",
+      "expected": "def f(b):\n    return (-abs(b))\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(n): возьми модуль, смени знак.\n",
+      "greedy": "def f(n):\n    return (-n) * 2)\n",
+      "expected": "def f(n):\n    return (-abs(n))\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(k): возьми модуль, смени знак.\n",
+      "greedy": "def f(k):\n    return (-(-k))\n",
+      "expected": "def f(k):\n    return (-abs(k))\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(v): возьми модуль, смени знак.\n",
+      "greedy": "def f(v):\n    return (-(v * 2))\n",
+      "expected": "def f(v):\n    return (-abs(v))\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(x): возьми модуль, смени знак.\n",
+      "greedy": "def work(x):\n    return (-(-x))\n",
+      "expected": "def work(x):\n    return (-abs(x))\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(y): возьми модуль, смени знак.\n",
+      "greedy": "def work(y):\n    return (-(y * 2))\n",
+      "expected": "def work(y):\n    return (-abs(y))\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(z): возьми модуль, смени знак.\n",
+      "greedy": "def work(z):\n    return (-(-z))\n",
+      "expected": "def work(z):\n    return (-abs(z))\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(a): возьми модуль, смени знак.\n",
+      "greedy": "def work(a):\n    return (-a) * 2)\n",
+      "expected": "def work(a):\n    return (-abs(a))\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(b): возьми модуль, смени знак.\n",
+      "greedy": "def work(b):\n    return (-(-b))\n",
+      "expected": "def work(b):\n    return (-abs(b))\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(n): возьми модуль, смени знак.\n",
+      "greedy": "def work(n):\n    return (-n) * 2)\n",
+      "expected": "def work(n):\n    return (-abs(n))\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(k): возьми модуль, смени знак.\n",
+      "greedy": "def work(k):\n    return (-(-k))\n",
+      "expected": "def work(k):\n    return (-abs(k))\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(v): возьми модуль, смени знак.\n",
+      "greedy": "def work(v):\n    return (-(-v))\n",
+      "expected": "def work(v):\n    return (-abs(v))\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(x): смени знак, возведи в квадрат.\n",
+      "greedy": "def calc(x):\n    return ((-x) ** 2)\n",
+      "expected": "def calc(x):\n    return ((-x) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(y): смени знак, возведи в квадрат.\n",
+      "greedy": "def calc(y):\n    return ((-y) ** 2)\n",
+      "expected": "def calc(y):\n    return ((-y) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(z): смени знак, возведи в квадрат.\n",
+      "greedy": "def calc(z):\n    return ((-z) ** 2)\n",
+      "expected": "def calc(z):\n    return ((-z) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(a): смени знак, возведи в квадрат.\n",
+      "greedy": "def calc(a):\n    return ((-a) ** 2)\n",
+      "expected": "def calc(a):\n    return ((-a) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(b): смени знак, возведи в квадрат.\n",
+      "greedy": "def calc(b):\n    return ((-b) ** 2)\n",
+      "expected": "def calc(b):\n    return ((-b) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(n): смени знак, возведи в квадрат.\n",
+      "greedy": "def calc(n):\n    return ((-n) ** 2)\n",
+      "expected": "def calc(n):\n    return ((-n) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(k): смени знак, возведи в квадрат.\n",
+      "greedy": "def calc(k):\n    return ((-k) ** 2)\n",
+      "expected": "def calc(k):\n    return ((-k) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(v): смени знак, возведи в квадрат.\n",
+      "greedy": "def calc(v):\n    return ((-v) ** 2)\n",
+      "expected": "def calc(v):\n    return ((-v) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(x): смени знак, возведи в квадрат.\n",
+      "greedy": "def solve(x):\n    return ((-x) ** 2)\n",
+      "expected": "def solve(x):\n    return ((-x) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(y): смени знак, возведи в квадрат.\n",
+      "greedy": "def solve(y):\n    return ((-y) ** 2)\n",
+      "expected": "def solve(y):\n    return ((-y) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(z): смени знак, возведи в квадрат.\n",
+      "greedy": "def solve(z):\n    return ((-z) ** 2)\n",
+      "expected": "def solve(z):\n    return ((-z) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(a): смени знак, возведи в квадрат.\n",
+      "greedy": "def solve(a):\n    return ((-a) ** 2)\n",
+      "expected": "def solve(a):\n    return ((-a) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(b): смени знак, возведи в квадрат.\n",
+      "greedy": "def solve(b):\n    return ((-b) ** 2)\n",
+      "expected": "def solve(b):\n    return ((-b) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(n): смени знак, возведи в квадрат.\n",
+      "greedy": "def solve(n):\n    return ((-n) ** 2)\n",
+      "expected": "def solve(n):\n    return ((-n) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(k): смени знак, возведи в квадрат.\n",
+      "greedy": "def solve(k):\n    return ((-k) ** 2)\n",
+      "expected": "def solve(k):\n    return ((-k) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "solve(v): смени знак, возведи в квадрат.\n",
+      "greedy": "def solve(v):\n    return ((-v) ** 2)\n",
+      "expected": "def solve(v):\n    return ((-v) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(x): смени знак, возведи в квадрат.\n",
+      "greedy": "def change(x):\n    return ((-x) ** 2)\n",
+      "expected": "def change(x):\n    return ((-x) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(y): смени знак, возведи в квадрат.\n",
+      "greedy": "def change(y):\n    return ((-y) ** 2)\n",
+      "expected": "def change(y):\n    return ((-y) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(z): смени знак, возведи в квадрат.\n",
+      "greedy": "def change(z):\n    return ((-z) ** 2)\n",
+      "expected": "def change(z):\n    return ((-z) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(a): смени знак, возведи в квадрат.\n",
+      "greedy": "def change(a):\n    return ((-a) ** 2)\n",
+      "expected": "def change(a):\n    return ((-a) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(b): смени знак, возведи в квадрат.\n",
+      "greedy": "def change(b):\n    return ((-b) ** 2)\n",
+      "expected": "def change(b):\n    return ((-b) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(n): смени знак, возведи в квадрат.\n",
+      "greedy": "def change(n):\n    return ((-n) ** 2)\n",
+      "expected": "def change(n):\n    return ((-n) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(k): смени знак, возведи в квадрат.\n",
+      "greedy": "def change(k):\n    return ((-k) ** 2)\n",
+      "expected": "def change(k):\n    return ((-k) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "change(v): смени знак, возведи в квадрат.\n",
+      "greedy": "def change(v):\n    return ((-v) ** 2)\n",
+      "expected": "def change(v):\n    return ((-v) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(x): смени знак, возведи в квадрат.\n",
+      "greedy": "def apply(x):\n    return ((-x) ** 2)\n",
+      "expected": "def apply(x):\n    return ((-x) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(y): смени знак, возведи в квадрат.\n",
+      "greedy": "def apply(y):\n    return ((-y) ** 2)\n",
+      "expected": "def apply(y):\n    return ((-y) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(z): смени знак, возведи в квадрат.\n",
+      "greedy": "def apply(z):\n    return ((-z) ** 2)\n",
+      "expected": "def apply(z):\n    return ((-z) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(a): смени знак, возведи в квадрат.\n",
+      "greedy": "def apply(a):\n    return ((-a) ** 2)\n",
+      "expected": "def apply(a):\n    return ((-a) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(b): смени знак, возведи в квадрат.\n",
+      "greedy": "def apply(b):\n    return ((-b) ** 2)\n",
+      "expected": "def apply(b):\n    return ((-b) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(n): смени знак, возведи в квадрат.\n",
+      "greedy": "def apply(n):\n    return ((-n) ** 2)\n",
+      "expected": "def apply(n):\n    return ((-n) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(k): смени знак, возведи в квадрат.\n",
+      "greedy": "def apply(k):\n    return ((-k) ** 2)\n",
+      "expected": "def apply(k):\n    return ((-k) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "apply(v): смени знак, возведи в квадрат.\n",
+      "greedy": "def apply(v):\n    return ((-v) ** 2)\n",
+      "expected": "def apply(v):\n    return ((-v) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(x): смени знак, возведи в квадрат.\n",
+      "greedy": "def update(x):\n    return ((-x) ** 2)\n",
+      "expected": "def update(x):\n    return ((-x) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(y): смени знак, возведи в квадрат.\n",
+      "greedy": "def update(y):\n    return ((-y) ** 2)\n",
+      "expected": "def update(y):\n    return ((-y) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(z): смени знак, возведи в квадрат.\n",
+      "greedy": "def update(z):\n    return ((-z) ** 2)\n",
+      "expected": "def update(z):\n    return ((-z) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(a): смени знак, возведи в квадрат.\n",
+      "greedy": "def update(a):\n    return ((-a) ** 2)\n",
+      "expected": "def update(a):\n    return ((-a) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(b): смени знак, возведи в квадрат.\n",
+      "greedy": "def update(b):\n    return ((-b) ** 2)\n",
+      "expected": "def update(b):\n    return ((-b) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(n): смени знак, возведи в квадрат.\n",
+      "greedy": "def update(n):\n    return ((-n) ** 2)\n",
+      "expected": "def update(n):\n    return ((-n) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(k): смени знак, возведи в квадрат.\n",
+      "greedy": "def update(k):\n    return ((-k) ** 2)\n",
+      "expected": "def update(k):\n    return ((-k) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "update(v): смени знак, возведи в квадрат.\n",
+      "greedy": "def update(v):\n    return ((-v) ** 2)\n",
+      "expected": "def update(v):\n    return ((-v) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(x): смени знак, возведи в квадрат.\n",
+      "greedy": "def count(x):\n    return ((-x) ** 2)\n",
+      "expected": "def count(x):\n    return ((-x) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(y): смени знак, возведи в квадрат.\n",
+      "greedy": "def count(y):\n    return ((-y) ** 2)\n",
+      "expected": "def count(y):\n    return ((-y) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(z): смени знак, возведи в квадрат.\n",
+      "greedy": "def count(z):\n    return ((-z) ** 2)\n",
+      "expected": "def count(z):\n    return ((-z) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(a): смени знак, возведи в квадрат.\n",
+      "greedy": "def count(a):\n    return ((-a) ** 2)\n",
+      "expected": "def count(a):\n    return ((-a) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(b): смени знак, возведи в квадрат.\n",
+      "greedy": "def count(b):\n    return ((-b) ** 2)\n",
+      "expected": "def count(b):\n    return ((-b) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(n): смени знак, возведи в квадрат.\n",
+      "greedy": "def count(n):\n    return ((-n) ** 2)\n",
+      "expected": "def count(n):\n    return ((-n) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(k): смени знак, возведи в квадрат.\n",
+      "greedy": "def count(k):\n    return ((-k) ** 2)\n",
+      "expected": "def count(k):\n    return ((-k) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "count(v): смени знак, возведи в квадрат.\n",
+      "greedy": "def count(v):\n    return ((-v) ** 2)\n",
+      "expected": "def count(v):\n    return ((-v) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(x): смени знак, возведи в квадрат.\n",
+      "greedy": "def f(x):\n    return ((-x) ** 2)\n",
+      "expected": "def f(x):\n    return ((-x) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(y): смени знак, возведи в квадрат.\n",
+      "greedy": "def f(y):\n    return ((-y) ** 2)\n",
+      "expected": "def f(y):\n    return ((-y) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(z): смени знак, возведи в квадрат.\n",
+      "greedy": "def f(z):\n    return ((-z) ** 2)\n",
+      "expected": "def f(z):\n    return ((-z) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(a): смени знак, возведи в квадрат.\n",
+      "greedy": "def f(a):\n    return ((-a) ** 2)\n",
+      "expected": "def f(a):\n    return ((-a) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(b): смени знак, возведи в квадрат.\n",
+      "greedy": "def f(b):\n    return ((-b) ** 2)\n",
+      "expected": "def f(b):\n    return ((-b) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(n): смени знак, возведи в квадрат.\n",
+      "greedy": "def f(n):\n    return ((-n) ** 2)\n",
+      "expected": "def f(n):\n    return ((-n) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(k): смени знак, возведи в квадрат.\n",
+      "greedy": "def f(k):\n    return ((-k) ** 2)\n",
+      "expected": "def f(k):\n    return ((-k) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "f(v): смени знак, возведи в квадрат.\n",
+      "greedy": "def f(v):\n    return ((-v) ** 2)\n",
+      "expected": "def f(v):\n    return ((-v) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(x): смени знак, возведи в квадрат.\n",
+      "greedy": "def work(x):\n    return ((-x) ** 2)\n",
+      "expected": "def work(x):\n    return ((-x) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(y): смени знак, возведи в квадрат.\n",
+      "greedy": "def work(y):\n    return ((-y) ** 2)\n",
+      "expected": "def work(y):\n    return ((-y) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(z): смени знак, возведи в квадрат.\n",
+      "greedy": "def work(z):\n    return ((-z) ** 2)\n",
+      "expected": "def work(z):\n    return ((-z) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(a): смени знак, возведи в квадрат.\n",
+      "greedy": "def work(a):\n    return ((-a) ** 2)\n",
+      "expected": "def work(a):\n    return ((-a) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(b): смени знак, возведи в квадрат.\n",
+      "greedy": "def work(b):\n    return ((-b) ** 2)\n",
+      "expected": "def work(b):\n    return ((-b) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(n): смени знак, возведи в квадрат.\n",
+      "greedy": "def work(n):\n    return ((-n) ** 2)\n",
+      "expected": "def work(n):\n    return ((-n) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(k): смени знак, возведи в квадрат.\n",
+      "greedy": "def work(k):\n    return ((-k) ** 2)\n",
+      "expected": "def work(k):\n    return ((-k) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "work(v): смени знак, возведи в квадрат.\n",
+      "greedy": "def work(v):\n    return ((-v) ** 2)\n",
+      "expected": "def work(v):\n    return ((-v) ** 2)\n",
+      "correct": true
+    },
+    {
+      "prompt": "calc(x): возведи в квадрат, удвой.\n",
+      "greedy": "def calc(x):\n    return ((x ** 2) ** 2)\n",
+      "expected": "def calc(x):\n    return ((x ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(y): возведи в квадрат, удвой.\n",
+      "greedy": "def calc(y):\n    return ((y ** 2) ** 2)\n",
+      "expected": "def calc(y):\n    return ((y ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(z): возведи в квадрат, удвой.\n",
+      "greedy": "def calc(z):\n    return ((z ** 2) ** 2)\n",
+      "expected": "def calc(z):\n    return ((z ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(a): возведи в квадрат, удвой.\n",
+      "greedy": "def calc(a):\n    return ((a ** 2) ** 2)\n",
+      "expected": "def calc(a):\n    return ((a ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(b): возведи в квадрат, удвой.\n",
+      "greedy": "def calc(b):\n    return ((b ** 2) ** 2)\n",
+      "expected": "def calc(b):\n    return ((b ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(n): возведи в квадрат, удвой.\n",
+      "greedy": "def calc(n):\n    return ((n ** 2) ** 2)\n",
+      "expected": "def calc(n):\n    return ((n ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(k): возведи в квадрат, удвой.\n",
+      "greedy": "def calc(k):\n    return ((k ** 2) ** 2)\n",
+      "expected": "def calc(k):\n    return ((k ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "calc(v): возведи в квадрат, удвой.\n",
+      "greedy": "def calc(v):\n    return ((v ** 2) ** 2)\n",
+      "expected": "def calc(v):\n    return ((v ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(x): возведи в квадрат, удвой.\n",
+      "greedy": "def solve(x):\n    return ((x ** 2) ** 2)\n",
+      "expected": "def solve(x):\n    return ((x ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(y): возведи в квадрат, удвой.\n",
+      "greedy": "def solve(y):\n    return ((y ** 2) ** 2)\n",
+      "expected": "def solve(y):\n    return ((y ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(z): возведи в квадрат, удвой.\n",
+      "greedy": "def solve(z):\n    return ((z ** 2) ** 2)\n",
+      "expected": "def solve(z):\n    return ((z ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(a): возведи в квадрат, удвой.\n",
+      "greedy": "def solve(a):\n    return ((a ** 2) ** 2)\n",
+      "expected": "def solve(a):\n    return ((a ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(b): возведи в квадрат, удвой.\n",
+      "greedy": "def solve(b):\n    return ((b ** 2) ** 2)\n",
+      "expected": "def solve(b):\n    return ((b ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(n): возведи в квадрат, удвой.\n",
+      "greedy": "def solve(n):\n    return ((n ** 2) ** 2)\n",
+      "expected": "def solve(n):\n    return ((n ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(k): возведи в квадрат, удвой.\n",
+      "greedy": "def solve(k):\n    return ((k ** 2) ** 2)\n",
+      "expected": "def solve(k):\n    return ((k ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "solve(v): возведи в квадрат, удвой.\n",
+      "greedy": "def solve(v):\n    return ((v ** 2) ** 2)\n",
+      "expected": "def solve(v):\n    return ((v ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(x): возведи в квадрат, удвой.\n",
+      "greedy": "def change(x):\n    return ((x ** 2) ** 2)\n",
+      "expected": "def change(x):\n    return ((x ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(y): возведи в квадрат, удвой.\n",
+      "greedy": "def change(y):\n    return ((y ** 2) ** 2)\n",
+      "expected": "def change(y):\n    return ((y ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(z): возведи в квадрат, удвой.\n",
+      "greedy": "def change(z):\n    return ((z ** 2) ** 2)\n",
+      "expected": "def change(z):\n    return ((z ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(a): возведи в квадрат, удвой.\n",
+      "greedy": "def change(a):\n    return ((a ** 2) ** 2)\n",
+      "expected": "def change(a):\n    return ((a ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(b): возведи в квадрат, удвой.\n",
+      "greedy": "def change(b):\n    return ((b ** 2) ** 2)\n",
+      "expected": "def change(b):\n    return ((b ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(n): возведи в квадрат, удвой.\n",
+      "greedy": "def change(n):\n    return ((n ** 2) ** 2)\n",
+      "expected": "def change(n):\n    return ((n ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(k): возведи в квадрат, удвой.\n",
+      "greedy": "def change(k):\n    return ((k ** 2) ** 2)\n",
+      "expected": "def change(k):\n    return ((k ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "change(v): возведи в квадрат, удвой.\n",
+      "greedy": "def change(v):\n    return ((v ** 2) ** 2)\n",
+      "expected": "def change(v):\n    return ((v ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(x): возведи в квадрат, удвой.\n",
+      "greedy": "def apply(x):\n    return ((x ** 2) ** 2)\n",
+      "expected": "def apply(x):\n    return ((x ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(y): возведи в квадрат, удвой.\n",
+      "greedy": "def apply(y):\n    return ((y ** 2) ** 2)\n",
+      "expected": "def apply(y):\n    return ((y ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(z): возведи в квадрат, удвой.\n",
+      "greedy": "def apply(z):\n    return ((z ** 2) ** 2)\n",
+      "expected": "def apply(z):\n    return ((z ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(a): возведи в квадрат, удвой.\n",
+      "greedy": "def apply(a):\n    return ((a ** 2) ** 2)\n",
+      "expected": "def apply(a):\n    return ((a ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(b): возведи в квадрат, удвой.\n",
+      "greedy": "def apply(b):\n    return ((b ** 2) ** 2)\n",
+      "expected": "def apply(b):\n    return ((b ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(n): возведи в квадрат, удвой.\n",
+      "greedy": "def apply(n):\n    return ((n ** 2) ** 2)\n",
+      "expected": "def apply(n):\n    return ((n ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(k): возведи в квадрат, удвой.\n",
+      "greedy": "def apply(k):\n    return ((k ** 2) ** 2)\n",
+      "expected": "def apply(k):\n    return ((k ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "apply(v): возведи в квадрат, удвой.\n",
+      "greedy": "def apply(v):\n    return ((v ** 2) ** 2)\n",
+      "expected": "def apply(v):\n    return ((v ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(x): возведи в квадрат, удвой.\n",
+      "greedy": "def update(x):\n    return ((x ** 2) ** 2)\n",
+      "expected": "def update(x):\n    return ((x ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(y): возведи в квадрат, удвой.\n",
+      "greedy": "def update(y):\n    return ((y ** 2) ** 2)\n",
+      "expected": "def update(y):\n    return ((y ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(z): возведи в квадрат, удвой.\n",
+      "greedy": "def update(z):\n    return ((z ** 2) ** 2)\n",
+      "expected": "def update(z):\n    return ((z ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(a): возведи в квадрат, удвой.\n",
+      "greedy": "def update(a):\n    return ((a ** 2) ** 2)\n",
+      "expected": "def update(a):\n    return ((a ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(b): возведи в квадрат, удвой.\n",
+      "greedy": "def update(b):\n    return ((b ** 2) ** 2)\n",
+      "expected": "def update(b):\n    return ((b ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(n): возведи в квадрат, удвой.\n",
+      "greedy": "def update(n):\n    return ((n ** 2) ** 2)\n",
+      "expected": "def update(n):\n    return ((n ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(k): возведи в квадрат, удвой.\n",
+      "greedy": "def update(k):\n    return ((k ** 2) ** 2)\n",
+      "expected": "def update(k):\n    return ((k ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "update(v): возведи в квадрат, удвой.\n",
+      "greedy": "def update(v):\n    return ((v ** 2) ** 2)\n",
+      "expected": "def update(v):\n    return ((v ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(x): возведи в квадрат, удвой.\n",
+      "greedy": "def count(x):\n    return ((x ** 2) ** 2)\n",
+      "expected": "def count(x):\n    return ((x ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(y): возведи в квадрат, удвой.\n",
+      "greedy": "def count(y):\n    return ((y ** 2) ** 2)\n",
+      "expected": "def count(y):\n    return ((y ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(z): возведи в квадрат, удвой.\n",
+      "greedy": "def count(z):\n    return ((z ** 2) ** 2)\n",
+      "expected": "def count(z):\n    return ((z ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(a): возведи в квадрат, удвой.\n",
+      "greedy": "def count(a):\n    return ((a ** 2) ** 2)\n",
+      "expected": "def count(a):\n    return ((a ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(b): возведи в квадрат, удвой.\n",
+      "greedy": "def count(b):\n    return ((b ** 2) ** 2)\n",
+      "expected": "def count(b):\n    return ((b ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(n): возведи в квадрат, удвой.\n",
+      "greedy": "def count(n):\n    return ((n ** 2) ** 2)\n",
+      "expected": "def count(n):\n    return ((n ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(k): возведи в квадрат, удвой.\n",
+      "greedy": "def count(k):\n    return ((k ** 2) ** 2)\n",
+      "expected": "def count(k):\n    return ((k ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "count(v): возведи в квадрат, удвой.\n",
+      "greedy": "def count(v):\n    return ((v ** 2) ** 2)\n",
+      "expected": "def count(v):\n    return ((v ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(x): возведи в квадрат, удвой.\n",
+      "greedy": "def f(x):\n    return ((x ** 2) ** 2)\n",
+      "expected": "def f(x):\n    return ((x ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(y): возведи в квадрат, удвой.\n",
+      "greedy": "def f(y):\n    return ((y ** 2) ** 2)\n",
+      "expected": "def f(y):\n    return ((y ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(z): возведи в квадрат, удвой.\n",
+      "greedy": "def f(z):\n    return ((z ** 2) ** 2)\n",
+      "expected": "def f(z):\n    return ((z ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(a): возведи в квадрат, удвой.\n",
+      "greedy": "def f(a):\n    return ((a ** 2) ** 2)\n",
+      "expected": "def f(a):\n    return ((a ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(b): возведи в квадрат, удвой.\n",
+      "greedy": "def f(b):\n    return ((b ** 2) ** 2)\n",
+      "expected": "def f(b):\n    return ((b ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(n): возведи в квадрат, удвой.\n",
+      "greedy": "def f(n):\n    return ((n ** 2) ** 2)\n",
+      "expected": "def f(n):\n    return ((n ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(k): возведи в квадрат, удвой.\n",
+      "greedy": "def f(k):\n    return ((k ** 2) ** 2)\n",
+      "expected": "def f(k):\n    return ((k ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "f(v): возведи в квадрат, удвой.\n",
+      "greedy": "def f(v):\n    return ((v ** 2) ** 2)\n",
+      "expected": "def f(v):\n    return ((v ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(x): возведи в квадрат, удвой.\n",
+      "greedy": "def work(x):\n    return ((x ** 2) ** 2)\n",
+      "expected": "def work(x):\n    return ((x ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(y): возведи в квадрат, удвой.\n",
+      "greedy": "def work(y):\n    return ((y ** 2) ** 2)\n",
+      "expected": "def work(y):\n    return ((y ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(z): возведи в квадрат, удвой.\n",
+      "greedy": "def work(z):\n    return ((z ** 2) ** 2)\n",
+      "expected": "def work(z):\n    return ((z ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(a): возведи в квадрат, удвой.\n",
+      "greedy": "def work(a):\n    return ((a ** 2) ** 2)\n",
+      "expected": "def work(a):\n    return ((a ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(b): возведи в квадрат, удвой.\n",
+      "greedy": "def work(b):\n    return ((b ** 2) ** 2)\n",
+      "expected": "def work(b):\n    return ((b ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(n): возведи в квадрат, удвой.\n",
+      "greedy": "def work(n):\n    return ((n ** 2) ** 2)\n",
+      "expected": "def work(n):\n    return ((n ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(k): возведи в квадрат, удвой.\n",
+      "greedy": "def work(k):\n    return ((k ** 2) ** 2)\n",
+      "expected": "def work(k):\n    return ((k ** 2) * 2)\n",
+      "correct": false
+    },
+    {
+      "prompt": "work(v): возведи в квадрат, удвой.\n",
+      "greedy": "def work(v):\n    return ((v ** 2) ** 2)\n",
+      "expected": "def work(v):\n    return ((v ** 2) * 2)\n",
+      "correct": false
+    }
+  ],
+  "prose": {
+    "symbols": 332062,
+    "bpc": 2.530966,
+    "accuracy": 0.487105,
+    "reads": {
+      "counts": [
+        35635,
+        276918,
+        15633,
+        2923,
+        953
+      ],
+      "mean": 1.965979
+    }
+  }
+}
