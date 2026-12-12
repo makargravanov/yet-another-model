@@ -75,12 +75,20 @@ def main():
         raise ValueError("Use the existing final source-linked model")
     out=dict(arch=args.arch,seed=args.seed,checkpoint=fingerprint(p),
              data_sha256=fingerprint(path),selected_n=len(rows),variants={})
-    out["variants"]["base"]=run(model,vocab,rows,lambda x:x)
+    variants={"base":lambda x:x}
     # A same-marker, zero-padding control separates words from framing.
-    out["variants"]["same_marker"]=run(model,vocab,rows,lambda x:insert(x,"after",0))
-    for k in (1,4,16):
+    variants["same_marker"]=lambda x:insert(x,"after",0)
+    for k in (1,4,10):
         for where in ("before","after"):
-            out["variants"][f"{where}-{k}"]=run(model,vocab,rows,lambda x:insert(x,where,k))
+            variants[f"{where}-{k}"]=lambda x,where=where,k=k:insert(x,where,k)
+    # Reject an overlong cohort before comparing any outcomes.
+    for fn in variants.values():
+        for row in rows:
+            text=fn(row["prompt"])
+            if encode_source(vocab,text,vocab.bindings(text)).numel()>2048:
+                raise ValueError("A proposed cohort is beyond the model context")
+    for mode,fn in variants.items():
+        out["variants"][mode]=run(model,vocab,rows,fn)
     path=LAB/"runs"/name/"long-request.json"
     path.write_text(json.dumps(out,indent=2)+"\n")
     print(name,out["variants"],flush=True)
