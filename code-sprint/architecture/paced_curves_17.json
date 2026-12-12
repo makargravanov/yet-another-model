@@ -1,0 +1,129 @@
+{
+  "split": "mixed validation, not test",
+  "settings": {
+    "seed": 17,
+    "width": 128,
+    "batch": 24,
+    "steps": 1800,
+    "threads": 1,
+    "symbols": 8,
+    "lr": 0.002,
+    "dropout": 0.0,
+    "presteps": 0,
+    "init": "random",
+    "move_header": 0.0,
+    "byte_rate": 0.0,
+    "fingerprints": {
+      "train": "13501d4452794d2ede4b032ade3526c18628826a6ae4629c3112376589ae4d9d",
+      "val": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241"
+    }
+  },
+  "generation": {
+    "greedy": true,
+    "batch": 48,
+    "max_new_tokens": 192,
+    "threads": 1
+  },
+  "runs": {
+    "paced-combined-17": {
+      "params": 532610,
+      "model": "paced",
+      "address_loss": 0.0,
+      "points": [
+        {
+          "step": 600,
+          "examples": 14378,
+          "target_tokens": 746004,
+          "train_cpu_sec": 89.8654,
+          "gen_cpu_sec": 6.0562,
+          "capped": 0,
+          "generated_tokens": 68252,
+          "n": 1146,
+          "passed": 688,
+          "exact": 688,
+          "syntax": 838,
+          "statuses": {
+            "syntax": 308,
+            "pass": 688,
+            "wrong": 119,
+            "runtime": 29,
+            "unsupported": 2
+          },
+          "by_task": {
+            "synthesis": 280,
+            "control_flow": 134,
+            "repair": 274
+          },
+          "by_challenge": {
+            "depth": 178,
+            "composition": 190,
+            "literal": 186,
+            "pairing": 134
+          }
+        },
+        {
+          "step": 1200,
+          "examples": 28756,
+          "target_tokens": 1491346,
+          "train_cpu_sec": 178.4422,
+          "gen_cpu_sec": 5.5945,
+          "capped": 0,
+          "generated_tokens": 68778,
+          "n": 1146,
+          "passed": 703,
+          "exact": 701,
+          "syntax": 830,
+          "statuses": {
+            "syntax": 316,
+            "pass": 703,
+            "wrong": 119,
+            "runtime": 8
+          },
+          "by_task": {
+            "synthesis": 285,
+            "control_flow": 137,
+            "repair": 281
+          },
+          "by_challenge": {
+            "depth": 186,
+            "composition": 192,
+            "literal": 186,
+            "pairing": 137,
+            "wording": 2
+          }
+        },
+        {
+          "step": 1800,
+          "examples": 43134,
+          "target_tokens": 2236649,
+          "train_cpu_sec": 266.1561,
+          "gen_cpu_sec": 7.5106,
+          "capped": 0,
+          "generated_tokens": 72504,
+          "n": 1146,
+          "passed": 703,
+          "exact": 702,
+          "syntax": 806,
+          "statuses": {
+            "syntax": 340,
+            "pass": 703,
+            "wrong": 76,
+            "runtime": 27
+          },
+          "by_task": {
+            "synthesis": 288,
+            "control_flow": 133,
+            "repair": 282
+          },
+          "by_challenge": {
+            "depth": 191,
+            "composition": 192,
+            "literal": 186,
+            "pairing": 133,
+            "wording": 1
+          }
+        }
+      ]
+    }
+  }
+}

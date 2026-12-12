@@ -1,0 +1,163 @@
+{
+  "split": "mixed validation, not held-out test",
+  "settings": {
+    "seed": 83,
+    "width": 128,
+    "batch": 24,
+    "steps": 1800,
+    "threads": 1,
+    "symbols": 8,
+    "lr": 0.002,
+    "dropout": 0.0,
+    "presteps": 0,
+    "init": "random",
+    "move_header": 0.0,
+    "byte_rate": 0.0,
+    "fingerprints": {
+      "train": "13501d4452794d2ede4b032ade3526c18628826a6ae4629c3112376589ae4d9d",
+      "val": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241"
+    }
+  },
+  "reference": {
+    "model": "dual",
+    "params": 533642,
+    "address_loss": 0.0,
+    "examples": 43134,
+    "target_tokens": 2236788,
+    "train_cpu_sec": 283.7075,
+    "gen_cpu_sec": 8.0155,
+    "generation_cap": 192,
+    "capped": 0,
+    "score": {
+      "n": 1146,
+      "passed": 758,
+      "exact": 758,
+      "syntax": 829,
+      "statuses": {
+        "syntax": 317,
+        "pass": 758,
+        "wrong": 66,
+        "runtime": 5
+      }
+    },
+    "by_task": {
+      "control_flow": {
+        "n": 384,
+        "passed": 192,
+        "exact": 192,
+        "syntax": 259,
+        "statuses": {
+          "pass": 192,
+          "syntax": 125,
+          "wrong": 62,
+          "runtime": 5
+        }
+      },
+      "repair": {
+        "n": 378,
+        "passed": 280,
+        "exact": 280,
+        "syntax": 282,
+        "statuses": {
+          "syntax": 96,
+          "pass": 280,
+          "wrong": 2
+        }
+      },
+      "synthesis": {
+        "n": 384,
+        "passed": 286,
+        "exact": 286,
+        "syntax": 288,
+        "statuses": {
+          "syntax": 96,
+          "pass": 286,
+          "wrong": 2
+        }
+      }
+    }
+  },
+  "candidates": {
+    "paced-combined-83": {
+      "model": "paced",
+      "params": 532610,
+      "address_loss": 0.0,
+      "examples": 43134,
+      "target_tokens": 2236788,
+      "train_cpu_sec": 268.4319,
+      "gen_cpu_sec": 9.9303,
+      "generation_cap": 192,
+      "capped": 0,
+      "score": {
+        "n": 1146,
+        "passed": 758,
+        "exact": 758,
+        "syntax": 857,
+        "statuses": {
+          "syntax": 289,
+          "pass": 758,
+          "wrong": 75,
+          "runtime": 24
+        }
+      },
+      "by_task": {
+        "control_flow": {
+          "n": 384,
+          "passed": 192,
+          "exact": 192,
+          "syntax": 287,
+          "statuses": {
+            "pass": 192,
+            "syntax": 97,
+            "wrong": 71,
+            "runtime": 24
+          }
+        },
+        "repair": {
+          "n": 378,
+          "passed": 280,
+          "exact": 280,
+          "syntax": 282,
+          "statuses": {
+            "syntax": 96,
+            "pass": 280,
+            "wrong": 2
+          }
+        },
+        "synthesis": {
+          "n": 384,
+          "passed": 286,
+          "exact": 286,
+          "syntax": 288,
+          "statuses": {
+            "syntax": 96,
+            "pass": 286,
+            "wrong": 2
+          }
+        }
+      },
+      "vs_reference": {
+        "candidate_only": 2,
+        "reference_only": 2,
+        "both": 756,
+        "neither": 386,
+        "shortest_disagreements": [
+          {
+            "id": "synthesis/ed00578394303201",
+            "prompt": "Write solve(x) for an integer: add 3, then subtract 4, then increase it by 1, then subtract it from 4, then floor divide by 7, then take the smaller of it and 5. Return the result.",
+            "candidate_passed": true,
+            "candidate": "def solve(x):\n    x = x + 3\n    x = x - 4\n    x = x + 1\n    x = 4 - x\n    x = x // 7\n    x = min(x, 5)\n    return x",
+            "reference": "def solve(x):\n    x = x + 3\n    x = x - 4\n    x = x - 1\n    x = 4 - x\n    x = x // 7\n    x = min(x, 5)\n    return x"
+          },
+          {
+            "id": "synthesis/8b429489a9368edc",
+            "prompt": "Write solve(x) for a list of integers: reverse the list, then take absolute values, then add 9 to each item, then drop the last 3 items, then use stride 4 starting at index zero. Return it.",
+            "candidate_passed": false,
+            "candidate": "def solve(x):\n    x = x[::-1]\n    x = [abs(v) for v in x]\n    x = [v + 9 for v in x]\n    x = x[::-3]\n    x = x[::4]\n    return x",
+            "reference": "def solve(x):\n    x = x[::-1]\n    x = [abs(v) for v in x]\n    x = [v + 9 for v in x]\n    x = x[:-3]\n    x = x[::4]\n    return x"
+          }
+        ]
+      }
+    }
+  }
+}

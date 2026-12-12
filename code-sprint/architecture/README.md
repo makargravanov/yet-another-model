@@ -175,6 +175,8 @@ python -B -m unittest architecture.test_architecture architecture.test_diagnosti
 - [ANCHOR.md](ANCHOR.md): infer the clock origin from a visible signature
   and give RoPE controls the same side information. Helps *before* a task,
   not in the middle or with reordered instructions.
+- [GATE.md](GATE.md): adding a trainable content-only fallback to the
+  second stencil read did not solve mid-instruction displacement.
 
 These follow-ups reuse validation rows, not a new held-out evaluation.
 Run all local architecture tests with

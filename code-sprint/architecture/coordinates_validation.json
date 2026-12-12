@@ -1,0 +1,528 @@
+{
+  "symbols-clock-w128-17": {
+    "model": "clock",
+    "seed": 17,
+    "step": 1800,
+    "val_sha256": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241",
+    "symbols": 8,
+    "address_loss": 0,
+    "teacher_forced": true,
+    "groups": {
+      "all": {
+        "source_end": 159.89677,
+        "target_end": 40.01716,
+        "abs_log_gap": 1.29352,
+        "n": 1146,
+        "ratio_of_means": 0.25027
+      },
+      "challenge/composition": {
+        "source_end": 153.29388,
+        "target_end": 34.26589,
+        "abs_log_gap": 1.38092,
+        "n": 192,
+        "ratio_of_means": 0.22353
+      },
+      "challenge/depth": {
+        "source_end": 219.37368,
+        "target_end": 53.81277,
+        "abs_log_gap": 1.28964,
+        "n": 192,
+        "ratio_of_means": 0.2453
+      },
+      "challenge/literal": {
+        "source_end": 156.38764,
+        "target_end": 35.53455,
+        "abs_log_gap": 1.36246,
+        "n": 186,
+        "ratio_of_means": 0.22722
+      },
+      "challenge/pairing": {
+        "source_end": 100.55136,
+        "target_end": 41.22253,
+        "abs_log_gap": 0.88827,
+        "n": 192,
+        "ratio_of_means": 0.40996
+      },
+      "challenge/pairing+wording": {
+        "source_end": 120.17338,
+        "target_end": 41.51884,
+        "abs_log_gap": 1.06297,
+        "n": 192,
+        "ratio_of_means": 0.34549
+      },
+      "challenge/wording": {
+        "source_end": 209.49104,
+        "target_end": 33.6083,
+        "abs_log_gap": 1.77899,
+        "n": 192,
+        "ratio_of_means": 0.16043
+      },
+      "task/control_flow": {
+        "source_end": 110.36237,
+        "target_end": 41.37068,
+        "abs_log_gap": 0.97562,
+        "n": 384,
+        "ratio_of_means": 0.37486
+      },
+      "task/repair": {
+        "source_end": 263.91903,
+        "target_end": 39.39177,
+        "abs_log_gap": 1.91561,
+        "n": 378,
+        "ratio_of_means": 0.14926
+      },
+      "task/synthesis": {
+        "source_end": 107.03426,
+        "target_end": 39.27925,
+        "abs_log_gap": 0.99904,
+        "n": 384,
+        "ratio_of_means": 0.36698
+      }
+    }
+  },
+  "dual-combined-17": {
+    "model": "dual",
+    "seed": 17,
+    "step": 1800,
+    "val_sha256": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241",
+    "symbols": 8,
+    "address_loss": 0.0,
+    "teacher_forced": true,
+    "groups": {
+      "all": {
+        "source_end": 118.56725,
+        "target_end": 68.27492,
+        "abs_log_gap": 0.47029,
+        "clock_gate_1": 0.65815,
+        "clock_gate_2": 0.8968,
+        "n": 1146,
+        "ratio_of_means": 0.57583
+      },
+      "challenge/composition": {
+        "source_end": 111.67773,
+        "target_end": 62.58121,
+        "abs_log_gap": 0.4832,
+        "clock_gate_1": 0.74117,
+        "clock_gate_2": 0.90313,
+        "n": 192,
+        "ratio_of_means": 0.56037
+      },
+      "challenge/depth": {
+        "source_end": 162.37553,
+        "target_end": 97.03775,
+        "abs_log_gap": 0.43503,
+        "clock_gate_1": 0.73928,
+        "clock_gate_2": 0.90764,
+        "n": 192,
+        "ratio_of_means": 0.59761
+      },
+      "challenge/literal": {
+        "source_end": 113.14117,
+        "target_end": 64.69549,
+        "abs_log_gap": 0.46195,
+        "clock_gate_1": 0.73711,
+        "clock_gate_2": 0.90509,
+        "n": 186,
+        "ratio_of_means": 0.57181
+      },
+      "challenge/pairing": {
+        "source_end": 67.55663,
+        "target_end": 62.03165,
+        "abs_log_gap": 0.10904,
+        "clock_gate_1": 0.51821,
+        "clock_gate_2": 0.88832,
+        "n": 192,
+        "ratio_of_means": 0.91822
+      },
+      "challenge/pairing+wording": {
+        "source_end": 88.77257,
+        "target_end": 62.23683,
+        "abs_log_gap": 0.35672,
+        "clock_gate_1": 0.51416,
+        "clock_gate_2": 0.87923,
+        "n": 192,
+        "ratio_of_means": 0.70108
+      },
+      "challenge/wording": {
+        "source_end": 167.71028,
+        "target_end": 60.95471,
+        "abs_log_gap": 0.97553,
+        "clock_gate_1": 0.70144,
+        "clock_gate_2": 0.89764,
+        "n": 192,
+        "ratio_of_means": 0.36345
+      },
+      "task/control_flow": {
+        "source_end": 78.1646,
+        "target_end": 62.13424,
+        "abs_log_gap": 0.23288,
+        "clock_gate_1": 0.51618,
+        "clock_gate_2": 0.88378,
+        "n": 384,
+        "ratio_of_means": 0.79492
+      },
+      "task/repair": {
+        "source_end": 192.41432,
+        "target_end": 71.50286,
+        "abs_log_gap": 0.99974,
+        "clock_gate_1": 0.76555,
+        "clock_gate_2": 0.91243,
+        "n": 378,
+        "ratio_of_means": 0.37161
+      },
+      "task/synthesis": {
+        "source_end": 86.27667,
+        "target_end": 71.23808,
+        "abs_log_gap": 0.18652,
+        "clock_gate_1": 0.69439,
+        "clock_gate_2": 0.89443,
+        "n": 384,
+        "ratio_of_means": 0.82569
+      }
+    }
+  },
+  "endpoint-combined-17": {
+    "model": "clock",
+    "seed": 17,
+    "step": 1800,
+    "val_sha256": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241",
+    "symbols": 8,
+    "address_loss": 0.1,
+    "teacher_forced": true,
+    "groups": {
+      "all": {
+        "source_end": 112.42544,
+        "target_end": 91.53521,
+        "abs_log_gap": 0.20072,
+        "n": 1146,
+        "ratio_of_means": 0.81419
+      },
+      "challenge/composition": {
+        "source_end": 84.61297,
+        "target_end": 84.47853,
+        "abs_log_gap": 0.02337,
+        "n": 192,
+        "ratio_of_means": 0.99841
+      },
+      "challenge/depth": {
+        "source_end": 130.15845,
+        "target_end": 131.30049,
+        "abs_log_gap": 0.02253,
+        "n": 192,
+        "ratio_of_means": 1.00877
+      },
+      "challenge/literal": {
+        "source_end": 87.15927,
+        "target_end": 87.19393,
+        "abs_log_gap": 0.02061,
+        "n": 186,
+        "ratio_of_means": 1.0004
+      },
+      "challenge/pairing": {
+        "source_end": 81.60707,
+        "target_end": 81.49831,
+        "abs_log_gap": 0.02045,
+        "n": 192,
+        "ratio_of_means": 0.99867
+      },
+      "challenge/pairing+wording": {
+        "source_end": 121.13546,
+        "target_end": 82.16205,
+        "abs_log_gap": 0.39019,
+        "n": 192,
+        "ratio_of_means": 0.67827
+      },
+      "challenge/wording": {
+        "source_end": 169.08987,
+        "target_end": 82.44233,
+        "abs_log_gap": 0.72152,
+        "n": 192,
+        "ratio_of_means": 0.48757
+      },
+      "task/control_flow": {
+        "source_end": 101.37127,
+        "target_end": 81.83018,
+        "abs_log_gap": 0.20532,
+        "n": 384,
+        "ratio_of_means": 0.80723
+      },
+      "task/repair": {
+        "source_end": 119.28567,
+        "target_end": 96.59195,
+        "abs_log_gap": 0.20069,
+        "n": 378,
+        "ratio_of_means": 0.80975
+      },
+      "task/synthesis": {
+        "source_end": 116.72659,
+        "target_end": 96.26253,
+        "abs_log_gap": 0.19615,
+        "n": 384,
+        "ratio_of_means": 0.82468
+      }
+    }
+  },
+  "rclock-combined-17": {
+    "model": "rclock",
+    "seed": 17,
+    "step": 1800,
+    "val_sha256": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241",
+    "symbols": 8,
+    "address_loss": 0.0,
+    "teacher_forced": true,
+    "groups": {
+      "all": {
+        "source_end": 105.26536,
+        "target_end": 63.1639,
+        "abs_log_gap": 0.44303,
+        "n": 1146,
+        "ratio_of_means": 0.60004
+      },
+      "challenge/composition": {
+        "source_end": 99.37348,
+        "target_end": 58.18409,
+        "abs_log_gap": 0.45669,
+        "n": 192,
+        "ratio_of_means": 0.58551
+      },
+      "challenge/depth": {
+        "source_end": 148.34439,
+        "target_end": 90.35211,
+        "abs_log_gap": 0.42553,
+        "n": 192,
+        "ratio_of_means": 0.60907
+      },
+      "challenge/literal": {
+        "source_end": 100.91314,
+        "target_end": 60.1015,
+        "abs_log_gap": 0.44043,
+        "n": 186,
+        "ratio_of_means": 0.59558
+      },
+      "challenge/pairing": {
+        "source_end": 61.81252,
+        "target_end": 56.75933,
+        "abs_log_gap": 0.11777,
+        "n": 192,
+        "ratio_of_means": 0.91825
+      },
+      "challenge/pairing+wording": {
+        "source_end": 79.94489,
+        "target_end": 57.06861,
+        "abs_log_gap": 0.33776,
+        "n": 192,
+        "ratio_of_means": 0.71385
+      },
+      "challenge/wording": {
+        "source_end": 141.06772,
+        "target_end": 56.4221,
+        "abs_log_gap": 0.87988,
+        "n": 192,
+        "ratio_of_means": 0.39996
+      },
+      "task/control_flow": {
+        "source_end": 70.8787,
+        "target_end": 56.91397,
+        "abs_log_gap": 0.22777,
+        "n": 384,
+        "ratio_of_means": 0.80298
+      },
+      "task/repair": {
+        "source_end": 168.98421,
+        "target_end": 66.43289,
+        "abs_log_gap": 0.94192,
+        "n": 378,
+        "ratio_of_means": 0.39313
+      },
+      "task/synthesis": {
+        "source_end": 76.92877,
+        "target_end": 66.19593,
+        "abs_log_gap": 0.16718,
+        "n": 384,
+        "ratio_of_means": 0.86048
+      }
+    }
+  },
+  "dual-combined-83": {
+    "model": "dual",
+    "seed": 83,
+    "step": 1800,
+    "val_sha256": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241",
+    "symbols": 8,
+    "address_loss": 0.0,
+    "teacher_forced": true,
+    "groups": {
+      "all": {
+        "source_end": 122.86859,
+        "target_end": 70.6872,
+        "abs_log_gap": 0.47583,
+        "clock_gate_1": 0.65506,
+        "clock_gate_2": 0.80412,
+        "n": 1146,
+        "ratio_of_means": 0.57531
+      },
+      "challenge/composition": {
+        "source_end": 116.30125,
+        "target_end": 65.03868,
+        "abs_log_gap": 0.48652,
+        "clock_gate_1": 0.62981,
+        "clock_gate_2": 0.81508,
+        "n": 192,
+        "ratio_of_means": 0.55923
+      },
+      "challenge/depth": {
+        "source_end": 169.77968,
+        "target_end": 101.60847,
+        "abs_log_gap": 0.44148,
+        "clock_gate_1": 0.61806,
+        "clock_gate_2": 0.80789,
+        "n": 192,
+        "ratio_of_means": 0.59847
+      },
+      "challenge/literal": {
+        "source_end": 118.14175,
+        "target_end": 67.17743,
+        "abs_log_gap": 0.46884,
+        "clock_gate_1": 0.62094,
+        "clock_gate_2": 0.80097,
+        "n": 186,
+        "ratio_of_means": 0.56862
+      },
+      "challenge/pairing": {
+        "source_end": 68.32571,
+        "target_end": 63.25933,
+        "abs_log_gap": 0.1251,
+        "clock_gate_1": 0.68405,
+        "clock_gate_2": 0.76395,
+        "n": 192,
+        "ratio_of_means": 0.92585
+      },
+      "challenge/pairing+wording": {
+        "source_end": 91.62829,
+        "target_end": 63.58479,
+        "abs_log_gap": 0.36698,
+        "clock_gate_1": 0.71057,
+        "clock_gate_2": 0.79811,
+        "n": 192,
+        "ratio_of_means": 0.69394
+      },
+      "challenge/wording": {
+        "source_end": 172.88713,
+        "target_end": 63.34479,
+        "abs_log_gap": 0.96582,
+        "clock_gate_1": 0.66589,
+        "clock_gate_2": 0.83865,
+        "n": 192,
+        "ratio_of_means": 0.36639
+      },
+      "task/control_flow": {
+        "source_end": 79.977,
+        "target_end": 63.42206,
+        "abs_log_gap": 0.24604,
+        "clock_gate_1": 0.69731,
+        "clock_gate_2": 0.78103,
+        "n": 384,
+        "ratio_of_means": 0.793
+      },
+      "task/repair": {
+        "source_end": 201.08702,
+        "target_end": 74.47102,
+        "abs_log_gap": 1.00314,
+        "clock_gate_1": 0.62762,
+        "clock_gate_2": 0.82382,
+        "n": 378,
+        "ratio_of_means": 0.37034
+      },
+      "task/synthesis": {
+        "source_end": 88.7639,
+        "target_end": 74.22762,
+        "abs_log_gap": 0.18654,
+        "clock_gate_1": 0.63983,
+        "clock_gate_2": 0.80782,
+        "n": 384,
+        "ratio_of_means": 0.83624
+      }
+    }
+  },
+  "rclock-combined-83": {
+    "model": "rclock",
+    "seed": 83,
+    "step": 1800,
+    "val_sha256": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241",
+    "symbols": 8,
+    "address_loss": 0.0,
+    "teacher_forced": true,
+    "groups": {
+      "all": {
+        "source_end": 116.56389,
+        "target_end": 64.8273,
+        "abs_log_gap": 0.50117,
+        "n": 1146,
+        "ratio_of_means": 0.55615
+      },
+      "challenge/composition": {
+        "source_end": 108.67204,
+        "target_end": 59.82926,
+        "abs_log_gap": 0.49541,
+        "n": 192,
+        "ratio_of_means": 0.55055
+      },
+      "challenge/depth": {
+        "source_end": 160.51447,
+        "target_end": 92.92607,
+        "abs_log_gap": 0.4567,
+        "n": 192,
+        "ratio_of_means": 0.57893
+      },
+      "challenge/literal": {
+        "source_end": 110.26893,
+        "target_end": 61.8588,
+        "abs_log_gap": 0.4755,
+        "n": 186,
+        "ratio_of_means": 0.56098
+      },
+      "challenge/pairing": {
+        "source_end": 65.96635,
+        "target_end": 57.92918,
+        "abs_log_gap": 0.14708,
+        "n": 192,
+        "ratio_of_means": 0.87816
+      },
+      "challenge/pairing+wording": {
+        "source_end": 89.01103,
+        "target_end": 58.23068,
+        "abs_log_gap": 0.42539,
+        "n": 192,
+        "ratio_of_means": 0.6542
+      },
+      "challenge/wording": {
+        "source_end": 164.75378,
+        "target_end": 58.09705,
+        "abs_log_gap": 1.00614,
+        "n": 192,
+        "ratio_of_means": 0.35263
+      },
+      "task/control_flow": {
+        "source_end": 77.48869,
+        "target_end": 58.07993,
+        "abs_log_gap": 0.28623,
+        "n": 384,
+        "ratio_of_means": 0.74953
+      },
+      "task/repair": {
+        "source_end": 189.57422,
+        "target_end": 68.33968,
+        "abs_log_gap": 1.02839,
+        "n": 378,
+        "ratio_of_means": 0.36049
+      },
+      "task/synthesis": {
+        "source_end": 83.76953,
+        "target_end": 68.11717,
+        "abs_log_gap": 0.19712,
+        "n": 384,
+        "ratio_of_means": 0.81315
+      }
+    }
+  }
+}

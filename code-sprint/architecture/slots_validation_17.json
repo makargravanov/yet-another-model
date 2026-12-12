@@ -1,0 +1,109 @@
+{
+  "split": "mixed validation, not test",
+  "val_sha256": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241",
+  "intervention": "All numeral slot IDs +1 modulo slot count at inference",
+  "runs": {
+    "symbols-rotary-w128-17": {
+      "model": "rotary",
+      "seed": 17,
+      "step": 1800,
+      "symbols": 8,
+      "records_sha256": "00e70df20370b42ba998b0cd22698532149407c800e6e9b882324c490296cce1",
+      "all": {
+        "n": 1146,
+        "original": 643,
+        "shifted": 642,
+        "gained": 11,
+        "lost": 12,
+        "identical": 793,
+        "identical_pass": 631
+      },
+      "has_slots": {
+        "n": 1146,
+        "original": 643,
+        "shifted": 642,
+        "gained": 11,
+        "lost": 12,
+        "identical": 793,
+        "identical_pass": 631
+      },
+      "without_repair": {
+        "n": 768,
+        "original": 408,
+        "shifted": 407,
+        "gained": 6,
+        "lost": 7,
+        "identical": 527,
+        "identical_pass": 401
+      }
+    },
+    "dual-combined-17": {
+      "model": "dual",
+      "seed": 17,
+      "step": 1800,
+      "symbols": 8,
+      "records_sha256": "fc0eef88a7d869e2302bb28ffe1473294ec41598cdc5013ea9e88a5468799bf3",
+      "all": {
+        "n": 1146,
+        "original": 753,
+        "shifted": 754,
+        "gained": 3,
+        "lost": 2,
+        "identical": 863,
+        "identical_pass": 751
+      },
+      "has_slots": {
+        "n": 1146,
+        "original": 753,
+        "shifted": 754,
+        "gained": 3,
+        "lost": 2,
+        "identical": 863,
+        "identical_pass": 751
+      },
+      "without_repair": {
+        "n": 768,
+        "original": 474,
+        "shifted": 474,
+        "gained": 2,
+        "lost": 2,
+        "identical": 548,
+        "identical_pass": 472
+      }
+    },
+    "rclock-combined-17": {
+      "model": "rclock",
+      "seed": 17,
+      "step": 1800,
+      "symbols": 8,
+      "records_sha256": "373b321400412029bb5d84f556463b218c0182e10f1a22babb30a7e2ec7da998",
+      "all": {
+        "n": 1146,
+        "original": 737,
+        "shifted": 741,
+        "gained": 15,
+        "lost": 11,
+        "identical": 838,
+        "identical_pass": 726
+      },
+      "has_slots": {
+        "n": 1146,
+        "original": 737,
+        "shifted": 741,
+        "gained": 15,
+        "lost": 11,
+        "identical": 838,
+        "identical_pass": 726
+      },
+      "without_repair": {
+        "n": 768,
+        "original": 471,
+        "shifted": 473,
+        "gained": 6,
+        "lost": 4,
+        "identical": 549,
+        "identical_pass": 467
+      }
+    }
+  }
+}

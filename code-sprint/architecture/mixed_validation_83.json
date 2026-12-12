@@ -1,0 +1,250 @@
+{
+  "split": "mixed validation, not held-out test",
+  "settings": {
+    "seed": 83,
+    "width": 128,
+    "batch": 24,
+    "steps": 1800,
+    "threads": 1,
+    "symbols": 8,
+    "lr": 0.002,
+    "dropout": 0.0,
+    "presteps": 0,
+    "init": "random",
+    "move_header": 0.0,
+    "byte_rate": 0.0,
+    "fingerprints": {
+      "train": "13501d4452794d2ede4b032ade3526c18628826a6ae4629c3112376589ae4d9d",
+      "val": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241"
+    }
+  },
+  "reference": {
+    "model": "rotary",
+    "params": 533044,
+    "address_loss": 0.0,
+    "examples": 43134,
+    "target_tokens": 2236788,
+    "train_cpu_sec": 300.8022,
+    "gen_cpu_sec": 13.5714,
+    "generation_cap": 192,
+    "capped": 0,
+    "score": {
+      "n": 1146,
+      "passed": 635,
+      "exact": 632,
+      "syntax": 941,
+      "statuses": {
+        "syntax": 205,
+        "pass": 635,
+        "rejected": 51,
+        "wrong": 224,
+        "runtime": 30,
+        "unsupported": 1
+      }
+    },
+    "by_task": {
+      "control_flow": {
+        "n": 384,
+        "passed": 155,
+        "exact": 152,
+        "syntax": 312,
+        "statuses": {
+          "pass": 155,
+          "rejected": 50,
+          "syntax": 72,
+          "wrong": 84,
+          "runtime": 22,
+          "unsupported": 1
+        }
+      },
+      "repair": {
+        "n": 378,
+        "passed": 237,
+        "exact": 237,
+        "syntax": 318,
+        "statuses": {
+          "wrong": 76,
+          "syntax": 60,
+          "pass": 237,
+          "runtime": 5
+        }
+      },
+      "synthesis": {
+        "n": 384,
+        "passed": 243,
+        "exact": 243,
+        "syntax": 311,
+        "statuses": {
+          "syntax": 73,
+          "pass": 243,
+          "rejected": 1,
+          "wrong": 64,
+          "runtime": 3
+        }
+      }
+    }
+  },
+  "candidates": {
+    "dual-combined-83": {
+      "model": "dual",
+      "params": 533642,
+      "address_loss": 0.0,
+      "examples": 43134,
+      "target_tokens": 2236788,
+      "train_cpu_sec": 283.7075,
+      "gen_cpu_sec": 8.0155,
+      "generation_cap": 192,
+      "capped": 0,
+      "score": {
+        "n": 1146,
+        "passed": 758,
+        "exact": 758,
+        "syntax": 829,
+        "statuses": {
+          "syntax": 317,
+          "pass": 758,
+          "wrong": 66,
+          "runtime": 5
+        }
+      },
+      "by_task": {
+        "control_flow": {
+          "n": 384,
+          "passed": 192,
+          "exact": 192,
+          "syntax": 259,
+          "statuses": {
+            "pass": 192,
+            "syntax": 125,
+            "wrong": 62,
+            "runtime": 5
+          }
+        },
+        "repair": {
+          "n": 378,
+          "passed": 280,
+          "exact": 280,
+          "syntax": 282,
+          "statuses": {
+            "syntax": 96,
+            "pass": 280,
+            "wrong": 2
+          }
+        },
+        "synthesis": {
+          "n": 384,
+          "passed": 286,
+          "exact": 286,
+          "syntax": 288,
+          "statuses": {
+            "syntax": 96,
+            "pass": 286,
+            "wrong": 2
+          }
+        }
+      },
+      "vs_reference": {
+        "candidate_only": 123,
+        "reference_only": 0,
+        "both": 635,
+        "neither": 388,
+        "shortest_disagreements": [
+          {
+            "id": "control_flow/9c4a61336a4835d4",
+            "prompt": "Write solve(xs) for an integer list. Find the first v where v exceeds 5. Return v for that item, or 1 if absent.",
+            "candidate_passed": true,
+            "candidate": "def solve(xs):\n    for v in xs:\n        if v > 5:\n            return v\n    return 1",
+            "reference": "def solve(xs):\n    for v in xs:\n        if v > 5:\n            return 1 - v\n    return 1"
+          }
+        ]
+      }
+    },
+    "rclock-combined-83": {
+      "model": "rclock",
+      "params": 533398,
+      "address_loss": 0.0,
+      "examples": 43134,
+      "target_tokens": 2236788,
+      "train_cpu_sec": 308.9842,
+      "gen_cpu_sec": 13.0618,
+      "generation_cap": 192,
+      "capped": 0,
+      "score": {
+        "n": 1146,
+        "passed": 727,
+        "exact": 727,
+        "syntax": 951,
+        "statuses": {
+          "syntax": 195,
+          "pass": 727,
+          "rejected": 66,
+          "runtime": 24,
+          "wrong": 134
+        }
+      },
+      "by_task": {
+        "control_flow": {
+          "n": 384,
+          "passed": 191,
+          "exact": 191,
+          "syntax": 341,
+          "statuses": {
+            "pass": 191,
+            "rejected": 49,
+            "wrong": 93,
+            "syntax": 43,
+            "runtime": 8
+          }
+        },
+        "repair": {
+          "n": 378,
+          "passed": 254,
+          "exact": 254,
+          "syntax": 297,
+          "statuses": {
+            "syntax": 81,
+            "pass": 254,
+            "rejected": 6,
+            "runtime": 9,
+            "wrong": 28
+          }
+        },
+        "synthesis": {
+          "n": 384,
+          "passed": 282,
+          "exact": 282,
+          "syntax": 313,
+          "statuses": {
+            "syntax": 71,
+            "pass": 282,
+            "rejected": 11,
+            "runtime": 7,
+            "wrong": 13
+          }
+        }
+      },
+      "vs_reference": {
+        "candidate_only": 106,
+        "reference_only": 14,
+        "both": 621,
+        "neither": 405,
+        "shortest_disagreements": [
+          {
+            "id": "control_flow/9c4a61336a4835d4",
+            "prompt": "Write solve(xs) for an integer list. Find the first v where v exceeds 5. Return v for that item, or 1 if absent.",
+            "candidate_passed": true,
+            "candidate": "def solve(xs):\n    for v in xs:\n        if v > 5:\n            return v\n    return 1",
+            "reference": "def solve(xs):\n    for v in xs:\n        if v > 5:\n            return 1 - v\n    return 1"
+          },
+          {
+            "id": "control_flow/a08d88a0a7385010",
+            "prompt": "Write solve(x, y) for integers. If x exceeds y by more than 9, return 8 minus x. Otherwise return the larger input.",
+            "candidate_passed": false,
+            "candidate": "def solve(x, y):\n    if x - y > 9:\n        return 9 - x\n    else:\n        return max(x, y)",
+            "reference": "def solve(x, y):\n    if x - y > 9:\n        return 8 - x\n    else:\n        return max(x, y)"
+          }
+        ]
+      }
+    }
+  }
+}

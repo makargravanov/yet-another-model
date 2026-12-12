@@ -1,0 +1,877 @@
+{
+  "seed": 17,
+  "plan_sha256": "6febac06cb8caffb9040c83595da3b6acf0f9ab37ef9b6ddb9a98519929e3f56",
+  "split": "pipeline validation",
+  "models": {
+    "stencil": {
+      "examples": 28744,
+      "target_tokens": 1498458,
+      "source_tokens": 1611511,
+      "train_cpu_sec": 64.186,
+      "params": 306318,
+      "checkpoint_sha256": "7768587fa76450799b89be67b999357d7c901b9bb731965f8b38661fc7d4ba5c",
+      "variants": {
+        "clean": {
+          "n": 384,
+          "passed": 283,
+          "exact": 283,
+          "syntax": 311,
+          "source_tokens": 29288,
+          "generated_tokens": 26142,
+          "capped": 0,
+          "cpu_sec": 2.1912,
+          "local_details_sha256": "5515617929e50be9417743741745813b5b01b3be95356d7dd425628b0e62cf85",
+          "synthesis": {
+            "n": 384,
+            "passed": 283,
+            "exact": 283,
+            "syntax": 311,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 23
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          }
+        },
+        "mid32": {
+          "n": 384,
+          "passed": 7,
+          "exact": 0,
+          "syntax": 152,
+          "source_tokens": 41576,
+          "generated_tokens": 11189,
+          "capped": 0,
+          "cpu_sec": 2.7677,
+          "local_details_sha256": "72c02b2d07f5c307c2fb2a40c04a92adb95e8e17a333a89c54bb028f333bfe8c",
+          "synthesis": {
+            "n": 384,
+            "passed": 7,
+            "exact": 0,
+            "syntax": 152,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 5
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          }
+        },
+        "prefix32": {
+          "n": 384,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 105,
+          "source_tokens": 41576,
+          "generated_tokens": 9782,
+          "capped": 0,
+          "cpu_sec": 4.0604,
+          "local_details_sha256": "fb166826a0ca5368458b034f6482bd50763c3bb14ea0eec233819d2e76025346",
+          "synthesis": {
+            "n": 384,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 105,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 17
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          }
+        },
+        "familiar": {
+          "n": 96,
+          "passed": 96,
+          "exact": 96,
+          "syntax": 96,
+          "source_tokens": 5258,
+          "generated_tokens": 4887,
+          "capped": 0,
+          "cpu_sec": 0.2106,
+          "local_details_sha256": "cfbec66e91ef8c822dddc35940137d707f32ed031ab24c047e1be6f322dca046",
+          "synthesis": {
+            "n": 96,
+            "passed": 96,
+            "exact": 96,
+            "syntax": 96,
+            "wording": {
+              "n": 96,
+              "passed": 96,
+              "exact": 96,
+              "syntax": 96
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          }
+        },
+        "order": {
+          "n": 96,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 67,
+          "source_tokens": 5258,
+          "generated_tokens": 3761,
+          "capped": 0,
+          "cpu_sec": 0.5582,
+          "local_details_sha256": "901b6d791909e50710f805369e1863c4eaa2eaf64d600f672adc9d5c74a41609",
+          "synthesis": {
+            "n": 96,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 67,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 67
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          }
+        }
+      }
+    },
+    "stencil_gate": {
+      "examples": 28744,
+      "target_tokens": 1498458,
+      "source_tokens": 1611511,
+      "train_cpu_sec": 70.0911,
+      "params": 306415,
+      "checkpoint_sha256": "4ae795cde32b9a5f170a92b80f9c5b7f03c1460d428ce6905b75b5ecf74c198a",
+      "variants": {
+        "clean": {
+          "n": 384,
+          "passed": 283,
+          "exact": 283,
+          "syntax": 321,
+          "source_tokens": 29288,
+          "generated_tokens": 25724,
+          "capped": 0,
+          "cpu_sec": 3.1913,
+          "local_details_sha256": "2a38f3a5f2efc9a77bd2103bceb60b3d864d0330adde7c5373a4ea5496a3e154",
+          "synthesis": {
+            "n": 384,
+            "passed": 283,
+            "exact": 283,
+            "syntax": 321,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 33
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "gate": {
+            "active": 25724,
+            "mean": 0.05560380592942238,
+            "below_01": 21609,
+            "above_09": 0,
+            "forced_0": {
+              "passed": 283,
+              "exact": 283,
+              "vs_learned": {
+                "gained": 0,
+                "lost": 0,
+                "same_bytes": 378
+              }
+            },
+            "forced_1": {
+              "passed": 146,
+              "exact": 146,
+              "vs_learned": {
+                "gained": 1,
+                "lost": 138,
+                "same_bytes": 147
+              }
+            }
+          },
+          "vs_stencil": {
+            "gained": 1,
+            "lost": 1,
+            "same_bytes": 286
+          }
+        },
+        "mid32": {
+          "n": 384,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 165,
+          "source_tokens": 41576,
+          "generated_tokens": 10635,
+          "capped": 0,
+          "cpu_sec": 1.5585,
+          "local_details_sha256": "efd420bfb8dc20f430f1a26a497d82284d105bdbad32579b30ae40c6df69331e",
+          "synthesis": {
+            "n": 384,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 165,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 22
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "gate": {
+            "active": 10635,
+            "mean": 0.06998951733112335,
+            "below_01": 8339,
+            "above_09": 0,
+            "forced_0": {
+              "passed": 0,
+              "exact": 0,
+              "vs_learned": {
+                "gained": 0,
+                "lost": 0,
+                "same_bytes": 371
+              }
+            },
+            "forced_1": {
+              "passed": 3,
+              "exact": 0,
+              "vs_learned": {
+                "gained": 3,
+                "lost": 0,
+                "same_bytes": 44
+              }
+            }
+          },
+          "vs_stencil": {
+            "gained": 0,
+            "lost": 7,
+            "same_bytes": 195
+          }
+        },
+        "prefix32": {
+          "n": 384,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 230,
+          "source_tokens": 41576,
+          "generated_tokens": 7586,
+          "capped": 0,
+          "cpu_sec": 1.0322,
+          "local_details_sha256": "ea37caecf7f14c8b14631eca18969340c7fb7772ea7c7a28eba9dd646f530079",
+          "synthesis": {
+            "n": 384,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 230,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 43
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "vs_stencil": {
+            "gained": 0,
+            "lost": 0,
+            "same_bytes": 102
+          }
+        },
+        "familiar": {
+          "n": 96,
+          "passed": 96,
+          "exact": 96,
+          "syntax": 96,
+          "source_tokens": 5258,
+          "generated_tokens": 4887,
+          "capped": 0,
+          "cpu_sec": 0.2504,
+          "local_details_sha256": "cfbec66e91ef8c822dddc35940137d707f32ed031ab24c047e1be6f322dca046",
+          "synthesis": {
+            "n": 96,
+            "passed": 96,
+            "exact": 96,
+            "syntax": 96,
+            "wording": {
+              "n": 96,
+              "passed": 96,
+              "exact": 96,
+              "syntax": 96
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "vs_stencil": {
+            "gained": 0,
+            "lost": 0,
+            "same_bytes": 96
+          }
+        },
+        "order": {
+          "n": 96,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 88,
+          "source_tokens": 5258,
+          "generated_tokens": 3628,
+          "capped": 0,
+          "cpu_sec": 0.1753,
+          "local_details_sha256": "65dcf7e09b1cb4fd35980426a36ffb4f1aae8945c4f6d8ad876d9028c33686e6",
+          "synthesis": {
+            "n": 96,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 88,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 88
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "vs_stencil": {
+            "gained": 0,
+            "lost": 0,
+            "same_bytes": 60
+          }
+        }
+      }
+    },
+    "rotary": {
+      "examples": 28744,
+      "target_tokens": 1498458,
+      "train_cpu_sec": 93.7913,
+      "params": 306084,
+      "checkpoint_sha256": "c02c89f50eff154510ceeda0baf9213bfcb44b183c279d7836a94cb933b7c476",
+      "variants": {
+        "clean": {
+          "n": 384,
+          "passed": 247,
+          "exact": 246,
+          "syntax": 344,
+          "source_tokens": 29288,
+          "generated_tokens": 28388,
+          "capped": 0,
+          "cpu_sec": 3.5753,
+          "local_details_sha256": "d08e1309ca2d68c83aba24813c85898c243b229a6a967d665d831488f6ee129d",
+          "synthesis": {
+            "n": 384,
+            "passed": 247,
+            "exact": 246,
+            "syntax": 344,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 56
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "vs_stencil": {
+            "gained": 3,
+            "lost": 39,
+            "same_bytes": 243
+          }
+        },
+        "mid32": {
+          "n": 384,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 193,
+          "source_tokens": 41576,
+          "generated_tokens": 37814,
+          "capped": 4,
+          "cpu_sec": 5.3012,
+          "local_details_sha256": "f41bab858356dda3d86bbecaa5fbf56c20bafd3d71a567332b9ccd685d73ec10",
+          "synthesis": {
+            "n": 384,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 193,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 22
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "vs_stencil": {
+            "gained": 0,
+            "lost": 7,
+            "same_bytes": 0
+          }
+        },
+        "prefix32": {
+          "n": 384,
+          "passed": 1,
+          "exact": 0,
+          "syntax": 180,
+          "source_tokens": 41576,
+          "generated_tokens": 37111,
+          "capped": 3,
+          "cpu_sec": 4.9479,
+          "local_details_sha256": "68d0b879909167db63f6307230fefd1f6a8c39385197cf855489431c3761b603",
+          "synthesis": {
+            "n": 384,
+            "passed": 1,
+            "exact": 0,
+            "syntax": 180,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 23
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "vs_stencil": {
+            "gained": 1,
+            "lost": 0,
+            "same_bytes": 0
+          }
+        },
+        "familiar": {
+          "n": 96,
+          "passed": 96,
+          "exact": 96,
+          "syntax": 96,
+          "source_tokens": 5258,
+          "generated_tokens": 4887,
+          "capped": 0,
+          "cpu_sec": 0.3246,
+          "local_details_sha256": "cfbec66e91ef8c822dddc35940137d707f32ed031ab24c047e1be6f322dca046",
+          "synthesis": {
+            "n": 96,
+            "passed": 96,
+            "exact": 96,
+            "syntax": 96,
+            "wording": {
+              "n": 96,
+              "passed": 96,
+              "exact": 96,
+              "syntax": 96
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "vs_stencil": {
+            "gained": 0,
+            "lost": 0,
+            "same_bytes": 96
+          }
+        },
+        "order": {
+          "n": 96,
+          "passed": 1,
+          "exact": 0,
+          "syntax": 56,
+          "source_tokens": 5258,
+          "generated_tokens": 4754,
+          "capped": 0,
+          "cpu_sec": 0.4947,
+          "local_details_sha256": "e1e52e744c37c8e6ea3e7bba5b4a55cc6278839182eb70144d690cf018ae50e4",
+          "synthesis": {
+            "n": 96,
+            "passed": 1,
+            "exact": 0,
+            "syntax": 56,
+            "wording": {
+              "n": 96,
+              "passed": 1,
+              "exact": 0,
+              "syntax": 56
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "vs_stencil": {
+            "gained": 1,
+            "lost": 0,
+            "same_bytes": 1
+          }
+        }
+      }
+    },
+    "rclock": {
+      "examples": 28744,
+      "target_tokens": 1498458,
+      "source_tokens": 1611511,
+      "train_cpu_sec": 97.9574,
+      "params": 306342,
+      "checkpoint_sha256": "36aabba86f922ec6e0cfca4ca772bea0f17a0248df644af3ffc9d90f2dafd2df",
+      "variants": {
+        "clean": {
+          "n": 384,
+          "passed": 284,
+          "exact": 284,
+          "syntax": 305,
+          "source_tokens": 29288,
+          "generated_tokens": 26288,
+          "capped": 0,
+          "cpu_sec": 3.0858,
+          "local_details_sha256": "33502b26044e23b9678a3936ffa4cb11969df9a164e8324b31cf1efd6e3638de",
+          "synthesis": {
+            "n": 384,
+            "passed": 284,
+            "exact": 284,
+            "syntax": 305,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 18
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "vs_stencil": {
+            "gained": 4,
+            "lost": 3,
+            "same_bytes": 280
+          }
+        },
+        "mid32": {
+          "n": 384,
+          "passed": 5,
+          "exact": 0,
+          "syntax": 175,
+          "source_tokens": 41576,
+          "generated_tokens": 18214,
+          "capped": 0,
+          "cpu_sec": 3.8384,
+          "local_details_sha256": "e8c45458aed1e095682b34233284220f33eeb16cc6f8923669edd8b19f3bd38e",
+          "synthesis": {
+            "n": 384,
+            "passed": 5,
+            "exact": 0,
+            "syntax": 175,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 12
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "vs_stencil": {
+            "gained": 5,
+            "lost": 7,
+            "same_bytes": 2
+          }
+        },
+        "prefix32": {
+          "n": 384,
+          "passed": 13,
+          "exact": 0,
+          "syntax": 156,
+          "source_tokens": 41576,
+          "generated_tokens": 29978,
+          "capped": 0,
+          "cpu_sec": 3.7531,
+          "local_details_sha256": "aa962cb6be467b6a7318208c6345985524cbca7f34288e4e2204c0d7d81b2707",
+          "synthesis": {
+            "n": 384,
+            "passed": 13,
+            "exact": 0,
+            "syntax": 156,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 5
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "vs_stencil": {
+            "gained": 13,
+            "lost": 0,
+            "same_bytes": 2
+          }
+        },
+        "familiar": {
+          "n": 96,
+          "passed": 96,
+          "exact": 96,
+          "syntax": 96,
+          "source_tokens": 5258,
+          "generated_tokens": 4887,
+          "capped": 0,
+          "cpu_sec": 0.3556,
+          "local_details_sha256": "cfbec66e91ef8c822dddc35940137d707f32ed031ab24c047e1be6f322dca046",
+          "synthesis": {
+            "n": 96,
+            "passed": 96,
+            "exact": 96,
+            "syntax": 96,
+            "wording": {
+              "n": 96,
+              "passed": 96,
+              "exact": 96,
+              "syntax": 96
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "vs_stencil": {
+            "gained": 0,
+            "lost": 0,
+            "same_bytes": 96
+          }
+        },
+        "order": {
+          "n": 96,
+          "passed": 0,
+          "exact": 0,
+          "syntax": 80,
+          "source_tokens": 5258,
+          "generated_tokens": 4138,
+          "capped": 0,
+          "cpu_sec": 0.2753,
+          "local_details_sha256": "1f4bbe80e732699d845888d83d7e741432727157ad8f2e1a62402b977518aba5",
+          "synthesis": {
+            "n": 96,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 80,
+            "wording": {
+              "n": 96,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 80
+            }
+          },
+          "control_flow": {
+            "n": 0,
+            "passed": 0,
+            "exact": 0,
+            "syntax": 0,
+            "wording": {
+              "n": 0,
+              "passed": 0,
+              "exact": 0,
+              "syntax": 0
+            }
+          },
+          "vs_stencil": {
+            "gained": 0,
+            "lost": 0,
+            "same_bytes": 29
+          }
+        }
+      }
+    }
+  },
+  "delta_vs_stencil": {
+    "clean": 0,
+    "mid32": -7,
+    "prefix32": 0,
+    "familiar": 0,
+    "order": 0
+  },
+  "meets_seed_threshold": false
+}

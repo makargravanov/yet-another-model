@@ -1,0 +1,165 @@
+{
+  "split": "mixed validation, not held-out test",
+  "settings": {
+    "seed": 17,
+    "width": 128,
+    "batch": 24,
+    "steps": 1800,
+    "threads": 1,
+    "symbols": 8,
+    "lr": 0.002,
+    "dropout": 0.0,
+    "presteps": 0,
+    "init": "random",
+    "move_header": 0.0,
+    "byte_rate": 0.0,
+    "fingerprints": {
+      "train": "13501d4452794d2ede4b032ade3526c18628826a6ae4629c3112376589ae4d9d",
+      "val": "1373297624689dec5efdac4a0eac2c2cf45340e5075acb8f154fcd7d73d92241"
+    }
+  },
+  "reference": {
+    "model": "dual",
+    "params": 533642,
+    "address_loss": 0.0,
+    "examples": 43134,
+    "target_tokens": 2236649,
+    "train_cpu_sec": 270.8117,
+    "gen_cpu_sec": 8.5747,
+    "generation_cap": 192,
+    "capped": 8,
+    "score": {
+      "n": 1146,
+      "passed": 753,
+      "exact": 753,
+      "syntax": 836,
+      "statuses": {
+        "syntax": 310,
+        "pass": 753,
+        "wrong": 20,
+        "runtime": 63
+      }
+    },
+    "by_task": {
+      "control_flow": {
+        "n": 384,
+        "passed": 188,
+        "exact": 188,
+        "syntax": 266,
+        "statuses": {
+          "pass": 188,
+          "wrong": 15,
+          "syntax": 118,
+          "runtime": 63
+        }
+      },
+      "repair": {
+        "n": 378,
+        "passed": 279,
+        "exact": 279,
+        "syntax": 282,
+        "statuses": {
+          "syntax": 96,
+          "pass": 279,
+          "wrong": 3
+        }
+      },
+      "synthesis": {
+        "n": 384,
+        "passed": 286,
+        "exact": 286,
+        "syntax": 288,
+        "statuses": {
+          "syntax": 96,
+          "pass": 286,
+          "wrong": 2
+        }
+      }
+    }
+  },
+  "candidates": {
+    "paced-combined-17": {
+      "model": "paced",
+      "params": 532610,
+      "address_loss": 0.0,
+      "examples": 43134,
+      "target_tokens": 2236649,
+      "train_cpu_sec": 266.1561,
+      "gen_cpu_sec": 7.5106,
+      "generation_cap": 192,
+      "capped": 0,
+      "score": {
+        "n": 1146,
+        "passed": 703,
+        "exact": 702,
+        "syntax": 806,
+        "statuses": {
+          "syntax": 340,
+          "pass": 703,
+          "wrong": 76,
+          "runtime": 27
+        }
+      },
+      "by_task": {
+        "control_flow": {
+          "n": 384,
+          "passed": 133,
+          "exact": 133,
+          "syntax": 182,
+          "statuses": {
+            "syntax": 202,
+            "pass": 133,
+            "runtime": 25,
+            "wrong": 24
+          }
+        },
+        "repair": {
+          "n": 378,
+          "passed": 282,
+          "exact": 281,
+          "syntax": 310,
+          "statuses": {
+            "syntax": 68,
+            "pass": 282,
+            "wrong": 27,
+            "runtime": 1
+          }
+        },
+        "synthesis": {
+          "n": 384,
+          "passed": 288,
+          "exact": 288,
+          "syntax": 314,
+          "statuses": {
+            "syntax": 70,
+            "pass": 288,
+            "wrong": 25,
+            "runtime": 1
+          }
+        }
+      },
+      "vs_reference": {
+        "candidate_only": 7,
+        "reference_only": 57,
+        "both": 696,
+        "neither": 386,
+        "shortest_disagreements": [
+          {
+            "id": "control_flow/bc361e2531d19402",
+            "prompt": "Write solve(xs) for an integer list. Find the first v where v modulo 6 equals 1. Return v for that item, or 7 if absent.",
+            "candidate_passed": true,
+            "candidate": "def solve(xs):\n    for v in xs:\n        if v % 6 == 1:\n            return v\n    return 7",
+            "reference": "def solve(xs):\n    for v in xs:\n        if v % 6 == 1:\n            return v % 6\n    return 7"
+          },
+          {
+            "id": "control_flow/3211314bee6204fb",
+            "prompt": "Implement solve(xs) on a list of integers. Keep items v where v modulo 8 equals 1. Sum v over them, or return 0 if none.",
+            "candidate_passed": false,
+            "candidate": "def solve(xs):\n    total = \ufffd\n    for v in xs:\n        if v % 8 == 1:\n            total += v\n    return total",
+            "reference": "def solve(xs):\n    total = 0\n    for v in xs:\n        if v % 8 == 1:\n            total += v\n    return total"
+          }
+        ]
+      }
+    }
+  }
+}
